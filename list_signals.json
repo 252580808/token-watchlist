@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:25:40.157475Z",
+  "generated_at": "2026-11-28T19:34:45.833132Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
@@ -7,9 +7,9 @@
   "stats": {
     "signals_total": 700,
     "with_ca": 153,
-    "list_posts_total": 3872,
+    "list_posts_total": 3869,
     "unique_cas": 1491,
-    "dedup_merged_posts": 2381,
+    "dedup_merged_posts": 2378,
     "passed": 9,
     "dropped_dev": 36,
     "dropped_old": 199,
@@ -27,10 +27,10 @@
     "site_blocked_live": 5,
     "dead_blocked_live": 59,
     "pool_too_old_live": 6,
-    "v9_rechecked": 2,
-    "v9_ready": 0,
+    "v9_rechecked": 4,
+    "v9_ready": 1,
     "v9_not_ready": 6,
-    "security_unknown": 0,
+    "security_unknown": 1,
     "dropped_detail": {
       "l2_suffix": 777,
       "no_pool": 334,
@@ -51,6 +51,38 @@
     "v9_new_protected": 1
   },
   "items": [
+    {
+      "ca": "0xadc00e1fa7f44d8cba1a6916bd779a72f2a724e5",
+      "chain": "elysium",
+      "symbol": "APOLO",
+      "dev_count": 1,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "",
+      "smart_degen_count": 2,
+      "renowned_count": 0,
+      "ready_to_push": true,
+      "net_buy_count": 2,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-11-28T19:34:32.505515Z",
+      "pair_created_at": "2026-11-28T13:43:55Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-11-28T14:40:30Z",
+      "post_count": 1,
+      "unique_authors": 1,
+      "posts": [
+        {
+          "author": "abhao92702",
+          "author_name": "abhao92702",
+          "post_time": "2026-11-28T14:40:30Z",
+          "text_clean": "0xadc00e1fa7f44d8cba1a6916bd779a72f2a724e5 | 看着很好",
+          "tweet_url": "https://x.com/abhao92702/status/2126687684781637664"
+        }
+      ]
+    },
     {
       "ca": "viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6",
       "chain": "solana",
@@ -133,73 +165,6 @@
           "post_time": "2026-11-28T09:54:14Z",
           "text_clean": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9 | | 持币送合约持仓 | | 这是我玩了 差不多半个月来 第一次看到 | | 起码 这个叙事 从来没有过 在 @Enter_Elysium",
           "tweet_url": "https://x.com/mewudi669/status/2126615641323094446"
-        }
-      ]
-    },
-    {
-      "ca": "0xe7f2fd9c17ec5488358d41b44e5526f748e0063a",
-      "chain": "robinhood",
-      "symbol": "WATT",
-      "dev_count": 0,
-      "dev_blocked": false,
-      "dev_blocked_at": "",
-      "dev_check_at": "2026-11-28T12:48:59.617915Z",
-      "smart_degen_count": 9,
-      "renowned_count": 0,
-      "ready_to_push": true,
-      "net_buy_count": 9,
-      "net_buy_pass": true,
-      "net_buy_source": "web_free_holding",
-      "social_ok": true,
-      "v9_reasons": [],
-      "v9_check_at": "2026-11-28T13:16:31.479355Z",
-      "pair_created_at": "2026-11-28T00:00:37Z",
-      "freshness": "24h",
-      "first_seen_at": "2026-11-28T00:28:30Z",
-      "post_count": 6,
-      "unique_authors": 1,
-      "posts": [
-        {
-          "author": "Crypto_Nerrd2",
-          "author_name": "Crypto_Nerrd2",
-          "post_time": "2026-11-28T00:28:30Z",
-          "text_clean": "Aped this. | | Gpu play. robinhood:0x0ddcab9ae04bda0c87ecc1640636fa11e8e613e8 set the meta and this looks decent. | | First tech play on @qHooks_ launchpad as well. | | $Watt robinhood:0x20429af7ca3b0ce4d99edbaa0693f26c5df05195 | | 0xe7f2fd9c17ec5488358d41b44e5526f748e0063a",
-          "tweet_url": "https://x.com/Crypto_Nerrd2/status/2126473271927566764"
-        },
-        {
-          "author": "Crypto_Nerrd2",
-          "author_name": "Crypto_Nerrd2",
-          "post_time": "2026-11-28T01:19:02Z",
-          "text_clean": "Very GPU needs a meter. | | $Watt | | 0xe7f2fd9c17ec5488358d41b44e5526f748e0063a",
-          "tweet_url": "https://x.com/Crypto_Nerrd2/status/2126485987325087992"
-        },
-        {
-          "author": "Crypto_Nerrd2",
-          "author_name": "Crypto_Nerrd2",
-          "post_time": "2026-11-28T01:21:22Z",
-          "text_clean": "Looks dope. | | $Texel sitting at 1.4m mc and $Watt at 35k mc. | | Maths not mathing. | | 0xe7f2fd9c17ec5488358d41b44e5526f748e0063a",
-          "tweet_url": "https://x.com/Crypto_Nerrd2/status/2126486576301474214"
-        },
-        {
-          "author": "Crypto_Nerrd2",
-          "author_name": "Crypto_Nerrd2",
-          "post_time": "2026-11-28T02:36:50Z",
-          "text_clean": "GPU meta is hot with robinhood:0x0ddcab9ae04bda0c87ecc1640636fa11e8e613e8 leading the way. | | $Watt is providing different solution which accommodates all types of users. | | With being first @qHooks_ utility launch adds spice on top. | | 0xe7f2fd9c17ec5488358d41b44e5526f748e0063a",
-          "tweet_url": "https://x.com/Crypto_Nerrd2/status/2126505567589982369"
-        },
-        {
-          "author": "Crypto_Nerrd2",
-          "author_name": "Crypto_Nerrd2",
-          "post_time": "2026-11-28T02:49:41Z",
-          "text_clean": "Very seconds matter. | | Pay for what you use in seconds. | | $Watt | | 0xe7f2fd9c17ec5488358d41b44e5526f748e0063a",
-          "tweet_url": "https://x.com/Crypto_Nerrd2/status/2126508802178777462"
-        },
-        {
-          "author": "Crypto_Nerrd2",
-          "author_name": "Crypto_Nerrd2",
-          "post_time": "2026-11-28T04:21:06Z",
-          "text_clean": "Bullish move. | | $Watt | | 0xe7F2fd9C17eC5488358D41b44e5526F748E0063A",
-          "tweet_url": "https://x.com/Crypto_Nerrd2/status/2126531808053645552"
         }
       ]
     },
