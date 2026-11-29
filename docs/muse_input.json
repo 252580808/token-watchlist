@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 20:46:23",
+  "generated": "2026-11-29 20:51:28",
   "ca_list": [
     {
       "key": "ca:godscqtvgxk42bk5obvzbqhyurbzv6rthrxuaem3x61o",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-29 20:44",
+      "time": "11-29 20:48",
       "author": "",
       "author_name": "",
-      "text": "检查已资助的钱包",
+      "text": "开发者资助的钱包之前的最高价是600k",
       "zh": ""
     },
     {
@@ -59,10 +59,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-29 20:34",
+      "time": "11-29 20:46",
       "author": "",
       "author_name": "",
-      "text": "基本上是一个带有实际技术的OTC类型启动平台。OTC（25M ATH）只在篮子资产上分配奖励，但没有真正的配对（他们所有的代币都配对到了so）",
+      "text": "为什么要在大家都害怕持有的时候跟风恐慌呢😂",
       "zh": ""
     },
     {
@@ -224,9 +224,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
       "mcap": 122457.2699,
-      "liq": 19434.7306,
+      "liq": 19464.0475,
       "price": 0.0001,
-      "holders": 1212,
+      "holders": 1203,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/VIP10089/status/2126932260721250642",
@@ -262,9 +262,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x9f673757a92727ff8cb0bec1e698ad17d71c65af",
       "mcap": 11900.089,
-      "liq": 11777.0024,
+      "liq": 11497.6449,
       "price": 0.0,
-      "holders": 1093,
+      "holders": 1089,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/n37834743/status/2126926547030581691",
@@ -1154,8 +1154,8 @@
       "symbol": "ICE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
-      "mcap": 1414423,
-      "liq": 143975.96,
+      "mcap": 1377513,
+      "liq": 142176.72,
       "price": null,
       "holders": null,
       "dev_count": null,
