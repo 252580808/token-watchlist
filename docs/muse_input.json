@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 20:18:58",
+  "generated": "2026-11-29 20:20:52",
   "ca_list": [
     {
       "key": "ca:fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab",
@@ -781,6 +781,11 @@
       "score": 45,
       "verdict": "不碰",
       "comment": "上线一天就崩盘，没人接盘。"
+    },
+    "kw:2127013254849577064": {
+      "score": 46,
+      "verdict": "不碰",
+      "comment": "标的：没有币可买；玩法：十年永续合约史回顾文章，老话题，不是新玩法。"
     }
   }
 }
