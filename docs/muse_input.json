@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 00:11:31",
+  "generated": "2026-11-30 00:16:22",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -82,6 +82,25 @@
       "author": "n37834743",
       "author_name": "",
       "text": "0x9f673757a92727ff8cb0bec1e698ad17d71c65af | 这个牛逼付dex就是大金",
+      "zh": ""
+    },
+    {
+      "key": "ca:0xea36af87df952fd4c9a05cd792d370909bbda8db",
+      "ca": "0xea36af87df952fd4c9a05cd792d370909bbda8db",
+      "symbol": "KPOP",
+      "chain": "eth",
+      "gmgn": "https://gmgn.ai/eth/token/0xea36af87df952fd4c9a05cd792d370909bbda8db",
+      "mcap": 517961.19,
+      "liq": 107459.67,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "链上监控",
+      "source_url": "https://www.officialkpop.com/",
+      "time": "2026-11-29 16:08",
+      "author": "",
+      "author_name": "",
+      "text": "新潜力币信号（Dev≤2 + 安全检查 + KOL/聪明钱实际买入 + 流动性达标） ｜ 硬标签: 社媒被抄0次 / 图片被抄0次 / dev状态未知",
       "zh": ""
     },
     {
@@ -158,25 +177,6 @@
       "author": "",
       "author_name": "",
       "text": "新潜力币信号（Dev≤2 + 安全检查 + KOL/聪明钱实际买入 + 流动性达标） ｜ 硬标签: 社媒被抄0次 / 图片被抄0次 / dev状态未知",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x5576916a6a2cc04793ea82dbc4c526ac72e819de",
-      "ca": "0x5576916a6a2cc04793ea82dbc4c526ac72e819de",
-      "symbol": "FIDES",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x5576916a6a2cc04793ea82dbc4c526ac72e819de",
-      "mcap": 16180.767999999984,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · JSR - Jawa Sneper Rekt",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "JSR - Jawa Sneper Rekt",
-      "text": "",
       "zh": ""
     }
   ],
