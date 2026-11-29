@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 04:36:46",
+  "generated": "2026-11-30 04:41:46",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-30 04:27",
+      "time": "11-30 04:37",
       "author": "",
       "author_name": "",
-      "text": "https://x.com/bopzopapp?s=11&t=oSWrY4XhS8svWTN5LVNEfg",
+      "text": "1 m coin别忘了",
       "zh": ""
     },
     {
@@ -318,8 +318,8 @@
       "symbol": "ICE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
-      "mcap": 2760064,
-      "liq": 218626.86,
+      "mcap": 2731387,
+      "liq": 216628.63,
       "price": null,
       "holders": null,
       "dev_count": null,
