@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 03:36:34",
+  "generated": "2026-11-30 03:41:46",
   "ca_list": [
     {
       "key": "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
@@ -33,17 +33,17 @@
       "symbol": "Kimchi",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE",
-      "mcap": 54835.0,
+      "mcap": 240007.0,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-30 03:34",
+      "time": "11-30 03:39",
       "author": "",
       "author_name": "",
-      "text": "Kimchi 开发者",
+      "text": "好的，kimchi创建了这东西。",
       "zh": ""
     },
     {
@@ -205,9 +205,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
       "mcap": 122457.2699,
-      "liq": 15666.5213,
+      "liq": 15044.439,
       "price": 0.0001,
-      "holders": 1050,
+      "holders": 1039,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/VIP10089/status/2126932260721250642",
@@ -337,8 +337,8 @@
       "symbol": "ICE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
-      "mcap": 2334873,
-      "liq": 201047.64,
+      "mcap": 2216108,
+      "liq": 194846.3,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -864,25 +864,6 @@
       "author_name": "nostalgicgareth",
       "text": "after snowball tech everyone is just maing pure ai-slop\"ball\"s. i made one that actually has a brain, a cute name, and somehting about it, that i think solana will love. meet snorb http://snorb.fun is live a snowball with a brain. 100% of the coin's creator fees go to a treasury and stay locked. a keeper claims them and splits the sol between burn, buy, depth and carry. an ai rewrites that split every time lifetime inflow doubles, and every decision is hashed and shown on the site so you can check it. the keeper can't sell or send funds out. http://snorb.fun",
       "zh": "雪球技术出现后，大家都在制造纯粹的人工智能“球”。\n\n我做了一个真正有头脑、有可爱名字，而且还有一些我认为索拉娜会喜欢的东西。\n\n遇见斯诺布\n\nhttp://snorb.fun 已上线\n\n一个长着大脑的雪球。\n该代币100%的创建费都进入金库并被锁定。保管人领取这些资金，并将其分配到销毁、购买、深度交易和持有等用途。\n\n人工智能会在每次终身收入翻倍时进行拆分，并且每个决策都会被哈希处理并显示在网站上，以便您可以进行检查。\n\n管理员不能出售或汇出资金。\n\nhttp://snorb.fun"
-    },
-    {
-      "key": "kw:2126762393309233457",
-      "ca": "",
-      "symbol": "ton",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 defillama.com",
-      "source_url": "https://x.com/i/status/2126762393309233457",
-      "time": "11-29 03:37",
-      "author": "tontheneko",
-      "author_name": "ton",
-      "text": "Never underestimate the ignorance of average CT person. Comparing \"launchpad revenue\" to \"fomo's trading fee revenue\" Pump's current revenue for the month of November is $90.3M. Only $2.6M of this from trading. Same source: https://defillama.com/protocol/pump?tvl=false&events=false&revenue=true Meanwhile fomo revenue is…",
-      "zh": "永远不要低估康涅狄格州普通民众的无知。\n\n将“启动平台收入”与“FOMO交易手续费收入”进行比较\n\nPump公司11月份的营收为9030万美元，其中只有260万美元来自交易收入。\n\n来源相同：\nhttps://defillama.com/protocol/pump?tvl=false&events=false&revenue=true\n\n与此同时，FOMO 带来的收入为 2220 万美元，其中 1830 万美元来自交易。这意味着，FOMO 作为交易工具的规模是 Pump 的 7 倍。\n\n来源相同：\nhttps://defillama.com/protocol/fomo?tvl=false&events=false&revenue=true\n\nPump目前仅占交易市场份额的4-6%左右，而FOMO的市场份额约为30-35%，Axiom则以约40%的市场份额遥遥领先。\n\nPump 在 8 月份表现不错，几乎扭转了 FOMO 情绪，但在 9 月份的牛市中，Pump 几乎失去了所有市场份额，回落到 6% 左右。\n\n即使将 Pump、Terminal、GMGN、Photon 和 Trojan 加在一起，它们的总交易量也仅占 FOMO 总交易量的 65% 左右。\n\n来源：\nhttps://dune.com/adam_tehc/trading-bots-on-solana\n\n所以人们试图改变说法，但数据却表明并非如此。\n\nAxiom是终端市场的领导者，FOMO是应用程序市场的领导者。"
     }
   ],
   "_已有评分对照": {
@@ -1792,9 +1773,9 @@
       "comment": "玩法：自建 Uniswap v4 发射台已上线 Base，创作者拿 80% 手续费、流动性永久锁定，$QUADRA 手续费进 QuadraFurnace 销毁，新模式；团队：作者 Shun Tr 化名，官网无任何团队成员姓名；隐藏点：已发 25 个币、639 笔池交易，立即销毁 383.9 万枚属实，但回购与 Backstop 销毁均为 0，推文说的 47 股票对、反狙击 hook 在官网找不到；标的：已有币 $QUADRA（Base 0xB200…15d7F）。"
     },
     "ca:5ku8vp7kxxafcdiucgganqetuaqccadedd5cqfbaud4i": {
-      "score": 43,
+      "score": 24,
       "verdict": "不碰",
-      "comment": "上线仅15分钟，无官网、无项目推特，产品是什么都查不到，纯喊单盘"
+      "comment": "上线15分钟后1小时内腰斩80%+，市值从$49K跌到约$6K、流动性只剩$4.3K，无官网、无推特、无产品，纯喊单盘崩了"
     }
   }
 }
