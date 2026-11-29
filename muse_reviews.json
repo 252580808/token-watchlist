@@ -5896,6 +5896,42 @@
    "comment": "玩法：自建 Uniswap v4 发射台已上线 Base，创作者拿 80% 手续费、流动性永久锁定，$QUADRA 手续费进 QuadraFurnace 销毁，新模式；团队：作者 Shun Tr 化名，官网无任何团队成员姓名；隐藏点：已发 25 个币、639 笔池交易，立即销毁 383.9 万枚属实，但回购与 Backstop 销毁均为 0，推文说的 47 股票对、反狙击 hook 在官网找不到；标的：已有币 $QUADRA（Base 0xB200…15d7F）。",
    "unverified": "47 个股票对的具体清单；反狙击 hook 是否存在；回购何时实际执行；团队实名。",
    "team_status": "checked_none"
+  },
+  "ca:5ku8vp7kxxafcdiucgganqetuaqccadedd5cqfbaud4i": {
+   "score": 43,
+   "verdict": "不碰",
+   "tags": [
+    "结论:不碰",
+    "接口分定论",
+    "无官网",
+    "纯喊单"
+   ],
+   "date": "2026-11-30",
+   "items": [
+    {
+     "name": "安全",
+     "score": 14,
+     "max": 30
+    },
+    {
+     "name": "筹码",
+     "score": 12,
+     "max": 25
+    },
+    {
+     "name": "庄家",
+     "score": 12,
+     "max": 25
+    },
+    {
+     "name": "叙事",
+     "score": 5,
+     "max": 20
+    }
+   ],
+   "analysis": "2026-11-30 03:20 CST 检查（Dexscreener API）：Samaya AI（$SMYA），Solana 链 PumpSwap 池，建池 2026-11-30 03:05，仅约 15 分钟；市值约 $49K，流动性约 $14.8K，24h 成交约 $31.9K（全部为上线后 15 分钟内），买 428 笔 / 卖 381 笔，上线涨约 67%。\n无官网，Dexscreener 只挂了一个个人 X 账号 @maithra_raghu，无项目推特，产品是什么查不到；输入来源为喊单，附带推文文本与该币无关。\nRugCheck 无法生成报告（太新未索引），铸币/冻结权限、税、前十持有人均未核实；Solana 公共 RPC 限流（429），持仓数据拿不到。\n\nMuse短评：上线仅15分钟，无官网、无项目推特，产品是什么都查不到，纯喊单盘",
+   "unverified": "铸币/冻结权限、买卖税、前十持有人、部署者历史、团队实名均未核实。",
+   "comment": "上线仅15分钟，无官网、无项目推特，产品是什么都查不到，纯喊单盘"
   }
  }
 }
