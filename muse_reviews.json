@@ -5512,6 +5512,40 @@
    "analysis": "Unseen（@unseendotmoney），Hyperliquid 隐私永续层：用户把 HYPE/USDC 存入私人金库，通过共享合约账户用别名交易，仓位在 Hyperliquid 上可见但无法关联回原钱包；非托管、浏览器内生成密钥、多空内部按中间价撮合。11 月 27 日在 Montra 发币，11 月 28 日 Eclipse 上线，11 月 29 日通过 HIP-3 接入 @tradexyz，股票/指数永续（10 个市场、最高 10 倍）已上线，三天连发三个版本，执行很快。代币 UNSEEN（Elysium 0x6d1523348ad84210eE51d08676618fF5DD2B2819），2026-11-29 23:14 Dexscreener：市值约 $836,100，流动性约 $92,603，24h 成交约 $385,336，h24 +89.67%。推文称无 owner/mint/pause、LP 100% 锁定，HYPE 退出费回购销毁、0.025% 手续费进保险金。开盘 62.4% 筹码集中在 72 个关联钱包，现只剩约 3.89%，但前 20 持仓 32.86% 且 24h 上升 5.82 个百分点。\n\nMuse短评：玩法：Hyperliquid 隐私永续层，新东西，Eclipse 已上线、股票永续 HIP-3 今天刚接，产品是真的，三天连发三个版本；团队：推特上找不到真人，完全匿名；隐藏点：HYPE 退出费回购销毁，但金库存款、真实交易量都没公开数据，开盘 62.4% 筹码集中在 72 个关联钱包；标的：已有币 UNSEEN（Elysium 0x6d15…2819）。",
    "unverified": "团队实名；LP 锁定与回购销毁的链上执行情况；金库存款与 Eclipse 真实交易量；推文里写的 solana:DKSBXM…pump 地址在 Dexscreener 上查不到，实际交易代币为 Elysium 0x6d15…2819。",
    "comment": "玩法：Hyperliquid 隐私永续层，新东西，Eclipse 已上线、股票永续 HIP-3 今天刚接，产品是真的，三天连发三个版本；团队：推特上找不到真人，完全匿名；隐藏点：HYPE 退出费回购销毁，但金库存款、真实交易量都没公开数据，开盘 62.4% 筹码集中在 72 个关联钱包；标的：已有币 UNSEEN（Elysium 0x6d15…2819）。"
+  },
+  "kw:2127057673732661616": {
+   "score": 42,
+   "verdict": "不碰",
+   "tags": [
+    "结论:不碰",
+    "关键词入口"
+   ],
+   "date": "2026-11-29",
+   "items": [
+    {
+     "name": "安全",
+     "score": 12,
+     "max": 30
+    },
+    {
+     "name": "筹码",
+     "score": 10,
+     "max": 25
+    },
+    {
+     "name": "庄家",
+     "score": 8,
+     "max": 25
+    },
+    {
+     "name": "叙事",
+     "score": 12,
+     "max": 20
+    }
+   ],
+   "analysis": "Moo @fmooners1 2026-11-29 23:10 推文，关键词 burn：给出 CA 0x81e69fe8dfc945b8716d3e9a7d8e79c8af873572 与官网 tycoon-agent.fun，推文自称 gamble ca post burn。\n代币 TYCOON，Elysium 链 Uniswap V4 池，建池约 2026-11-29 23:04 CST（约 20 分钟前）；Dexscreener 23:24：市值约 $2,780，流动性约 $2,808，24h 成交约 $5,356，买 60 笔、卖 45 笔，1h -12.4%。\n玩法：官网 tycoon-agent.fun 能打开，产品是“Solana 富豪榜”——每月从 pump.fun 大币上获利最多的 40 个钱包，数字链上可查；概念是新的、网站做得像样。但产品讲的是 Solana，币却发在 Elysium 链上，链对不上。\n团队：推特上找不到实名团队信息。\n隐藏点：推文自称赌博 CA；所谓 post burn 未核实；池子极小，一笔卖单就能砸穿。\n\nMuse短评：标的：有币但只是赌博 CA，池子仅 $2.8K、上线 20 分钟；玩法：Solana 富豪榜网站真实存在，但币却发在 Elysium 链上，对不上。",
+   "unverified": "团队是否实名、烧毁情况、开发持仓未核实；网站与该代币是否为同一团队未核实。",
+   "comment": "标的：有币但只是赌博 CA，池子仅 $2.8K、上线 20 分钟；玩法：Solana 富豪榜网站真实存在，但币却发在 Elysium 链上，对不上。"
   }
  }
 }
