@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-29 21:41:18",
+  "generated": "2026-11-29 21:43:05",
   "ca_list": [
+    {
+      "key": "ca:bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm",
+      "ca": "bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm",
+      "symbol": "RIZZ",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/BWDUQPZ3pSxSZH4J6GYZV13maeFVVcXrVysUXFHuV5sm",
+      "mcap": 17488.142,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-29 21:39",
+      "author": "",
+      "author_name": "",
+      "text": "社交交易启动平台 - 首批参与者。我觉得这很有趣，哈哈。",
+      "zh": ""
+    },
     {
       "key": "ca:8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
       "ca": "8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
@@ -44,25 +63,6 @@
       "author": "",
       "author_name": "",
       "text": "4.2%的钱包现在已发布。这应该会发送",
-      "zh": ""
-    },
-    {
-      "key": "ca:bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm",
-      "ca": "bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm",
-      "symbol": "RIZZ",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/BWDUQPZ3pSxSZH4J6GYZV13maeFVVcXrVysUXFHuV5sm",
-      "mcap": 13776.112,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-29 21:37",
-      "author": "",
-      "author_name": "",
-      "text": "Genny启动平台",
       "zh": ""
     },
     {
@@ -1947,25 +1947,6 @@
       "zh": ""
     },
     {
-      "key": "ca:bidfcti6nbzfvfzq6ez9mukqpfujchsbxg5wqmjusync",
-      "ca": "bidfcti6nbzfvfzq6ez9mukqpfujchsbxg5wqmjusync",
-      "symbol": "MEMSYNC",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/BiDfcTi6nbzfvFZQ6ez9MUKqPFUjchsBxG5WQMJuSYNC",
-      "mcap": 9173.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-29 00:44",
-      "author": "",
-      "author_name": "",
-      "text": "克劳迪亚开发者？",
-      "zh": ""
-    },
-    {
       "key": "ca:giupeeh93e5j5gqvgjb8v6rkx1guapr7zu2easpptx9q",
       "ca": "giupeeh93e5j5gqvgjb8v6rkx1guapr7zu2easpptx9q",
       "symbol": "Everything",
@@ -3514,6 +3495,11 @@
       "score": 28,
       "verdict": "不碰",
       "comment": "纯 meme，无产品无团队，上线几分钟市值腰斩过半，卖盘压过买盘。"
+    },
+    "ca:2qj8elty7xnpyav3oomktstyhvsjepqphjofx6tjufcg": {
+      "score": 28,
+      "verdict": "不碰",
+      "comment": "池子只剩 15 美元流动性，Dexscreener 查不到交易对，基本卖不出去。"
     }
   }
 }
