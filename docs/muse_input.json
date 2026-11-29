@@ -25,8 +25,46 @@
       }
     }
   },
-  "generated": "2026-11-29 23:16:13",
+  "generated": "2026-11-29 23:20:59",
   "ca_list": [
+    {
+      "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
+      "ca": "2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
+      "symbol": "BOPZOP",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX",
+      "mcap": 183847.12,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-29 23:19",
+      "author": "",
+      "author_name": "",
+      "text": "退出组合",
+      "zh": ""
+    },
+    {
+      "key": "ca:8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
+      "ca": "8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
+      "symbol": "NYX",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/8GtGDshohaYFsUaZGeVAS2i7Zgm3W537DrGtoVAbVM6u",
+      "mcap": 41990.64477418533,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-29 23:17",
+      "author": "",
+      "author_name": "",
+      "text": "不得不确保一些P，但这被严重低估了。",
+      "zh": ""
+    },
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
       "ca": "eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -44,25 +82,6 @@
       "author": "",
       "author_name": "",
       "text": "下一个大型启动平台，看看Twitter并自己决定。",
-      "zh": ""
-    },
-    {
-      "key": "ca:8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
-      "ca": "8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
-      "symbol": "NYX",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/8GtGDshohaYFsUaZGeVAS2i7Zgm3W537DrGtoVAbVM6u",
-      "mcap": 41990.64477418533,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-29 22:55",
-      "author": "",
-      "author_name": "",
-      "text": "量化发送了这个",
       "zh": ""
     },
     {
@@ -806,25 +825,6 @@
       "author": "FinchTechCN",
       "author_name": "Finch中文",
       "text": "🐦 Finch 新手必试 Agent｜每周 Agent 合集 刚接触 Finch？不妨从一个手头正需要解决的问题开始，体验专业 Agent 能做些什么。本期精选 4 款，一起来试试 👇 💬 Baidu AI Cloud General AI Agent 用常用语言提问、撰写文案或总结文本。 https://www.finchtech.ai/market/chips/agent-016ff796-247f-4e98-8f60-dcfb677fbc9e/run 🔎 SCOUT Corporate Market Research Assistant 基于公开财报、新闻等来源研究公司或市场，生成附带核查链接的结构化报告。 https://www.finchtech.ai/market/chips/agent-7f98d656-3525-4c34-bb25-42b8cb8d31f0/run 📊 FlowCredit Business Risk Intelligence 提供企业经营数据，评估证据完整度与经营风险，结果基于所提供的数据。 https://www.finchtech.ai/market/chips/agent-e96e9a01-50aa-4686-bd0e-1aa9cdfcf967/run ⚡ TRY TRY LOOK AI Monitor Agent 面向有经验的加密交易者：探索 CEX 与 DEX 套利工作流。DEX 交易需本地钱包签名，不保证收益。 https://www.finchtech.ai/market/chips/agent-0e64bbc4-9cc4-4beb-9ed4-36af4006eeaa/run 选择适合的场景，在 Finch 上体验第一个 Agent 吧 👋",
-      "zh": ""
-    },
-    {
-      "key": "kw:2126696685862871113",
-      "ca": "",
-      "symbol": "Michel | BNB 🔸",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad 高:buyback 高:burn · 入口：官网 flap.sh",
-      "source_url": "https://x.com/i/status/2126696685862871113",
-      "time": "11-28 23:16",
-      "author": "michelMX65",
-      "author_name": "Michel | BNB 🔸",
-      "text": "说实话，今天真的有点意外，竟然又给我的私人群选中了几个不错的标的。🔥 ONE Launchpad 正式登陆 BNB Chain。 不再是混乱的 PVP Bonding Curve 模式。 采用 Pre-sale + Subscription 机制，让参与方式更加公平，建立在 Flap 基础设施之上。 现有机制包括： • LP 分配给 Holder • 定期 Buyback + Burn ONE #MEME Can Change Your Life. 只需要 ONE。 https://flap.sh/apps/one⁠ @one_launchpad 0x76b76c4fa44dbd72482ecf2cc4fd8657d1227777",
       "zh": ""
     }
   ],
@@ -1668,6 +1668,16 @@
       "score": 47,
       "verdict": "不碰",
       "comment": "标的：Roscoe 已有币，但 Dexscreener 查不到交易对，刚上线几分钟的纯 meme 空壳；玩法：老梗翻新，不是新玩法。"
+    },
+    "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox": {
+      "score": 31,
+      "verdict": "不碰",
+      "comment": "上线14分钟拉1961%后5分钟跌40%，纯拉盘出货，无产品无团队。"
+    },
+    "kw:2127057020645998772": {
+      "score": 67,
+      "verdict": "观察",
+      "comment": "玩法：Hyperliquid 隐私永续层，新东西，Eclipse 已上线、股票永续 HIP-3 今天刚接，产品是真的，三天连发三个版本；团队：推特上找不到真人，完全匿名；隐藏点：HYPE 退出费回购销毁，但金库存款、真实交易量都没公开数据，开盘 62.4% 筹码集中在 72 个关联钱包；标的：已有币 UNSEEN（Elysium 0x6d15…2819）。"
     }
   }
 }
