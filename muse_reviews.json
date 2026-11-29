@@ -1,15 +1,44 @@
 {
-  "_说明": "Muse 评分文件：给每个 CA精选/关键词推文打分和写评论。key 格式：ca:<CA地址> 或 kw:<推文ID>。score 1-10，comment 中文简洁。",
-  "_看板数据": "https://ca-hot-rank.pages.dev/muse_input.json （Muse 请读这个文件了解当前 CA 和关键词）",
-  "_提交方式": "把你的评分填到 reviews 里，把这个文件保存到 GitHub 仓库的同名文件 muse_reviews.json（main 分支）。看板每5分钟自动拉取显示。",
+  "_说明": "Muse 评分文件：给每个 CA精选/关键词推文打分和写评论。key 格式：ca:<CA地址> 或 kw:<推文ID>。看板每5分钟自动拉取显示。",
+  "_看板数据": "https://252580808.github.io/token-watchlist/muse_input.json （Muse 读这个文件了解当前 CA 和关键词）",
+  "_提交方式": "把评分填到 reviews 里，保存为 GitHub 仓库同名文件 muse_reviews.json（main 分支）。",
+  "_评分字段": {
+    "score": "总分，0-100（兼容旧版1-10，看板会按比例换算显示）",
+    "verdict": "结论，如 不碰/观察/可上/重点",
+    "tags": "标签数组，如 ['结论:不碰','创始人D档']",
+    "date": "评分日期 YYYY-MM-DD",
+    "items": "各项评分 [{'name':'安全','score':21,'max':30},...]",
+    "analysis": "分析文本（长文，来源/池子/市值/持仓/风险）",
+    "unverified": "未核实项文本",
+    "comment": "简短评论（也显示在CA信息流大卡片底部）"
+  },
   "reviews": {
     "ca:0xe7f2fd9c17ec5488358d41b44e5526f748e0063a": {
-      "score": 8,
-      "comment": "示例：创始人实名，链上活跃，建议重点跟踪"
+      "score": 54,
+      "verdict": "不碰",
+      "tags": ["结论:不碰", "接口分定论", "创始人D档"],
+      "date": "2026-11-29",
+      "items": [
+        {"name": "安全", "score": 21, "max": 30},
+        {"name": "筹码", "score": 19, "max": 25},
+        {"name": "庄家", "score": 11, "max": 25},
+        {"name": "叙事", "score": 3, "max": 20}
+      ],
+      "analysis": "示例：PancakeSwap V2 主池建池约21小时，市值约$200,000，流动性约$28,500，24h成交约$1.08M；拉高后快速回落。部署者持仓0%，有3%买卖税，LP已烧90%。无官网推特电报，创始人D档。",
+      "unverified": "示例：部署者历史发币、捆绑钱包、LP第二大持有人未核实。",
+      "comment": "示例：接口分定论，暂不碰"
     },
     "kw:1234567890123456789": {
-      "score": 6,
-      "comment": "示例：新项目入口清晰，但团队匿名，观察"
+      "score": 60,
+      "verdict": "观察",
+      "tags": ["关键词入口"],
+      "date": "2026-11-29",
+      "items": [
+        {"name": "来源", "score": 15, "max": 25},
+        {"name": "叙事", "score": 20, "max": 25}
+      ],
+      "analysis": "示例：新项目入口清晰，但团队匿名。",
+      "comment": "示例：观察为主"
     }
   }
 }
