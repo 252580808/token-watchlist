@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-29 19:15:24",
+  "generated": "2026-11-29 19:20:27",
   "ca_list": [
+    {
+      "key": "ca:0x9f673757a92727ff8cb0bec1e698ad17d71c65af",
+      "ca": "0x9f673757a92727ff8cb0bec1e698ad17d71c65af",
+      "symbol": "SNOWBALL",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x9f673757a92727ff8cb0bec1e698ad17d71c65af",
+      "mcap": 11900.089,
+      "liq": 12643.0886,
+      "price": 0.0,
+      "holders": 880,
+      "dev_count": 1,
+      "source": "主力池",
+      "source_url": "https://x.com/n37834743/status/2126926547030581691",
+      "time": "11-29 19:19",
+      "author": "n37834743",
+      "author_name": "",
+      "text": "0x9f673757a92727ff8cb0bec1e698ad17d71c65af | 这个牛逼付dex就是大金",
+      "zh": ""
+    },
     {
       "key": "ca:0x4643d8eaa4adc2ce361331b831ea6335742a29a1",
       "ca": "0x4643d8eaa4adc2ce361331b831ea6335742a29a1",
@@ -140,25 +159,6 @@
       "author_name": "",
       "text": "$Vicewire brings GTA VI into the crypto world. | | A custom GTA VI PC build where real SOL powers the in-game economy, with on-chain payments and the ability to launch coins directly from the in-game phone. | | Gaming and crypto coming together in a unique way. The concept is definitely worth watching. | | CA: | viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6 | | Chart: | t.co/T1Q1UUH2yC | | GitHub: | t.co/j9ZkE4Devn | | DYOR & NFA.",
       "zh": "Vicewire将GTA VI带入加密货币世界。| | 一个定制的GTA VI PC构建，其中真实的SOL为游戏内的经济提供动力，支持链上支付，并能够直接从游戏手机中启动代币。| | 游戏和加密货币以一种独特的方式结合在一起。这个概念绝对值得一看。"
-    },
-    {
-      "key": "ca:0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9",
-      "ca": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9",
-      "symbol": "TANGENT",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9",
-      "mcap": 11295.0566,
-      "liq": 13091.292,
-      "price": 0.0,
-      "holders": 184,
-      "dev_count": 1,
-      "source": "主力池",
-      "source_url": "https://x.com/mewudi669/status/2126615641323094446",
-      "time": "11-28 20:10",
-      "author": "mewudi669",
-      "author_name": "底部筹码 | Golden.S",
-      "text": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9 | | 持币送合约持仓 | | 这是我玩了 差不多半个月来 第一次看到 | | 起码 这个叙事 从来没有过 在 @Enter_Elysium",
-      "zh": ""
     },
     {
       "key": "ca:0xfd2af9a725c049d304701f4f5e7a84d9b9f79b42",
