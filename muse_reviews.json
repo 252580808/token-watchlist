@@ -5409,6 +5409,40 @@
    "unverified": "Liam Visionary 真实姓名；回购账本最新一笔执行情况；HiveVerse 实际活跃用户数。",
    "comment": "玩法：老项目的新内容更新——HivemindOS 是 AI 智能体操作系统+HiveVerse 游戏世界，这条只是钓鱼德比活动，不是新模式新资产；团队：Liam Visionary 是项目作者，化名但产品、文档、回购账本都可查，实名未核实；隐藏点：15% 付费收入每周回购 HIVE 并销毁，官网账本可查，但这条推文本身不产生新买盘；标的：已有币 HIVE，可买但交易极冷。",
    "team_status": "checked_pseudonymous"
+  },
+  "kw:2127053591810834677": {
+   "score": 47,
+   "verdict": "不碰",
+   "tags": [
+    "结论:不碰",
+    "老梗翻新"
+   ],
+   "date": "2026-11-29",
+   "items": [
+    {
+     "name": "来源",
+     "score": 13,
+     "max": 25
+    },
+    {
+     "name": "叙事",
+     "score": 14,
+     "max": 25
+    },
+    {
+     "name": "可验证性",
+     "score": 12,
+     "max": 25
+    },
+    {
+     "name": "热度",
+     "score": 8,
+     "max": 25
+    }
+   ],
+   "analysis": "MadApes（@madapescall）推文（11-29 22:54）喊单 $roscoe：戴螺旋桨帽的狗，称是多年老梗、Raydium 新上线、低市值。\n玩法：老表情包翻新成 meme 币，没有新模式、新产品、新资产发行机制。\n团队：喊单账号 MadApes 查不到实名；Roscoe 本体只是个表情包，没有官网、产品和团队。\n隐藏点：RugCheck 显示铸币/冻结权限已放弃，创建者持仓 0，最大持有人 3.47%，链上结构不算差；但 Dexscreener 查不到交易对，无法核实能否正常买卖，同日 CA 评分 28 也是同一结论。\n\nMuse短评：标的：Roscoe 已有币，但 Dexscreener 查不到交易对，刚上线几分钟的纯 meme 空壳；玩法：老梗翻新，不是新玩法。",
+   "unverified": "Dexscreener 交易对、团队实名未核实。",
+   "comment": "标的：Roscoe 已有币，但 Dexscreener 查不到交易对，刚上线几分钟的纯 meme 空壳；玩法：老梗翻新，不是新玩法。"
   }
  }
 }
