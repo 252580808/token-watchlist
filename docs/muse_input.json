@@ -16,7 +16,7 @@
       }
     }
   },
-  "generated": "2026-11-29 16:05:25",
+  "generated": "2026-11-29 16:16:21",
   "ca_list": [
     {
       "key": "ca:0x342e41d710b7e03a18cbe0feadb356884a673a0f",
@@ -102,7 +102,7 @@
       "gmgn": "https://gmgn.ai/elysium/token/0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9",
       "mcap": 11295.0566,
       "liq": 13091.292,
-      "holders": 186,
+      "holders": 184,
       "author": "mewudi669",
       "dev_count": 1,
       "smart_degen": 2,
