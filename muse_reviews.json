@@ -1,1 +1,374 @@
-ewogICJf6K+05piOIjogIk11c2Ug6K+E5YiG5paH5Lu277ya57uZ5q+P5LiqIENB57K+6YCJL+WFs+mUruivjeaOqOaWh+aJk+WIhuWSjOWGmeivhOiuuuOAgmtleSDmoLzlvI/vvJpjYTo8Q0HlnLDlnYA+IOaIliBrdzo85o6o5paHSUQ+44CC55yL5p2/5q+PNeWIhumSn+iHquWKqOaLieWPluaYvuekuuOAgiIsCiAgIl/nnIvmnb/mlbDmja4iOiAiaHR0cHM6Ly8yNTI1ODA4MDguZ2l0aHViLmlvL3Rva2VuLXdhdGNobGlzdC9tdXNlX2lucHV0Lmpzb24g77yITXVzZSDor7vov5nkuKrmlofku7bkuobop6PlvZPliY0gQ0Eg5ZKM5YWz6ZSu6K+N77yJIiwKICAiX+aPkOS6pOaWueW8jyI6ICLmioror4TliIbloavliLAgcmV2aWV3cyDph4zvvIzkv53lrZjkuLogR2l0SHViIOS7k+W6k+WQjOWQjeaWh+S7tiBtdXNlX3Jldmlld3MuanNvbu+8iG1haW4g5YiG5pSv77yJ44CCIiwKICAiX+ivhOWIhuWtl+autSI6IHsKICAgICJzY29yZSI6ICLmgLvliIbvvIwwLTEwMO+8iOWFvOWuueaXp+eJiDEtMTDvvIznnIvmnb/kvJrmjInmr5TkvovmjaLnrpfmmL7npLrvvIkiLAogICAgInZlcmRpY3QiOiAi57uT6K6677yM5aaCIOS4jeeisC/op4Llr58v5Y+v5LiKL+mHjeeCuSIsCiAgICAidGFncyI6ICLmoIfnrb7mlbDnu4TvvIzlpoIgWyfnu5Porro65LiN56KwJywn5Yib5aeL5Lq6ROahoyddIiwKICAgICJkYXRlIjogIuivhOWIhuaXpeacnyBZWVlZLU1NLUREIiwKICAgICJpdGVtcyI6ICLlkITpobnor4TliIYgW3snbmFtZSc6J+WuieWFqCcsJ3Njb3JlJzoyMSwnbWF4JzozMH0sLi4uXSIsCiAgICAiYW5hbHlzaXMiOiAi5YiG5p6Q5paH5pys77yI6ZW/5paH77yM5p2l5rqQL+axoOWtkC/luILlgLwv5oyB5LuTL+mjjumZqe+8iSIsCiAgICAidW52ZXJpZmllZCI6ICLmnKrmoLjlrp7pobnmlofmnKwiLAogICAgImNvbW1lbnQiOiAi566A55+t6K+E6K6677yI5Lmf5pi+56S65ZyoQ0Hkv6Hmga/mtYHlpKfljaHniYflupXpg6jvvIkiCiAgfSwKICAicmV2aWV3cyI6IHsKICAgICJjYToweGU3ZjJmZDljMTdlYzU0ODgzNThkNDFiNDRlNTUyNmY3NDhlMDA2M2EiOiB7CiAgICAgICJzY29yZSI6IDU0LAogICAgICAidmVyZGljdCI6ICLkuI3norAiLAogICAgICAidGFncyI6IFsKICAgICAgICAi57uT6K66OuS4jeeisCIsCiAgICAgICAgIuaOpeWPo+WIhuWumuiuuiIsCiAgICAgICAgIuWIm+Wni+S6ukTmoaMiCiAgICAgIF0sCiAgICAgICJkYXRlIjogIjIwMjYtMTEtMjkiLAogICAgICAiaXRlbXMiOiBbCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAi5a6J5YWoIiwKICAgICAgICAgICJzY29yZSI6IDIxLAogICAgICAgICAgIm1heCI6IDMwCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICLnrbnnoIEiLAogICAgICAgICAgInNjb3JlIjogMTksCiAgICAgICAgICAibWF4IjogMjUKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIuW6hOWutiIsCiAgICAgICAgICAic2NvcmUiOiAxMSwKICAgICAgICAgICJtYXgiOiAyNQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAi5Y+Z5LqLIiwKICAgICAgICAgICJzY29yZSI6IDMsCiAgICAgICAgICAibWF4IjogMjAKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJhbmFseXNpcyI6ICLnpLrkvovvvJpQYW5jYWtlU3dhcCBWMiDkuLvmsaDlu7rmsaDnuqYyMeWwj+aXtu+8jOW4guWAvOe6piQyMDAsMDAw77yM5rWB5Yqo5oCn57qmJDI4LDUwMO+8jDI0aOaIkOS6pOe6piQxLjA4Te+8m+aLiemrmOWQjuW/q+mAn+WbnuiQveOAgumDqOe9suiAheaMgeS7kzAl77yM5pyJMyXkubDljZbnqI7vvIxMUOW3sueDpzkwJeOAguaXoOWumOe9keaOqOeJueeUteaKpe+8jOWIm+Wni+S6ukTmoaPjgIIiLAogICAgICAidW52ZXJpZmllZCI6ICLnpLrkvovvvJrpg6jnvbLogIXljoblj7Llj5HluIHjgIHmjYbnu5HpkrHljIXjgIFMUOesrOS6jOWkp+aMgeacieS6uuacquaguOWunuOAgiIsCiAgICAgICJjb21tZW50IjogIuekuuS+i++8muaOpeWPo+WIhuWumuiuuu+8jOaaguS4jeeisCIKICAgIH0sCiAgICAia3c6MTIzNDU2Nzg5MDEyMzQ1Njc4OSI6IHsKICAgICAgInNjb3JlIjogNjAsCiAgICAgICJ2ZXJkaWN0IjogIuinguWvnyIsCiAgICAgICJ0YWdzIjogWwogICAgICAgICLlhbPplK7or43lhaXlj6MiCiAgICAgIF0sCiAgICAgICJkYXRlIjogIjIwMjYtMTEtMjkiLAogICAgICAiaXRlbXMiOiBbCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAi5p2l5rqQIiwKICAgICAgICAgICJzY29yZSI6IDE1LAogICAgICAgICAgIm1heCI6IDI1CiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICLlj5nkuosiLAogICAgICAgICAgInNjb3JlIjogMjAsCiAgICAgICAgICAibWF4IjogMjUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJhbmFseXNpcyI6ICLnpLrkvovvvJrmlrDpobnnm67lhaXlj6PmuIXmmbDvvIzkvYblm6LpmJ/ljL/lkI3jgIIiLAogICAgICAiY29tbWVudCI6ICLnpLrkvovvvJrop4Llr5/kuLrkuLsiCiAgICB9LAogICAgImNhOjB4MzQyZTQxZDcxMGI3ZTAzYTE4Y2JlMGZlYWRiMzU2ODg0YTY3M2EwZiI6IHsKICAgICAgInNjb3JlIjogNDUsCiAgICAgICJ2ZXJkaWN0IjogIuS4jeeisCIsCiAgICAgICJ0YWdzIjogWwogICAgICAgICLnu5Porro65LiN56KwIiwKICAgICAgICAi5rWB5Yqo5oCn6L+H5bCPIgogICAgICBdLAogICAgICAiZGF0ZSI6ICIyMDI2LTExLTI5IiwKICAgICAgIml0ZW1zIjogWwogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIuWuieWFqCIsCiAgICAgICAgICAic2NvcmUiOiAxNiwKICAgICAgICAgICJtYXgiOiAzMAogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAi562556CBIiwKICAgICAgICAgICJzY29yZSI6IDExLAogICAgICAgICAgIm1heCI6IDI1CiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICLluoTlrrYiLAogICAgICAgICAgInNjb3JlIjogOSwKICAgICAgICAgICJtYXgiOiAyNQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAi5Y+Z5LqLIiwKICAgICAgICAgICJzY29yZSI6IDksCiAgICAgICAgICAibWF4IjogMjAKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJhbmFseXNpcyI6ICJWRUxVTe+8jEVseXNpdW3vvIzluILlgLznuqYkMTMsMzYx77yM5rWB5Yqo5oCn57qmJDksMjcw77yMMjRo5oiQ5Lqk57qmJDEwNiw1NjnvvIzmtqgzODEl77yM5oyB5pyJ5Lq6MTAw77yM6IGq5piO6ZKxM++8jOW8gOWPkeiAheWPkei/hzLkuKrluIHjgILmtYHliqjmgKfkuI3liLAx5LiH576O5YWD77yM5aSq5bCP44CCIiwKICAgICAgInVudmVyaWZpZWQiOiAi6YOo572y6ICF5Y6G5Y+y44CB5oyB5LuT6ZuG5Lit5bqm44CBTFDplIHmnKrmoLjlrp7jgIIiLAogICAgICAiY29tbWVudCI6ICLlpKrlsI/vvIzmtYHliqjmgKfkuI3liLAx5LiH77yM5LiN56KwIgogICAgfSwKICAgICJjYToweGFkYzAwZTFmYTdmNDRkOGNiYTFhNjkxNmJkNzc5YTcyZjJhNzI0ZTUiOiB7CiAgICAgICJzY29yZSI6IDMwLAogICAgICAidmVyZGljdCI6ICLkuI3norAiLAogICAgICAidGFncyI6IFsKICAgICAgICAi57uT6K66OuS4jeeisCIsCiAgICAgICAgIuW4guWAvOi/h+WwjyIKICAgICAgXSwKICAgICAgImRhdGUiOiAiMjAyNi0xMS0yOSIsCiAgICAgICJpdGVtcyI6IFsKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICLlronlhagiLAogICAgICAgICAgInNjb3JlIjogMTIsCiAgICAgICAgICAibWF4IjogMzAKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIuetueeggSIsCiAgICAgICAgICAic2NvcmUiOiA3LAogICAgICAgICAgIm1heCI6IDI1CiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICLluoTlrrYiLAogICAgICAgICAgInNjb3JlIjogNiwKICAgICAgICAgICJtYXgiOiAyNQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAi5Y+Z5LqLIiwKICAgICAgICAgICJzY29yZSI6IDUsCiAgICAgICAgICAibWF4IjogMjAKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJhbmFseXNpcyI6ICJBUE9MT++8jEVseXNpdW3vvIzluILlgLznuqYkMyw2OTHvvIzmtYHliqjmgKfnuqYkMyw2NzPvvIwyNGjmiJDkuqTnuqYkNzgsMDky77yM5raoNC4xMyXjgILluILlgLzlj6rmnInkuInljYPlpJrvvIzln7rmnKzmmK/nqbrlo7PjgIIiLAogICAgICAidW52ZXJpZmllZCI6ICLpg6jnvbLogIXjgIHmjIHku5PjgIHlrpjnvZHnpL7lqpLlnYfmnKrmoLjlrp7jgIIiLAogICAgICAiY29tbWVudCI6ICLluILlgLwz5Y2D5aSa77yM5LiN56KwIgogICAgfSwKICAgICJjYTp2aWNld2lyZW93eHdtcnJmZ213bXBwMWZmZGI4am04cHp6Y2h2ajlkdmc2IjogewogICAgICAic2NvcmUiOiA0OCwKICAgICAgInZlcmRpY3QiOiAi5LiN56KwIiwKICAgICAgInRhZ3MiOiBbCiAgICAgICAgIue7k+iuujrkuI3norAiLAogICAgICAgICLoua1HVEEgVkkiCiAgICAgIF0sCiAgICAgICJkYXRlIjogIjIwMjYtMTEtMjkiLAogICAgICAiaXRlbXMiOiBbCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAi5a6J5YWoIiwKICAgICAgICAgICJzY29yZSI6IDIwLAogICAgICAgICAgIm1heCI6IDMwCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICLnrbnnoIEiLAogICAgICAgICAgInNjb3JlIjogMTAsCiAgICAgICAgICAibWF4IjogMjUKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIuW6hOWutiIsCiAgICAgICAgICAic2NvcmUiOiAxMCwKICAgICAgICAgICJtYXgiOiAyNQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAi5Y+Z5LqLIiwKICAgICAgICAgICJzY29yZSI6IDgsCiAgICAgICAgICAibWF4IjogMjAKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJhbmFseXNpcyI6ICJWaWNld2lyZe+8jFNvbGFuYe+8jOW4guWAvOe6piQ2OCwyMjfvvIjnnIvmnb8kMTI0LjVL5bey5Zue6JC977yJ77yM5rWB5Yqo5oCn57qmJDE5LDUyNe+8jDI0aOaIkOS6pOe6piQ0MTQsOTgz77yM5raoNDUuNDEl77yM5oyB5pyJ5Lq6MSwwNjTvvIzogarmmI7pkrE2NOOAgkdUQSBWSeamguW/te+8jOaXoFJvY2tzdGFyL1Rha2UtVHdv6IOM5Lmm6K+B5o2u44CCIiwKICAgICAgInVudmVyaWZpZWQiOiAi5Yib5aeL5Lq66Lqr5Lu944CB6YOo572y6ICF5Y6G5Y+y5pyq5qC45a6e44CCIiwKICAgICAgImNvbW1lbnQiOiAi6LmtR1RBIFZJ54Ot5bqm77yM5peg6IOM5Lmm77yM5LiN56KwIgogICAgfSwKICAgICJjYToweDViYzdjMWYxYWZjMmQxYzUxYTBiZGZjMjQxY2I1MjViYzRiMDJmYzkiOiB7CiAgICAgICJzY29yZSI6IDQwLAogICAgICAidmVyZGljdCI6ICLkuI3norAiLAogICAgICAidGFncyI6IFsKICAgICAgICAi57uT6K66OuS4jeeisCIKICAgICAgXSwKICAgICAgImRhdGUiOiAiMjAyNi0xMS0yOSIsCiAgICAgICJpdGVtcyI6IFsKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICLlronlhagiLAogICAgICAgICAgInNjb3JlIjogMTUsCiAgICAgICAgICAibWF4IjogMzAKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIuetueeggSIsCiAgICAgICAgICAic2NvcmUiOiAxMCwKICAgICAgICAgICJtYXgiOiAyNQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAi5bqE5a62IiwKICAgICAgICAgICJzY29yZSI6IDgsCiAgICAgICAgICAibWF4IjogMjUKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIuWPmeS6iyIsCiAgICAgICAgICAic2NvcmUiOiA3LAogICAgICAgICAgIm1heCI6IDIwCiAgICAgICAgfQogICAgICBdLAogICAgICAiYW5hbHlzaXMiOiAiVEFOR0VOVO+8jEVseXNpdW3vvIzluILlgLznuqYkMjYsNjMz77yM5rWB5Yqo5oCn57qmJDE0LDcyMu+8jDI0aOaIkOS6pOe6piQxMjMsNzgx77yM6LeMMjAuNDMl44CC5paH5qGI56ew5oyB5biB6YCB5ZCI57qm5oyB5LuT77yM5ZaK5Y2V5bqV6YOo562556CB44CCIiwKICAgICAgInVudmVyaWZpZWQiOiAi6YOo572y6ICF44CB5oyB5LuT44CB5a6Y572R56S+5aqS5Z2H5pyq5qC45a6e44CCIiwKICAgICAgImNvbW1lbnQiOiAi5biC5YC8Mi425LiH5LiU5Zyo6LeM77yM5LiN56KwIgogICAgfSwKICAgICJrdzoyMTI1OTc0MTAzMjA3MDg0MDQ1IjogewogICAgICAic2NvcmUiOiA2MiwKICAgICAgInZlcmRpY3QiOiAi6KeC5a+fIiwKICAgICAgInRhZ3MiOiBbCiAgICAgICAgIuWFs+mUruivjeWFpeWPoyIsCiAgICAgICAgIuWbnui0remUgOavgSIKICAgICAgXSwKICAgICAgImRhdGUiOiAiMjAyNi0xMS0yOSIsCiAgICAgICJpdGVtcyI6IFsKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICLmnaXmupAiLAogICAgICAgICAgInNjb3JlIjogMTUsCiAgICAgICAgICAibWF4IjogMjUKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIuWPmeS6iyIsCiAgICAgICAgICAic2NvcmUiOiAyMCwKICAgICAgICAgICJtYXgiOiAyNQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAi5Y+v6aqM6K+B5oCnIiwKICAgICAgICAgICJzY29yZSI6IDE1LAogICAgICAgICAgIm1heCI6IDI1CiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICLng63luqYiLAogICAgICAgICAgInNjb3JlIjogMTIsCiAgICAgICAgICAibWF4IjogMjUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJhbmFseXNpcyI6ICJCTE9C77ya6LS555So55So5LqO5Zue6LSt6ZSA5q+B77yM5LiA5Y2K6LS555So5LulJEhZUEXliIbnu5nmjIHmnInkurrvvIzlj6/lnKjlrpjnvZFibG9ibWVtZS5jb23pooblj5bjgILmnInnnJ/lrp7otLnnlKjliIbnuqLmnLrliLbvvIzmlK/mjIFPR+OAgiIsCiAgICAgICJjb21tZW50IjogIuacieecn+WunuWIhue6ouacuuWItu+8jOinguWvnyIKICAgIH0sCiAgICAia3c6MjEyNTk1NjkwMjYzMDkyMDQ3MSI6IHsKICAgICAgInNjb3JlIjogMzAsCiAgICAgICJ2ZXJkaWN0IjogIuS4jeeisCIsCiAgICAgICJ0YWdzIjogWwogICAgICAgICLlhbPplK7or43lhaXlj6MiLAogICAgICAgICLlub/lkYoiCiAgICAgIF0sCiAgICAgICJkYXRlIjogIjIwMjYtMTEtMjkiLAogICAgICAiaXRlbXMiOiBbCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAi5p2l5rqQIiwKICAgICAgICAgICJzY29yZSI6IDgsCiAgICAgICAgICAibWF4IjogMjUKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIuWPmeS6iyIsCiAgICAgICAgICAic2NvcmUiOiA4LAogICAgICAgICAgIm1heCI6IDI1CiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICLlj6/pqozor4HmgKciLAogICAgICAgICAgInNjb3JlIjogNywKICAgICAgICAgICJtYXgiOiAyNQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAi54Ot5bqmIiwKICAgICAgICAgICJzY29yZSI6IDcsCiAgICAgICAgICAibWF4IjogMjUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJhbmFseXNpcyI6ICJCSVTor4HliLjnvo7ogqHmuK/ogqHmiZPmlrDlub/lkYrvvJrlhoXlnLDouqvku7015YiG6ZKf5byA5oi377yM5pSv5oyBVVNEVC9VU0RD5YWl6YeR44CC5piv5Yi45ZWG5o6o5bm/77yM5LiN5piv5paw5biB6aG555uu44CCIiwKICAgICAgImNvbW1lbnQiOiAi5Yi45ZWG5bm/5ZGK77yM5LiN5piv5biB77yM5LiN56KwIgogICAgfSwKICAgICJrdzoyMTI1OTMxNTk5ODc5Njg0NDI0IjogewogICAgICAic2NvcmUiOiAzNSwKICAgICAgInZlcmRpY3QiOiAi5LiN56KwIiwKICAgICAgInRhZ3MiOiBbCiAgICAgICAgIuWFs+mUruivjeWFpeWPoyIsCiAgICAgICAgIuailyIKICAgICAgXSwKICAgICAgImRhdGUiOiAiMjAyNi0xMS0yOSIsCiAgICAgICJpdGVtcyI6IFsKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICLmnaXmupAiLAogICAgICAgICAgInNjb3JlIjogOSwKICAgICAgICAgICJtYXgiOiAyNQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAi5Y+Z5LqLIiwKICAgICAgICAgICJzY29yZSI6IDEwLAogICAgICAgICAgIm1heCI6IDI1CiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICLlj6/pqozor4HmgKciLAogICAgICAgICAgInNjb3JlIjogOCwKICAgICAgICAgICJtYXgiOiAyNQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAi54Ot5bqmIiwKICAgICAgICAgICJzY29yZSI6IDgsCiAgICAgICAgICAibWF4IjogMjUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJhbmFseXNpcyI6ICJBTlTmopfvvJpBbnRocm9waWPlm6Dmrafop4blm73kurrjgIHkubHlsIHlj7fjgIHkuLvlvKBBSeS4jeW8gOa6kOOAgeWIm+Wni+S6uumdnuS6uuexu+W9ouixoe+8jOiiq+e9keWPi+ensEHnlZwvQcO344CC5Y+q5piv572R57uc5qKX77yM5peg5Y+v5Lmw5qCH55qE44CCIiwKICAgICAgImNvbW1lbnQiOiAi5Y+q5piv5qKX77yM5peg5qCH55qEIgogICAgfSwKICAgICJrdzoyMTI1OTIzNzc1ODI4OTcxNzc5IjogewogICAgICAic2NvcmUiOiA1OCwKICAgICAgInZlcmRpY3QiOiAi6KeC5a+fIiwKICAgICAgInRhZ3MiOiBbCiAgICAgICAgIuWFs+mUruivjeWFpeWPoyIsCiAgICAgICAgIuWbnui0remUgOavgSIKICAgICAgXSwKICAgICAgImRhdGUiOiAiMjAyNi0xMS0yOSIsCiAgICAgICJpdGVtcyI6IFsKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICLmnaXmupAiLAogICAgICAgICAgInNjb3JlIjogMTYsCiAgICAgICAgICAibWF4IjogMjUKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIuWPmeS6iyIsCiAgICAgICAgICAic2NvcmUiOiAxOCwKICAgICAgICAgICJtYXgiOiAyNQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAi5Y+v6aqM6K+B5oCnIiwKICAgICAgICAgICJzY29yZSI6IDEyLAogICAgICAgICAgIm1heCI6IDI1CiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICLng63luqYiLAogICAgICAgICAgInNjb3JlIjogMTIsCiAgICAgICAgICAibWF4IjogMjUKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJhbmFseXNpcyI6ICJWVlYvVmVuaWNlIEFJ77ya5bm05YyW6JCl5pS256qB56C0MuS6v+e+juWFg++8jOS7o+W4geaMgee7reWbnui0remUgOavge+8jEFJ5LiO6ZqQ56eB5Y+Z5LqL44CC5L2G5LiA5p2h5o6o5paH6Ie06YCG5Yq/5LiK5rao55qEVlZW55+t5pe25pq06LeM57qmMTUl77yM55aR5Ly85Yib5aeL5Lq65YWz6IGU6ZKx5YyF5ZCR5Lqk5piT5omA6L2s5biB77yM5aSn5oi36Kej6Zmk6LSo5oq877yM5L+h5Lu75Y2x5py644CCIiwKICAgICAgImNvbW1lbnQiOiAi5Z+65pys6Z2i5pyJ6JCl5pS25ZKM5Zue6LSt77yM5L2G5Yib5aeL5Lq65LqJ6K6u77yM6KeC5a+fIgogICAgfSwKICAgICJrdzoyMTI1Nzg2MjQ3ODU1NzgwMTM5IjogewogICAgICAic2NvcmUiOiAyNSwKICAgICAgInZlcmRpY3QiOiAi5LiN56KwIiwKICAgICAgInRhZ3MiOiBbCiAgICAgICAgIuWFs+mUruivjeWFpeWPoyIsCiAgICAgICAgIuaWh+eroCIKICAgICAgXSwKICAgICAgImRhdGUiOiAiMjAyNi0xMS0yOSIsCiAgICAgICJpdGVtcyI6IFsKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICLmnaXmupAiLAogICAgICAgICAgInNjb3JlIjogNywKICAgICAgICAgICJtYXgiOiAyNQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAi5Y+Z5LqLIiwKICAgICAgICAgICJzY29yZSI6IDcsCiAgICAgICAgICAibWF4IjogMjUKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJuYW1lIjogIuWPr+mqjOivgeaApyIsCiAgICAgICAgICAic2NvcmUiOiA2LAogICAgICAgICAgIm1heCI6IDI1CiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibmFtZSI6ICLng63luqYiLAogICAgICAgICAgInNjb3JlIjogNSwKICAgICAgICAgICJtYXgiOiAyNQogICAgICAgIH0KICAgICAgXSwKICAgICAgImFuYWx5c2lzIjogIuacieaViOWIqeS7luS4u+S5iUVB6ZW/5paH77ya5LuO6Z2e5rSy5Lmw6JqK5biQ55qE5oWI5ZaE6L+Q5Yqo5Yiw56GF6LC35oCd5oOz5p2D5Yqb572R57uc55qE5YiG5p6Q5paH56ug77yM5peg5Luj5biB44CB5peg6aG555uu5YWl5Y+j44CCIiwKICAgICAgImNvbW1lbnQiOiAi6ZW/5paH5YiG5p6Q77yM5peg5qCH55qEIgogICAgfQogIH0KfQ==
+{
+  "_说明": "Muse 评分文件：给每个 CA精选/关键词推文打分和写评论。key 格式：ca:<CA地址> 或 kw:<推文ID>。看板每5分钟自动拉取显示。",
+  "_看板数据": "https://252580808.github.io/token-watchlist/muse_input.json （Muse 读这个文件了解当前 CA 和关键词）",
+  "_提交方式": "把评分填到 reviews 里，保存为 GitHub 仓库同名文件 muse_reviews.json（main 分支）。",
+  "_评分字段": {
+    "score": "总分，0-100（兼容旧版1-10，看板会按比例换算显示）",
+    "verdict": "结论，如 不碰/观察/可上/重点",
+    "tags": "标签数组，如 ['结论:不碰','创始人D档']",
+    "date": "评分日期 YYYY-MM-DD",
+    "items": "各项评分 [{'name':'安全','score':21,'max':30},...]",
+    "analysis": "分析文本（长文，来源/池子/市值/持仓/风险）",
+    "unverified": "未核实项文本",
+    "comment": "简短评论（也显示在CA信息流大卡片底部）"
+  },
+  "reviews": {
+    "ca:0xe7f2fd9c17ec5488358d41b44e5526f748e0063a": {
+      "score": 54,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "接口分定论",
+        "创始人D档"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 21,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 19,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 11,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "示例：PancakeSwap V2 主池建池约21小时，市值约$200,000，流动性约$28,500，24h成交约$1.08M；拉高后快速回落。部署者持仓0%，有3%买卖税，LP已烧90%。无官网推特电报，创始人D档。",
+      "unverified": "示例：部署者历史发币、捆绑钱包、LP第二大持有人未核实。",
+      "comment": "示例：接口分定论，暂不碰"
+    },
+    "kw:1234567890123456789": {
+      "score": 60,
+      "verdict": "观察",
+      "tags": [
+        "关键词入口"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "来源",
+          "score": 15,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 20,
+          "max": 25
+        }
+      ],
+      "analysis": "示例：新项目入口清晰，但团队匿名。",
+      "comment": "示例：观察为主"
+    },
+    "ca:0x342e41d710b7e03a18cbe0feadb356884a673a0f": {
+      "score": 45,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "流动性过小"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 16,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 11,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 9,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 9,
+          "max": 20
+        }
+      ],
+      "analysis": "VELUM，Elysium，市值约$13,361，流动性约$9,270，24h成交约$106,569，涨381%，持有人100，聪明钱3，开发者发过2个币。流动性不到1万美元，太小。",
+      "unverified": "部署者历史、持仓集中度、LP锁未核实。",
+      "comment": "太小，流动性不到1万，不碰"
+    },
+    "ca:0xadc00e1fa7f44d8cba1a6916bd779a72f2a724e5": {
+      "score": 30,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "市值过小"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 12,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "APOLO，Elysium，市值约$3,691，流动性约$3,673，24h成交约$78,092，涨4.13%。市值只有三千多，基本是空壳。",
+      "unverified": "部署者、持仓、官网社媒均未核实。",
+      "comment": "市值3千多，不碰"
+    },
+    "ca:vicewireowxwmrrfgmwmpp1ffdb8jm8pzzchvj9dvg6": {
+      "score": 48,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "蹭GTA VI"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 20,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 10,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 10,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 8,
+          "max": 20
+        }
+      ],
+      "analysis": "Vicewire，Solana，市值约$68,227（看板$124.5K已回落），流动性约$19,525，24h成交约$414,983，涨45.41%，持有人1,064，聪明钱64。GTA VI概念，无Rockstar/Take-Two背书证据。",
+      "unverified": "创始人身份、部署者历史未核实。",
+      "comment": "蹭GTA VI热度，无背书，不碰"
+    },
+    "ca:0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 15,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 10,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 7,
+          "max": 20
+        }
+      ],
+      "analysis": "TANGENT，Elysium，市值约$26,633，流动性约$14,722，24h成交约$123,781，跌20.43%。文案称持币送合约持仓，喊单底部筹码。",
+      "unverified": "部署者、持仓、官网社媒均未核实。",
+      "comment": "市值2.6万且在跌，不碰"
+    },
+    "kw:2125974103207084045": {
+      "score": 62,
+      "verdict": "观察",
+      "tags": [
+        "关键词入口",
+        "回购销毁"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "来源",
+          "score": 15,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 20,
+          "max": 25
+        },
+        {
+          "name": "可验证性",
+          "score": 15,
+          "max": 25
+        },
+        {
+          "name": "热度",
+          "score": 12,
+          "max": 25
+        }
+      ],
+      "analysis": "BLOB：费用用于回购销毁，一半费用以$HYPE分给持有人，可在官网blobmeme.com领取。有真实费用分红机制，支持OG。",
+      "comment": "有真实分红机制，观察"
+    },
+    "kw:2125956902630920471": {
+      "score": 30,
+      "verdict": "不碰",
+      "tags": [
+        "关键词入口",
+        "广告"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "来源",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "可验证性",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "热度",
+          "score": 7,
+          "max": 25
+        }
+      ],
+      "analysis": "BIT证券美股港股打新广告：内地身份5分钟开户，支持USDT/USDC入金。是券商推广，不是新币项目。",
+      "comment": "券商广告，不是币，不碰"
+    },
+    "kw:2125931599879684424": {
+      "score": 35,
+      "verdict": "不碰",
+      "tags": [
+        "关键词入口",
+        "梗"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "来源",
+          "score": 9,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 10,
+          "max": 25
+        },
+        {
+          "name": "可验证性",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "热度",
+          "score": 8,
+          "max": 25
+        }
+      ],
+      "analysis": "ANT梗：Anthropic因歧视国人、乱封号、主张AI不开源、创始人非人类形象，被网友称A畜/A÷。只是网络梗，无可买标的。",
+      "comment": "只是梗，无标的"
+    },
+    "kw:2125923775828971779": {
+      "score": 58,
+      "verdict": "观察",
+      "tags": [
+        "关键词入口",
+        "回购销毁"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "来源",
+          "score": 16,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 18,
+          "max": 25
+        },
+        {
+          "name": "可验证性",
+          "score": 12,
+          "max": 25
+        },
+        {
+          "name": "热度",
+          "score": 12,
+          "max": 25
+        }
+      ],
+      "analysis": "VVV/Venice AI：年化营收突破2亿美元，代币持续回购销毁，AI与隐私叙事。但一条推文致逆势上涨的VVV短时暴跌约15%，疑似创始人关联钱包向交易所转币，大户解除质押，信任危机。",
+      "comment": "基本面有营收和回购，但创始人争议，观察"
+    },
+    "kw:2125786247855780139": {
+      "score": 25,
+      "verdict": "不碰",
+      "tags": [
+        "关键词入口",
+        "文章"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "来源",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "可验证性",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "热度",
+          "score": 5,
+          "max": 25
+        }
+      ],
+      "analysis": "有效利他主义EA长文：从非洲买蚊帐的慈善运动到硅谷思想权力网络的分析文章，无代币、无项目入口。",
+      "comment": "长文分析，无标的"
+    }
+  }
+}
