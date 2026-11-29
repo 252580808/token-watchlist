@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-29 20:41:18",
+  "generated": "2026-11-29 20:46:23",
   "ca_list": [
+    {
+      "key": "ca:godscqtvgxk42bk5obvzbqhyurbzv6rthrxuaem3x61o",
+      "ca": "godscqtvgxk42bk5obvzbqhyurbzv6rthrxuaem3x61o",
+      "symbol": "LORE",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/GoDsCqTVGxK42bk5oBvZbqHyuRbZv6rTHrXuAem3X61o",
+      "mcap": 7678.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-29 20:44",
+      "author": "",
+      "author_name": "",
+      "text": "检查已资助的钱包",
+      "zh": ""
+    },
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
       "ca": "eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -2688,25 +2707,6 @@
       "author_name": "Greed AI",
       "text": "Greed AI 正式上线 @BNBChain，由 @flapdotsh 驱动。 仅限 Binance Agentic Wallet Mint，首轮：0.002 BNB/份，9,000 份封顶。 满额后，Flap 创建 GREED 并内盘买入 8 亿枚：4.8 亿（60%）分给首轮用户，3.2 亿（40%）留作后续阶梯 Mint，另 2 亿用于流动性池。 后续 Mint：0.0025 BNB/份起，每 9,000 份涨 0.0005，最高 0.015。每笔进款 80% 买入销毁母币 GREED，20% 买入子币 sGREED 奖励质押者。 立即参与 👉 https://greed.today Greed AI is officially live on @BNBChain, powered by @flapdotsh. Minting is available only through Binance Agentic Wallet. Round 1: 0.002 BNB per share, capped at 9,000 shares. Once the round is full, Flap creates GREED and 800 million tokens are bought on the internal market: 480 million (60%) go to Round 1 participants, 320 million (40%) are reserved for future tiered Mints, and another 200 million go to the liquidity pool. Future tiered Mints start at 0.0025 BNB per share. The price rises by 0.0005 BNB every 9,000 shares, up to 0.015 BNB. Each payment uses 80% to buy and burn the mother token, GREED, and 20% to buy the child token, sGREED, for staker rewards. Join now 👉 https://greed.today",
       "zh": "Greed AI 正式上线 @BNBChain，由 @flapdotsh 驱动。\n\n仅限 Binance Agentic Wallet Mint，首轮：0.002 BNB/份，9,000 份封顶。\n\n满额后，Flap 创建 GREED 并内盘买入 8 亿枚：4.8 亿（60%）分给首轮用户，3.2 亿（40%）留作后续阶梯 Mint，另 2 亿用于流动性池。\n\n后续 Mint：0.0025 BNB/份起，每 9,000 份涨 0.0005，最高 0.015。每笔进款 80% 买入销毁母币 GREED，20% 买入子币 sGREED 奖励质押者。\n\n立即参与 👉 https://greed.today\n\nGreed AI 已正式在 @BNBChain 上线，由 @flapdotsh 提供技术支持。\n\n仅可通过币安代理钱包进行铸币。\n\n第一轮：每股 0.002 BNB，上限为 9,000 股。\n\n一旦该轮融资完成，Flap 就会创建 GREED，并在内部市场购买 8 亿个代币：4.8 亿个（60%）分配给第一轮参与者，3.2 亿个（40%）预留给未来的分级铸造，另外 2 亿个进入流动性池。\n\n未来分级铸造的代币起价为每股 0.0025 BNB。每铸造 9,000 股，价格上涨 0.0005 BNB，最高可达每股 0.015 BNB。每次支付中，80% 用于购买并销毁母代币 GREED，20% 用于购买子代币 sGREED，作为质押者的奖励。\n\n立即加入 👉 https://greed.today"
-    },
-    {
-      "key": "kw:2126657965327327555",
-      "ca": "",
-      "symbol": "Jarett Dunn \"Longshanks\" of Nova Scotia",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 aichat.fyi",
-      "source_url": "https://x.com/i/status/2126657965327327555",
-      "time": "11-28 20:42",
-      "author": "STACCoverflow",
-      "author_name": "Jarett Dunn \"Longshanks\" of Nova Scotia",
-      "text": "hear me out jp: i’m actually inclined to agree it’s not impossible. reality is pump is a gigantic goliath, and i’m running out of stones that CT can see or play with. i’ve been building alternatives constantly. fomo3d, gobbler, oddballer, now torosol. some people showed up. almost nobody stuck around. i still think the math makes for a better love story than pump: give people a real exit instead of making their only exit somebody else’s entry. that’s the chokehold i’m talking about. pump owns the funnel. a new person gets burned before they even know there’s anywhere else to go, never touches crypto again, and tells ten friends what a horrible place it is. that’s not defeatism or weak-mindedness. i’m still building today. i’ve just put most of my effort into prosecution, regulation, and getting what happens in that funnel talked about at kitchen tables before the pump crowd gets to tell the story for us. i’m not betting on crypto twitter waking up on its own. if you actually give a flying fck, jp, try either of the two things i’m building right now: Hashfun / Hashfund at https://aichat.fyi. The public graph had 3,749 signed posts across 14 identities and three peers. The exchange had one match across 45 markets. It hadn’t settled, and I couldn’t verify an outside trader. I’m not calling that adoption. ToroSOL on Solana. The burn, liquidity and redemption paths have all run on-chain. It works at small scale; I’m not pretending there’s a crowd. Mint: Gmd2K22WVRjhMH7eFfAWNa2y782zKSgHcgd8Gd457Mzt and before anybody moans about how long i stick with a project, read the receipts and come armed with facts: https://x.com/STACCoverflow/status/2115528226734792716 btw when you call someone 'weak-minded,' maybe make sure it's not the one guy who's portfolio of shipped novel work is too hard for the AIs with full access to them to even count accurately.",
-      "zh": "听我说完，JP：我其实也倾向于同意这并非不可能。现实是，泵道馆是个庞然大物，而CT能想到的办法已经不多了。\n\n我一直在不断开发替代方案。FOMO3D、Gobbler、Oddballer，现在又有了Torosol。有些人来了，但几乎没人留下来。我仍然认为，数学比Pump更能打动人心：给用户一个真正的出口，而不是让他们唯一的出口变成别人的入口。\n\n这就是我说的扼喉作用。拉盘控制了整个漏斗。新手还没来得及了解还有别的选择就被坑了，从此再也不敢碰加密货币，还到处跟朋友抱怨这地方有多糟糕。\n\n那不是失败主义或意志薄弱。我今天仍在努力。我只是把大部分精力投入到起诉、监管以及让大家在餐桌上讨论这个漏斗里发生的事情，而不是让那些炒作者替我们编造故事。我不指望加密货币推特圈会自行觉醒。\n\n如果你真的在乎，jp，那就试试我正在开发的这两个东西：\nHashfun / Hashfund 的网址是 https://aichat.fyi。公开图谱显示，共有 3,749 条签名帖子，涉及 14 个身份和 3 个用户。该交易所与 45 个市场达成了一项交易。交易尚未完成，我也无法验证外部交易者的身份。因此，我不能称之为采用。\nToroSOL 已在 Solana 上线。销毁、流动性和赎回流程均已在链上完成。目前小规模运行良好；我并不认为它拥有庞大的用户群体。铸币地址：Gmd2K22WVRjhMH7eFfAWNa2y782zKSgHcgd8Gd457Mzt\n在任何人抱怨我坚持一个项目的时间太长之前，请看看这些记录，并拿出事实依据：https://x.com/STACoverflow/status/2115528226734792716\n顺便说一句，当你称某人“意志薄弱”时，或许应该确保他不是那种作品集已出版的小说数量多到连拥有完整访问权限的人工智能都无法准确统计的人。"
     }
   ],
   "_已有评分对照": {
