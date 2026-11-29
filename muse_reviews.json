@@ -798,6 +798,279 @@
       "analysis": "芒种金狗推文（11-29 18:41）：OPPO 联合信通院、西安交大、火山引擎、Intel 发布可信联盟链“云信链”，行业首发 AI 服务去中心化验证能力，官网 proof.trustpcc.com。核实：OPPO 安全中心 11-27 已发文，消息属实；但这是联盟链（多方共建的存证/验证链），推文自己也说“还没被发射”——没有代币、没有 CA、没有任何可交易标的；“全球第一款 AI 链”比官方“行业首发 AI 服务去中心化验证能力”夸大了一步。",
       "unverified": "链上运行状态、是否有后续发币计划未核实；无代币可核。",
       "comment": "新闻是真的，但压根没发币——没有交易标的，拿什么买。"
+    },
+    "kw:2126944824398139416": {
+      "score": 45,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "items": {
+        "safety": 12,
+        "chips": 8,
+        "market_maker": 10,
+        "narrative": 15
+      },
+      "analysis": "0xdalang 推文（11-29 15:42）：实测 Claude Pro 封禁力度低，十几个测试号活了两周；一个 Pro 号 7 天窗口约 200 美元额度，按 1.6 的台子算两天回本、一个月 4 倍，代理一个月 5 美元，投入 50 美元跑一个月收入 200 美元，并贴了买号链接 buyai.com。数字是作者自述，未独立核实。这是倒卖账号的套利玩法，不是币。",
+      "comment": "没有币可买——这是倒卖 Claude 账号的套利，封号就归零。",
+      "unverified": [
+        "回本数字未独立核实",
+        "封禁力度是作者自述"
+      ],
+      "date": "2026-11-29"
+    },
+    "kw:2126922285579907359": {
+      "score": 55,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "items": {
+        "safety": 15,
+        "chips": 12,
+        "market_maker": 12,
+        "narrative": 16
+      },
+      "analysis": "梭哈哥推文（11-29 14:12）：$SI，基于 Agent ID 的 AI 升级版，公平铸造玩法，铸造链接 agentsi.meme，BNB Chain。延续之前 $AI 的叙事，刚开始铸造。铸造进度、团队背景未核实，推文里没给 CA，链上查不到 $SI 池子。玩法是新的，但还没跑出东西。",
+      "comment": "Agent ID 公平铸造的新玩法，刚启动、叙事热，但 $SI 还没跑出量、团队查不到，等铸造数据。",
+      "unverified": [
+        "铸造进度",
+        "团队背景",
+        "$SI 合约地址"
+      ],
+      "date": "2026-11-29"
+    },
+    "kw:2126907864308425175": {
+      "score": 55,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "items": {
+        "safety": 15,
+        "chips": 10,
+        "market_maker": 10,
+        "narrative": 20
+      },
+      "analysis": "STACCoverflow 推文（11-29 13:15）：前沿数学论文（OpenAI 与中国椭圆曲线 + 四维几何论文）结合 Bryce Weiner 的全息/E8 关系理论，写成了真实 Rust 代码跑在 Solana 主网；称验证者+全归档不需要每月 1000 美元的数据中心，用边界关系处理状态。技术想法新颖且已跑通代码，但没有币、没有可买的标的，论文结论未独立核实。",
+      "comment": "技术想法很新（数学理论跑通了主网代码），但没有币、没有可买的标的。",
+      "unverified": [
+        "论文结论未独立核实"
+      ],
+      "date": "2026-11-29"
+    },
+    "kw:2126808913244827841": {
+      "score": 60,
+      "verdict": "观察",
+      "tags": [
+        "观察"
+      ],
+      "items": {
+        "safety": 18,
+        "chips": 12,
+        "market_maker": 12,
+        "narrative": 18
+      },
+      "analysis": "Nostalgicgareth 推文（11-29 06:42）+ snorb.fun 核实（11-29 18:55）：Snorb 是个有脑子的雪球，交易手续费 100% 进金库且锁定，keeper 每几分钟认领一次，按 AI 写的方案五路分配：买入销毁、买入锁定、接大额抛售、加深池子、等待；单笔买入冲击不超过 3%，且无卖出代码。页面坦承金库是普通钱包、密钥在 keeper 手里，防提款链上程序还没部署。币还没上线，所有计数器都是空的，无 CA。机制新颖且披露诚实，是 Solana 上少见的 AI 管金库玩法。",
+      "comment": "玩法是新的（AI 管金库、手续费 100% 锁定分配，烧/锁/接盘/加深/等待五路拆分）；团队：作者 nostalgicgareth，查不到实名团队。币还没上线、没有 CA，等上线再看金库是否真按方案执行。",
+      "unverified": [
+        "上线时间",
+        "团队实名",
+        "金库执行情况（币未上线）"
+      ],
+      "date": "2026-11-29"
+    },
+    "kw:2126762393309233457": {
+      "score": 50,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "items": {
+        "safety": 14,
+        "chips": 10,
+        "market_maker": 10,
+        "narrative": 16
+      },
+      "analysis": "tontheneko 推文（11-29 03:37）：比较发射台收入与 fomo 交易费收入，Pump 11 月收入 9030 万美元，其中交易费仅 260 万美元。$LOL 是首个 AI 驱动的 meme 发射台（Monad 驱动），首个代币 $LOL 已上线，但推文只是收入数据对比，没给新信息；$LOL 本次未给 CA，未重新核实币价。",
+      "comment": "推文只是比收入数据，$LOL 虽已上线，但这条没给新东西。",
+      "unverified": [
+        "$LOL 当前价格与池子数据"
+      ],
+      "date": "2026-11-29"
+    },
+    "kw:2126719979018158217": {
+      "score": 62,
+      "verdict": "观察",
+      "tags": [
+        "观察"
+      ],
+      "items": {
+        "safety": 18,
+        "chips": 12,
+        "market_maker": 12,
+        "narrative": 20
+      },
+      "analysis": "bankrbot 推文（11-29 00:48）：Robinhood 链上的 Hey Research Lab 在做开发者验证层，核心问题是任何人都能在 Robinhood 链发 ERC-20、加流动性然后消失，价格看不出团队还在不在建；Hey 读公开数据暴露这个缺口。这是 Robinhood 链上首个开发者验证层，产品方向真实、是赛道第一个。无代币可买，团队实名未找到。",
+      "comment": "产品是真的（Robinhood 链首个开发者验证层，读公开数据验证团队是否还在建）；团队：Hey 团队本身查不到实名，只有 bankrbot 在推。没有代币可买，看产品落地。",
+      "unverified": [
+        "Hey 团队实名",
+        "产品上线进度"
+      ],
+      "date": "2026-11-29"
+    },
+    "kw:2126706446834311457": {
+      "score": 58,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "items": {
+        "safety": 16,
+        "chips": 12,
+        "market_maker": 12,
+        "narrative": 18
+      },
+      "analysis": "Nostalgicgareth 推文（11-28 23:55）：大家都在炒 Helius rings 和 ZEC 在 Solana 上的隐私，但 Orca 的 sealed 发射台已解决隐私问题：每个钱包在 Solana 上都是公开账本，而 sealed 让持有人保密持仓、私下发送，没人看得到数量。这是 Solana 隐私发射台的新玩法，Orca 是真实老牌 DEX，背书是真的。但没有新币可买，ORCA 是老币；sealed 的实际采用数据未核实。",
+      "comment": "隐私发射台的新玩法、Orca 背书是真的，但没有新币可买，ORCA 是老币。",
+      "unverified": [
+        "sealed 实际采用数据"
+      ],
+      "date": "2026-11-29"
+    },
+    "kw:2126703588164640955": {
+      "score": 54,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "items": {
+        "safety": 15,
+        "chips": 13,
+        "market_maker": 13,
+        "narrative": 13
+      },
+      "analysis": "Real0xLiam 推文（11-28 23:43）+ Dexscreener 18:54 核实：ONE 发射台（Flap 驱动的公平预售发射台）在 BNB Chain 上线，CA 0x76b76c4fa44dbd72482ecf2cc4fd8657d1227777，预售+订阅两种模式，订阅区因接入 Agent ID、算力升级和重新审计已暂停。Dexscreener 18:54：PancakeSwap 主池市值 $223,788，流动性 $30,740，24h 成交 $933,293，24h 涨 1110%，1h 涨 57.82%。代币本身仍无官网、推特、电报，买卖各 3% 税。",
+      "comment": "发射台机制是新的、Flap 背书是真的，但币本身没官网、没推特、没电报，还要收 3% 税。",
+      "unverified": [
+        "团队实名",
+        "订阅区恢复时间"
+      ],
+      "date": "2026-11-29"
+    },
+    "kw:2126701794235752566": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "items": {
+        "safety": 12,
+        "chips": 8,
+        "market_maker": 8,
+        "narrative": 12
+      },
+      "analysis": "Finch 中文推文（11-28 23:36）：Finch 新手必试 Agent，每周 Agent 合集，本期精选 4 款（百度 AI 云通用 Agent、SCOUT 企业研报助手等），附 finchtech.ai 链接。Finch 是真实 Agent 平台，但这条只是合集推广，没有币，也不是新玩法。",
+      "comment": "只是 Finch 的 Agent 合集推广，没有币，也不是新玩法。",
+      "unverified": [],
+      "date": "2026-11-29"
+    },
+    "kw:2126696685862871113": {
+      "score": 54,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "items": {
+        "safety": 15,
+        "chips": 13,
+        "market_maker": 13,
+        "narrative": 13
+      },
+      "analysis": "michelMX65 推文（11-28 23:16）：ONE Launchpad 正式登陆 BNB Chain，预售+订阅机制，LP 分配给持有人，定期回购+销毁，建在 Flap 基础设施上，CA 0x76b76c4fa44dbd72482ecf2cc4fd8657d1227777。Dexscreener 18:54：主池市值 $223,788，流动性 $30,740，24h 成交 $933,293，24h 涨 1110%。代币本身无官网、推特、电报，买卖各 3% 税；订阅区已暂停。",
+      "comment": "还是那个 ONE，预售+订阅机制是新的，但币没官网没社交、收 3% 税，订阅还暂停了。",
+      "unverified": [
+        "团队实名",
+        "订阅区恢复时间"
+      ],
+      "date": "2026-11-29"
+    },
+    "kw:2126667458669146215": {
+      "score": 45,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "items": {
+        "safety": 12,
+        "chips": 10,
+        "market_maker": 10,
+        "narrative": 13
+      },
+      "analysis": "rtk17025 推文（11-28 21:20）：$O 创历史新高，称一个 $99M 的 runner 即将从 o1_exchange Launchpad 出现，附 launch.o1.exchange 链接。没给 CA，$O 的链、池子、市值都没法核实；发射台本身也不是新模式。",
+      "comment": "只说 $O 新高、要出个 $99M 的币，没给 CA、没法核实，发射台也不是新模式。",
+      "unverified": [
+        "$O 合约地址",
+        "$O 市值与池子"
+      ],
+      "date": "2026-11-29"
+    },
+    "kw:2126661060728168510": {
+      "score": 60,
+      "verdict": "观察",
+      "tags": [
+        "观察"
+      ],
+      "items": {
+        "safety": 16,
+        "chips": 12,
+        "market_maker": 14,
+        "narrative": 18
+      },
+      "analysis": "Greed AI 推文（11-28 20:54）：Greed AI 在 BNB Chain 上线，由 Flap 驱动，仅限 Binance Agentic Wallet mint；首轮 0.002 BNB/份、9000 份封顶，满额后 Flap 创建 GREED 并内盘买入 8 亿枚（60% 分给首轮用户，40% 留后续阶梯 mint，另 2 亿做流动性）；后续 mint 0.0025 BNB/份起，每 9000 份涨 0.0005，最高 0.015；每笔进款 80% 买入销毁母币 GREED，20% 买入子币 sGREED 奖励质押者。玩法新颖（分段 mint + 进款回购销毁），Flap 是真实基础设施。greed.today 页面 18:55 拉取失败，mint 进度未核实；代币尚未生成，无 CA。",
+      "comment": "玩法是新的（Flap 驱动分段 mint，进款 80% 回购销毁母币 GREED）；背书：Flap 是真实基础设施。团队：Greed AI 团队查不到实名。代币还没生成，mint 进度未核实。",
+      "unverified": [
+        "mint 进度（greed.today 页面拉取失败）",
+        "团队实名",
+        "GREED 合约地址（尚未生成）"
+      ],
+      "date": "2026-11-29"
+    },
+    "kw:2126657965327327555": {
+      "score": 45,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "items": {
+        "safety": 12,
+        "chips": 8,
+        "market_maker": 10,
+        "narrative": 15
+      },
+      "analysis": "STACCoverflow 推文（11-28 20:42）：聊 pump 这个庞然大物，称自己一直在做替代品（fomo3d、gobbler、oddballer、现在的 torosol），来了一些人但几乎没人留下来；认为数学上更好的模式是给人一个真正的退出。只是想法和在做的项目，没有币、没有可买的标的，torosol 进展未核实。",
+      "comment": "只是在聊想法和在做的替代品，没有币、没有可买的标的。",
+      "unverified": [
+        "torosol 进展"
+      ],
+      "date": "2026-11-29"
+    },
+    "kw:2126644815555383364": {
+      "score": 30,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "items": {
+        "safety": 12,
+        "chips": 5,
+        "market_maker": 3,
+        "narrative": 10
+      },
+      "analysis": "ChainCatcher 推文（11-28 19:50）：Vitalik 长文谈 AI 安全，反对“小联盟”心态，认为开源模型有助于全球防御；质疑 Plan C（对齐派全速发展、拉大领先再内部暂停）。只是观点长文，没有币、没有项目入口。",
+      "comment": "只是 Vitalik 的长文观点，没有币。",
+      "unverified": [],
+      "date": "2026-11-29"
     }
   }
 }
