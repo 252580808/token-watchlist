@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 19:54:08",
+  "generated": "2026-11-29 19:56:06",
   "ca_list": [
     {
       "key": "ca:fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab",
@@ -795,6 +795,11 @@
       "score": 61,
       "verdict": "观察",
       "comment": "税：顶部栏 3%/3%，审计栏却写 0%/0%，对不上。庄家：买盘占优、24h 涨 918%，但首批 70 个买家 52 个已清仓，开发者 0.09% 还没卖。团队：网上关于团队零信息，官网也无团队内容。隐藏点：钓鱼占比 27.9%，LP 已烧 95%。观察不追高。"
+    },
+    "ca:fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "上线一天就崩盘：8 分钟内市值从 $12 万跌到 $3 万、近一小时零成交，无人接盘。"
     }
   }
 }
