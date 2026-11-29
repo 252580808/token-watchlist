@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 18:40:24",
+  "generated": "2026-11-29 18:41:46",
   "ca_list": [
     {
       "key": "ca:0x4643d8eaa4adc2ce361331b831ea6335742a29a1",
@@ -104,25 +104,6 @@
       "zh": ""
     },
     {
-      "key": "ca:0xadc00e1fa7f44d8cba1a6916bd779a72f2a724e5",
-      "ca": "0xadc00e1fa7f44d8cba1a6916bd779a72f2a724e5",
-      "symbol": "",
-      "chain": "evm",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": 54,
-      "dev_count": null,
-      "source": "主力池",
-      "source_url": "https://x.com/abhao92702/status/2126687684781637664",
-      "time": "11-29 03:34",
-      "author": "abhao92702",
-      "author_name": "打枣熊sniper.",
-      "text": "0xadc00e1fa7f44d8cba1a6916bd779a72f2a724e5 | 看着很好",
-      "zh": ""
-    },
-    {
       "key": "ca:0x5576916a6a2cc04793ea82dbc4c526ac72e819de",
       "ca": "0x5576916a6a2cc04793ea82dbc4c526ac72e819de",
       "symbol": "FIDES",
@@ -159,25 +140,6 @@
       "author_name": "",
       "text": "$Vicewire brings GTA VI into the crypto world. | | A custom GTA VI PC build where real SOL powers the in-game economy, with on-chain payments and the ability to launch coins directly from the in-game phone. | | Gaming and crypto coming together in a unique way. The concept is definitely worth watching. | | CA: | viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6 | | Chart: | t.co/T1Q1UUH2yC | | GitHub: | t.co/j9ZkE4Devn | | DYOR & NFA.",
       "zh": "Vicewire将GTA VI带入加密货币世界。| | 一个定制的GTA VI PC构建，其中真实的SOL为游戏内的经济提供动力，支持链上支付，并能够直接从游戏手机中启动代币。| | 游戏和加密货币以一种独特的方式结合在一起。这个概念绝对值得一看。"
-    },
-    {
-      "key": "ca:0xe7f2fd9c17ec5488358d41b44e5526f748e0063a",
-      "ca": "0xe7f2fd9c17ec5488358d41b44e5526f748e0063a",
-      "symbol": "WATT",
-      "chain": "evm",
-      "gmgn": "",
-      "mcap": 28224.223,
-      "liq": 18357.2539,
-      "price": 0.0,
-      "holders": 144,
-      "dev_count": null,
-      "source": "主力池",
-      "source_url": "https://x.com/Crypto_Nerrd2/status/2126847256137478428",
-      "time": "11-28 21:17",
-      "author": "Crypto_Nerrd2",
-      "author_name": "",
-      "text": "Shipping quietly. | | This will | Be next big GPU runner. Rent GPU by seconds, no more over payments. | | Time to flip robinhood:0x0ddcab9ae04bda0c87ecc1640636fa11e8e613e8 | | $Watt | | 0xe7f2fd9c17ec5488358d41b44e5526f748e0063a",
-      "zh": "静悄悄地发货。 | | 这将是下一个大型的GPU运行者。按秒租用GPU，不再有超额付款。 | | 是时候翻转 robinhood:0x0ddcab9ae04bda0c87ecc1640636fa11e8e613e8 | | $Watt | | 0xe7f2fd9c17ec5488358d41b44e5526f748e0063a"
     },
     {
       "key": "ca:0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9",
@@ -617,272 +579,6 @@
       "author_name": "ChainCatcher",
       "text": "Vitalik 谈 AI 安全：反对“小联盟”心态，开源模型有助于全球防御 以太坊联合创始人 Vitalik Buterin 发布长文，探讨当前 AI 安全领域的路线之争，并对 “Plan C” 方案提出质疑。他指出，AI 安全社区通常有几种设想：Plan A 是通过全球协议实现暂停；Plan B 是在无法完全暂停时争取过渡时间提升安全；而 Plan C 则主张让 “对齐派” 公司全速发展、拉大领先优势，在关键时刻内部暂停研发，集中精力把 AI 调教安全，最后赶在对手追上之前发布。 Vitalik 认为，Plan C 的实质与竞争对手并无区别，都基于 “我们是好人，所以必须加速” 的预设。他还批评旧金山湾区前沿 AI 圈正从 “大联盟” 心态转向 “小联盟” 心态。对于部分美国 AI 圈人士将中国开源模型实验室称为 “蒸 馏攻击者” 的指责，Vitalik 表示不认同，并指出开源模型有助于全球防御者保持能力。 他强调，面对极端生存风险与自由、公平等价值的冲突，应在广泛共识和合法框架下采取限制措施，而非依赖单一机构自行决定。 https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html",
       "zh": ""
-    },
-    {
-      "key": "kw:2126617480634523973",
-      "ca": "",
-      "symbol": "宇神",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:新平台 · 入口：官网 flap.sh",
-      "source_url": "https://x.com/i/status/2126617480634523973",
-      "time": "11-28 18:01",
-      "author": "BNC168",
-      "author_name": "宇神",
-      "text": "Flap蝴蝶新平台-ONE发射台上线 ONE&lt;订阅·预售&gt;晚6点准时开启 我们集体参与龙头🐲&lt;只收18BNB&gt; 大家准备好BNB第一时间参与！ 听说全国上百个团队工作室联合铸造！ 这次Flap订阅模式将会开启人工大牛市！ 6点 我们一起打ONE订阅模式！ 通过钱包复制链接进入 https://flap.sh/apps/one/projects/0",
-      "zh": ""
-    },
-    {
-      "key": "kw:2126594974582198662",
-      "ca": "",
-      "symbol": "MarketCards｜Gacha",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:buyback · 入口：官网 market.cards",
-      "source_url": "https://x.com/i/status/2126594974582198662",
-      "time": "11-28 16:32",
-      "author": "MarketCardsHQ",
-      "author_name": "MarketCards｜Gacha",
-      "text": "Maintenance is wrapped. We’re back live and the pools are open. The Kobe auto, LeBron auto, and Messi Purple Prizm from the video are all sitting in the pools right now. Ship the physical slabs to your door, or take the instant 85% buyback. Let’s see who hits first 👇 http://market.cards",
-      "zh": "维护工作已完成。我们已恢复正常运营，泳池也已开放。\n\n视频中出现的科比签名卡、勒布朗签名卡和梅西紫色棱镜卡，现在都在奖池里。\n\n您可以选择将实物板材运送到家门口，或者立即获得 85% 的回购价格。\n\n让我们看看谁先出手👇\nhttp://market.cards"
-    },
-    {
-      "key": "kw:2126570366223233119",
-      "ca": "",
-      "symbol": "聪哥.sats",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad 高:新币 · 入口：官网 agcc.fun",
-      "source_url": "https://x.com/i/status/2126570366223233119",
-      "time": "11-28 14:54",
-      "author": "congge918",
-      "author_name": "聪哥.sats",
-      "text": "币安钱包 Agent ID 黑客松活动重点关注下。 很明显官方已经开始扶持 Agent ID 生态了，目前生态领航奖前10名已经公布。 简单给大家整理下前五名，可能会有二段机会。 1⃣Agentic Coin（$AGC） X：@Agentic_coin 简介：只有持有 .ai 的钱包能铸造的份数减半代币实验，官网 http://agcc.fun，与币安无隶属。 玩法：A 模式 0.002 BNB/份、24 小时后退回 BNB；B 模式一半做 LP 锁 14 天。另有 8 房大逃杀玩法热度挺高。 实时市值：约 $522,209，流动性约 $141,606，24h 交易量约 $17.2 万。 CA：0x63dea5aCdbE1F27c968907D08610A5f0A0284bA6 2⃣JAGER AGENT（$JAGENT） X：@jagerbnb_ 简介：Agent ID 铸造 + Launchpad + NFT 市场，官网 http://jager.live。新 $JAGENT 于 2026-11-26开铸，旧铸造不能兑换新币。 玩法：每个 Agent ID 终身基础额度 200 份，每成功邀请一个再 +5，用 USDT 在 铸造页 按阶梯价打。 市值：约 $1,339,639，流动性约 $296,988，24h 交易量约 $191,753。 CA：0xCb478EEB24c01697756917ae97e732353175A8A9 3⃣Forecast League X：暂无公开的X账号。入口是：https://mycyi1994-hash.github.io/forecast-league/ 简介：给 Agent ID 钱包玩的免费涨跌预测联赛（BTC/ETH/BNB）。官方写了没有奖金，门票灵魂绑定、没有货币价值。 玩法：1 小时 / 6 小时 / 1 天一轮，Chainlink 链上结算；每次 value=0，只付 gas，不用授权。 市值：尚未发币。 4⃣DragonMarket X：@AgentDragons09 简介：计划 4,000 只龙 NFT + $DG + Arena，官网 http://dragonarenabsc.xyz 。 玩法：Wave 1 自称已结束（1,005/4,000）。Wave 2 进行中：有 Agent ID 可免费领 1 只，再 0.001 BNB/只、每钱包最多 5 只付费；官网称 11-30 起每只 Wave 2 可领 80,000 $DG。Arena 宣传 1v1/2v2/3v3 和 3,000 万 $DG 奖池，这是官方自称，领取合约未验证。 项目没什么热度，风险很大，慎重参与。 5⃣ GANG X：@gangdotfun 简介：只给 Agent ID 用的 BNB 链发币启动台，网站 http://gang.fun。 玩法：曲线交易仅限 .ai 钱包，毕业后上 Pancake V2。 市值：约 $1,526,650，流动性约 $166,447，24h交易量约 $20.7 万。 CA：0x0c6302401aa5325C2E36F170f52C00B1d220B405 后五名要么是代币归零了，要么是不运营了，热度很低就不做整理了，以上大家参考。 Agent ID 首波炒作已经接近尾声，已经好几天没有优质的项目出现了。 接下来耐心等待，等第二段机会来临。 #BinanceWalletHackathon #AgenticWallet",
-      "zh": ""
-    },
-    {
-      "key": "kw:2126559361480933499",
-      "ca": "",
-      "symbol": "RK_Rocky",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:打新 · 入口：官网 yibin.app",
-      "source_url": "https://x.com/i/status/2126559361480933499",
-      "time": "11-28 14:10",
-      "author": "RK_Bitcoin",
-      "author_name": "RK_Rocky",
-      "text": "币安 ai 钱包 打新 单号 0.006BNB 指令 帮我在 BNB Chain 铸造 YiBin：第一阶段，3 笔，每笔 5000 万枚，每笔 0.002 BNB。 chainId 56 sale 0xd3dd079b361Ee790134c89A72451bF8EBcf0a551 token 0xA5ED4454479504891F49d61066D09D6ce16bdEBf referrer 0xF897f3103c1Fe4f8E68D6A742C5E9D5a4aff67a4 mintPhase1(referrer) calldata 0xe30811d1000000000000000000000000f897f3103c1fe4f8e68d6a742c5e9d5a4aff67a4 按 https://yibin.app/llms.txt 第 0 节跟我说话：先确认我的 .ai Agent ID，每笔先模拟，等我确认再发。",
-      "zh": "币安 ai 钱包 打新 单号 0.006BNB\n\n指令\n\n帮我在 BNB Chain 铸造 YiBin：第一阶段，3 笔，每笔 5000 万枚，每笔 0.002 BNB。\n\nchainId 56\n销售 0xd3dd079b361Ee790134c89A72451bF8EBcf0a551\n令牌 0xA5ED4454479504891F49d61066D09D6ce16bdEBf\n引用页 0xF897f3103c1Fe4f8E68D6A742C5E9D5a4aff67a4\nmintPhase1（引用）调用数据 0xe30811d100000000000000000000000000000000000f897f3103c1fe4f8e68d6a742c5e9d5a4aff67a4\n\n按 https://yibin.app/llms.txt 第 0 节跟我说话：先确认我的 .ai Agent ID，每笔先模拟，等我确认再发。"
-    },
-    {
-      "key": "kw:2126553172424683911",
-      "ca": "",
-      "symbol": "Brian Roemmele",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 x.ai",
-      "source_url": "https://x.com/i/status/2126553172424683911",
-      "time": "11-28 13:46",
-      "author": "BrianRoemmele",
-      "author_name": "Brian Roemmele",
-      "text": "Some people pay hundreds of dollars for a bunch of software to do this. This is included in your Grok Bot plan and does not burn tokens. It is essentially free! Get this now! Don’t have a business you can use it in. Ask Grok to make one. I’m serious. Try it. Get Front Desk Bot: https://x.ai/bot/4EQixmxJW9sZaGUUp6tHp",
-      "zh": "有些人花几百美元购买一堆软件来做这件事。\n\n此功能已包含在您的 Grok Bot 套餐中，不会销毁代币。\n\n它基本上是免费的！\n\n立即购买！\n\n如果你没有可以应用它的业务，那就让格罗克帮你做一个。我是认真的，试试看。\n\n获取前台机器人：https://x.ai/bot/4EQixmxJW9sZaGUUp6tHp"
-    },
-    {
-      "key": "kw:2126552407408787849",
-      "ca": "",
-      "symbol": "小情绪｜🔶 # 链上求生",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:回购 · 入口：官网 dune.com",
-      "source_url": "https://x.com/i/status/2126552407408787849",
-      "time": "11-28 13:42",
-      "author": "Naive_BNB",
-      "author_name": "小情绪｜🔶 # 链上求生",
-      "text": "链上“围城”----抽卡 赚钱的乐此不疲，没赚钱的称之为骗局 拆分一下详细的数据，读懂“抽卡”的玩法 --- 11.25-11.28日（上线后 72H ） 全网大概12-13K 用户参与 合计抽卡包数：135,832包 合计抽卡花费：9,318,808 为了看起来更直观，下面数字四舍五入取整 Bronze $28 档 59K 包，花费 1.65M Silver $48 档 25K 包，花费 1.2M Gold $88 档 12K 包， 花费 1M Lucky $128 档36K 包， 花费 4.6M 老的 $1248+测试包，合计4.4K，花费820K 很明显的可以看到： Lucky 128 档，包数只占四档的 27.5%，流水却占了 54.5% 玩家们，更想获得更大的奖金！ 再看回购： Bronze $28--卖1.65M--回购1.48M--89.8% Silver $48--卖 1.2M --回购 1.07M--89.8% Gold $88--卖 1M --回购 927K --89.8% Lucky $128--卖4.6M--回购 4.16M --89.8% 基本上，跟官方的 9 折回购没有出入 实际 89.8%比 90%要低一点，是因为 首小时 90%，1-24H 85%，24-72H 50%，卖的晚的用户稀释了整体数据 也基本上验证了，绝大多数玩家首小时内就卖出了。 项目方赚的，也就是 10% 的差价。 至于，要不要玩？值不值得玩？ 72H，近 10M流水，1W多 Web3玩家参与，就已经说明了很多。 这个东西，的确很容易上头，奇迹永远发生在下一次！ 抽卡数据： https://dune.com/queries/9194256",
-      "zh": ""
-    },
-    {
-      "key": "kw:2126540893851369552",
-      "ca": "",
-      "symbol": "币小超",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:新平台 · 入口：官网 bkg.com",
-      "source_url": "https://x.com/i/status/2126540893851369552",
-      "time": "11-28 12:57",
-      "author": "bixiaochao",
-      "author_name": "币小超",
-      "text": "📣 兄弟吗，又有新平台玩了，BKG 今天正式上线啦！ 这次 BKG @BKG_CN 刚上线就带来了不少福利，值得重点关注一下。 现货交易对， 60 天 0 手续费，而且不限交易额。 另外，官方后续还会公布更多合约福利，具体可以关注官方公告。 新平台刚上线，后续应该还会有更多玩法和活动。 感兴趣的朋友可以先去注册了解一下。 🌐 官网链接：https://www.bkg.com 👉 注册入口：https://bkg.com/user/register?inviteCode=754416&lang=zh_CN #BKG #BKGNEWERA #Web3",
-      "zh": ""
-    },
-    {
-      "key": "kw:2126537816712872422",
-      "ca": "",
-      "symbol": "Flap 🦋",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 hackquest.io",
-      "source_url": "https://x.com/i/status/2126537816712872422",
-      "time": "11-28 12:44",
-      "author": "flapdotsh",
-      "author_name": "Flap 🦋",
-      "text": "🏅 Honourable Mention: Open Studio Protocol A launchpad built for character IP, where trading fees help fund AI-generated content and community quests. https://www.hackquest.io/projects/Open-Studio-Protocol",
-      "zh": "🏅 荣誉提名：开放工作室协议\n\n一个专为角色 IP 而打造的平台，交易费用将用于资助 AI 生成的内容和社区任务。\n\nhttps://www.hackquest.io/projects/Open-Studio-Protocol"
-    },
-    {
-      "key": "kw:2126526142597210148",
-      "ca": "",
-      "symbol": "Financial Improv",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 boomerangdot.fun",
-      "source_url": "https://x.com/i/status/2126526142597210148",
-      "time": "11-28 11:58",
-      "author": "FinancialImprov",
-      "author_name": "Financial Improv",
-      "text": "I'm building the FIRST Pumpfun Layer 2. For YEARS, we've watched Block 0 bundling, copycats and developers extracting fees bring the memecoin ecosystem to its knees. Everyone complains about these problems, but almost nobody is fixing them. I've built something that tackles ALL THREE. Today, I am introducing BOOMERANG. Here's what I've realised. Every Pumpfun competitor has struggled with the same problem: EVERYONE knows Pumpfun. They have the first-mover advantage, the brand recognition and the traders. But ultimately, the problem isn't the launch infrastructure. It's how people exploit it. So instead of building another competing launchpad, I'm building what I call Pumpfun's first Layer 2. A platform built ON TOP of Pumpfun, designed to fix its biggest problems while using its existing ecosystem. Here's how it works: 1. We're eliminating the developer's Block 0 advantage. Every coin deploys through ONE controlled wallet with ZERO developer allocation. Private creation prevents buyers from entering during the creation block. 2. We're putting an END to copycats. Every launch is checked against existing names, tickers, images and X accounts, including lookalike tickers. Original narratives finally get a better chance to survive. 3. EVERY creator fee comes BACK. 100% of creator fees fund buybacks of the SAME coin that generated them. Every 10 minutes, accumulated fees purchase tokens that are then permanently BURNED. All transactions are publicly verifiable. 4. Anyone can launch completely FREE. Web: https://boomerangdot.fun Docs: https://boomerangdot.fun/how",
-      "zh": "我正在组装第一台 Pumpfun Layer 2。\n\n多年来，我们眼睁睁地看着 Block 0 捆绑、抄袭者和开发者收取费用，把模因币生态系统搞得一团糟。\n\n每个人都在抱怨这些问题，但几乎没有人去解决它们。\n\n我开发出了能够解决这三个问题的东西。\n\n今天，我为大家介绍回旋镖。\n\n我意识到了以下几点。\n\nPumpfun 的所有竞争对手都面临着同样的问题：人人都知道 Pumpfun。\n\n他们拥有先发优势、品牌知名度和贸易商资源。\n\n但归根结底，问题不在于发射基础设施，而在于人们如何利用它。\n\n因此，我没有建造另一个与之竞争的启动平台，而是建造了我所谓的 Pumpfun 的第一个 Layer 2。\n\n一个建立在 Pumpfun 之上的平台，旨在利用其现有的生态系统来解决 Pumpfun 的最大问题。\n\n它的运作方式如下：\n\n1. 我们正在消除开发者的 Block 0 优势。\n\n所有代币均通过一个受控钱包部署，开发者无需支付任何费用。\n\n私密创建功能可防止买家在创建期间进入。\n\n2. 我们要彻底杜绝抄袭行为。\n\n每次发布都会与现有名称、股票代码、图像和 X 账户进行比对，包括外观相似的股票代码。\n\n原创故事终于有了更好的生存机会。\n\n3. 所有创作者费用都会返还。\n\n100% 的创作者费用将用于回购产生这些费用的同一种代币。\n\n每隔 10 分钟，累积的费用将购买代币，然后这些代币将被永久销毁。\n\n所有交易均可公开核实。\n\n4. 任何人都可以完全免费发布。\n\n网址：\n\nhttps://boomerangdot.fun\n\n文档：\n\nhttps://boomerangdot.fun/how"
-    },
-    {
-      "key": "kw:2125974103207084045",
-      "ca": "",
-      "symbol": "ika_xbt",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:buyback 高:burn · 入口：官网 blobmeme.com",
-      "source_url": "https://x.com/ika_xbt/status/2125974103207084045",
-      "time": "11-26 23:24",
-      "author": "ika_xbt",
-      "author_name": "",
-      "text": "@ika_xbt @the_smart_ape the fees on OG BLOB goes to buyback and burn, also it give half of the fees as $HYPE to its holder. you can claim the fees on website blobmeme.com | | this vamp attempt by montra whale doesn't make any sense on OG BLOB. | | always support the OG",
-      "zh": "@ika_xbt @the_smart_ape OG BLOB的费用用于回购和销毁，同时也将其费用的一半作为$HYPE分给持有人。你可以在网站blobmeme.com上领取费用| | 这只montra鲸鱼进行的吸血行为在OG BLOB上没有任何意义。| | 总是支持OG"
-    },
-    {
-      "key": "kw:2125956902630920471",
-      "ca": "",
-      "symbol": "ShanghaoJin",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:打新 · 入口：推特文章 2125899509742043136",
-      "source_url": "https://x.com/ShanghaoJin/status/2125956902630920471",
-      "time": "11-26 22:16",
-      "author": "ShanghaoJin",
-      "author_name": "",
-      "text": "内地身份 5 分钟极速开户 BIT @BITstocks_CN 证券｜美股、港股真实股票 + 港股打新｜支持 USDT / USDC 入金｜Non-CRS | | 通过 168X 注册并完成核验，即可加入 168X Trading Room，获取 BIT 独家研报！ | | 👉 立即注册：www.bit.com/zh/register?invite_code=BMDMP4 x.com/i/article/2125899509742043136",
-      "zh": ""
-    },
-    {
-      "key": "kw:2125931599879684424",
-      "ca": "",
-      "symbol": "🔝芒种金狗👑",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:创始人 · 入口：官网 reurl.cc",
-      "source_url": "https://x.com/MangZGW_WEB3/status/2125931599879684424",
-      "time": "11-26 20:36",
-      "author": "MangZGW_WEB3",
-      "author_name": "🔝芒种金狗👑",
-      "text": "这两天ANT另一个称呼火了！A畜=A-÷ | ANT上市以后，热门上突然多了很多A÷的梗，Anthropic因为长期的歧视国人以及乱封号，加上主张ai不开源，以及创始人非人类形象，被冠以A畜称号，简称A÷。现在百度输入A÷，给的第一条解释就是Anthropic。 | reurl.cc/rkNM8r x.com/MangZGW_WEB3/status/2125931599879684424/photo/1",
-      "zh": ""
-    },
-    {
-      "key": "kw:2125923775828971779",
-      "ca": "",
-      "symbol": "BlockBeatsAsia",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:创始人 高:回购 高:销毁 · 入口：推特文章 2125860589058875392",
-      "source_url": "https://x.com/BlockBeatsAsia/status/2125923775828971779",
-      "time": "11-26 20:05",
-      "author": "BlockBeatsAsia",
-      "author_name": "",
-      "text": "一条推文，让近期逆势上涨的 $VVV 短时间内暴跌约 15%。 | | 年化营收突破 2 亿美元、代币持续回购销毁、AI 与隐私叙事叠加，@VeniceAI 原本是这轮低迷行情中少有的基本面增长故事。 | | 但随着隐私争议发酵、疑似创始人关联钱包向交易平台转入代币，以及大户陆续解除质押，市场开始重新审视 VVV 的估值逻辑。 | | Venice 的生意究竟有多赚钱？引以为傲的隐私保护是否经得起推敲？创始人又是如何回应质疑的？ | | 带你拆解 VVV 逆势上涨背后的商业逻辑，以及这场突如其来的信任危机。👇 x.com/i/article/2125860589058875392",
-      "zh": ""
-    },
-    {
-      "key": "kw:2125786247855780139",
-      "ca": "",
-      "symbol": "sleepy0x13",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:创始人 · 入口：推特文章 2125780679892115456",
-      "source_url": "https://x.com/sleepy0x13/status/2125786247855780139",
-      "time": "11-26 10:58",
-      "author": "sleepy0x13",
-      "author_name": "",
-      "text": "如果你想理解今天的硅谷，尤其是 AI 行业里那些看起来匪夷所思的人和事，有效利他主义（EA）是一门绕不开的功课。 | | 从鼓吹 AI 末日论的学者，到推动对华芯片封锁的政策专家，从前沿模型公司的创始人，到报道这些公司的媒体记者，顺着他们的履历、资金来源和人际关系往回查，总能碰到一些熟悉的名字。 | | 一个起初研究怎么给非洲人买蚊帐的慈善运动，怎么就在二十年间，发展成了硅谷最值得关注的思想与权力网络之一？ | | 我很不喜欢 EA，它把人类历史上一种非常危险的思想重新包装成了理性与科学，少数人因为相信自己拥有更高级的道德观念，便认为自己有资格支配多数人的命运。 | | 这群人既是 AI 灭绝",
-      "zh": ""
     }
   ],
   "_已有评分对照": {
@@ -899,22 +595,22 @@
     "ca:0x342e41d710b7e03a18cbe0feadb356884a673a0f": {
       "score": 45,
       "verdict": "不碰",
-      "comment": "太小，流动性不到1万，不碰"
+      "comment": "池子只有 $9K、100 个持有人，想卖都卖不出去，开发还同时发过别的币。"
     },
     "ca:0xadc00e1fa7f44d8cba1a6916bd779a72f2a724e5": {
       "score": 30,
       "verdict": "不碰",
-      "comment": "市值3千多，不碰"
+      "comment": "市值 $3.7K 的空壳，池子只有 $3.7K，买一笔就能把价格打穿。"
     },
     "ca:vicewireowxwmrrfgmwmpp1ffdb8jm8pzzchvj9dvg6": {
       "score": 48,
       "verdict": "不碰",
-      "comment": "蹭GTA VI热度，无背书，不碰"
+      "comment": "游戏根本不存在，只是借 GTA VI 的名字讲故事，没有 Rockstar 任何背书。"
     },
     "ca:0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9": {
       "score": 40,
       "verdict": "不碰",
-      "comment": "市值2.6万且在跌，不碰"
+      "comment": "靠一句“持币送合约持仓”喊单，兑付证据一个没有，币还在跌。"
     },
     "kw:2125974103207084045": {
       "score": 62,
@@ -924,12 +620,12 @@
     "kw:2125956902630920471": {
       "score": 30,
       "verdict": "不碰",
-      "comment": "券商广告，不是币，不碰"
+      "comment": "这是券商开户广告，根本不是币。"
     },
     "kw:2125931599879684424": {
       "score": 35,
       "verdict": "不碰",
-      "comment": "只是梗，无标的"
+      "comment": "只是网友骂人的梗，没有币可以买。"
     },
     "kw:2125923775828971779": {
       "score": 58,
@@ -939,12 +635,12 @@
     "kw:2125786247855780139": {
       "score": 25,
       "verdict": "不碰",
-      "comment": "长文分析，无标的"
+      "comment": "一篇讲硅谷思想的长文，没有币，没有入口。"
     },
     "ca:0x4643d8eaa4adc2ce361331b831ea6335742a29a1": {
       "score": 42,
       "verdict": "不碰",
-      "comment": "市值3.4万且在跌，不碰"
+      "comment": "查不到产品、团队、庄家的任何信息，只剩一个 $3.4 万还在跌的池子。"
     },
     "ca:0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f": {
       "score": 61,
@@ -954,7 +650,7 @@
     "ca:0x5576916a6a2cc04793ea82dbc4c526ac72e819de": {
       "score": 25,
       "verdict": "不碰",
-      "comment": "市值2千多，不碰"
+      "comment": "市值 $2.7K 的空壳，池子 $2.7K，基本没人玩。"
     },
     "kw:2126967901982962048": {
       "score": 64,
@@ -969,7 +665,7 @@
     "kw:2126960052183380179": {
       "score": 48,
       "verdict": "不碰",
-      "comment": "只是想法，无标的"
+      "comment": "只是说想建一层，没币，没产品，没动手。"
     },
     "kw:2126952678366584906": {
       "score": 60,
@@ -979,7 +675,7 @@
     "kw:2126945597341192541": {
       "score": 38,
       "verdict": "不碰",
-      "comment": "信号群推广，不是币"
+      "comment": "这是信号群聚合推广，不是币。"
     },
     "ca:0x49c08c6bb912f512a467a2973fb93cb2c91436de": {
       "score": 66,
@@ -989,12 +685,17 @@
     "kw:2126985848805884114": {
       "score": 48,
       "verdict": "不碰",
-      "comment": "数据向推文，无新标的；入口 io.net 是老项目，Agora 是产品更新，不是新币。不碰。"
+      "comment": "只是行业数据推文，提到的都是老项目和产品更新，没有新币。"
     },
     "kw:2126972126619992142": {
       "score": 35,
       "verdict": "不碰",
-      "comment": "刚上线，零成交；开发 0 买入，部署者 0xCE00…cF68；推文说的 burn 收费未见兑付；团队找不到人。不碰。"
+      "comment": "承诺的 burn 收费一分钱没兑现，开发自己 0 买入，池子都查不到。"
+    },
+    "ca:0xfd2af9a725c049d304701f4f5e7a84d9b9f79b42": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "一天跌掉 57%，市值只剩 $3.8K，池子只剩 $3.7K——接盘就是接最后一棒。"
     }
   }
 }
