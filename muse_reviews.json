@@ -5214,6 +5214,41 @@
    "analysis": "zoo（4chan Le Zoo），Solana Pump.fun，21:34 查：市值约 $2,005，24h 成交约 $8,488，1h 买 98 笔、卖 115 笔，1h -6.18%。输入文件 21:28 市值 $4,942，约 6 分钟内跌至约 $2,005。无产品、无官网/推特、无团队信息。RugCheck 未返回报告（输入地址含小写 l，Base58 校验失败；Dexscreener 显示真实地址为 zooDqBDxWjqQKp8J7WnUNih1AfxKLVszh6d2JZmhdVy）。\n\nMuse短评：纯 meme，无产品无团队，上线几分钟市值腰斩过半，卖盘压过买盘。",
    "unverified": "RugCheck 报告、部署者历史、持仓分布、税未核实。",
    "comment": "纯 meme，无产品无团队，上线几分钟市值腰斩过半，卖盘压过买盘。"
+  },
+  "ca:2qj8elty7xnpyav3oomktstyhvsjepqphjofx6tjufcg": {
+   "score": 28,
+   "verdict": "不碰",
+   "tags": [
+    "结论:不碰",
+    "接口分定论",
+    "池子已死"
+   ],
+   "date": "2026-11-29",
+   "items": [
+    {
+     "name": "安全",
+     "score": 9,
+     "max": 30
+    },
+    {
+     "name": "筹码",
+     "score": 8,
+     "max": 25
+    },
+    {
+     "name": "庄家",
+     "score": 5,
+     "max": 25
+    },
+    {
+     "name": "叙事",
+     "score": 6,
+     "max": 20
+    }
+   ],
+   "analysis": "Hush，Solana，隐私环概念：一次存入 SOL 后可交换、交易永续合约、组建投注组合、场外借入、充值卡片或发行代币；但无官网、推特或产品链接，团队未核实。RugCheck（2026-11-29 21:41）：铸币/冻结权限已弃，创建者 He6wYq3…Eddq，流动性仅 $15.46，Dexscreener 无交易对、无交易记录。\n\nMuse短评：池子只剩 15 美元流动性，Dexscreener 查不到交易对，基本卖不出去。",
+   "unverified": "开发者历史发币、捆绑钱包、团队身份未核实。",
+   "comment": "池子只剩 15 美元流动性，Dexscreener 查不到交易对，基本卖不出去。"
   }
  }
 }
