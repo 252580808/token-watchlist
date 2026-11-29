@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 22:28:03",
+  "generated": "2026-11-29 22:31:14",
   "ca_list": [
     {
       "key": "ca:nv1dsuhvyht3whuhntdf6xstjolmbn2liznduyyxygs",
@@ -3572,6 +3572,11 @@
       "score": 28,
       "verdict": "不碰",
       "comment": "只有一句喊单，查不到交易对和任何产品信息，刚上线几分钟的空壳。"
+    },
+    "ca:nv1dsuhvyht3whuhntdf6xstjolmbn2liznduyyxygs": {
+      "score": 24,
+      "verdict": "不碰",
+      "comment": "上线几分钟就从约 $9,121 跌到约 $2,000，纯喊单壳子，无产品、无团队可查。"
     }
   }
 }
