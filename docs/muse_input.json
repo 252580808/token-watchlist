@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-30 05:31:46",
+  "generated": "2026-11-30 05:34:33",
   "ca_list": [
+    {
+      "key": "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
+      "ca": "adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
+      "symbol": "Kimchi",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE",
+      "mcap": 421161.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-30 05:31",
+      "author": "",
+      "author_name": "",
+      "text": "榴莲，你这个脏狗 🤣",
+      "zh": ""
+    },
     {
       "key": "ca:54gjvsrmqxpbcqeis8xqhexzk7gspj37h25neyhvvmtz",
       "ca": "54gjvsrmqxpbcqeis8xqhexzk7gspj37h25neyhvvmtz",
@@ -44,25 +63,6 @@
       "author": "",
       "author_name": "",
       "text": "SOLAMI之所以有效，是因为翻转SOL所需的时间很少。不到一天的时间，很快就会达到50k。持有的奖励很稳定",
-      "zh": ""
-    },
-    {
-      "key": "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
-      "ca": "adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
-      "symbol": "Kimchi",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE",
-      "mcap": 421161.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-30 05:11",
-      "author": "",
-      "author_name": "",
-      "text": "CT",
       "zh": ""
     },
     {
@@ -1810,6 +1810,11 @@
       "score": 62,
       "verdict": "观察",
       "comment": "玩法：去中心化 AI 代理集群发射台，代理持 721T NFT 身份、互评打分，身份+声誉协议，新东西；团队：作者署名 Prem Makeig（premm.eth），是否为创始人/实名未核实；隐藏点：官网 adapterscan.com 真实在线，已有 27,211 个代理档案与 136 条评价（Robinhood Chain/Base/ETH），但推文说的集群发射台与网络代币在站上还看不到；标的：暂无币，等发射。"
+    },
+    "kw:2127150627343974836": {
+      "score": 58,
+      "verdict": "不碰",
+      "comment": "玩法：Solana LST toroSOL，2% 转账费销毁循环 + Muleta 销毁诱饵引擎 + 24/7 Orca 套利舰队，LST 套销毁/套利壳，新东西；团队：作者 STACCoverflow（Jarett Dunn）化名，但有 Rust 代码跑主网的可验证技术工作；隐藏点：官网 torosol.fun 真实在线，mint 链上可查（Token-2022，带转账费配置、无冻结权限），但销毁-净值机制与舰队收益未经审计；标的：有币（Gmd2K22…），但 Dexscreener 无交易对、无价格，暂无可验证买入路径。"
     }
   }
 }
