@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-30 02:16:07",
+  "generated": "2026-11-30 02:17:55",
   "ca_list": [
+    {
+      "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
+      "ca": "2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
+      "symbol": "BOPZOP",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX",
+      "mcap": 183847.12,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-30 02:15",
+      "author": "",
+      "author_name": "",
+      "text": "看看我的作品。不会低于百万就卖掉。PONS在发布时也遇到了同样的问题，每个人都开始恶意中伤...剩下的就是历史了。",
+      "zh": ""
+    },
     {
       "key": "ca:e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
       "ca": "e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
@@ -44,25 +63,6 @@
       "author": "",
       "author_name": "",
       "text": "超早入场，从费用中稳定回购 🚀",
-      "zh": ""
-    },
-    {
-      "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
-      "ca": "2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
-      "symbol": "BOPZOP",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX",
-      "mcap": 183847.12,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-30 02:12",
-      "author": "",
-      "author_name": "",
-      "text": "它即将到来……",
       "zh": ""
     },
     {
@@ -1059,9 +1059,9 @@
       "comment": "标的：没有币可买——线下展览，无代币、无发行；玩法：全国首个meme博物馆+招财猫阿福，线下出圈是真，但链上无动作。"
     },
     "ca:avvxpcvph4ptj5urfhetpkdzyh8o4uw7cawua2mk8hft": {
-      "score": 58,
-      "verdict": "不碰",
-      "comment": "税2.05%、LP 100%已烧、铸币已禁；开发持仓两处数据对不上（面板0.03%/列表0%），钓鱼钱包占18.9%，团队推特在但无实名"
+      "score": 67,
+      "verdict": "观察",
+      "comment": "税2.05%、LP 100%已烧、铸币已禁，无变化；庄家：交易费回购销毁真实发生，近1小时约18笔销毁合计约218万枚，开发0卖出但持仓也是0%（有转出记录，去向对不上）；团队：推特@Steadypad_fun在，无实名；隐藏点：钓鱼钱包占23.3%且上升，早期买家前25名几乎全卖光，一个疑似钓鱼钱包在反复小额加减流动性刷屏"
     },
     "ca:e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6": {
       "score": 44,
