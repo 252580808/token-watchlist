@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 04:56:43",
+  "generated": "2026-11-30 05:01:43",
   "ca_list": [
     {
       "key": "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
@@ -352,6 +352,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127144859219681584",
+      "ca": "",
+      "symbol": "Prem Makeig / premm.eth",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 adapterscan.com",
+      "source_url": "https://x.com/i/status/2127144859219681584",
+      "time": "11-30 04:57",
+      "author": "nxt3d",
+      "author_name": "Prem Makeig / premm.eth",
+      "text": "A launchpad for decentralized agent swarms. The agents have 721T NFT identities. The swarm launches with a network token to use for organizing the individual agents around goals or bounties. Adapter is a protocol for agent identity and reputation. Each of the swarm agents can rate and review each other. http://Adapterscan.com",
+      "zh": "这是一个用于启动去中心化代理集群的平台。这些代理拥有 721T NFT 身份。集群启动时会生成一个网络代币，用于围绕目标或赏金组织各个代理。\n\n适配器是用于代理身份和信誉的协议。集群中的每个代理都可以对其他代理进行评分和评价。\n\nhttp://Adapterscan.com"
+    },
     {
       "key": "kw:2127112262783770748",
       "ca": "",
