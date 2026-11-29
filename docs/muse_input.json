@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 17:20:20",
+  "generated": "2026-11-29 17:26:30",
   "ca_list": [
     {
       "key": "ca:0x4643d8eaa4adc2ce361331b831ea6335742a29a1",
@@ -275,6 +275,46 @@
       "score": 25,
       "verdict": "不碰",
       "comment": "长文分析，无标的"
+    },
+    "ca:0x4643d8eaa4adc2ce361331b831ea6335742a29a1": {
+      "score": 42,
+      "verdict": "不碰",
+      "comment": "市值3.4万且在跌，不碰"
+    },
+    "ca:0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f": {
+      "score": 61,
+      "verdict": "观察",
+      "comment": "有真产品，观察不追高"
+    },
+    "ca:0x5576916a6a2cc04793ea82dbc4c526ac72e819de": {
+      "score": 25,
+      "verdict": "不碰",
+      "comment": "市值2千多，不碰"
+    },
+    "kw:2126967901982962048": {
+      "score": 64,
+      "verdict": "观察",
+      "comment": "有回购和收入，Terminal刚上线，观察"
+    },
+    "kw:2126962105450717677": {
+      "score": 55,
+      "verdict": "观察",
+      "comment": "AI审计+LP锁定，观察"
+    },
+    "kw:2126960052183380179": {
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "只是想法，无标的"
+    },
+    "kw:2126952678366584906": {
+      "score": 60,
+      "verdict": "观察",
+      "comment": "已涨到137万新高，观察不追高"
+    },
+    "kw:2126945597341192541": {
+      "score": 38,
+      "verdict": "不碰",
+      "comment": "信号群推广，不是币"
     }
   }
 }
