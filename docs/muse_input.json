@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 04:01:58",
+  "generated": "2026-11-30 04:04:35",
   "ca_list": [
     {
       "key": "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-30 03:58",
+      "time": "11-30 04:00",
       "author": "",
       "author_name": "",
-      "text": "Hmmm",
+      "text": "去吧，这是时候了！",
       "zh": ""
     },
     {
@@ -337,8 +337,8 @@
       "symbol": "ICE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
-      "mcap": 2276407,
-      "liq": 196949.41,
+      "mcap": 2434430,
+      "liq": 205264.79,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -1781,6 +1781,11 @@
       "score": 47,
       "verdict": "不碰",
       "comment": "捆绑盘占约 48%，开发 50M 持仓已不知去向——纯喊单 meme，无产品无团队。"
+    },
+    "ca:0x48e3620e58300cfa34db5fa7132e875aa26549f9": {
+      "score": 69,
+      "verdict": "观察",
+      "comment": "税：顶部 2%/2%，审计栏却写 0%/0%，对不上。庄家：宣称的 PoleBurner 回购销毁在 GMGN 上未见任何活动；开发持仓 0%，未见集中出货。团队：推特 @usepolemev 在，实名未核实。隐藏点：钓鱼钱包占 60%；协议收入 200K 的说法未核实；产品真实（MEV 密封拍卖+RPC 回扣），上线 3 天。"
     }
   }
 }
