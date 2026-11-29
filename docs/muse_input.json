@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-29 22:41:32",
+  "generated": "2026-11-29 22:46:20",
   "ca_list": [
+    {
+      "key": "ca:8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
+      "ca": "8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
+      "symbol": "NYX",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/8GtGDshohaYFsUaZGeVAS2i7Zgm3W537DrGtoVAbVM6u",
+      "mcap": 41990.64477418533,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-29 22:44",
+      "author": "",
+      "author_name": "",
+      "text": "这项技术被严重低估了，人们还没有看到它能做什么，它是一个一站式商店，提供所有服务",
+      "zh": ""
+    },
     {
       "key": "ca:bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm",
       "ca": "bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm",
@@ -101,25 +120,6 @@
       "author": "",
       "author_name": "",
       "text": "继续推进",
-      "zh": ""
-    },
-    {
-      "key": "ca:8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
-      "ca": "8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
-      "symbol": "NYX",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/8GtGDshohaYFsUaZGeVAS2i7Zgm3W537DrGtoVAbVM6u",
-      "mcap": 41990.64477418533,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-29 22:09",
-      "author": "",
-      "author_name": "",
-      "text": "看起来很有趣",
       "zh": ""
     },
     {
@@ -2137,6 +2137,25 @@
       "zh": ""
     },
     {
+      "key": "ca:cmbzie3f7x1ucmmaunpyfvysnwpa4sk75pahf4pw3n4f",
+      "ca": "cmbzie3f7x1ucmmaunpyfvysnwpa4sk75pahf4pw3n4f",
+      "symbol": "foggy",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/CmBZie3F7x1ucmmaUnPyFvySNwPa4sk75pAhf4Pw3n4F",
+      "mcap": 8842.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "加仓 @",
+      "source_url": "",
+      "time": "11-28 23:20",
+      "author": "",
+      "author_name": "",
+      "text": "稍微有点不同……谁不喜欢青蛙币呢？",
+      "zh": ""
+    },
+    {
       "key": "ca:ec9u9wsuy9ckrkmx2krhjmpwpvfh9roovcou9tqm4mfg",
       "ca": "ec9u9wsuy9ckrkmx2krhjmpwpvfh9roovcou9tqm4mfg",
       "symbol": "AMUSK",
@@ -2175,25 +2194,6 @@
       "zh": ""
     },
     {
-      "key": "ca:4yhyztjkqwwqt8qgky39vj5pebutauxpxawytp85cduc",
-      "ca": "4yhyztjkqwwqt8qgky39vj5pebutauxpxawytp85cduc",
-      "symbol": "PCAT",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/4YHYZtJkQwWQt8qGkY39Vj5peBUTAUxPxAWyTp85cduc",
-      "mcap": 4600.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-28 23:13",
-      "author": "",
-      "author_name": "",
-      "text": "让我们出发🚀🚀🚀 Miauuu",
-      "zh": ""
-    },
-    {
       "key": "ca:hridnswhf96jpxoskacyb61zd417abscudgkwsq3z5tf",
       "ca": "hridnswhf96jpxoskacyb61zd417abscudgkwsq3z5tf",
       "symbol": "hrid",
@@ -2210,25 +2210,6 @@
       "author": "",
       "author_name": "",
       "text": "这一个感觉不一样！！",
-      "zh": ""
-    },
-    {
-      "key": "ca:cmbzie3f7x1ucmmaunpyfvysnwpa4sk75pahf4pw3n4f",
-      "ca": "cmbzie3f7x1ucmmaunpyfvysnwpa4sk75pahf4pw3n4f",
-      "symbol": "foggy",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/CmBZie3F7x1ucmmaUnPyFvySNwPa4sk75pAhf4Pw3n4F",
-      "mcap": 12908.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-28 23:08",
-      "author": "",
-      "author_name": "",
-      "text": "雾蒙蒙的是一只青蛙",
       "zh": ""
     },
     {
@@ -2309,6 +2290,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127050021636121066",
+      "ca": "",
+      "symbol": "Liam Visionary",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:buyback · 入口：官网 hivemindos.app",
+      "source_url": "https://x.com/i/status/2127050021636121066",
+      "time": "11-29 22:40",
+      "author": "0xLiamVisionary",
+      "author_name": "Liam Visionary",
+      "text": "the hivepunk district in hiveverse got rebuilt as comb hill honey cottages stacked up a hill, a honey river running under two bridges out to the sea, and a big glass pot in the square that brims over with nectar every time a HIVE buyback goes through the river has 9 fish that live nowhere else, from honey minnows up to a queen sturgeon that only shows up on sundays. 7 new bugs too, queen bee included every sunday there's a derby. best catch takes 1,500 nectar and gets mounted on a plaque for your wall. the first one is running right now http://hivemindos.app/hiveverse?island=hivepunk",
+      "zh": "在Hiveverse中，Hivepunk区被重建为梳山。\n\n蜂蜜小屋层层叠叠地建在山坡上，一条蜂蜜河从两座桥下蜿蜒流向大海，广场上摆着一个巨大的玻璃罐，每次蜂巢回购时都会盛满花蜜。\n\n这条河里生活着9种其他地方没有的鱼类，从蜜鲦到只在周日出现的鲟鱼女王。此外，还有7种新的昆虫，包括蜂后。\n\n每个星期天都有德比大赛。最佳捕获者将获得 1500 个花蜜，并被制作成牌匾挂在墙上。第一场比赛正在进行中。\n\nhttp://hivemindos.app/hiveverse?island=hivepunk"
+    },
     {
       "key": "kw:2127035909086360042",
       "ca": "",
