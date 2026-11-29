@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 05:20:33",
+  "generated": "2026-11-30 05:26:46",
   "ca_list": [
     {
       "key": "ca:54gjvsrmqxpbcqeis8xqhexzk7gspj37h25neyhvvmtz",
@@ -352,6 +352,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127150627343974836",
+      "ca": "",
+      "symbol": "Jarett Dunn \"Longshanks\" of Nova Scotia",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:burn · 入口：官网 torosol.fun",
+      "source_url": "https://x.com/i/status/2127150627343974836",
+      "time": "11-30 05:20",
+      "author": "STACCoverflow",
+      "author_name": "Jarett Dunn \"Longshanks\" of Nova Scotia",
+      "text": "1) What https://torosol.fun/?tab=fleet Every fee lever under 12Nqk2jy &amp; 331nEBz4 tuned on-chain: 25% max protocol rake across 133 active pools, dynamic clearing-fee surfing, +6,496 bp FLY hook dislocation surveillance, 13 locked cross-AMM LPs, and toroSOL's 16.7x burn-to-bait Muleta…",
+      "zh": "1）什么\nhttps://torosol.fun/?tab=fleet\n12Nqk2jy 和 331nEBz4 下的每个费用杠杆均已在链上调整：133 个活跃池中 25% 的最大协议抽水、动态清算费用冲浪、+6,496 bp FLY 钩错位监控、13 个锁定的跨 AMM LP，以及 toroSOL 的 16.7 倍销毁诱饵 Muleta 引擎。\nGmd2K22WVRjhMH7eFfAWNa2y782zKSgHcgd8Gd457Mzt"
+    },
     {
       "key": "kw:2127144859219681584",
       "ca": "",
