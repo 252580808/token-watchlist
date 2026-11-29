@@ -1,23 +1,51 @@
 {
   "_说明": [
-    "给 Muse 用：下面是 CA精选 和 关键词推文 的当前列表。",
-    "请逐条评估，把结果写到 GitHub 仓库的 muse_reviews.json 文件里（格式见 _提交格式）。",
-    "评分 1-10 分（10最好），评论写你的判断依据/建议，简洁中文即可。"
+    "给 Muse 用：需评分条目 = 当前看板评分流全部卡片（ca_list + keyword_list）。",
+    "请逐条评估，把结果写到 GitHub 仓库的 muse_reviews.json 的 reviews 里，key 与下方条目的 key 完全一致。",
+    "已有评分在 _已有评分对照 里，请保留未列出的旧评分，不要清空整个 reviews。",
+    "评分 0-100 分（100最好），并写 verdict/tags/items/analysis/comment，简洁中文即可。"
   ],
   "_提交格式": {
     "reviews": {
       "ca:<CA地址>": {
-        "score": 8,
-        "comment": "创始人实名，链上活跃，建议重点跟踪"
+        "score": 54,
+        "verdict": "不碰",
+        "tags": [
+          "结论:不碰"
+        ],
+        "comment": "..."
       },
       "kw:<推文ID>": {
-        "score": 6,
-        "comment": "新项目入口清晰，但团队匿名，观察"
+        "score": 60,
+        "verdict": "观察",
+        "tags": [
+          "观察"
+        ],
+        "comment": "..."
       }
     }
   },
-  "generated": "2026-11-29 17:10:48",
+  "generated": "2026-11-29 17:15:22",
   "ca_list": [
+    {
+      "key": "ca:0x4643d8eaa4adc2ce361331b831ea6335742a29a1",
+      "ca": "0x4643d8eaa4adc2ce361331b831ea6335742a29a1",
+      "symbol": "HAGI",
+      "chain": "robinhood",
+      "gmgn": "https://gmgn.ai/robinhood/token/0x4643d8eaa4adc2ce361331b831ea6335742a29a1",
+      "mcap": 32473.308,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · LucidityFNF",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "LucidityFNF",
+      "text": "",
+      "zh": ""
+    },
     {
       "key": "ca:0x342e41d710b7e03a18cbe0feadb356884a673a0f",
       "ca": "0x342e41d710b7e03a18cbe0feadb356884a673a0f",
@@ -26,15 +54,34 @@
       "gmgn": "https://gmgn.ai/elysium/token/0x342e41d710b7e03a18cbe0feadb356884a673a0f",
       "mcap": null,
       "liq": 7599.6729,
+      "price": null,
       "holders": 100,
-      "author": "Aaron0x666",
       "dev_count": 2,
-      "smart_degen": 3,
-      "renowned": 0,
-      "net_buy": 3,
-      "ready_to_push": true,
-      "v9_reasons": [],
+      "source": "主力池",
+      "source_url": "https://x.com/Aaron0x666/status/2126660905522151708",
+      "time": "11-29 10:01",
+      "author": "Aaron0x666",
+      "author_name": "Aaron何川池",
       "text": "elysium新出来的好东西 无脑上 | 0x342e41d710b7e03a18cbe0feadb356884a673a0f",
+      "zh": ""
+    },
+    {
+      "key": "ca:0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f",
+      "ca": "0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f",
+      "symbol": "CLOCKD",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f",
+      "mcap": 42900.453999999954,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · KABAL",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "KABAL",
+      "text": "",
       "zh": ""
     },
     {
@@ -45,135 +92,189 @@
       "gmgn": "",
       "mcap": null,
       "liq": null,
+      "price": null,
       "holders": 54,
-      "author": "abhao92702",
       "dev_count": null,
-      "smart_degen": null,
-      "renowned": null,
-      "net_buy": null,
-      "ready_to_push": null,
-      "v9_reasons": [],
+      "source": "主力池",
+      "source_url": "https://x.com/abhao92702/status/2126687684781637664",
+      "time": "11-29 03:34",
+      "author": "abhao92702",
+      "author_name": "打枣熊sniper.",
       "text": "0xadc00e1fa7f44d8cba1a6916bd779a72f2a724e5 | 看着很好",
       "zh": ""
     },
     {
-      "key": "ca:vicewireowxwmrrfgmwmpp1ffdb8jm8pzzchvj9dvg6",
-      "ca": "vicewireowxwmrrfgmwmpp1ffdb8jm8pzzchvj9dvg6",
-      "symbol": "Vicewire",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6",
-      "mcap": 124535.6088,
-      "liq": 18149.7146,
-      "holders": 1064,
-      "author": "MaxelRowan",
-      "dev_count": 1,
-      "smart_degen": 64,
-      "renowned": 1,
-      "net_buy": 61,
-      "ready_to_push": true,
-      "v9_reasons": [],
-      "text": "$Vicewire brings GTA VI into the crypto world. | | A custom GTA VI PC build where real SOL powers the in-game economy, with on-chain payments and the ability to launch coins directly from the in-game phone. | | Gaming and crypto coming together in a unique way. The concept is definitely worth watching. | | CA: | viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6 | | Chart: | t.co/T1Q1UUH2yC | | GitHub: | t.co/j9ZkE4Devn | | DYOR & NFA.",
-      "zh": "Vicewire将GTA VI带入加密货币世界。| | 一个定制的GTA VI PC构建，其中真实的SOL为游戏内的经济提供动力，支持链上支付，并能够直接从游戏手机中启动代币。| | 游戏和加密货币以一种独特的方式结合在一起。这个概念绝对值得一看。"
-    },
-    {
-      "key": "ca:0xe7f2fd9c17ec5488358d41b44e5526f748e0063a",
-      "ca": "0xe7f2fd9c17ec5488358d41b44e5526f748e0063a",
-      "symbol": "WATT",
-      "chain": "evm",
-      "gmgn": "",
-      "mcap": 28224.223,
-      "liq": 18357.2539,
-      "holders": 144,
-      "author": "Crypto_Nerrd2",
-      "dev_count": null,
-      "smart_degen": null,
-      "renowned": null,
-      "net_buy": null,
-      "ready_to_push": null,
-      "v9_reasons": [],
-      "text": "Shipping quietly. | | This will | Be next big GPU runner. Rent GPU by seconds, no more over payments. | | Time to flip robinhood:0x0ddcab9ae04bda0c87ecc1640636fa11e8e613e8 | | $Watt | | 0xe7f2fd9c17ec5488358d41b44e5526f748e0063a",
-      "zh": "静悄悄地发货。 | | 这将是下一个大型的GPU运行者。按秒租用GPU，不再有超额付款。 | | 是时候翻转 robinhood:0x0ddcab9ae04bda0c87ecc1640636fa11e8e613e8 | | $Watt | | 0xe7f2fd9c17ec5488358d41b44e5526f748e0063a"
-    },
-    {
-      "key": "ca:0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9",
-      "ca": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9",
-      "symbol": "TANGENT",
+      "key": "ca:0x5576916a6a2cc04793ea82dbc4c526ac72e819de",
+      "ca": "0x5576916a6a2cc04793ea82dbc4c526ac72e819de",
+      "symbol": "FIDES",
       "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9",
-      "mcap": 11295.0566,
-      "liq": 13091.292,
-      "holders": 184,
-      "author": "mewudi669",
-      "dev_count": 1,
-      "smart_degen": 2,
-      "renowned": 0,
-      "net_buy": 2,
-      "ready_to_push": true,
-      "v9_reasons": [],
-      "text": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9 | | 持币送合约持仓 | | 这是我玩了 差不多半个月来 第一次看到 | | 起码 这个叙事 从来没有过 在 @Enter_Elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x5576916a6a2cc04793ea82dbc4c526ac72e819de",
+      "mcap": 16180.767999999984,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · JSR - Jawa Sneper Rekt",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "JSR - Jawa Sneper Rekt",
+      "text": "",
       "zh": ""
     }
   ],
   "keyword_list": [
     {
-      "key": "kw:2125974103207084045",
-      "tweet_id": "2125974103207084045",
-      "author": "ika_xbt",
-      "author_name": "",
-      "kw": "高:buyback 高:burn",
-      "entry": "官网 blobmeme.com",
-      "text": "@ika_xbt @the_smart_ape the fees on OG BLOB goes to buyback and burn, also it give half of the fees as $HYPE to its holder. you can claim the fees on website blobmeme.com | | this vamp attempt by montra whale doesn't make any sense on OG BLOB. | | always support the OG",
-      "zh": "@ika_xbt @the_smart_ape OG BLOB的费用用于回购和销毁，同时也将其费用的一半作为$HYPE分给持有人。你可以在网站blobmeme.com上领取费用| | 这只montra鲸鱼进行的吸血行为在OG BLOB上没有任何意义。| | 总是支持OG",
-      "url": "https://x.com/ika_xbt/status/2125974103207084045",
-      "time": "11-26 23:24"
+      "key": "kw:2126967901982962048",
+      "ca": "",
+      "symbol": "Crypto北斗 · ᵃˡᵖʰᵃ",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:首个 高:回购 · 入口：官网 sidoor.trade",
+      "source_url": "https://x.com/i/status/2126967901982962048",
+      "time": "11-29 17:13",
+      "author": "btc2ai",
+      "author_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+      "text": "$Sidoor 是目前 Solana 发射台赛道中叙事较独特的一个： 反 KOL + 链上规则锁定 + 持有者优先 + 协作交易终端 zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor 团队执行速度较快（从 Arc 迁移过来后快速迭代），已有真实回购和收入数据。Terminal 是近期最大催化剂。 Sidoor Terminal（重大更新）： 今天（11月29日）正式上线 Beta（https://sidoor.trade 或相关链接）。 这是 Solana 上首个协作式交易终端：",
+      "zh": ""
     },
     {
-      "key": "kw:2125956902630920471",
-      "tweet_id": "2125956902630920471",
-      "author": "ShanghaoJin",
-      "author_name": "",
-      "kw": "高:打新",
-      "entry": "推特文章 2125899509742043136",
-      "text": "内地身份 5 分钟极速开户 BIT @BITstocks_CN 证券｜美股、港股真实股票 + 港股打新｜支持 USDT / USDC 入金｜Non-CRS | | 通过 168X 注册并完成核验，即可加入 168X Trading Room，获取 BIT 独家研报！ | | 👉 立即注册：www.bit.com/zh/register?invite_code=BMDMP4 x.com/i/article/2125899509742043136",
-      "zh": "",
-      "url": "https://x.com/ShanghaoJin/status/2125956902630920471",
-      "time": "11-26 22:16"
+      "key": "kw:2126962105450717677",
+      "ca": "",
+      "symbol": "🌈狙击手-jack🔶BNB",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:首个 · 入口：官网 cheesepad.ai",
+      "source_url": "https://x.com/i/status/2126962105450717677",
+      "time": "11-29 16:50",
+      "author": "Mrjacknicee",
+      "author_name": "🌈狙击手-jack🔶BNB",
+      "text": "在曼谷见到CheesePad 非常棒 加油 CheesePad 基于 @BNBCHAIN 构建 首个经过 AI 审计的启动平台，配备安全、透明的 LP 锁定机制，用于负责任且安全的代币发行。 https://cheesepad.ai",
+      "zh": ""
     },
     {
-      "key": "kw:2125931599879684424",
-      "tweet_id": "2125931599879684424",
-      "author": "MangZGW_WEB3",
-      "author_name": "🔝芒种金狗👑",
-      "kw": "高:创始人",
-      "entry": "官网 reurl.cc",
-      "text": "这两天ANT另一个称呼火了！A畜=A-÷ | ANT上市以后，热门上突然多了很多A÷的梗，Anthropic因为长期的歧视国人以及乱封号，加上主张ai不开源，以及创始人非人类形象，被冠以A畜称号，简称A÷。现在百度输入A÷，给的第一条解释就是Anthropic。 | reurl.cc/rkNM8r x.com/MangZGW_WEB3/status/2125931599879684424/photo/1",
-      "zh": "",
-      "url": "https://x.com/MangZGW_WEB3/status/2125931599879684424",
-      "time": "11-26 20:36"
+      "key": "kw:2126960052183380179",
+      "ca": "",
+      "symbol": "Financial Improv",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 launchonpump.xyz",
+      "source_url": "https://x.com/i/status/2126960052183380179",
+      "time": "11-29 16:42",
+      "author": "FinancialImprov",
+      "author_name": "Financial Improv",
+      "text": "I'm taking matters into my own hands and creating a layer on top of pumpfun. This will lead to a better flowing ecosystem in its entirety. For YEARS, we've watched Block 0 bundling, constant PvP and developers extracting fees destroy promising memecoins. Everyone complains about these problems, but very few people are actually fixing them. And I've come to realise something important. People don't want another launchpad. They want a BETTER experience on the platform they already use. Pumpfun has the traders, the liquidity and the brand recognition. So why fight against that? If you can't beat them, JOIN them. Today, I am introducing $PUMP. A new ecosystem built directly on @Pumpfun, designed to eliminate the worst launch dynamics while keeping everything inside the platform people already know. Here's how it works: 1. We're removing the developer's Block 0 advantage. Every coin launches through controlled infrastructure designed to prevent developers from bundling supply during deployment. 2. We're tackling PvP at its source. Our launch system is designed to reduce copycats and competing deployments, giving original narratives a better chance to survive. 3. EVERY coin is paired with $PUMP. Instead of hundreds of isolated launches competing for attention, every project becomes part of ONE connected ecosystem. As more coins launch and gain traction, activity across the ecosystem can strengthen the network surrounding $PUMP. 4. We're building ON Pumpfun, not competing against it. Every coin launches directly on Pumpfun, while our own website provides the additional infrastructure and launch protections. Here's the bigger picture. The biggest problem with memecoins isn't necessarily the platform. It's the behaviour the current launch mechanics allow. I want to create an environment where communities can focus on growing their coins instead of constantly fighting bundlers, copycats and fee extraction. Less bundling → Less PvP → Stronger communities → More sustainable growth. We're not trying to convince traders to move somewhere else. We're bringing a better way to launch to the platform they already love. This X account will be rebranded to PUMP, with a new identity, website and ecosystem. We're not replacing Pumpfun. We're building a better Pumpfun ON Pumpfun. Web: https://launchonpump.xyz Docs: https://launchonpump.xyz/how",
+      "zh": "我决定亲自操刀，在 pumpfun 之上创建一个新层。\n\n这将有助于整个生态系统的更好地运转。\n\n多年来，我们眼睁睁地看着 Block 0 捆绑、持续不断的 PvP 以及开发者收取费用摧毁了原本很有前途的模因币。\n\n每个人都在抱怨这些问题，但真正着手解决这些问题的人却寥寥无几。\n\n我逐渐意识到了一件重要的事情。\n\n人们不需要另一个启动平台。他们想要的是在他们已经使用的平台上获得更好的体验。\n\nPumpfun拥有交易员、流动性和品牌知名度。\n\n那为什么要反对呢？\n\n如果不能打败他们，那就加入他们。\n\n今天，我要介绍的是$PUMP。\n\n一个直接基于 @Pumpfun 构建的新生态系统，旨在消除最糟糕的产品发布动态，同时将所有内容保留在人们已经熟悉的平台内。\n\n它的运作方式如下：\n\n1. 我们要消除开发者的 Block 0 优势。\n\n每一种加密货币都是通过受控的基础设施发行的，旨在防止开发者在部署过程中捆绑供应。\n\n2. 我们正在从源头上解决 PvP 问题。\n\n我们的发布系统旨在减少模仿和竞争部署，使原创故事有更大的生存机会。\n\n3. 每种代币都与 $PUMP 配对。\n\n以往数百个孤立的项目争夺关注，而现在每个项目都成为一个相互连接的生态系统的一部分。\n\n随着更多加密货币的推出和获得关注，整个生态系统的活动可以加强围绕 $PUMP 的网络。\n\n4. 我们是在 Pumpfun 的基础上进行开发，而不是与它竞争。\n\n所有代币均直接在 Pumpfun 上发行，而我们自己的网站则提供额外的基础设施和发行保护。\n\n这是更宏观的视角。\n\n模因币最大的问题未必在于平台本身。\n\n这是当前发射机制所允许的行为。\n\n我希望创造一个环境，让社区能够专注于发展他们的代币，而不是不断地与打包者、抄袭者和手续费抽取作斗争。\n\n减少捆绑销售 → 减少玩家对战 → 更强大的社区 → 更可持续的增长。\n\n我们并不是想说服交易员转移到其他地方。\n\n我们正在为他们已经喜爱的平台带来更好的发布方式。\n\n这个 X 账户将更名为 PUMP，拥有全新的品牌形象、网站和生态系统。\n\n我们不是要取代 Pumpfun，而是要在 Pumpfun 的基础上打造一个更好的 Pumpfun。\n\n网址：https://launchonpump.xyz\n\n文档：https://launchonpump.xyz/how"
     },
     {
-      "key": "kw:2125923775828971779",
-      "tweet_id": "2125923775828971779",
-      "author": "BlockBeatsAsia",
-      "author_name": "",
-      "kw": "高:创始人 高:回购 高:销毁",
-      "entry": "推特文章 2125860589058875392",
-      "text": "一条推文，让近期逆势上涨的 $VVV 短时间内暴跌约 15%。 | | 年化营收突破 2 亿美元、代币持续回购销毁、AI 与隐私叙事叠加，@VeniceAI 原本是这轮低迷行情中少有的基本面增长故事。 | | 但随着隐私争议发酵、疑似创始人关联钱包向交易平台转入代币，以及大户陆续解除质押，市场开始重新审视 VVV 的估值逻辑。 | | Venice 的生意究竟有多赚钱？引以为傲的隐私保护是否经得起推敲？创始人又是如何回应质疑的？ | | 带你拆解 VVV 逆势上涨背后的商业逻辑，以及这场突如其来的信任危机。👇 x.com/i/article/2125860589058875392",
-      "zh": "",
-      "url": "https://x.com/BlockBeatsAsia/status/2125923775828971779",
-      "time": "11-26 20:05"
+      "key": "kw:2126952678366584906",
+      "ca": "",
+      "symbol": "Stitch",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad 高:buyback 高:burn · 入口：官网 sidoor.xyz",
+      "source_url": "https://x.com/i/status/2126952678366584906",
+      "time": "11-29 16:13",
+      "author": "stitchdegen",
+      "author_name": "Stitch",
+      "text": "The fourth token I want to highlight today is solana:zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor After spending some time accumulating around the $150K–300K market cap range, solana:zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor has had several consecutive breakouts, reaching a new ATH of around $1.37M and currently trading at approximately $1.07M I've spent some time looking into its products, revenue model, and team execution. There are quite a few interesting things here, but also some risks worth paying attention to 1. Narrative & Product SIDOOR is building a rules-based launchpad on Solana with the slogan \"Power to the bagworkers\" The core idea is to give more power to people who actually buy and hold tokens, rather than allowing KOLs, snipers, and devs to easily extract from the community at launch The team previously built a bridge, launchpad, and trading terminal on Arc. After Arc suffered an exploit and the ecosystem gradually shut down, they decided to pivot to Solana What makes Sidoor different is that creators can set immutable on-chain rules when launching a token : > No KOLs : Blocks identified KOL wallets > Dev lock : Prevents devs from selling or transferring tokens before bonding > Max bag & Slow start : Limits how much supply each wallet can acquire > No transfers : Prevents holders from splitting their bags across wallets through transfers > Diamond hands : Prevents selling during the first few minutes > Anti-snipe fee : Starts with higher trading fees that gradually decrease > Hold and earn : Rewards holders who don't sell > Image lock & No vamps : Restricts ticker and image copying > Holders only, Fomo only, and Route fees These rules only apply until a token bonds at approximately 420 SOL market cap. After that, liquidity migrates to Meteora DAMM v2, is permanently locked under the platform's mechanism, and the token can trade freely Sidoor also offers Privacy Mode, a live blacklist of around 250 KOL wallets, community voting, a Bagworker Leaderboard, and trading pairs with SOL, USDC, solana:zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor, or tokenized stocks like Tesla and NVIDIA I think this narrative is quite relatable, especially when more and more traders are getting tired of being extracted from on launchpads 2. Revenue & Team Execution One thing I particularly like about solana:zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor is that the team has already generated revenue and established a mechanism to funnel capital back into the token through buybacks and burns Some notable numbers : > ~$4.45M in 7-day trading volume > ~14.1K traders > 74 tokens launched, 7 bonded > ~$23.7K in all-time platform revenue > ~$9.4K in revenue today > 428–439 SOL spent on buybacks > Nearly 99M solana:zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor burned, equivalent to around 10% of the initial supply in just 6 days > Approximately 90–96 buybacks > 21.7 SOL airdropped to the top 626 bagworkers across 2 rounds You can track the buybacks here : https://sidoor.xyz/buyback However, outside of solana:zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor itself, $FAUCET is currently the most notable runner, generating around $8K–9K in platform fees. Most other tokens remain relatively weak, with a bonding rate of only around 9.5% I'd like to see more runners emerge rather than having revenue concentrated around just a handful of tokens What makes me more bullish on the team's execution is that @Sidoorxyz just launched the live beta of Sidoor Terminal today at https://sidoor.trade The concept behind the Terminal is collaborative trading, allowing users to trade with friends in the same session, share charts, cursors, voice chat, draw in real time, and track group PnL Some notable features : > Session hosts earn 20% of the trading fees generated by users in their rooms > 32–40% referral rewards across 3 levels > Paper trading using real market data > Trading fees decrease from 1.2% to 0.8% based on volume > 50% of Terminal revenue goes toward solana:zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor buybacks Within just a few hours of going live, the Terminal recorded around 460 users and $10K in volume The volume isn't particularly impressive yet, but if the team can onboard more trading communities, KOLs, and streamers who regularly host live trading sessions, this could become a meaningful revenue stream alongside the launchpad The team has also teased a Mobile App, continues to ship new Terminal features, is targeting a 20% supply burn, and could introduce additional airdrop rounds for bagworkers Overall, the team's shipping speed is something I really like about this project 3. Risks Despite the interesting narrative and products, there are several risks that the team itself has publicly disclosed : > The program hasn't been independently audited > Admins retain the ability to upgrade the program > Meteora can remove the transfer hook before bonding > The KOL blacklist only blocks previously identified wallets > Supply restrictions can be bypassed using multiple wallets > Holder rewards still rely on the team's keeper > All launch rules expire after bonding > The team isn't fully doxxed, and the Terminal is still in beta These rules can reduce certain forms of extraction, but they cannot eliminate them entirely Additionally, the total amount of SOL spent on buybacks currently exceeds the reported platform revenue. This is another area where I'd like more clarity regarding the source of funds 4. On-chain As for on-chain activity, here are some wallet clusters I'm currently tracking > Cluster 1 : KOL wallets and other notable wallets 6 wallets currently hold a combined 8.06% of the supply, with 4 wallets that I'm particularly interested in DuARUpsEzdVbVpSnbGipLJvWxaXUCPLDJDjNov6Rc6s6 - 4.10% 6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP - 2.57% 5aSxybnZWyzGJHmJPcYWtQNwMUDN8ukHuGyyPEKixqTW - 0.97% 5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij (Slingoor) - 0.42% > Cluster 2 : 2 fresh wallets sharing the same funding source, currently holding a combined 3.81% of the supply Funder : 9jA4MUtsPAXy3ZhsiQUhkSXMop2ogrCWYv7rE9xovsWp 45eFugkT9ZU5y5Aq9Jy7fFo7HaHkojtzXL2DqaS6Vs2f - 2.01% J35NRwZ1ESfRA1w5qYbAkjDvqs1Hr3BhhxPnpbvTYHiK - 1.80% > Cluster 3 : 10 wallets associated with supply rotation transactions, currently holding a combined 3.061% Two wallets I'm paying particular attention to : 72CKWfuYX9vMpZyBjLkE5styRxwFaEm12FtWszabyxJe - 0.38% 33uWuN4ag8VGHrzvySg9r3n6XG5uAa7No3LnsefpjqEe - 0.23% > Cluster 4 : 2 wallets bought 2.38% of the supply and are still holding their entire positions 6gRWkuSvGbVJbkBs7pVDqQU8nK6dcSsskKmUuEtqvJ7m - 1.20% 5Ah8Lg6VZwNxVS4Sr8mYxk25V8PL8JTs79GQXfP2Kh8Y - 1.18% > Cluster 5 : 4 wallets bought 1.92% of the supply and are still holding their entire positions GFEiwBRnFPcHj7XgV6izo8Qpx6KoqEp9LKHSqy4L8mRs - 1.56% FUc8rjmpihegH9amRBtVR1YT2qB2fJZrr6S7hf3oqFDG - 0.12% 9EfmGo4U2bFNBUKL1kSybmz6zzMTt5wRDk4tk81wSg68 - 0.12% 7Di42mhPAkuWpWV9Wpu1C5GNMYVftzYcJiw9eArmxgH3 - 0.12% These are simply wallet groups I'm tracking based on transaction history and on-chain connections. This doesn't necessarily mean that all wallets within each group belong to the same person I'll continue monitoring changes in their holdings, particularly the wallets controlling larger portions of the supply 5. Personal Thoughts Personally, I quite like the direction solana:zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor is taking It's not just a launchpad with an anti-KOL extraction narrative. It's also expanding into Trading Infrastructure and Social Trading, with both products designed to funnel revenue back into the token Burning nearly 10% of the initial supply in around 6 days is an impressive start. However, I'm more interested in whether the team can sustain this momentum over the coming weeks A few things I'll continue to monitor : > Terminal user growth and actual trading volume > Daily revenue and buyback activity > New runners emerging from the launchpad > Mobile App development and overall team execution > Changes in the holdings of the wallet clusters mentioned above As for the chart, the support zones I'm currently watching are $900K–1M, $750K–800K, and further down at $500K–600K After the recent move, the risk/reward at current levels is quite different from what it was during the initial accumulation phase Overall, the narrative is interesting, the products are live, the team ships fast, and there's a clear revenue model. However, I'd still like to see sustainable growth across both the launchpad and Terminal while keeping an eye on the larger holders If the Terminal gains real traction, more runners emerge from the launchpad, and revenue continues to grow, I think there's still quite a lot to look forward to with solana:zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
+      "zh": "今天我要重点介绍的第四个代币是 solana:zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor\n\n在市值徘徊于 15 万至 30 万美元区间一段时间后，solana:zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor 股价连续数次突破，创下约 137 万美元的历史新高，目前交易价格约为 107 万美元。\n\n我花了一些时间研究它的产品、盈利模式和团队执行情况。这里面有很多有趣的地方，但也存在一些值得关注的风险。\n\n1. 叙述与产品\n\nSIDOOR 正在 Solana 上构建一个基于规则的启动平台，其口号是“赋能制袋工人”。\n\n其核心理念是赋予真正购买和持有代币的用户更多权力，而不是让KOL、狙击手和开发者在代币发行初期就轻易地从社区中牟利。\n\n该团队之前在 Arc 上搭建了桥梁、发射台和交易终端。在 Arc 遭遇漏洞攻击，生态系统逐渐崩溃后，他们决定转向 Solana。\n\nSidoor 的独特之处在于，创建者可以在发行代币时设置不可更改的链上规则：\n\n> 无KOL：已识别的区块KOL钱包\n开发者锁定：防止开发者在绑定代币前出售或转让代币。\n最大容量包和慢速启动：限制每个钱包可获取的供应量。\n禁止转账：防止持卡人通过转账将包内物品分散到多个钱包中。\n钻石手牌：防止在最初几分钟内卖出\n反狙击费：初期交易费较高，之后逐渐降低\n持有并赚取收益：奖励持有者，无需出售\n> 图片锁定 & 禁止复制：限制股票代码和图片复制\n仅限持有者、仅限 Fomo 和路线费用\n\n这些规则仅适用于代币市值达到约 420 SOL 之前。之后，流动性将迁移至 Meteora DAMM v2，并根据平台机制永久锁定，代币即可自由交易。\n\nSidoor 还提供隐私模式、包含约 250 个 KOL 钱包的实时黑名单、社区投票、Bagworker 排行榜，以及与 SOL、USDC、solana:zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor 或特斯拉和英伟达等代币化股票的交易对。\n\n我认为这种说法很有共鸣，尤其是在越来越多的交易员厌倦了被从发射台上拉走的时候。\n\n2. 收入与团队执行力\n\n我特别喜欢solana:zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor的一点是，团队已经创造了收入，并建立了一种机制，通过回购和销毁将资金重新注入代币。\n\n一些值得注意的数字：\n\n7 天交易量约为 445 万美元\n约 14.1 万名交易者\n已发行 74 种代币，其中 7 种已绑定。\n平台总收入约为 23700 美元\n今天收入约为 9400 美元\n> 428–439 SOL 用于回购\n短短6天内，近9900万株Solana:zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor被焚烧，相当于初始供应量的约10%。\n大约有90-96次回购\n> 21.7 SOL 空投至两轮比赛中排名前 626 位的袋装工人\n\n您可以在这里追踪回购情况：https://sidoor.xyz/buyback\n\n然而，除了solana:zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor本身之外，$FAUCET目前是最引人注目的运行代币，产生了约8000至9000美元的平台费用。大多数其他代币仍然相对较弱，绑定率仅为9.5%左右。\n\n我希望看到更多代币发行商涌现，而不是收入集中在少数几个代币上。\n\n让我更加看好团队执行力的原因是，@Sidoorxyz 今天刚刚在 https://sidoor.trade 上线了 Sidoor Terminal 的正式测试版。\n\n该终端的设计理念是协作交易，允许用户在同一交易会话中与朋友进行交易，共享图表、光标、语音聊天、实时绘图并跟踪群组盈亏。\n\n一些显著特点：\n\n房间主持人可获得其房间内用户交易手续费的 20%。\n推荐奖励比例超过 32%–40%，涵盖 3 个级别\n使用真实市场数据进行模拟交易\n交易手续费根据交易量从1.2%降至0.8%。\n超过 50% 的终端收入用于 solana:zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor 回购\n\n终端上线仅几个小时，就吸引了约 460 位用户，交易额达到 1 万美元。\n\n目前交易量还不算特别可观，但如果团队能够吸引更多交易社区、KOL（关键意见领袖）和定期主持直播交易的主播加入，这有望成为除启动平台之外的另一项重要收入来源。\n\n该团队还预告了一款移动应用程序，持续推出新的终端功能，目标是消耗20%的物资供应，并可能为打包工人增加额外的空投轮次。\n\n总的来说，团队的交付速度是我非常欣赏这个项目的一点。\n\n3. 风险\n\n尽管故事和产品很有趣，但该团队自己也公开披露了一些风险：\n\n该项目尚未经过独立审计。\n管理员保留升级程序的能力。\nMeteora 可以在粘合前移除转移钩。\nKOL黑名单只会屏蔽之前已识别的w"
     },
     {
-      "key": "kw:2125786247855780139",
-      "tweet_id": "2125786247855780139",
-      "author": "sleepy0x13",
-      "author_name": "",
-      "kw": "高:创始人",
-      "entry": "推特文章 2125780679892115456",
-      "text": "如果你想理解今天的硅谷，尤其是 AI 行业里那些看起来匪夷所思的人和事，有效利他主义（EA）是一门绕不开的功课。 | | 从鼓吹 AI 末日论的学者，到推动对华芯片封锁的政策专家，从前沿模型公司的创始人，到报道这些公司的媒体记者，顺着他们的履历、资金来源和人际关系往回查，总能碰到一些熟悉的名字。 | | 一个起初研究怎么给非洲人买蚊帐的慈善运动，怎么就在二十年间，发展成了硅谷最值得关注的思想与权力网络之一？ | | 我很不喜欢 EA，它把人类历史上一种非常危险的思想重新包装成了理性与科学，少数人因为相信自己拥有更高级的道德观念，便认为自己有资格支配多数人的命运。 | | 这群人既是 AI 灭绝",
-      "zh": "",
-      "url": "https://x.com/sleepy0x13/status/2125786247855780139",
-      "time": "11-26 10:58"
+      "key": "kw:2126945597341192541",
+      "ca": "",
+      "symbol": "卿卿🔶CRYPTO",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:打新 · 入口：官网 juhequn.com",
+      "source_url": "https://x.com/i/status/2126945597341192541",
+      "time": "11-29 15:45",
+      "author": "0xqingqing",
+      "author_name": "卿卿🔶CRYPTO",
+      "text": "做交易最怕两件事：消息滞后，以及信息过载。 ✅ 实时同步：多个核心群（0xSun、镭射猫）消息零延迟聚合，不再错过关键 Alpha ✅ 板块全面：涵盖打新、空投、土狗、二级、美股等多个热门赛道 反正免费不试白不试：https://juhequn.com/ #XF38386F",
+      "zh": ""
     }
-  ]
+  ],
+  "_已有评分对照": {
+    "ca:0xe7f2fd9c17ec5488358d41b44e5526f748e0063a": {
+      "score": 54,
+      "verdict": "不碰",
+      "comment": "示例：接口分定论，暂不碰"
+    },
+    "kw:1234567890123456789": {
+      "score": 60,
+      "verdict": "观察",
+      "comment": "示例：观察为主"
+    },
+    "ca:0x342e41d710b7e03a18cbe0feadb356884a673a0f": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "太小，流动性不到1万，不碰"
+    },
+    "ca:0xadc00e1fa7f44d8cba1a6916bd779a72f2a724e5": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "市值3千多，不碰"
+    },
+    "ca:vicewireowxwmrrfgmwmpp1ffdb8jm8pzzchvj9dvg6": {
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "蹭GTA VI热度，无背书，不碰"
+    },
+    "ca:0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "市值2.6万且在跌，不碰"
+    },
+    "kw:2125974103207084045": {
+      "score": 62,
+      "verdict": "观察",
+      "comment": "有真实分红机制，观察"
+    },
+    "kw:2125956902630920471": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "券商广告，不是币，不碰"
+    },
+    "kw:2125931599879684424": {
+      "score": 35,
+      "verdict": "不碰",
+      "comment": "只是梗，无标的"
+    },
+    "kw:2125923775828971779": {
+      "score": 58,
+      "verdict": "观察",
+      "comment": "基本面有营收和回购，但创始人争议，观察"
+    },
+    "kw:2125786247855780139": {
+      "score": 25,
+      "verdict": "不碰",
+      "comment": "长文分析，无标的"
+    }
+  }
 }
