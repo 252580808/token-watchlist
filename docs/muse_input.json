@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 20:11:07",
+  "generated": "2026-11-29 20:16:14",
   "ca_list": [
     {
       "key": "ca:fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab",
@@ -90,8 +90,8 @@
       "symbol": "ICE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
-      "mcap": 1415111,
-      "liq": 143328.88,
+      "mcap": 1421456,
+      "liq": 144024.66,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -162,6 +162,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127013254849577064",
+      "ca": "",
+      "symbol": "吴说区块链",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:新币 · 入口：官网 ublock123.com",
+      "source_url": "https://x.com/i/status/2127013254849577064",
+      "time": "11-29 20:14",
+      "author": "wublockchain12",
+      "author_name": "吴说区块链",
+      "text": "《永续合约十年进化史：每一套风控机制背后都有一场危机》（作者 @agintender） 文章回顾 2016 至 2026 年加密永续合约从 BitMEX XBTUSD 到全球主流衍生品市场的演进，指出标记价格、保险基金、ADL、阶梯式清算、U 本位和组合保证金等机制， largely 都是在穿仓、流动性危机与极端行情中逐步形成。随着 TRB、ALPACA 等事件出现，资金费率乃至交易所风控规则本身也开始成为博弈工具，推动行业继续调整定价与清算机制。文章进一步认为，高 FDV、低流通和筹码集中的新币结构正在把风险前移至现货指数端，使单纯强化合约风控越来越难以解决长尾资产的系统性操纵问题。 阅读全文：https://www.wublock123.com/articles/article-59921",
+      "zh": ""
+    },
     {
       "key": "kw:2126989983081009203",
       "ca": "",
