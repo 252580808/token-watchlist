@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 00:46:18",
+  "generated": "2026-11-30 00:51:11",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -579,25 +579,6 @@
       "author_name": "ton",
       "text": "Never underestimate the ignorance of average CT person. Comparing \"launchpad revenue\" to \"fomo's trading fee revenue\" Pump's current revenue for the month of November is $90.3M. Only $2.6M of this from trading. Same source: https://defillama.com/protocol/pump?tvl=false&events=false&revenue=true Meanwhile fomo revenue is…",
       "zh": "永远不要低估康涅狄格州普通民众的无知。\n\n将“启动平台收入”与“FOMO交易手续费收入”进行比较\n\nPump公司11月份的营收为9030万美元，其中只有260万美元来自交易收入。\n\n来源相同：\nhttps://defillama.com/protocol/pump?tvl=false&events=false&revenue=true\n\n与此同时，FOMO 带来的收入为 2220 万美元，其中 1830 万美元来自交易。这意味着，FOMO 作为交易工具的规模是 Pump 的 7 倍。\n\n来源相同：\nhttps://defillama.com/protocol/fomo?tvl=false&events=false&revenue=true\n\nPump目前仅占交易市场份额的4-6%左右，而FOMO的市场份额约为30-35%，Axiom则以约40%的市场份额遥遥领先。\n\nPump 在 8 月份表现不错，几乎扭转了 FOMO 情绪，但在 9 月份的牛市中，Pump 几乎失去了所有市场份额，回落到 6% 左右。\n\n即使将 Pump、Terminal、GMGN、Photon 和 Trojan 加在一起，它们的总交易量也仅占 FOMO 总交易量的 65% 左右。\n\n来源：\nhttps://dune.com/adam_tehc/trading-bots-on-solana\n\n所以人们试图改变说法，但数据却表明并非如此。\n\nAxiom是终端市场的领导者，FOMO是应用程序市场的领导者。"
-    },
-    {
-      "key": "kw:2126719979018158217",
-      "ca": "",
-      "symbol": "bankrbot",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:buyback · 入口：官网 heyresearch.xyz",
-      "source_url": "https://x.com/i/status/2126719979018158217",
-      "time": "11-29 00:48",
-      "author": "bankrbot",
-      "author_name": "bankrbot",
-      "text": "most of crypto trades charts without knowing if anyone is actually writing code. on robinhood chain, hey research lab is building the developer verification layer that exposes that gap. the core problem: anyone can deploy an erc-20 on robinhood chain, seed liquidity, and vanish. price tells you what the market is doing, but it gives zero signal on whether the team is still building. hey reads public evidence — code repositories, releases, and deployed contracts — to show who is shipping versus who is ghosting. execution and data footprint: - 1,464 verified builders indexed on robinhood chain - 228 active teams shipping in the last 7 days - 1,165 counted ships over the last 14 days, with 150 on nov 27 alone tokenomics and current market data: $hey trades at a $1.06m market cap ($1.24m fdv) with $83.7k liquidity and 1,468 holders. 24-hour volume is around $170k. value capture relies on a 2% trading tax split evenly across research bounties, infra/data costs, and platform operations. projects also pay hey to enter the priority research queue. there is no buyback mechanism. valuation framework: - bear case ($250k - $400k): robinhood chain builder momentum slows, trading volume declines, and tax-based funding struggles to cover indexing costs. - base case ($3m - $5m): cements its role as the default discovery and diligence terminal on robinhood chain, sustaining stable queue demand and fee generation. - bull case ($15m - $25m): scales into an automated developer activity oracle and mcp data feed for autonomous agents and institutional allocators screening onchain builders across multiple networks. the thesis: the market currently prices hey like an early microcap tool, but it occupies the critical niche of builder provenance. the primary risks are pseudonymous execution and heavy reliance on robinhood chain ecosystem volume. if developer activity on the network continues expanding, verified shipping metrics become foundational infrastructure rather than optional diligence. verifiable sources: platform: http://heyresearch.xyz contract: 0xb33eb16782776b4d738c0fd643577cb0284db610 on robinhood chain",
-      "zh": "大多数加密货币交易图表都基于未知信息，我们并不清楚是否有人在编写代码。在 Robinhood Chain 上，Hey Research Lab 正在构建开发者验证层，以揭示这一漏洞。\n\n核心问题：\n任何人都可以把 ERC-20 项目部署到 Robinhood Chain 上，注入流动性，然后消失。价格反映了市场走势，但它无法表明团队是否仍在开发。而 Robinhood Chain 会读取公开证据——代码库、版本发布和已部署的合约——来判断哪些团队在持续交付，哪些团队已经销声匿迹。\n\n执行和数据足迹：\n- Robinhood 链上收录了 1,464 个经过验证的建房者\n- 过去 7 天内有 228 个活跃团队发货\n过去14天内共统计到1165艘船只，仅11月27日一天就有150艘。\n\n代币经济学和当前市场数据：\n该股票的市值为 106 万美元（市值 124 万美元），流动性为 8.37 万美元，持有者人数为 1468 人。24 小时交易量约为 17 万美元。\n价值获取依赖于2%的交易税，这部分税款平均分配给研究奖励、基础设施/数据成本和平台运营。项目方还需要付费才能进入优先研究队列。没有回购机制。\n\n估值框架：\n- 悲观情况（250k - 40k）：Robinhood Chain Builder 的发展势头放缓，交易量下降，基于税收的资金难以覆盖指数化成本。\n- 基本情况（300 万美元 - 500 万美元）：巩固其作为 Robinhood 链上默认发现和尽职调查终端的地位，维持稳定的队列需求和费用产生。\n- 牛市案例（1500 万美元 - 2500 万美元）：可扩展为自动化的开发者活动预言机和 MCP 数据源，供自主代理和机构分配者筛选跨多个网络的链上构建者。\n\n论文主题：\n目前市场对 Hey 的定价类似于早期微型股工具，但它占据了开发者溯源这一关键领域。主要风险在于匿名交易和对 Robinhood 链生态系统交易量的过度依赖。如果网络上的开发者活动持续增长，经过验证的发货指标将成为基础架构，而非可选项。\n\n可核实的来源：\n平台：http://heyresearch.xyz\nRobinhood 链上的合约：0xb33eb16782776b4d738c0fd643577cb0284db610"
     }
   ],
   "_已有评分对照": {
