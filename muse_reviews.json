@@ -1012,23 +1012,22 @@
       "date": "2026-11-29"
     },
     "kw:2126661060728168510": {
-      "score": 60,
-      "verdict": "观察",
+      "score": 52,
+      "verdict": "不碰",
       "tags": [
         "观察"
       ],
       "items": {
-        "safety": 16,
+        "safety": 12,
         "chips": 12,
-        "market_maker": 14,
-        "narrative": 18
+        "market_maker": 12,
+        "narrative": 16
       },
-      "analysis": "Greed AI 推文（11-28 20:54）：Greed AI 在 BNB Chain 上线，由 Flap 驱动，仅限 Binance Agentic Wallet mint；首轮 0.002 BNB/份、9000 份封顶，满额后 Flap 创建 GREED 并内盘买入 8 亿枚（60% 分给首轮用户，40% 留后续阶梯 mint，另 2 亿做流动性）；后续 mint 0.0025 BNB/份起，每 9000 份涨 0.0005，最高 0.015；每笔进款 80% 买入销毁母币 GREED，20% 买入子币 sGREED 奖励质押者。玩法新颖（分段 mint + 进款回购销毁），Flap 是真实基础设施。greed.today 页面 18:55 拉取失败，mint 进度未核实；代币尚未生成，无 CA。\n\nMuse短评：玩法：Flap 驱动分段 mint，进款 80% 回购销毁母币，新玩法；团队：Greed AI 团队查不到实名；标的：代币还没生成，mint 进度未核实。",
-      "comment": "玩法：Flap 驱动分段 mint，进款 80% 回购销毁母币，新玩法；团队：Greed AI 团队查不到实名；标的：代币还没生成，mint 进度未核实。",
+      "analysis": "Greed AI 推文（11-28 20:54）：Greed AI 在 BNB Chain 上线，由 Flap 驱动，仅限 Binance Agentic Wallet mint；首轮 0.002 BNB/份、9000 份封顶，满额后 Flap 创建 GREED 并内盘买入 8 亿枚（60% 分给首轮用户，40% 留后续阶梯 mint，另 2 亿做流动性）；后续 mint 0.0025 BNB/份起，每 9000 份涨 0.0005，最高 0.015；每笔进款 80% 买入销毁母币 GREED，20% 买入子币 sGREED 奖励质押者。玩法新颖（分段 mint + 进款回购销毁），Flap 是真实基础设施。核查（11-29 19:40）：greed.today 正常打开，mint 进行中（Continuing Mint），下一份 0.0025 BNB，GREED 剩 319.79M；首轮已结束，筹了 18 BNB，9000 份，可领取。官方合约 0x5200608956aca7ecc55568b84f4230c2260b7777（Trade 页三个外部链接一致），市值约 $3.9K，24h 跌 93.74%。同名蜜罐合约 0x213406114df0807ec93dd3f7ecd06b49e5f57777 已确认（RugCheck，100% 卖出税，流动性 0），不是 Flap 那枚，是仿盘，买错就卖不掉。\n\nMuse短评：玩法：Flap 驱动分段 mint，进款 80% 回购销毁母币，新玩法，mint 进行中；团队：查不到实名；标的：已上线，官方合约 0x5200…7777，市值约 $3.9K，24h 跌 93.7%；隐藏点：同名蜜罐 0x213406…7777 已确认，买错就卖不掉。",
+      "comment": "玩法：Flap 驱动分段 mint，进款 80% 回购销毁母币，新玩法，mint 进行中；团队：查不到实名；标的：已上线，官方合约 0x5200…7777，市值约 $3.9K，24h 跌 93.7%；隐藏点：同名蜜罐 0x213406…7777 已确认，买错就卖不掉。",
       "unverified": [
-        "mint 进度（greed.today 页面拉取失败）",
         "团队实名",
-        "GREED 合约地址（尚未生成）"
+        "官方代币卖出是否顺畅未实测"
       ],
       "date": "2026-11-29",
       "team_status": "checked_none"
