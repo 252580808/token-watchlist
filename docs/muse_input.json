@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 04:06:43",
+  "generated": "2026-11-30 04:11:52",
   "ca_list": [
     {
       "key": "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-30 04:03",
+      "time": "11-30 04:07",
       "author": "",
       "author_name": "",
-      "text": "万一它是真的呢",
+      "text": "Trenching",
       "zh": ""
     },
     {
@@ -172,11 +172,11 @@
       "holders": 454,
       "dev_count": 1,
       "source": "主力池",
-      "source_url": "https://x.com/hurricane_xbt/status/2127122265511010584",
+      "source_url": "https://x.com/hurricane_xbt/status/2127130968935039062",
       "time": "11-30 01:28",
       "author": "hurricane_xbt",
       "author_name": "",
-      "text": "update $TROY | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a | | community is amazing, tech is good | | send it ser x.com/hurricane_xbt/status/2127122265511010584/photo/1",
+      "text": "how bullish is $troy | | comment you conviction | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a x.com/hurricane_xbt/status/2127130968935039062/photo/1",
       "zh": ""
     },
     {
@@ -1063,9 +1063,9 @@
       "comment": "税：顶部栏 3%/3%，审计栏却写 0%/0%，对不上。庄家：开发 0 卖出但已转走 98% 的买入量，首批 70 名买家 56 个已清仓，近 1 小时买入仅 $123、卖出 $2K，全是卖盘。团队：网上关于团队零信息，官网也无团队内容。隐藏点：钓鱼占比 27.7%，LP 已烧 95%，无回购。"
     },
     "ca:fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab": {
-      "score": 43,
+      "score": 35,
       "verdict": "不碰",
-      "comment": "开发与早期买家已全部清仓，崩盘后 1 小时虽反弹约 55%，开发已离场，仍不碰。"
+      "comment": "开发与早期买家已全部清仓，反弹后又从 $246K 跌到约 $29K，近 1 小时零成交，池子基本归零，仍不碰。"
     },
     "kw:2127013254849577064": {
       "score": 46,
@@ -1778,9 +1778,9 @@
       "comment": "上线15分钟后1小时内腰斩80%+，市值从$49K跌到约$6K、流动性只剩$4.3K，无官网、无推特、无产品，纯喊单盘崩了"
     },
     "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te": {
-      "score": 47,
+      "score": 40,
       "verdict": "不碰",
-      "comment": "捆绑盘占约 48%，开发 50M 持仓已不知去向——纯喊单 meme，无产品无团队。"
+      "comment": "上线不到半小时就从 $421K 跌到约 $96K，捆绑盘占约 48%、开发 50M 持仓不知去向，纯喊单盘崩了。"
     },
     "ca:0x48e3620e58300cfa34db5fa7132e875aa26549f9": {
       "score": 69,
