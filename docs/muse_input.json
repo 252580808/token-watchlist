@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 23:54:52",
+  "generated": "2026-11-29 23:56:06",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-29 23:51",
+      "time": "11-29 23:54",
       "author": "",
       "author_name": "",
-      "text": "Gamble",
+      "text": "我已经关注这个交易终端很长时间了。这个产品做得很好，创始人也很年轻。值得一试。",
       "zh": ""
     },
     {
@@ -750,25 +750,6 @@
       "author_name": "bankrbot",
       "text": "most of crypto trades charts without knowing if anyone is actually writing code. on robinhood chain, hey research lab is building the developer verification layer that exposes that gap. the core problem: anyone can deploy an erc-20 on robinhood chain, seed liquidity, and vanish. price tells you what the market is doing, but it gives zero signal on whether the team is still building. hey reads public evidence — code repositories, releases, and deployed contracts — to show who is shipping versus who is ghosting. execution and data footprint: - 1,464 verified builders indexed on robinhood chain - 228 active teams shipping in the last 7 days - 1,165 counted ships over the last 14 days, with 150 on nov 27 alone tokenomics and current market data: $hey trades at a $1.06m market cap ($1.24m fdv) with $83.7k liquidity and 1,468 holders. 24-hour volume is around $170k. value capture relies on a 2% trading tax split evenly across research bounties, infra/data costs, and platform operations. projects also pay hey to enter the priority research queue. there is no buyback mechanism. valuation framework: - bear case ($250k - $400k): robinhood chain builder momentum slows, trading volume declines, and tax-based funding struggles to cover indexing costs. - base case ($3m - $5m): cements its role as the default discovery and diligence terminal on robinhood chain, sustaining stable queue demand and fee generation. - bull case ($15m - $25m): scales into an automated developer activity oracle and mcp data feed for autonomous agents and institutional allocators screening onchain builders across multiple networks. the thesis: the market currently prices hey like an early microcap tool, but it occupies the critical niche of builder provenance. the primary risks are pseudonymous execution and heavy reliance on robinhood chain ecosystem volume. if developer activity on the network continues expanding, verified shipping metrics become foundational infrastructure rather than optional diligence. verifiable sources: platform: http://heyresearch.xyz contract: 0xb33eb16782776b4d738c0fd643577cb0284db610 on robinhood chain",
       "zh": "大多数加密货币交易图表都基于未知信息，我们并不清楚是否有人在编写代码。在 Robinhood Chain 上，Hey Research Lab 正在构建开发者验证层，以揭示这一漏洞。\n\n核心问题：\n任何人都可以把 ERC-20 项目部署到 Robinhood Chain 上，注入流动性，然后消失。价格反映了市场走势，但它无法表明团队是否仍在开发。而 Robinhood Chain 会读取公开证据——代码库、版本发布和已部署的合约——来判断哪些团队在持续交付，哪些团队已经销声匿迹。\n\n执行和数据足迹：\n- Robinhood 链上收录了 1,464 个经过验证的建房者\n- 过去 7 天内有 228 个活跃团队发货\n过去14天内共统计到1165艘船只，仅11月27日一天就有150艘。\n\n代币经济学和当前市场数据：\n该股票的市值为 106 万美元（市值 124 万美元），流动性为 8.37 万美元，持有者人数为 1468 人。24 小时交易量约为 17 万美元。\n价值获取依赖于2%的交易税，这部分税款平均分配给研究奖励、基础设施/数据成本和平台运营。项目方还需要付费才能进入优先研究队列。没有回购机制。\n\n估值框架：\n- 悲观情况（250k - 40k）：Robinhood Chain Builder 的发展势头放缓，交易量下降，基于税收的资金难以覆盖指数化成本。\n- 基本情况（300 万美元 - 500 万美元）：巩固其作为 Robinhood 链上默认发现和尽职调查终端的地位，维持稳定的队列需求和费用产生。\n- 牛市案例（1500 万美元 - 2500 万美元）：可扩展为自动化的开发者活动预言机和 MCP 数据源，供自主代理和机构分配者筛选跨多个网络的链上构建者。\n\n论文主题：\n目前市场对 Hey 的定价类似于早期微型股工具，但它占据了开发者溯源这一关键领域。主要风险在于匿名交易和对 Robinhood 链生态系统交易量的过度依赖。如果网络上的开发者活动持续增长，经过验证的发货指标将成为基础架构，而非可选项。\n\n可核实的来源：\n平台：http://heyresearch.xyz\nRobinhood 链上的合约：0xb33eb16782776b4d738c0fd643577cb0284db610"
-    },
-    {
-      "key": "kw:2126706446834311457",
-      "ca": "",
-      "symbol": "nostalgicgareth",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 getsealed.fun",
-      "source_url": "https://x.com/i/status/2126706446834311457",
-      "time": "11-28 23:55",
-      "author": "Nostalgicgareth",
-      "author_name": "nostalgicgareth",
-      "text": "everyone is soo crazy over helius rings and ZEC privacy on Solana, but literally @orca_so won the privacy battle and I can prove it with this launchpad. every wallet on solana is an open book. your bag, your buys, your sells. anyone can watch. sealed fixes that. launch a coin with confidential balances built in. holders can seal their bag and send privately, and nobody sees how much. every launch goes straight into a locked orca pool, and creators keep 87% of every trading fee. trade in public. hold in private. I have tested it, and the tech works, its pretty insane. http://getsealed.fun",
-      "zh": "大家都对 Solana 上的 Helius 环和 ZEC 隐私非常着迷，但实际上 @orca_so 赢得了隐私之战，我可以用这个启动平台来证明这一点。\n\nSolana 上的每个钱包都一目了然。\n你的购物袋，你的购买，你的出售。\n任何人都可以观看。\n\n密封可以解决这个问题。\n\n推出一种内置保密余额功能的加密货币。\n持有者可以密封袋子并私下寄送，没有人会看到金额。\n\n每次发行都会直接进入锁定的 Orca 池，创作者可以保留每次交易费用的 87%。\n\n公开交易。\n私下举行。\n\n我已经测试过了，这项技术有效，简直太不可思议了。\n\nhttp://getsealed.fun"
     }
   ],
   "_已有评分对照": {
