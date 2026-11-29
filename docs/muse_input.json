@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 21:31:24",
+  "generated": "2026-11-29 21:36:27",
   "ca_list": [
     {
       "key": "ca:bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm",
@@ -40,10 +40,29 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-29 21:28",
+      "time": "11-29 21:35",
       "author": "",
       "author_name": "",
-      "text": "Aronoski进来了，这造型很棒，开发者活跃在X上，烹饪简单，模仿了",
+      "text": "👀",
+      "zh": ""
+    },
+    {
+      "key": "ca:2qj8elty7xnpyav3oomktstyhvsjepqphjofx6tjufcg",
+      "ca": "2qj8elty7xnpyav3oomktstyhvsjepqphjofx6tjufcg",
+      "symbol": "Hush",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/2qj8ELTY7XnPyAV3ooMKtsTyhvsJEPQPHjoFx6tJUfcg",
+      "mcap": 3756.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-29 21:31",
+      "author": "",
+      "author_name": "",
+      "text": "一个私人余额。每个工具。通过隐私环存入一次SOL，然后进行交换、交易永续合约、构建投注组合、场外借入、充值卡片或发行代币。",
       "zh": ""
     },
     {
@@ -300,9 +319,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
       "mcap": 122457.2699,
-      "liq": 22494.0426,
+      "liq": 22260.9435,
       "price": 0.0001,
-      "holders": 1183,
+      "holders": 1175,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/VIP10089/status/2126932260721250642",
@@ -2268,25 +2287,6 @@
       "author_name": "",
       "text": "Lets go 266",
       "zh": ""
-    },
-    {
-      "key": "ca:fuggz1sx8sqpcncdceuepzkbywgflodpjsnxqhvwwhfj",
-      "ca": "fuggz1sx8sqpcncdceuepzkbywgflodpjsnxqhvwwhfj",
-      "symbol": "FUG IT",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/FUGgz1Sx8sqpcNCdceuEPzKBYWGfLodPjsnXQhvwWHfJ",
-      "mcap": 6160.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-28 21:33",
-      "author": "",
-      "author_name": "",
-      "text": "所以“over”变成了“we’re so back”然后是“overthink”最后是“fug it”。",
-      "zh": ""
     }
   ],
   "keyword_list": [
@@ -3509,6 +3509,11 @@
       "score": 22,
       "verdict": "不碰",
       "comment": "创建者已清仓、5 分钟跌 77% 的纯口号 meme，无产品、无团队可找。"
+    },
+    "ca:zoodqbdxwjqqkp8j7wnunih1afxklvszh6d2jzmhdvy": {
+      "score": 28,
+      "verdict": "不碰",
+      "comment": "纯 meme，无产品无团队，上线几分钟市值腰斩过半，卖盘压过买盘。"
     }
   }
 }
