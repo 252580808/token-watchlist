@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-29 21:06:36",
+  "generated": "2026-11-29 21:10:13",
   "ca_list": [
+    {
+      "key": "ca:8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
+      "ca": "8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
+      "symbol": "NYX",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/8GtGDshohaYFsUaZGeVAS2i7Zgm3W537DrGtoVAbVM6u",
+      "mcap": 41990.64477418533,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-29 21:06",
+      "author": "",
+      "author_name": "",
+      "text": "类固醇戒指",
+      "zh": ""
+    },
     {
       "key": "ca:e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
       "ca": "e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
@@ -82,25 +101,6 @@
       "author": "",
       "author_name": "",
       "text": "脉冲改变了我们的交易方式。每分钟数百种币，我们都适应了：更快的轮换，每个人都为了同样的退出而PvP其他人。Rizz走的是另一条路。屏幕上只有一种币",
-      "zh": ""
-    },
-    {
-      "key": "ca:8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
-      "ca": "8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
-      "symbol": "NYX",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/8GtGDshohaYFsUaZGeVAS2i7Zgm3W537DrGtoVAbVM6u",
-      "mcap": 41990.64477418533,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-29 20:58",
-      "author": "",
-      "author_name": "",
-      "text": "开发者正在发货 https://x.com/nyxprivacyapp/status/2127016150399856861?a=KT7HWyI7VoDz40K5RF8&s=46",
       "zh": ""
     },
     {
@@ -3479,6 +3479,16 @@
       "score": 18,
       "verdict": "不碰",
       "comment": "Dexscreener上查不到交易池，无法交易"
+    },
+    "kw:2127023466243363319": {
+      "score": 54,
+      "verdict": "不碰",
+      "comment": "玩法：AI 做像素游戏已可玩，V2.0 已上线，产品是真的，但不是新资产发行；团队：个人开发者小易，非实名，独立项目；隐藏点：网页直接能玩，PC 体验更好；标的：没有币可买。"
+    },
+    "ca:godscqtvgxk42bk5obvzbqhyurbzv6rthrxuaem3x61o": {
+      "score": 43,
+      "verdict": "不碰",
+      "comment": "捆绑盘占 24.7%，开发团队钱包已清仓走人，10 分钟内价格腰斩——不能买。"
     }
   }
 }
