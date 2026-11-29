@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-29 21:10:13",
+  "generated": "2026-11-29 21:15:16",
   "ca_list": [
+    {
+      "key": "ca:ayog8kfbcebpdcfvbe8jcjlnuh4xa4mv9gbbrm6rgvp",
+      "ca": "ayog8kfbcebpdcfvbe8jcjlnuh4xa4mv9gbbrm6rgvp",
+      "symbol": "ayo",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/ayog8kfBcebpdcfvbe8jCJLnuh4xA4mv9GbBrm6RGvP",
+      "mcap": 8117.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-29 21:11",
+      "author": "",
+      "author_name": "",
+      "text": "我们将一起赢得最大胜利。",
+      "zh": ""
+    },
     {
       "key": "ca:8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
       "ca": "8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
@@ -262,7 +281,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
       "mcap": 122457.2699,
-      "liq": 21622.2312,
+      "liq": 21837.5416,
       "price": 0.0001,
       "holders": 1183,
       "dev_count": 1,
@@ -300,9 +319,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x9f673757a92727ff8cb0bec1e698ad17d71c65af",
       "mcap": 11900.089,
-      "liq": 11643.3526,
+      "liq": 11560.7543,
       "price": 0.0,
-      "holders": 1087,
+      "holders": 1085,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/n37834743/status/2126926547030581691",
@@ -1192,8 +1211,8 @@
       "symbol": "ICE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
-      "mcap": 1317422,
-      "liq": 138977.88,
+      "mcap": 1311502,
+      "liq": 138694.47,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -3489,6 +3508,21 @@
       "score": 43,
       "verdict": "不碰",
       "comment": "捆绑盘占 24.7%，开发团队钱包已清仓走人，10 分钟内价格腰斩——不能买。"
+    },
+    "ca:gghddwzhtjx41qk546vyy3tawyd7yx8vzlaqexasnear": {
+      "score": 29,
+      "verdict": "不碰",
+      "comment": "创建者已清仓走人，池子流动性只剩 $66，近 5 分钟卖单是买单两倍——没人接盘的空壳。"
+    },
+    "ca:bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm": {
+      "score": 27,
+      "verdict": "不碰",
+      "comment": "无产品、无描述、无社交，115 个持有人、流动性仅 $2K，Dexscreener 都搜不到这个池子——纯喊单空气币。"
+    },
+    "kw:2127022451825778867": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "标的：无币可买，仅为带邀请码的链上雷达工具推广；玩法：新币/NFT 雷达聚合，老玩法，同类工具已很多。"
     }
   }
 }
