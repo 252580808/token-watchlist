@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-29 22:01:22",
+  "generated": "2026-11-29 22:06:24",
   "ca_list": [
+    {
+      "key": "ca:5qk3s8tfwyvsekzqmksdlp9hnf38yt85vy7zbdscwnbn",
+      "ca": "5qk3s8tfwyvsekzqmksdlp9hnf38yt85vy7zbdscwnbn",
+      "symbol": "SOLVED",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/5Qk3S8tfwYVSeKzqMkSdLP9Hnf38YT85VY7zBdScwnbN",
+      "mcap": 2243.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-29 22:03",
+      "author": "",
+      "author_name": "",
+      "text": "找到答案可能需要数小时。检查它应该只需要一笔交易。这就是我们正在构建的。从Solana槽哈希中解谜，链上验证zk证明，每个检查都在s",
+      "zh": ""
+    },
     {
       "key": "ca:bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm",
       "ca": "bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm",
@@ -40,10 +59,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-29 21:55",
+      "time": "11-29 22:03",
       "author": "",
       "author_name": "",
-      "text": "Rizz将会得到关注。",
+      "text": "Tinder tek用于启动和交易trenchs 🔥",
       "zh": ""
     },
     {
@@ -321,7 +340,7 @@
       "mcap": 122457.2699,
       "liq": 22516.1432,
       "price": 0.0001,
-      "holders": 1172,
+      "holders": 1173,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/VIP10089/status/2126932260721250642",
@@ -1249,8 +1268,8 @@
       "symbol": "ICE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
-      "mcap": 1241510,
-      "liq": 135224.25,
+      "mcap": 1249112,
+      "liq": 135468.06,
       "price": null,
       "holders": null,
       "dev_count": null,
