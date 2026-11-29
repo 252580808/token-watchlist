@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-29 23:46:15",
+  "generated": "2026-11-29 23:51:13",
   "ca_list": [
+    {
+      "key": "ca:8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
+      "ca": "8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
+      "symbol": "NYX",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/8GtGDshohaYFsUaZGeVAS2i7Zgm3W537DrGtoVAbVM6u",
+      "mcap": 41990.64477418533,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-29 23:47",
+      "author": "",
+      "author_name": "",
+      "text": "4%的股东终于出局了。这位开发者绝对出色。sidor用了大约7天时间达到了一百万。科技股需要一段时间才能成熟，但只要这位开发者继续推出产品，",
+      "zh": ""
+    },
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
       "ca": "2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -40,10 +59,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-29 23:43",
+      "time": "11-29 23:46",
       "author": "",
       "author_name": "",
-      "text": "观看新对对的“核爆”真是太有趣了哈哈哈。不过，还是得注意燃气费哦。",
+      "text": "Dex paid",
       "zh": ""
     },
     {
@@ -64,25 +83,6 @@
       "author_name": "",
       "text": "Just spoke with the dev on tg, asked him to make the program idl's public. You can see all the onchain program instructions : | | docs.usepod.fun/addresses | | EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
       "zh": "刚刚和TG上的开发者聊了，让他把程序的idl文件公开。你可以看到所有链上程序的指令：| | docs.usepod.fun/addresses | | EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod"
-    },
-    {
-      "key": "ca:8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
-      "ca": "8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
-      "symbol": "NYX",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/8GtGDshohaYFsUaZGeVAS2i7Zgm3W537DrGtoVAbVM6u",
-      "mcap": 41990.64477418533,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-29 23:17",
-      "author": "",
-      "author_name": "",
-      "text": "不得不确保一些P，但这被严重低估了。",
-      "zh": ""
     },
     {
       "key": "ca:e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
