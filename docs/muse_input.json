@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 02:26:00",
+  "generated": "2026-11-30 02:31:04",
   "ca_list": [
     {
       "key": "ca:e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-30 02:19",
+      "time": "11-30 02:29",
       "author": "",
       "author_name": "",
-      "text": "Steady 一定会达到数百万！SS 目前是主要币种。SS 爆发只是时间问题！",
+      "text": "这个是我的第一个上涨的 🥺",
       "zh": ""
     },
     {
@@ -142,25 +142,6 @@
       "zh": ""
     },
     {
-      "key": "ca:8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
-      "ca": "8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
-      "symbol": "NYX",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/8GtGDshohaYFsUaZGeVAS2i7Zgm3W537DrGtoVAbVM6u",
-      "mcap": 41990.64477418533,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-29 23:47",
-      "author": "",
-      "author_name": "",
-      "text": "4%的股东终于出局了。这位开发者绝对出色。sidor用了大约7天时间达到了一百万。科技股需要一段时间才能成熟，但只要这位开发者继续推出产品，",
-      "zh": ""
-    },
-    {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
       "ca": "eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
       "symbol": "POD",
@@ -234,25 +215,6 @@
       "author": "",
       "author_name": "",
       "text": "SOLAMI 真是合情合理。奖励正在疯狂增长。有大量买家可以购买一千 SOLAMI，我们将把 SOL 翻倍，这变得更加现实。",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x80683229ec30415e9e8007d6bcc25db60a3b8a69",
-      "ca": "0x80683229ec30415e9e8007d6bcc25db60a3b8a69",
-      "symbol": "Ani",
-      "chain": "eth",
-      "gmgn": "https://gmgn.ai/eth/token/0x80683229ec30415e9e8007d6bcc25db60a3b8a69",
-      "mcap": 333197.88,
-      "liq": 45346.79,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "链上监控",
-      "source_url": "https://aniisback.fun/",
-      "time": "2026-11-29 18:05",
-      "author": "",
-      "author_name": "",
-      "text": "新潜力币信号（Dev≤2 + 安全检查 + KOL/聪明钱实际买入 + 流动性达标） ｜ 硬标签: 社媒被抄0次 / 图片被抄0次 / dev已清仓",
       "zh": ""
     },
     {
