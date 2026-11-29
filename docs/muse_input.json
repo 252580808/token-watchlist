@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 22:26:26",
+  "generated": "2026-11-29 22:28:03",
   "ca_list": [
     {
       "key": "ca:nv1dsuhvyht3whuhntdf6xstjolmbn2liznduyyxygs",
@@ -1306,8 +1306,8 @@
       "symbol": "ICE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
-      "mcap": 1386957,
-      "liq": 143178.6,
+      "mcap": 1351579,
+      "liq": 141438.88,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -3567,6 +3567,11 @@
       "score": 31,
       "verdict": "不碰",
       "comment": "解谜概念只有一条推文，无产品、无官网、无团队，刚上线即遭抛售。"
+    },
+    "ca:5fif6veegm3dkeh8wie5fkafrhfydchdffjv8lhaxl7n": {
+      "score": 28,
+      "verdict": "不碰",
+      "comment": "只有一句喊单，查不到交易对和任何产品信息，刚上线几分钟的空壳。"
     }
   }
 }
