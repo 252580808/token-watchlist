@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 00:26:20",
+  "generated": "2026-11-30 00:31:00",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -631,9 +631,9 @@
       "comment": "示例：观察为主"
     },
     "ca:0x342e41d710b7e03a18cbe0feadb356884a673a0f": {
-      "score": 45,
+      "score": 38,
       "verdict": "不碰",
-      "comment": "池子太小，想卖都卖不出去，开发还同时发过别的币。"
+      "comment": "1 小时暴跌 73%，市值只剩约 $5K，池子不到 $5K——基本归零，不能买。"
     },
     "ca:0xadc00e1fa7f44d8cba1a6916bd779a72f2a724e5": {
       "score": 30,
