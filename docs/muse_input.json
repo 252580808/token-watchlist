@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 02:31:04",
+  "generated": "2026-11-30 02:35:53",
   "ca_list": [
     {
       "key": "ca:e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-30 02:29",
+      "time": "11-30 02:33",
       "author": "",
       "author_name": "",
-      "text": "这个是我的第一个上涨的 🥺",
+      "text": "稳定的不会跌落📈",
       "zh": ""
     },
     {
@@ -167,9 +167,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
       "mcap": 122457.2699,
-      "liq": 11953.1232,
+      "liq": 11429.2448,
       "price": 0.0001,
-      "holders": 999,
+      "holders": 982,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/VIP10089/status/2126932260721250642",
@@ -299,8 +299,8 @@
       "symbol": "ICE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
-      "mcap": 2227845,
-      "liq": 193337.53,
+      "mcap": 2253837,
+      "liq": 195652.43,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -1006,9 +1006,9 @@
       "comment": "税：顶部栏 3%/3%，审计栏却写 0%/0%，对不上。庄家：开发者 0.09% 还没卖，但 6 小时跌 47%，流动性缩到 $8.56K，近期窗口只有卖单。团队：网上关于团队零信息，官网也无团队内容。隐藏点：钓鱼占比 29.2%，LP 已烧 95%。"
     },
     "ca:fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab": {
-      "score": 53,
+      "score": 43,
       "verdict": "不碰",
-      "comment": "税：1%/1%，无异常。庄家：开发与早期买家已全部清仓，现为散户小额接盘，无回购/空投。团队：推特在，无实名，与 Sidoor 的关系未核实。隐藏点：钓鱼仅 6.1%，捆绑 10.5%，早期筹码已出清但无人接大盘。"
+      "comment": "1 小时腰斩、开发与早期买家全部清仓、无人接盘，崩盘进行中。"
     },
     "kw:2127013254849577064": {
       "score": 46,
