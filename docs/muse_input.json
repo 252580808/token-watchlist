@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 03:41:46",
+  "generated": "2026-11-30 03:43:38",
   "ca_list": [
     {
       "key": "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
@@ -40,10 +40,29 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-30 03:39",
+      "time": "11-30 03:41",
       "author": "",
       "author_name": "",
-      "text": "好的，kimchi创建了这东西。",
+      "text": "?kimchi 开发者 tf",
+      "zh": ""
+    },
+    {
+      "key": "ca:5ku8vp7kxxafcdiucgganqetuaqccadedd5cqfbaud4i",
+      "ca": "5ku8vp7kxxafcdiucgganqetuaqccadedd5cqfbaud4i",
+      "symbol": "SMYA",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/5ku8vp7KXxAfCDiucGGanQeTuaQCCAdEDD5cQfbaUD4i",
+      "mcap": 49105.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-30 03:41",
+      "author": "",
+      "author_name": "",
+      "text": "Reverse?",
       "zh": ""
     },
     {
@@ -63,25 +82,6 @@
       "author": "",
       "author_name": "",
       "text": "https://x.com/bopzopapp/status/2127114969212760538?a=FIfqIy0xV80v2tCwWkM&s=46",
-      "zh": ""
-    },
-    {
-      "key": "ca:5ku8vp7kxxafcdiucgganqetuaqccadedd5cqfbaud4i",
-      "ca": "5ku8vp7kxxafcdiucgganqetuaqccadedd5cqfbaud4i",
-      "symbol": "SMYA",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/5ku8vp7KXxAfCDiucGGanQeTuaQCCAdEDD5cQfbaUD4i",
-      "mcap": 49105.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-30 03:27",
-      "author": "",
-      "author_name": "",
-      "text": "感觉入场时间似乎很大，不知道为什么突然崩溃。",
       "zh": ""
     },
     {
