@@ -25,8 +25,46 @@
       }
     }
   },
-  "generated": "2026-11-29 22:51:14",
+  "generated": "2026-11-29 22:55:04",
   "ca_list": [
+    {
+      "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
+      "ca": "eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
+      "symbol": "POD",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
+      "mcap": 72759.749,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-29 22:51",
+      "author": "",
+      "author_name": "",
+      "text": "https://x.com/launchonpod/status/2126984751047475641?a=TblYWj1V53itJkztVPE&s=46",
+      "zh": ""
+    },
+    {
+      "key": "ca:bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm",
+      "ca": "bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm",
+      "symbol": "RIZZ",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/BWDUQPZ3pSxSZH4J6GYZV13maeFVVcXrVysUXFHuV5sm",
+      "mcap": 17488.142,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-29 22:50",
+      "author": "",
+      "author_name": "",
+      "text": "带有社交层的启动平台。",
+      "zh": ""
+    },
     {
       "key": "ca:8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
       "ca": "8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
@@ -44,25 +82,6 @@
       "author": "",
       "author_name": "",
       "text": "这项技术被严重低估了，人们还没有看到它能做什么，它是一个一站式商店，提供所有服务",
-      "zh": ""
-    },
-    {
-      "key": "ca:bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm",
-      "ca": "bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm",
-      "symbol": "RIZZ",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/BWDUQPZ3pSxSZH4J6GYZV13maeFVVcXrVysUXFHuV5sm",
-      "mcap": 17488.142,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-29 22:39",
-      "author": "",
-      "author_name": "",
-      "text": "新的社交Fi应用，开发者持续发布，回购并销毁",
       "zh": ""
     },
     {
@@ -234,25 +253,6 @@
       "author": "",
       "author_name": "",
       "text": "由最近发送过millys的开发者制作",
-      "zh": ""
-    },
-    {
-      "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
-      "ca": "eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
-      "symbol": "POD",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
-      "mcap": 72759.749,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-29 20:46",
-      "author": "",
-      "author_name": "",
-      "text": "为什么要在大家都害怕持有的时候跟风恐慌呢😂",
       "zh": ""
     },
     {
@@ -2249,25 +2249,6 @@
       "author_name": "",
       "text": "如果你讨厌炒作，就点赞这个",
       "zh": ""
-    },
-    {
-      "key": "ca:3lfdkgdng4qpennvcw1nk63xetwn8btb5rvug8ght3qi",
-      "ca": "3lfdkgdng4qpennvcw1nk63xetwn8btb5rvug8ght3qi",
-      "symbol": "RAY",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/3LFDKgdnG4QpeNnvcw1Nk63xetwN8bTB5RVug8gHt3Qi",
-      "mcap": 6546.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-28 22:57",
-      "author": "",
-      "author_name": "",
-      "text": "瑞犬与瑞犬配对在瑞上",
-      "zh": ""
     }
   ],
   "keyword_list": [
@@ -3558,6 +3539,11 @@
       "score": 24,
       "verdict": "不碰",
       "comment": "上线几分钟就从约 $9,121 跌到约 $2,000，纯喊单壳子，无产品、无团队可查。"
+    },
+    "kw:2127050021636121066": {
+      "score": 56,
+      "verdict": "不碰",
+      "comment": "玩法：老项目的新内容更新——HivemindOS 是 AI 智能体操作系统+HiveVerse 游戏世界，这条只是钓鱼德比活动，不是新模式新资产；团队：Liam Visionary 是项目作者，化名但产品、文档、回购账本都可查，实名未核实；隐藏点：15% 付费收入每周回购 HIVE 并销毁，官网账本可查，但这条推文本身不产生新买盘；标的：已有币 HIVE，可买但交易极冷。"
     }
   }
 }
