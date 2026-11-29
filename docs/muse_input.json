@@ -1,0 +1,179 @@
+{
+  "_说明": [
+    "给 Muse 用：下面是 CA精选 和 关键词推文 的当前列表。",
+    "请逐条评估，把结果写到 GitHub 仓库的 muse_reviews.json 文件里（格式见 _提交格式）。",
+    "评分 1-10 分（10最好），评论写你的判断依据/建议，简洁中文即可。"
+  ],
+  "_提交格式": {
+    "reviews": {
+      "ca:<CA地址>": {
+        "score": 8,
+        "comment": "创始人实名，链上活跃，建议重点跟踪"
+      },
+      "kw:<推文ID>": {
+        "score": 6,
+        "comment": "新项目入口清晰，但团队匿名，观察"
+      }
+    }
+  },
+  "generated": "2026-11-29 14:36:03",
+  "ca_list": [
+    {
+      "key": "ca:0x342e41d710b7e03a18cbe0feadb356884a673a0f",
+      "ca": "0x342e41d710b7e03a18cbe0feadb356884a673a0f",
+      "symbol": "VELUM",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x342e41d710b7e03a18cbe0feadb356884a673a0f",
+      "mcap": null,
+      "liq": 7599.6729,
+      "holders": 100,
+      "author": "Aaron0x666",
+      "dev_count": 2,
+      "smart_degen": 3,
+      "renowned": 0,
+      "net_buy": 3,
+      "ready_to_push": true,
+      "v9_reasons": [],
+      "text": "elysium新出来的好东西 无脑上 | 0x342e41d710b7e03a18cbe0feadb356884a673a0f",
+      "zh": ""
+    },
+    {
+      "key": "ca:0xadc00e1fa7f44d8cba1a6916bd779a72f2a724e5",
+      "ca": "0xadc00e1fa7f44d8cba1a6916bd779a72f2a724e5",
+      "symbol": "",
+      "chain": "evm",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "holders": 54,
+      "author": "abhao92702",
+      "dev_count": null,
+      "smart_degen": null,
+      "renowned": null,
+      "net_buy": null,
+      "ready_to_push": null,
+      "v9_reasons": [],
+      "text": "0xadc00e1fa7f44d8cba1a6916bd779a72f2a724e5 | 看着很好",
+      "zh": ""
+    },
+    {
+      "key": "ca:vicewireowxwmrrfgmwmpp1ffdb8jm8pzzchvj9dvg6",
+      "ca": "vicewireowxwmrrfgmwmpp1ffdb8jm8pzzchvj9dvg6",
+      "symbol": "Vicewire",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6",
+      "mcap": 124535.6088,
+      "liq": 18149.7146,
+      "holders": 1064,
+      "author": "MaxelRowan",
+      "dev_count": 1,
+      "smart_degen": 64,
+      "renowned": 1,
+      "net_buy": 61,
+      "ready_to_push": true,
+      "v9_reasons": [],
+      "text": "$Vicewire brings GTA VI into the crypto world. | | A custom GTA VI PC build where real SOL powers the in-game economy, with on-chain payments and the ability to launch coins directly from the in-game phone. | | Gaming and crypto coming together in a unique way. The concept is definitely worth watching. | | CA: | viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6 | | Chart: | t.co/T1Q1UUH2yC | | GitHub: | t.co/j9ZkE4Devn | | DYOR & NFA.",
+      "zh": "Vicewire将GTA VI带入加密货币世界。| | 一个定制的GTA VI PC构建，其中真实的SOL为游戏内的经济提供动力，支持链上支付，并能够直接从游戏手机中启动代币。| | 游戏和加密货币以一种独特的方式结合在一起。这个概念绝对值得一看。"
+    },
+    {
+      "key": "ca:0xe7f2fd9c17ec5488358d41b44e5526f748e0063a",
+      "ca": "0xe7f2fd9c17ec5488358d41b44e5526f748e0063a",
+      "symbol": "WATT",
+      "chain": "evm",
+      "gmgn": "",
+      "mcap": 28224.223,
+      "liq": 18357.2539,
+      "holders": 144,
+      "author": "Crypto_Nerrd2",
+      "dev_count": null,
+      "smart_degen": null,
+      "renowned": null,
+      "net_buy": null,
+      "ready_to_push": null,
+      "v9_reasons": [],
+      "text": "Shipping quietly. | | This will | Be next big GPU runner. Rent GPU by seconds, no more over payments. | | Time to flip robinhood:0x0ddcab9ae04bda0c87ecc1640636fa11e8e613e8 | | $Watt | | 0xe7f2fd9c17ec5488358d41b44e5526f748e0063a",
+      "zh": "静悄悄地发货。 | | 这将是下一个大型的GPU运行者。按秒租用GPU，不再有超额付款。 | | 是时候翻转 robinhood:0x0ddcab9ae04bda0c87ecc1640636fa11e8e613e8 | | $Watt | | 0xe7f2fd9c17ec5488358d41b44e5526f748e0063a"
+    },
+    {
+      "key": "ca:0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9",
+      "ca": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9",
+      "symbol": "TANGENT",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9",
+      "mcap": 11295.0566,
+      "liq": 13091.292,
+      "holders": 186,
+      "author": "mewudi669",
+      "dev_count": 1,
+      "smart_degen": 2,
+      "renowned": 0,
+      "net_buy": 2,
+      "ready_to_push": true,
+      "v9_reasons": [],
+      "text": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9 | | 持币送合约持仓 | | 这是我玩了 差不多半个月来 第一次看到 | | 起码 这个叙事 从来没有过 在 @Enter_Elysium",
+      "zh": ""
+    }
+  ],
+  "keyword_list": [
+    {
+      "key": "kw:2125974103207084045",
+      "tweet_id": "2125974103207084045",
+      "author": "ika_xbt",
+      "author_name": "",
+      "kw": "高:buyback 高:burn",
+      "entry": "官网 blobmeme.com",
+      "text": "@ika_xbt @the_smart_ape the fees on OG BLOB goes to buyback and burn, also it give half of the fees as $HYPE to its holder. you can claim the fees on website blobmeme.com | | this vamp attempt by montra whale doesn't make any sense on OG BLOB. | | always support the OG",
+      "zh": "@ika_xbt @the_smart_ape OG BLOB的费用用于回购和销毁，同时也将其费用的一半作为$HYPE分给持有人。你可以在网站blobmeme.com上领取费用| | 这只montra鲸鱼进行的吸血行为在OG BLOB上没有任何意义。| | 总是支持OG",
+      "url": "https://x.com/ika_xbt/status/2125974103207084045",
+      "time": "11-26 23:24"
+    },
+    {
+      "key": "kw:2125956902630920471",
+      "tweet_id": "2125956902630920471",
+      "author": "ShanghaoJin",
+      "author_name": "",
+      "kw": "高:打新",
+      "entry": "推特文章 2125899509742043136",
+      "text": "内地身份 5 分钟极速开户 BIT @BITstocks_CN 证券｜美股、港股真实股票 + 港股打新｜支持 USDT / USDC 入金｜Non-CRS | | 通过 168X 注册并完成核验，即可加入 168X Trading Room，获取 BIT 独家研报！ | | 👉 立即注册：www.bit.com/zh/register?invite_code=BMDMP4 x.com/i/article/2125899509742043136",
+      "zh": "",
+      "url": "https://x.com/ShanghaoJin/status/2125956902630920471",
+      "time": "11-26 22:16"
+    },
+    {
+      "key": "kw:2125931599879684424",
+      "tweet_id": "2125931599879684424",
+      "author": "MangZGW_WEB3",
+      "author_name": "🔝芒种金狗👑",
+      "kw": "高:创始人",
+      "entry": "官网 reurl.cc",
+      "text": "这两天ANT另一个称呼火了！A畜=A-÷ | ANT上市以后，热门上突然多了很多A÷的梗，Anthropic因为长期的歧视国人以及乱封号，加上主张ai不开源，以及创始人非人类形象，被冠以A畜称号，简称A÷。现在百度输入A÷，给的第一条解释就是Anthropic。 | reurl.cc/rkNM8r x.com/MangZGW_WEB3/status/2125931599879684424/photo/1",
+      "zh": "",
+      "url": "https://x.com/MangZGW_WEB3/status/2125931599879684424",
+      "time": "11-26 20:36"
+    },
+    {
+      "key": "kw:2125923775828971779",
+      "tweet_id": "2125923775828971779",
+      "author": "BlockBeatsAsia",
+      "author_name": "",
+      "kw": "高:创始人 高:回购 高:销毁",
+      "entry": "推特文章 2125860589058875392",
+      "text": "一条推文，让近期逆势上涨的 $VVV 短时间内暴跌约 15%。 | | 年化营收突破 2 亿美元、代币持续回购销毁、AI 与隐私叙事叠加，@VeniceAI 原本是这轮低迷行情中少有的基本面增长故事。 | | 但随着隐私争议发酵、疑似创始人关联钱包向交易平台转入代币，以及大户陆续解除质押，市场开始重新审视 VVV 的估值逻辑。 | | Venice 的生意究竟有多赚钱？引以为傲的隐私保护是否经得起推敲？创始人又是如何回应质疑的？ | | 带你拆解 VVV 逆势上涨背后的商业逻辑，以及这场突如其来的信任危机。👇 x.com/i/article/2125860589058875392",
+      "zh": "",
+      "url": "https://x.com/BlockBeatsAsia/status/2125923775828971779",
+      "time": "11-26 20:05"
+    },
+    {
+      "key": "kw:2125786247855780139",
+      "tweet_id": "2125786247855780139",
+      "author": "sleepy0x13",
+      "author_name": "",
+      "kw": "高:创始人",
+      "entry": "推特文章 2125780679892115456",
+      "text": "如果你想理解今天的硅谷，尤其是 AI 行业里那些看起来匪夷所思的人和事，有效利他主义（EA）是一门绕不开的功课。 | | 从鼓吹 AI 末日论的学者，到推动对华芯片封锁的政策专家，从前沿模型公司的创始人，到报道这些公司的媒体记者，顺着他们的履历、资金来源和人际关系往回查，总能碰到一些熟悉的名字。 | | 一个起初研究怎么给非洲人买蚊帐的慈善运动，怎么就在二十年间，发展成了硅谷最值得关注的思想与权力网络之一？ | | 我很不喜欢 EA，它把人类历史上一种非常危险的思想重新包装成了理性与科学，少数人因为相信自己拥有更高级的道德观念，便认为自己有资格支配多数人的命运。 | | 这群人既是 AI 灭绝",
+      "zh": "",
+      "url": "https://x.com/sleepy0x13/status/2125786247855780139",
+      "time": "11-26 10:58"
+    }
+  ]
+}
