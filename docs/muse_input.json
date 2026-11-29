@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 21:15:16",
+  "generated": "2026-11-29 21:21:28",
   "ca_list": [
     {
       "key": "ca:ayog8kfbcebpdcfvbe8jcjlnuh4xa4mv9gbbrm6rgvp",
@@ -2707,25 +2707,6 @@
       "author_name": "Michel | BNB 🔸",
       "text": "说实话，今天真的有点意外，竟然又给我的私人群选中了几个不错的标的。🔥 ONE Launchpad 正式登陆 BNB Chain。 不再是混乱的 PVP Bonding Curve 模式。 采用 Pre-sale + Subscription 机制，让参与方式更加公平，建立在 Flap 基础设施之上。 现有机制包括： • LP 分配给 Holder • 定期 Buyback + Burn ONE #MEME Can Change Your Life. 只需要 ONE。 https://flap.sh/apps/one⁠ @one_launchpad 0x76b76c4fa44dbd72482ecf2cc4fd8657d1227777",
       "zh": ""
-    },
-    {
-      "key": "kw:2126667458669146215",
-      "ca": "",
-      "symbol": "dd滴滴.base.eth",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 launch.o1.exchange",
-      "source_url": "https://x.com/i/status/2126667458669146215",
-      "time": "11-28 21:20",
-      "author": "rtk17025",
-      "author_name": "dd滴滴.base.eth",
-      "text": "$O hit a new all-time high today, and a $99M runner is about to emerge from the @o1_exchange Launchpad. https://launch.o1.exchange/",
-      "zh": "$O 今天创下历史新高，\n\n一款价值 9900 万美元的跑者即将从 @o1_exchange Launchpad 中诞生。\n\nhttps://launch.o1.exchange/"
     }
   ],
   "_已有评分对照": {
@@ -3523,6 +3504,11 @@
       "score": 40,
       "verdict": "不碰",
       "comment": "标的：无币可买，仅为带邀请码的链上雷达工具推广；玩法：新币/NFT 雷达聚合，老玩法，同类工具已很多。"
+    },
+    "ca:ayog8kfbcebpdcfvbe8jcjlnuh4xa4mv9gbbrm6rgvp": {
+      "score": 22,
+      "verdict": "不碰",
+      "comment": "创建者已清仓、5 分钟跌 77% 的纯口号 meme，无产品、无团队可找。"
     }
   }
 }
