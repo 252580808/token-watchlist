@@ -5249,6 +5249,26 @@
    "analysis": "Hush，Solana，隐私环概念：一次存入 SOL 后可交换、交易永续合约、组建投注组合、场外借入、充值卡片或发行代币；但无官网、推特或产品链接，团队未核实。RugCheck（2026-11-29 21:41）：铸币/冻结权限已弃，创建者 He6wYq3…Eddq，流动性仅 $15.46，Dexscreener 无交易对、无交易记录。\n\nMuse短评：池子只剩 15 美元流动性，Dexscreener 查不到交易对，基本卖不出去。",
    "unverified": "开发者历史发币、捆绑钱包、团队身份未核实。",
    "comment": "池子只剩 15 美元流动性，Dexscreener 查不到交易对，基本卖不出去。"
+  },
+  "kw:2127035909086360042": {
+   "score": 46,
+   "verdict": "不碰",
+   "tags": [
+    "结论:不碰"
+   ],
+   "items": {
+    "safety": 12,
+    "chips": 8,
+    "market_maker": 8,
+    "narrative": 18
+   },
+   "analysis": "铁锤人 @lxfater 推文（11-29 21:44）：Google Antigravity 出现 4 倍扣费，开发者 @itsnoahd 的 Google 主号被封并晒出截图，浏览已破 192 万；系统判定多账号或机器人违规，Gmail 连带网盘资料全停用。推文翻了 Antigravity 官方 FAQ，两条硬规矩：拿登录态接第三方软件直接违规，原文点名 OpenCode 和 OpenClaw；agy -p 只给脚本和 CI，禁止套壳进第三方 Agent 或自动轮换账号。AI Studio 负责人 Logan Kilpatrick 已亲自回复，承诺查清根因并修复并留了邮箱，但 4 倍扣费未松口，#1890 依然关着，#1886 也还没修。玩法：封号风险提醒是真消息，但不是新玩法、新模式、新资产发行。团队：作者是普通博主，信息源是官方 FAQ 加 AI Studio 负责人公开回应，可信度较高。隐藏点：别把绑满家当的 Google 主号挂进 OpenCode 或 Hermes 这类第三方 Harness，第三方工具想调 Gemini 直接走 AI Studio 的 API Key 最稳；风控修好之前风险仍在。标的：没有币可买。\n\nMuse短评：标的：没有币可买——这是 Google 封号风险提醒，不是代币；玩法：Antigravity 接第三方工具触发封号是真风险，但不是新玩法、新资产发行。",
+   "comment": "标的：没有币可买——这是 Google 封号风险提醒，不是代币；玩法：Antigravity 接第三方工具触发封号是真风险，但不是新玩法、新资产发行。",
+   "unverified": [
+    "封号截图真实性未独立核实",
+    "4 倍扣费细节未核实"
+   ],
+   "date": "2026-11-29"
   }
  }
 }
