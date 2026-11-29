@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 23:01:19",
+  "generated": "2026-11-29 23:05:01",
   "ca_list": [
     {
       "key": "ca:bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-29 22:59",
+      "time": "11-29 23:00",
       "author": "",
       "author_name": "",
-      "text": "我不做价格预测，但这是一种应该运行良好的技术",
+      "text": "这将是社交交易的下一种形式",
       "zh": ""
     },
     {
@@ -376,9 +376,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
       "mcap": 122457.2699,
-      "liq": 16254.6506,
+      "liq": 15917.5616,
       "price": 0.0001,
-      "holders": 1142,
+      "holders": 1146,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/VIP10089/status/2126932260721250642",
@@ -959,25 +959,6 @@
       "zh": ""
     },
     {
-      "key": "ca:9kojwfzevfyjzr5ezctosyjbyh1hwcg5udtuyndfg8q3",
-      "ca": "9kojwfzevfyjzr5ezctosyjbyh1hwcg5udtuyndfg8q3",
-      "symbol": "VANCE2028",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/9kojWFZEvFyjZr5EzCtoSYjByh1HWCg5uDTUynDfg8q3",
-      "mcap": 21615.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-29 10:03",
-      "author": "",
-      "author_name": "",
-      "text": "等待催化剂😵‍💫",
-      "zh": ""
-    },
-    {
       "key": "ca:bwqtsfqvxhtqqzs9fospk85txlv11gsrk2zigsld8spl",
       "ca": "bwqtsfqvxhtqqzs9fospk85txlv11gsrk2zigsld8spl",
       "symbol": "SPL",
@@ -1306,8 +1287,8 @@
       "symbol": "ICE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
-      "mcap": 1251184,
-      "liq": 136998.41,
+      "mcap": 1202869,
+      "liq": 134244.03,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -3544,6 +3525,11 @@
       "score": 56,
       "verdict": "不碰",
       "comment": "玩法：老项目的新内容更新——HivemindOS 是 AI 智能体操作系统+HiveVerse 游戏世界，这条只是钓鱼德比活动，不是新模式新资产；团队：Liam Visionary 是项目作者，化名但产品、文档、回购账本都可查，实名未核实；隐藏点：15% 付费收入每周回购 HIVE 并销毁，官网账本可查，但这条推文本身不产生新买盘；标的：已有币 HIVE，可买但交易极冷。"
+    },
+    "kw:2127053591810834677": {
+      "score": 47,
+      "verdict": "不碰",
+      "comment": "标的：Roscoe 已有币，但 Dexscreener 查不到交易对，刚上线几分钟的纯 meme 空壳；玩法：老梗翻新，不是新玩法。"
     }
   }
 }
