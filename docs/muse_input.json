@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 03:51:45",
+  "generated": "2026-11-30 03:56:35",
   "ca_list": [
     {
       "key": "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
@@ -40,10 +40,29 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-30 03:49",
+      "time": "11-30 03:53",
       "author": "",
       "author_name": "",
-      "text": "5m today",
+      "text": "金奇开发者创建了这枚代币，并将他的位置切换到了x以支持金奇项目",
+      "zh": ""
+    },
+    {
+      "key": "ca:5ku8vp7kxxafcdiucgganqetuaqccadedd5cqfbaud4i",
+      "ca": "5ku8vp7kxxafcdiucgganqetuaqccadedd5cqfbaud4i",
+      "symbol": "SMYA",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/5ku8vp7KXxAfCDiucGGanQeTuaQCCAdEDD5cQfbaUD4i",
+      "mcap": 49105.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-30 03:51",
+      "author": "",
+      "author_name": "",
+      "text": "wow",
       "zh": ""
     },
     {
@@ -82,25 +101,6 @@
       "author": "gem_insider",
       "author_name": "",
       "text": "picked up some $POLE here👀 | | POLE is a MEV infrastructure protocol on Elysium | | Pole tracks arbitrage and first-block activity, runs a sealed auction for transaction priority every minute, and lets users route swaps through its RPC to capture part of the backrun profit | | Part of the protocol’s revenue is sent to PoleBurner, which uses it to buy and burn $POLE | | one of the few Elysium project that has revenue sitting at 200k | | literally perfect setup. surely you're not gona fade it?! | | 0x48e3620e58300cfa34db5fa7132e875aa26549f9",
-      "zh": ""
-    },
-    {
-      "key": "ca:5ku8vp7kxxafcdiucgganqetuaqccadedd5cqfbaud4i",
-      "ca": "5ku8vp7kxxafcdiucgganqetuaqccadedd5cqfbaud4i",
-      "symbol": "SMYA",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/5ku8vp7KXxAfCDiucGGanQeTuaQCCAdEDD5cQfbaUD4i",
-      "mcap": 49105.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-30 03:41",
-      "author": "",
-      "author_name": "",
-      "text": "Reverse?",
       "zh": ""
     },
     {
@@ -1503,9 +1503,9 @@
       "comment": "Dexscreener上找不到可交易池子，买不到"
     },
     "ca:ikzec5dzkrcxx8j626aqwhqcrrtz4rfnsmvfd2spxmr": {
-      "score": 44,
+      "score": 27,
       "verdict": "不碰",
-      "comment": "池子仅约2800美元，隐私叙事无任何可验证产品"
+      "comment": "池子已干、1 小时零成交，市值只剩约 $3.5K，隐私叙事无任何可验证产品。"
     },
     "ca:9kojwfzevfyjzr5ezctosyjbyh1hwcg5udtuyndfg8q3": {
       "score": 36,
@@ -1643,9 +1643,9 @@
       "comment": "玩法：AI 做像素游戏已可玩，V2.0 已上线，产品是真的，但不是新资产发行；团队：个人开发者小易，非实名，独立项目；隐藏点：网页直接能玩，PC 体验更好；标的：没有币可买。"
     },
     "ca:godscqtvgxk42bk5obvzbqhyurbzv6rthrxuaem3x61o": {
-      "score": 43,
+      "score": 24,
       "verdict": "不碰",
-      "comment": "捆绑盘占 24.7%，开发团队钱包已清仓走人，10 分钟内价格腰斩——不能买。"
+      "comment": "池子已干、1 小时零成交，市值只剩约 $2K，开发团队早已清仓走人。"
     },
     "ca:gghddwzhtjx41qk546vyy3tawyd7yx8vzlaqexasnear": {
       "score": 29,
@@ -1776,6 +1776,11 @@
       "score": 24,
       "verdict": "不碰",
       "comment": "上线15分钟后1小时内腰斩80%+，市值从$49K跌到约$6K、流动性只剩$4.3K，无官网、无推特、无产品，纯喊单盘崩了"
+    },
+    "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te": {
+      "score": 47,
+      "verdict": "不碰",
+      "comment": "捆绑盘占约 48%，开发 50M 持仓已不知去向——纯喊单 meme，无产品无团队。"
     }
   }
 }
