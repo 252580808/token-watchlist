@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 03:20:36",
+  "generated": "2026-11-30 03:26:46",
   "ca_list": [
     {
       "key": "ca:5ku8vp7kxxafcdiucgganqetuaqccadedd5cqfbaud4i",
@@ -33,17 +33,17 @@
       "symbol": "SMYA",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/5ku8vp7KXxAfCDiucGGanQeTuaQCCAdEDD5cQfbaUD4i",
-      "mcap": 40188.0,
+      "mcap": 49105.0,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-30 03:15",
+      "time": "11-30 03:20",
       "author": "",
       "author_name": "",
-      "text": "谁知道如何使用x扩展来查看GitHub是否与他们的账户关联？",
+      "text": "嗯，这实际上是个大新闻",
       "zh": ""
     },
     {
@@ -161,25 +161,6 @@
       "zh": ""
     },
     {
-      "key": "ca:57rlrpyjfjqtqsmpujpmlcoh3xffysx5dklnrjouiahm",
-      "ca": "57rlrpyjfjqtqsmpujpmlcoh3xffysx5dklnrjouiahm",
-      "symbol": "69",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/57rLrPYJfJqtqSMPUJPMLCoH3XffYSX5dkLnrjouiahM",
-      "mcap": 37555.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-30 00:06",
-      "author": "",
-      "author_name": "",
-      "text": "six nine",
-      "zh": ""
-    },
-    {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
       "ca": "eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
       "symbol": "POD",
@@ -205,9 +186,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
       "mcap": 122457.2699,
-      "liq": 14619.1648,
+      "liq": 15666.5213,
       "price": 0.0001,
-      "holders": 1052,
+      "holders": 1050,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/VIP10089/status/2126932260721250642",
@@ -337,8 +318,8 @@
       "symbol": "ICE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
-      "mcap": 2271697,
-      "liq": 197679.2,
+      "mcap": 2334873,
+      "liq": 201047.64,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -1790,6 +1771,11 @@
       "score": 60,
       "verdict": "观察",
       "comment": "玩法：自建 Uniswap v4 发射台已上线 Base，创作者拿 80% 手续费、流动性永久锁定，$QUADRA 手续费进 QuadraFurnace 销毁，新模式；团队：作者 Shun Tr 化名，官网无任何团队成员姓名；隐藏点：已发 25 个币、639 笔池交易，立即销毁 383.9 万枚属实，但回购与 Backstop 销毁均为 0，推文说的 47 股票对、反狙击 hook 在官网找不到；标的：已有币 $QUADRA（Base 0xB200…15d7F）。"
+    },
+    "ca:5ku8vp7kxxafcdiucgganqetuaqccadedd5cqfbaud4i": {
+      "score": 43,
+      "verdict": "不碰",
+      "comment": "上线仅15分钟，无官网、无项目推特，产品是什么都查不到，纯喊单盘"
     }
   }
 }
