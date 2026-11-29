@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-29T10:35:13.635243Z",
+  "generated_at": "2026-11-29T10:44:00.064529Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 514,
+    "posts_total": 511,
     "blocked": 15,
-    "no_entry": 469,
+    "no_entry": 467,
     "events": 25,
-    "merged_posts": 5,
+    "merged_posts": 4,
     "terms_failed": 0,
     "today_events": 0,
     "today_pushed": 7
@@ -309,11 +309,11 @@
       "event_id": "domain:oripa.xyz",
       "identity": "domain:oripa.xyz",
       "identity_type": "domain_bare",
-      "first_seen_at": "2026-11-22T10:37:37Z",
+      "first_seen_at": "2026-11-25T13:25:48Z",
       "last_seen_at": "2026-11-25T16:45:39Z",
-      "window_bucket": 83117,
-      "post_count": 3,
-      "representative_text": "最近很火的 Oripa 玩法很新 可以看看 | | oripa.xyz/DQ5C3GWK | | 走我链接现在可以 Mint 早鸟 NFT | | 26 号晚上 8 点就可以参与头矿 You asked. We heard you. | | The allowlist still goes out by draw. That doesn't change. | | But nobody should have to wait until Dec 2. | | So here's the Early Bird badge. | No mint price. You only pay gas. |",
+      "window_bucket": 83130,
+      "post_count": 2,
+      "representative_text": "我就这么说吧，如果你还在链上玩，明晚上8点你不去干Oripa，那你白玩了！ | | 目前 $Orip 的铸造曲线只走了十分之一，白单基本都打完了，也就是说，明天晚上8点铸造过nft的人第一时间冲进去也能爽吃铸造头矿，年化几万吧。 | | 所以如果你还没铸造NFT，速度！👇 | oripa.xyz/FBG53BDD x.com/MengLayer/status/2125581721374806443/photo/1 哈哈爽~ x.com/MengLayer/status/2125566156811682108/photo/1",
       "keywords": "[\"高:免费 mint\", \"高:头矿\"]",
       "tweet_url": "https://x.com/EvaCmore/status/2125632016918212973",
       "author": "EvaCmore",
@@ -333,11 +333,6 @@
       "reg_at": "Thu Apr 21 07:45:10 +0000 2022",
       "views": "141",
       "samples": [
-        {
-          "text": "最近很火的 Oripa 玩法很新 可以看看 | | oripa.xyz/DQ5C3GWK | | 走我链接现在可以 Mint 早鸟 NFT | | 26 号晚上 8 点就可以参与头矿 You asked. We heard you. | | The allowlist still goes out by draw. That doesn't change. | | But nobody shoul",
-          "url": "https://x.com/Xuegaogx/status/2124452235350540754",
-          "post_time": "2026-11-22T10:37:37+00:00"
-        },
         {
           "text": "我就这么说吧，如果你还在链上玩，明晚上8点你不去干Oripa，那你白玩了！ | | 目前 $Orip 的铸造曲线只走了十分之一，白单基本都打完了，也就是说，明天晚上8点铸造过nft的人第一时间冲进去也能爽吃铸造头矿，年化几万吧。 | | 所以如果你还没铸造NFT，速度！👇 | oripa.xyz/FBG53BDD x.com/MengLayer/status/2125581721374806443",
           "url": "https://x.com/MengLayer/status/2125581721374806443",
