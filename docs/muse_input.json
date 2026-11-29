@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 23:41:26",
+  "generated": "2026-11-29 23:46:15",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-29 23:38",
+      "time": "11-29 23:43",
       "author": "",
       "author_name": "",
-      "text": "Green fn",
+      "text": "观看新对对的“核爆”真是太有趣了哈哈哈。不过，还是得注意燃气费哦。",
       "zh": ""
     },
     {
@@ -52,18 +52,18 @@
       "symbol": "POD",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
-      "mcap": 72759.749,
+      "mcap": null,
       "liq": null,
       "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-29 23:38",
-      "author": "",
+      "holders": 299,
+      "dev_count": 1,
+      "source": "精选小池",
+      "source_url": "https://x.com/ratwizardx/status/2127039281063424250",
+      "time": "11-29 23:42",
+      "author": "ratwizardx",
       "author_name": "",
-      "text": "不错的回撤，本来希望找到一个入场点。找到了。",
-      "zh": ""
+      "text": "Just spoke with the dev on tg, asked him to make the program idl's public. You can see all the onchain program instructions : | | docs.usepod.fun/addresses | | EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
+      "zh": "刚刚和TG上的开发者聊了，让他把程序的idl文件公开。你可以看到所有链上程序的指令：| | docs.usepod.fun/addresses | | EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod"
     },
     {
       "key": "ca:8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
@@ -311,25 +311,6 @@
       "author_name": "JSR - Jawa Sneper Rekt",
       "text": "",
       "zh": ""
-    },
-    {
-      "key": "ca:vicewireowxwmrrfgmwmpp1ffdb8jm8pzzchvj9dvg6",
-      "ca": "vicewireowxwmrrfgmwmpp1ffdb8jm8pzzchvj9dvg6",
-      "symbol": "Vicewire",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6",
-      "mcap": 124535.6088,
-      "liq": 18149.7146,
-      "price": 0.0001,
-      "holders": 977,
-      "dev_count": 1,
-      "source": "大V池",
-      "source_url": "https://x.com/MaxelRowan/status/2126640442989277526",
-      "time": "11-28 23:50",
-      "author": "MaxelRowan",
-      "author_name": "",
-      "text": "$Vicewire brings GTA VI into the crypto world. | | A custom GTA VI PC build where real SOL powers the in-game economy, with on-chain payments and the ability to launch coins directly from the in-game phone. | | Gaming and crypto coming together in a unique way. The concept is definitely worth watching. | | CA: | viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6 | | Chart: | t.co/T1Q1UUH2yC | | GitHub: | t.co/j9ZkE4Devn | | DYOR & NFA.",
-      "zh": "Vicewire将GTA VI带入加密货币世界。| | 一个定制的GTA VI PC构建，其中真实的SOL为游戏内的经济提供动力，支持链上支付，并能够直接从游戏手机中启动代币。| | 游戏和加密货币以一种独特的方式结合在一起。这个概念绝对值得一看。"
     }
   ],
   "keyword_list": [
@@ -788,25 +769,6 @@
       "author_name": "nostalgicgareth",
       "text": "everyone is soo crazy over helius rings and ZEC privacy on Solana, but literally @orca_so won the privacy battle and I can prove it with this launchpad. every wallet on solana is an open book. your bag, your buys, your sells. anyone can watch. sealed fixes that. launch a coin with confidential balances built in. holders can seal their bag and send privately, and nobody sees how much. every launch goes straight into a locked orca pool, and creators keep 87% of every trading fee. trade in public. hold in private. I have tested it, and the tech works, its pretty insane. http://getsealed.fun",
       "zh": "大家都对 Solana 上的 Helius 环和 ZEC 隐私非常着迷，但实际上 @orca_so 赢得了隐私之战，我可以用这个启动平台来证明这一点。\n\nSolana 上的每个钱包都一目了然。\n你的购物袋，你的购买，你的出售。\n任何人都可以观看。\n\n密封可以解决这个问题。\n\n推出一种内置保密余额功能的加密货币。\n持有者可以密封袋子并私下寄送，没有人会看到金额。\n\n每次发行都会直接进入锁定的 Orca 池，创作者可以保留每次交易费用的 87%。\n\n公开交易。\n私下举行。\n\n我已经测试过了，这项技术有效，简直太不可思议了。\n\nhttp://getsealed.fun"
-    },
-    {
-      "key": "kw:2126703588164640955",
-      "ca": "",
-      "symbol": "Liam｜李阿木",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 conso.tg",
-      "source_url": "https://x.com/i/status/2126703588164640955",
-      "time": "11-28 23:43",
-      "author": "Real0xLiam",
-      "author_name": "Liam｜李阿木",
-      "text": "$1 196K | ONE 发射台 ONE Launchpad 官推今天宣布，这套搭在 Flap（蝴蝶）上的公平预售发射台已在 BNB Chain（币安链）正式上线。 CA：0x76b76c4fa44dbd72482ecf2cc4fd8657d1227777 这个币名字叫 ONE，ticker 是 $1，链在 BSC（币安智能链），经 Flap 的 Pool Launch 发射。 官推 @one_launchpad 的定位是公平预售发射台：不走联合曲线，改用预售和订阅两种模式。口号是，One meme、One innovation、One safeguard、One launchpad，Just ONE is all you need。 官宣上线之后，订阅模式又先停了。订阅区要接入 Agent ID（代理身份）、做算力升级和重新审计，预售区不受影响；新的订阅项目暂停创建，已经上线的停止募资并自动退款，ONE 基金会再给补偿。升级完成后再接入 Agent ID 生态。 👑LIAM投研金狗群 https://conso.tg/c/liam",
-      "zh": ""
     }
   ],
   "_已有评分对照": {
@@ -1659,6 +1621,11 @@
       "score": 67,
       "verdict": "观察",
       "comment": "玩法：Hyperliquid 隐私永续层，新东西，Eclipse 已上线、股票永续 HIP-3 今天刚接，产品是真的，三天连发三个版本；团队：推特上找不到真人，完全匿名；隐藏点：HYPE 退出费回购销毁，但金库存款、真实交易量都没公开数据，开盘 62.4% 筹码集中在 72 个关联钱包；标的：已有币 UNSEEN（Elysium 0x6d15…2819）。"
+    },
+    "kw:2127057673732661616": {
+      "score": 52,
+      "verdict": "不碰",
+      "comment": "玩法：Solana 富豪榜杂志，每月按链上已实现盈利排 pump.fun 前 40 钱包，概念是新的，但第 1 期还没出，全站都是样例数据；团队：找不到实名团队，未核实；隐藏点：官网说代币在 Solana pump.fun 上发，推文贴的 CA 却在 Elysium 链、市值仅 $2.8K，是不是官方的未核实；标的：有币但 CA 存疑，别按推文 CA 买。"
     }
   }
 }
