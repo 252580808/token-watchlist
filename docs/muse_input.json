@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 06:51:54",
+  "generated": "2026-11-30 06:56:52",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -120,25 +120,6 @@
       "author": "",
       "author_name": "",
       "text": "wow",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x48e3620e58300cfa34db5fa7132e875aa26549f9",
-      "ca": "0x48e3620e58300cfa34db5fa7132e875aa26549f9",
-      "symbol": "pole",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x48e3620e58300cfa34db5fa7132e875aa26549f9",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": 681,
-      "dev_count": 1,
-      "source": "主力池",
-      "source_url": "https://x.com/gem_insider/status/2127060296833364237",
-      "time": "11-30 03:43",
-      "author": "gem_insider",
-      "author_name": "",
-      "text": "picked up some $POLE here👀 | | POLE is a MEV infrastructure protocol on Elysium | | Pole tracks arbitrage and first-block activity, runs a sealed auction for transaction priority every minute, and lets users route swaps through its RPC to capture part of the backrun profit | | Part of the protocol’s revenue is sent to PoleBurner, which uses it to buy and burn $POLE | | one of the few Elysium project that has revenue sitting at 200k | | literally perfect setup. surely you're not gona fade it?! | | 0x48e3620e58300cfa34db5fa7132e875aa26549f9",
       "zh": ""
     },
     {
