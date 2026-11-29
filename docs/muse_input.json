@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-30 05:14:35",
+  "generated": "2026-11-30 05:16:45",
   "ca_list": [
+    {
+      "key": "ca:54gjvsrmqxpbcqeis8xqhexzk7gspj37h25neyhvvmtz",
+      "ca": "54gjvsrmqxpbcqeis8xqhexzk7gspj37h25neyhvvmtz",
+      "symbol": "SOLAMI",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/54gjvsrMQxPBcqEis8xQHexzK7GspJ37H25neYhVVmTz",
+      "mcap": 30138.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-30 05:14",
+      "author": "",
+      "author_name": "",
+      "text": "SOLAMI之所以有效，是因为翻转SOL所需的时间很少。不到一天的时间，很快就会达到50k。持有的奖励很稳定",
+      "zh": ""
+    },
     {
       "key": "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
       "ca": "adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
@@ -215,25 +234,6 @@
       "author": "",
       "author_name": "",
       "text": "真该在最高点卖出",
-      "zh": ""
-    },
-    {
-      "key": "ca:54gjvsrmqxpbcqeis8xqhexzk7gspj37h25neyhvvmtz",
-      "ca": "54gjvsrmqxpbcqeis8xqhexzk7gspj37h25neyhvvmtz",
-      "symbol": "SOLAMI",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/54gjvsrMQxPBcqEis8xQHexzK7GspJ37H25neYhVVmTz",
-      "mcap": 30138.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-29 18:14",
-      "author": "",
-      "author_name": "",
-      "text": "SOLAMI 真是合情合理。奖励正在疯狂增长。有大量买家可以购买一千 SOLAMI，我们将把 SOL 翻倍，这变得更加现实。",
       "zh": ""
     },
     {
@@ -928,9 +928,9 @@
       "comment": "产品、团队、庄家什么信息都查不到。"
     },
     "ca:0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f": {
-      "score": 63,
+      "score": 61,
       "verdict": "观察",
-      "comment": "税：顶部 2%/2%，安全栏却写 0%，对不上。庄家：开发手里没留仓，也没看到回购；第 1 名现仅 0.64%，前 10 合计 25.8%，筹码比之前分散。团队：推特上找不到人，没有实名。隐藏点：官网能打开，产品具体功能未核实；钓鱼钱包占 40.7%；开发 10M 枚持仓如何归零未核实。"
+      "comment": "税：顶部 2%/2%，安全栏却写 0%，对不上。庄家：开发手里没留仓，也没看到回购；开发资金来源钱包与 POLE 开发相同，疑似同一人连发两币。团队：推特上找不到人，没有实名。隐藏点：官网能打开，产品具体功能未核实；钓鱼钱包占 40.7%；开发 10M 枚持仓如何归零未核实。"
     },
     "ca:0x5576916a6a2cc04793ea82dbc4c526ac72e819de": {
       "score": 25,
@@ -963,9 +963,9 @@
       "comment": "标的：没有币；玩法：信号群聚合推广，不是新玩法。"
     },
     "ca:0x49c08c6bb912f512a467a2973fb93cb2c91436de": {
-      "score": 66,
+      "score": 63,
       "verdict": "观察",
-      "comment": "庄家：开发成本极低，$2.96K 拿到 10.23%，钓鱼钱包占 61.5%，卖盘多于买盘。团队：prop firm 业务真实运营，但团队完全匿名，无注册实体。隐藏点：官网能打开，具体产品未核实。"
+      "comment": "庄家：开发 10.23% 已全部转出归零（PnL +$226.7K，卖出 0 笔，去向未核实），钓鱼钱包占 65%。团队：prop firm 业务真实运营，但团队完全匿名，无注册实体。隐藏点：官网能打开，具体产品未核实；开发已无仓，托底预期消失。"
     },
     "kw:2126985848805884114": {
       "score": 48,
@@ -1733,9 +1733,9 @@
       "comment": "标的：无币可买，只是印度传统公司塔塔回购旧闻，与加密无关；玩法：传统股权回购，不是新玩法。"
     },
     "kw:2127089952684958061": {
-      "score": 60,
+      "score": 65,
       "verdict": "观察",
-      "comment": "玩法：发射台新机制，首小时 1% 手续费进链上金库、60 分钟到点引爆，半数市价买入销毁、半数做永久锁池，新东西；团队：作者 nostalgicgareth 化名，但 snorb、BullPad 等作品可验证；隐藏点：机制写在推文里很具体，但 usesupernova.bond 全网搜不到、上线时间未公布；标的：暂无币，等上线。"
+      "comment": "玩法：发射台新机制，首小时 1% 手续费进金库、60 分钟引爆一半销毁一半锁池，新东西；团队：作者 nostalgicgareth 化名，但 snorb、BullPad 等作品可验证；隐藏点：官网 usesupernova.bond 已上线、榜单读真实主网数据，但金库合约仍未部署，引爆目前只是模拟；标的：官网称有代币，合约地址未核实，等上线。"
     },
     "kw:2127089414463484268": {
       "score": 56,
@@ -1750,7 +1750,7 @@
     "ca:0x597e37295e8ee74d55969def5007dd5afb3a6b2a": {
       "score": 69,
       "verdict": "观察",
-      "comment": "税：顶部栏 3%/3%，审计栏却写 0%/0%，对不上。庄家：开发 1.36% 一股未卖，15 分钟一次的销毁真实发生，3 分钟前刚烧 42.5 万枚；前 70 名买家 49 人已清仓。团队：推特在，实名未核实。隐藏点：钓鱼钱包占 53.3%；合约未经第三方审计；HyperCore 升级未到，部分功能仍在等。"
+      "comment": "税：顶部栏 2.99%/2.99%，审计栏却写 0%/0%，对不上。庄家：开发 1.39% 一股未卖，总供应 975.7M 显示历史累计销毁约 24.3M 枚，但近 1 小时销毁未在页面确认；Top 10 侧栏 21.37% 与持有人页前十口径对不上。团队：推特在，实名未核实。隐藏点：钓鱼钱包占 52.4%；合约未经第三方审计；HyperCore 升级未到，部分功能仍在等。"
     },
     "ca:0x80683229ec30415e9e8007d6bcc25db60a3b8a69": {
       "score": 30,
@@ -1785,7 +1785,7 @@
     "ca:0x48e3620e58300cfa34db5fa7132e875aa26549f9": {
       "score": 69,
       "verdict": "观察",
-      "comment": "税：顶部 2%/2%，审计栏却写 0%/0%，对不上。庄家：宣称的 PoleBurner 回购销毁在 GMGN 上未见任何活动；开发持仓 0%，未见集中出货。团队：推特 @usepolemev 在，实名未核实。隐藏点：钓鱼钱包占 60%；协议收入 200K 的说法未核实；产品真实（MEV 密封拍卖+RPC 回扣），上线 3 天。"
+      "comment": "税：顶部 2%/2%，审计栏却写 0%/0%，对不上。庄家：宣称的 PoleBurner 回购销毁在 GMGN 上未见任何活动；开发曾买入 210.2M 枚（占供应 21%）后转出归零、持仓 0%，去向未核实；钓鱼钱包近期反复卖出。团队：推特 @usepolemev 在，实名未核实。隐藏点：钓鱼钱包占 56%；协议收入 200K 的说法未核实；产品真实（MEV 密封拍卖+RPC 回扣），上线 3 天。"
     },
     "kw:2127144859219681584": {
       "score": 62,
