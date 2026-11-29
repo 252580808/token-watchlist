@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 20:51:28",
+  "generated": "2026-11-29 20:56:16",
   "ca_list": [
     {
       "key": "ca:godscqtvgxk42bk5obvzbqhyurbzv6rthrxuaem3x61o",
@@ -33,17 +33,17 @@
       "symbol": "LORE",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GoDsCqTVGxK42bk5oBvZbqHyuRbZv6rTHrXuAem3X61o",
-      "mcap": 7678.0,
+      "mcap": 11565.0,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-29 20:48",
+      "time": "11-29 20:53",
       "author": "",
       "author_name": "",
-      "text": "开发者资助的钱包之前的最高价是600k",
+      "text": "由最近发送过millys的开发者制作",
       "zh": ""
     },
     {
@@ -2291,6 +2291,25 @@
   ],
   "keyword_list": [
     {
+      "key": "kw:2127023466243363319",
+      "ca": "",
+      "symbol": "小易🥷",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:第一个 · 入口：官网 zsf11221.github.io",
+      "source_url": "https://x.com/i/status/2127023466243363319",
+      "time": "11-29 20:54",
+      "author": "zsf11221",
+      "author_name": "小易🥷",
+      "text": "卧槽！ 现在利用AI开发小游戏竟然这么流畅了？？！ 最近用 Muse + GPT 做了一款中世纪暗黑奇幻风的像素游戏，叫《暗黑大陆酒馆》。目前第一个版本已经可以正常玩！ 快来体验！🎮 网页直接玩 PC端体验感更好哦~~ https://zsf11221.github.io/dark-tavern-v2/",
+      "zh": ""
+    },
+    {
       "key": "kw:2127016741012484403",
       "ca": "",
       "symbol": "堂妹",
@@ -2688,25 +2707,6 @@
       "author_name": "dd滴滴.base.eth",
       "text": "$O hit a new all-time high today, and a $99M runner is about to emerge from the @o1_exchange Launchpad. https://launch.o1.exchange/",
       "zh": "$O 今天创下历史新高，\n\n一款价值 9900 万美元的跑者即将从 @o1_exchange Launchpad 中诞生。\n\nhttps://launch.o1.exchange/"
-    },
-    {
-      "key": "kw:2126661060728168510",
-      "ca": "",
-      "symbol": "Greed AI",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:销毁 高:burn · 入口：官网 greed.today",
-      "source_url": "https://x.com/i/status/2126661060728168510",
-      "time": "11-28 20:54",
-      "author": "greedaitoday",
-      "author_name": "Greed AI",
-      "text": "Greed AI 正式上线 @BNBChain，由 @flapdotsh 驱动。 仅限 Binance Agentic Wallet Mint，首轮：0.002 BNB/份，9,000 份封顶。 满额后，Flap 创建 GREED 并内盘买入 8 亿枚：4.8 亿（60%）分给首轮用户，3.2 亿（40%）留作后续阶梯 Mint，另 2 亿用于流动性池。 后续 Mint：0.0025 BNB/份起，每 9,000 份涨 0.0005，最高 0.015。每笔进款 80% 买入销毁母币 GREED，20% 买入子币 sGREED 奖励质押者。 立即参与 👉 https://greed.today Greed AI is officially live on @BNBChain, powered by @flapdotsh. Minting is available only through Binance Agentic Wallet. Round 1: 0.002 BNB per share, capped at 9,000 shares. Once the round is full, Flap creates GREED and 800 million tokens are bought on the internal market: 480 million (60%) go to Round 1 participants, 320 million (40%) are reserved for future tiered Mints, and another 200 million go to the liquidity pool. Future tiered Mints start at 0.0025 BNB per share. The price rises by 0.0005 BNB every 9,000 shares, up to 0.015 BNB. Each payment uses 80% to buy and burn the mother token, GREED, and 20% to buy the child token, sGREED, for staker rewards. Join now 👉 https://greed.today",
-      "zh": "Greed AI 正式上线 @BNBChain，由 @flapdotsh 驱动。\n\n仅限 Binance Agentic Wallet Mint，首轮：0.002 BNB/份，9,000 份封顶。\n\n满额后，Flap 创建 GREED 并内盘买入 8 亿枚：4.8 亿（60%）分给首轮用户，3.2 亿（40%）留作后续阶梯 Mint，另 2 亿用于流动性池。\n\n后续 Mint：0.0025 BNB/份起，每 9,000 份涨 0.0005，最高 0.015。每笔进款 80% 买入销毁母币 GREED，20% 买入子币 sGREED 奖励质押者。\n\n立即参与 👉 https://greed.today\n\nGreed AI 已正式在 @BNBChain 上线，由 @flapdotsh 提供技术支持。\n\n仅可通过币安代理钱包进行铸币。\n\n第一轮：每股 0.002 BNB，上限为 9,000 股。\n\n一旦该轮融资完成，Flap 就会创建 GREED，并在内部市场购买 8 亿个代币：4.8 亿个（60%）分配给第一轮参与者，3.2 亿个（40%）预留给未来的分级铸造，另外 2 亿个进入流动性池。\n\n未来分级铸造的代币起价为每股 0.0025 BNB。每铸造 9,000 股，价格上涨 0.0005 BNB，最高可达每股 0.015 BNB。每次支付中，80% 用于购买并销毁母代币 GREED，20% 用于购买子代币 sGREED，作为质押者的奖励。\n\n立即加入 👉 https://greed.today"
     }
   ],
   "_已有评分对照": {
