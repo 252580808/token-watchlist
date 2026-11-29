@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 03:43:38",
+  "generated": "2026-11-30 03:46:58",
   "ca_list": [
     {
       "key": "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
@@ -33,17 +33,36 @@
       "symbol": "Kimchi",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE",
-      "mcap": 240007.0,
+      "mcap": 421161.0,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-30 03:41",
+      "time": "11-30 03:44",
       "author": "",
       "author_name": "",
-      "text": "?kimchi 开发者 tf",
+      "text": "卖了，因为我以为那是LARP，但它是真的",
+      "zh": ""
+    },
+    {
+      "key": "ca:0x48e3620e58300cfa34db5fa7132e875aa26549f9",
+      "ca": "0x48e3620e58300cfa34db5fa7132e875aa26549f9",
+      "symbol": "pole",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x48e3620e58300cfa34db5fa7132e875aa26549f9",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": 681,
+      "dev_count": 1,
+      "source": "主力池",
+      "source_url": "https://x.com/gem_insider/status/2127060296833364237",
+      "time": "11-30 03:43",
+      "author": "gem_insider",
+      "author_name": "",
+      "text": "picked up some $POLE here👀 | | POLE is a MEV infrastructure protocol on Elysium | | Pole tracks arbitrage and first-block activity, runs a sealed auction for transaction priority every minute, and lets users route swaps through its RPC to capture part of the backrun profit | | Part of the protocol’s revenue is sent to PoleBurner, which uses it to buy and burn $POLE | | one of the few Elysium project that has revenue sitting at 200k | | literally perfect setup. surely you're not gona fade it?! | | 0x48e3620e58300cfa34db5fa7132e875aa26549f9",
       "zh": ""
     },
     {
@@ -66,6 +85,25 @@
       "zh": ""
     },
     {
+      "key": "ca:fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab",
+      "ca": "fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab",
+      "symbol": "FAUCET",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
+      "mcap": 245844.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-30 03:36",
+      "author": "",
+      "author_name": "",
+      "text": "🔥🔥🔥",
+      "zh": ""
+    },
+    {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
       "ca": "2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
       "symbol": "BOPZOP",
@@ -82,25 +120,6 @@
       "author": "",
       "author_name": "",
       "text": "https://x.com/bopzopapp/status/2127114969212760538?a=FIfqIy0xV80v2tCwWkM&s=46",
-      "zh": ""
-    },
-    {
-      "key": "ca:e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
-      "ca": "e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
-      "symbol": "SS",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/E2EVwNGgkT6UHUEqpyeXkHBKAUVtTVESemohNrZngSC6",
-      "mcap": 46077.74137063199,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-30 03:13",
-      "author": "",
-      "author_name": "",
-      "text": "虽然 STEADY 已经创下新高，但我们仍然被低估。这是 STEADY 发射台的主要代币。这只是这个宝石达到 100k 的问题了。",
       "zh": ""
     },
     {
@@ -139,7 +158,7 @@
       "author": "Motier_crypto",
       "author_name": "",
       "text": "$STEADY 479K | AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT | | OKX wallet:t.co/k081MZALa3 | | Another launch platform with a differentiated mechanism has appeared on Solana: $STEADY. | | Built on Raydium LaunchLab, it directly targets three pain points: low-price chip grabbing in the internal market, developer dumping, and insufficient liquidity in the external market. | | ▪️ The internal market uses a flat price curve, with the price gap between the first and last buyers capped at no more than 1%, greatly reducing the cost advantage of front-running | | ▪️ A 140 SOL graduation threshold, with roughly half of the initial market cap injected into the liquidity pool as pairing capital at graduation | | ▪️ Developer allocation capped at 20%, locked for 30 days after graduation, then released linearly over 90 days | | ▪️ 0.25% of each trade's amount on other platform tokens is used to buy back and burn $STEADY, and 75% of its own trading fees also go toward buyback and burn | | The official page currently shows 5.21% of $STEADY's initial supply has been burned. The platform has also launched a developer competition with a weekly 50 SOL reward, and multiple ecosystem tokens have already completed graduation. | | What's worth watching next is whether the platform can produce its first ecosystem leader with real market influence. Once issuance volume and trading volume keep growing, $STEADY has a chance to capture the trading value of the entire launch platform through cross-token fees. | | DYOR",
-      "zh": ""
+      "zh": "$STEADY 479K | AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT | | OKX钱包:t.co/k081MZALa3 | | 另一个具有差异化机制的启动平台出现在Solana上：$STEADY。| | 基于 Raydium LaunchLab 构建，它直接针对三个痛点：在内部市场低价抢购芯片"
     },
     {
       "key": "ca:0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
@@ -197,25 +216,6 @@
       "author_name": "",
       "text": "Just spoke with the dev on tg, asked him to make the program idl's public. You can see all the onchain program instructions : | | docs.usepod.fun/addresses | | EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
       "zh": "刚刚和TG上的开发者聊了，让他把程序的idl文件公开。你可以看到所有链上程序的指令：| | docs.usepod.fun/addresses | | EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod"
-    },
-    {
-      "key": "ca:fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab",
-      "ca": "fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab",
-      "symbol": "FAUCET",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
-      "mcap": 122457.2699,
-      "liq": 15044.439,
-      "price": 0.0001,
-      "holders": 1039,
-      "dev_count": 1,
-      "source": "主力池",
-      "source_url": "https://x.com/VIP10089/status/2126932260721250642",
-      "time": "11-29 19:48",
-      "author": "VIP10089",
-      "author_name": "",
-      "text": "FAUCET 水龙头要起飞 | | LFG solana生态的新玩法 | | 跟@Sidoorxyz 有点关系 | | Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
-      "zh": ""
     },
     {
       "key": "ca:duqf15ttmz2wvdpg2pqqfrgkrg9ymcc84mjhphtno2a2",
