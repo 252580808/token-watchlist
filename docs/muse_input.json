@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 22:46:20",
+  "generated": "2026-11-29 22:51:14",
   "ca_list": [
     {
       "key": "ca:8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u",
@@ -376,9 +376,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
       "mcap": 122457.2699,
-      "liq": 20479.8126,
+      "liq": 16254.6506,
       "price": 0.0001,
-      "holders": 1149,
+      "holders": 1142,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/VIP10089/status/2126932260721250642",
@@ -1306,8 +1306,8 @@
       "symbol": "ICE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
-      "mcap": 1271189,
-      "liq": 138275.08,
+      "mcap": 1251184,
+      "liq": 136998.41,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2267,25 +2267,6 @@
       "author": "",
       "author_name": "",
       "text": "瑞犬与瑞犬配对在瑞上",
-      "zh": ""
-    },
-    {
-      "key": "ca:bradtxbr5wgstqrnlu54zvezfkdsz54sxnghq1ezsgx",
-      "ca": "bradtxbr5wgstqrnlu54zvezfkdsz54sxnghq1ezsgx",
-      "symbol": "brad",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/bradTXbR5wGStqRNLU54ZVeZfKdsZ54sXNgHQ1eZSGX",
-      "mcap": 3944.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-28 22:51",
-      "author": "",
-      "author_name": "",
-      "text": "请保护战壕",
       "zh": ""
     }
   ],
