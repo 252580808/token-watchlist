@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 23:36:11",
+  "generated": "2026-11-29 23:37:58",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-29 23:34",
+      "time": "11-29 23:36",
       "author": "",
       "author_name": "",
-      "text": "比axiom更好的终端",
+      "text": "看起来很坚固——自己判断。",
       "zh": ""
     },
     {
@@ -807,25 +807,6 @@
       "author_name": "Liam｜李阿木",
       "text": "$1 196K | ONE 发射台 ONE Launchpad 官推今天宣布，这套搭在 Flap（蝴蝶）上的公平预售发射台已在 BNB Chain（币安链）正式上线。 CA：0x76b76c4fa44dbd72482ecf2cc4fd8657d1227777 这个币名字叫 ONE，ticker 是 $1，链在 BSC（币安智能链），经 Flap 的 Pool Launch 发射。 官推 @one_launchpad 的定位是公平预售发射台：不走联合曲线，改用预售和订阅两种模式。口号是，One meme、One innovation、One safeguard、One launchpad，Just ONE is all you need。 官宣上线之后，订阅模式又先停了。订阅区要接入 Agent ID（代理身份）、做算力升级和重新审计，预售区不受影响；新的订阅项目暂停创建，已经上线的停止募资并自动退款，ONE 基金会再给补偿。升级完成后再接入 Agent ID 生态。 👑LIAM投研金狗群 https://conso.tg/c/liam",
       "zh": ""
-    },
-    {
-      "key": "kw:2126701794235752566",
-      "ca": "",
-      "symbol": "Finch中文",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:第一个 · 入口：官网 finchtech.ai",
-      "source_url": "https://x.com/i/status/2126701794235752566",
-      "time": "11-28 23:36",
-      "author": "FinchTechCN",
-      "author_name": "Finch中文",
-      "text": "🐦 Finch 新手必试 Agent｜每周 Agent 合集 刚接触 Finch？不妨从一个手头正需要解决的问题开始，体验专业 Agent 能做些什么。本期精选 4 款，一起来试试 👇 💬 Baidu AI Cloud General AI Agent 用常用语言提问、撰写文案或总结文本。 https://www.finchtech.ai/market/chips/agent-016ff796-247f-4e98-8f60-dcfb677fbc9e/run 🔎 SCOUT Corporate Market Research Assistant 基于公开财报、新闻等来源研究公司或市场，生成附带核查链接的结构化报告。 https://www.finchtech.ai/market/chips/agent-7f98d656-3525-4c34-bb25-42b8cb8d31f0/run 📊 FlowCredit Business Risk Intelligence 提供企业经营数据，评估证据完整度与经营风险，结果基于所提供的数据。 https://www.finchtech.ai/market/chips/agent-e96e9a01-50aa-4686-bd0e-1aa9cdfcf967/run ⚡ TRY TRY LOOK AI Monitor Agent 面向有经验的加密交易者：探索 CEX 与 DEX 套利工作流。DEX 交易需本地钱包签名，不保证收益。 https://www.finchtech.ai/market/chips/agent-0e64bbc4-9cc4-4beb-9ed4-36af4006eeaa/run 选择适合的场景，在 Finch 上体验第一个 Agent 吧 👋",
-      "zh": ""
     }
   ],
   "_已有评分对照": {
@@ -965,9 +946,9 @@
       "comment": "玩法：技术想法很新，数学理论跑通了主网代码，新东西；标的：没有币，没有可买的标的。"
     },
     "kw:2126808913244827841": {
-      "score": 60,
+      "score": 61,
       "verdict": "观察",
-      "comment": "玩法：AI 管金库的新玩法，手续费 100% 锁定五路分配；团队：作者 nostalgicgareth，化名，无实名，但有 BullPad 等多个可验证过往项目；隐藏点：页面坦承金库密钥在 keeper 手里，防提款程序未部署；标的：币还没上线，没有 CA。"
+      "comment": "玩法：AI 管金库的新玩法，手续费 100% 锁定五路分配；团队：作者 nostalgicgareth，化名，无实名，但有 BullPad 等多个可验证过往项目；隐藏点：合约地址已公布（76Sh…bpump），但币还没上线，金库未运作，防提款程序未部署；标的：地址已公布，币还没上线。"
     },
     "kw:2126762393309233457": {
       "score": 50,
@@ -1678,11 +1659,6 @@
       "score": 67,
       "verdict": "观察",
       "comment": "玩法：Hyperliquid 隐私永续层，新东西，Eclipse 已上线、股票永续 HIP-3 今天刚接，产品是真的，三天连发三个版本；团队：推特上找不到真人，完全匿名；隐藏点：HYPE 退出费回购销毁，但金库存款、真实交易量都没公开数据，开盘 62.4% 筹码集中在 72 个关联钱包；标的：已有币 UNSEEN（Elysium 0x6d15…2819）。"
-    },
-    "kw:2127057673732661616": {
-      "score": 42,
-      "verdict": "不碰",
-      "comment": "标的：有币但只是赌博 CA，池子仅 $2.8K、上线 20 分钟；玩法：Solana 富豪榜网站真实存在，但币却发在 Elysium 链上，对不上。"
     }
   }
 }
