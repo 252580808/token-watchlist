@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-30 01:15:56",
+  "generated": "2026-11-30 01:21:11",
   "ca_list": [
+    {
+      "key": "ca:0x7eb7765af4c83b7b76bb26ad5fa5eb3eec43ef45",
+      "ca": "0x7eb7765af4c83b7b76bb26ad5fa5eb3eec43ef45",
+      "symbol": "CEIDEON",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x7eb7765af4c83b7b76bb26ad5fa5eb3eec43ef45",
+      "mcap": 30876.056999999968,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · LucidityFNF",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "LucidityFNF",
+      "text": "",
+      "zh": ""
+    },
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
       "ca": "2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -40,10 +59,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-30 01:12",
+      "time": "11-30 01:15",
       "author": "",
       "author_name": "",
-      "text": "热度与Gorlock在一起了吗？",
+      "text": "开发团队交付 https://x.com/bopzopapp/status/2127088974447673446?a=C2sun2fXTSmVN_yeUQo&s=46",
       "zh": ""
     },
     {
@@ -129,9 +148,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
       "mcap": 122457.2699,
-      "liq": 14902.489,
+      "liq": 14216.7586,
       "price": 0.0001,
-      "holders": 1061,
+      "holders": 1054,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/VIP10089/status/2126932260721250642",
@@ -314,6 +333,44 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127089952684958061",
+      "ca": "",
+      "symbol": "nostalgicgareth",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad 高:burn · 入口：官网 usesupernova.bond",
+      "source_url": "https://x.com/i/status/2127089952684958061",
+      "time": "11-30 01:18",
+      "author": "Nostalgicgareth",
+      "author_name": "nostalgicgareth",
+      "text": "supernova is a launchpad where every coin's first hour is the whole game. a 1% trading fee streams into an on-chain vault for exactly 60 minutes. when the clock hits zero, the vault detonates. the share that fires scales with how hard the coin traded: 40% baseline, up to 100% at full fuse. half of that market-buys and burns supply, half is added as permanent locked liquidity. a big blast into a thin pool moves price the way real constant-product math says it should. so the first hour isn't just hype. it's measured, and it pays out into a burn and a floor. http://usesupernova.bond",
+      "zh": "超新星是一个启动平台，每个硬币的第一个小时就是整个游戏。\n\n1% 的交易费将流入链上金库，持续 60 分钟。\n\n当倒计时归零时，金库就会爆炸。\n\n触发事件的份额与该代币的交易活跃程度成正比：\n基准值为 40%，完全熔断时可达 100%。\n\n市场买入并销毁一半的供应，另一半则作为永久锁定流动性增加。\n向一个狭窄的水池中注入大量能量，其价格变化符合真实常数乘积数学的规律。\n\n所以第一小时并非只是炒作。\n它是经过计量的，最终会变成燃烧和地板。\n\nhttp://usesupernova.bond"
+    },
+    {
+      "key": "kw:2127089414463484268",
+      "ca": "",
+      "symbol": "Potato",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:burn · 入口：官网 argus.world",
+      "source_url": "https://x.com/i/status/2127089414463484268",
+      "time": "11-30 01:16",
+      "author": "rdbotato",
+      "author_name": "Potato",
+      "text": "founders vest their shares. token founders never had to. now they can. vesting is live on @Arguspad: whether you're launching a startup or a memecoin on @arc, release tokens over time, on a schedule set at launch, visible to anyone. until today a lock was a cliff or a burn. now it's a schedule you can read. one step closer to portal 9. http://argus.world",
+      "zh": "创始人需要自行归属其股份，而代币创始人则无需如此。\n\n现在他们可以了。@Arguspad 上的代币解锁功能已上线：无论您是在 @arc 上推出创业公司还是模因币，都可以按照上线时设定的时间表，分阶段释放代币，任何人都可以查看。\n\n直到今天，船闸还只是悬崖或溪流。现在，它变成了一份你可以阅读的时间表。\n\n离传送门9又近了一步。http://argus.world"
+    },
     {
       "key": "kw:2127082708119482739",
       "ca": "",
