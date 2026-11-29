@@ -1191,6 +1191,3787 @@
         "阿福是否有官方代币"
       ],
       "date": "2026-11-29"
+    },
+    "ca:avvxpcvph4ptj5urfhetpkdzyh8o4uw7cawua2mk8hft": {
+      "score": 58,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "LP已全烧",
+        "开发持仓存疑"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 21,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 17,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 12,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 8,
+          "max": 20
+        }
+      ],
+      "analysis": "GMGN页面核查 2026-11-29 20:53-20:54 CST：市值约$470K，流动性约$98.4K，24h成交约$856.6K，持有人1,921，代币1天，Raydium CPMM池。\n税2.05%/2.05%，LP 100%已烧，铸币权限已禁，无黑名单；前十持有人合计23.16%，狙击0.03%、内部人0%，捆绑3.5%。\n开发持仓两处数据对不上：右侧面板显示0.03%，持有人列表显示0%（买入$839.7、卖出$0）；钓鱼钱包占18.9%。官网 steadypad.fun、推特 @Steadypad_fun 均有。\n\nMuse短评：税2.05%、LP 100%已烧、铸币已禁；开发持仓两处数据对不上（面板0.03%/列表0%），钓鱼钱包占18.9%，团队推特在但无实名",
+      "comment": "税2.05%、LP 100%已烧、铸币已禁；开发持仓两处数据对不上（面板0.03%/列表0%），钓鱼钱包占18.9%，团队推特在但无实名",
+      "unverified": "团队是否实名未核实；开发真实持仓以页面两处不一致为准，未核实；RugCheck持有人数（5,024）与GMGN（1,921）不一致。"
+    },
+    "ca:e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6": {
+      "score": 44,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 15,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 13,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 10,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 6,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $26K，流动性 $20K，24h 成交 $76K，买 1118 / 卖 778。\n24h +6.5%，1h +73%，官网为 steadypad.fun 同系页面，推特 @slow_n__steady。\nRugCheck 报告为空，无持仓与权限数据。\n\nMuse短评：市值仅 $26K 且 1 小时暴涨 73%，纯跟风盘无独立产品",
+      "comment": "市值仅 $26K 且 1 小时暴涨 73%，纯跟风盘无独立产品",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:3rcsne9ma7bunqvwafz6tqofmrberevhv5o6rengdoom": {
+      "score": 28,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 10,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $5.8K，流动性 $4.1K，24h 成交 $140K，买 2931 / 卖 2249。\n24h -80.2%，1h -19.6%，无官网无社交账号，纯推文喊单。\n\nMuse短评：24h 已跌 80%，纯喊单 meme 无产品",
+      "comment": "24h 已跌 80%，纯喊单 meme 无产品",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:2pkrlvnkzmpf2oyw2mt9faqlrdvn7vmj9c8ihip9fkoh": {
+      "score": 24,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 9,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $3.4K，流动性 $3.3K，24h 成交 $58K，买 733 / 卖 879。\n24h -91.8%，无官网无社交账号，推文只有“its real”。\n\nMuse短评：24h 跌 92% 接近归零，纯喊单 meme 无产品",
+      "comment": "24h 跌 92% 接近归零，纯喊单 meme 无产品",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:5eahmbnxhqg9apsfhzxsbtbshwmfcwxx68e7sfm3jupx": {
+      "score": 18,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $2.5K，流动性未给出，24h 成交仅 $294，买 3 / 卖 4。\n24h -0.7%，无官网无社交账号，推文自称“不知道真假但要赌一把”。\n\nMuse短评：24h 仅 7 笔成交、基本没有流动性，无法交易",
+      "comment": "24h 仅 7 笔成交、基本没有流动性，无法交易",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:gzj1gmy3yttevn1dxoyvyw3jtdrl7ddbnud99kam9nyk": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $2.1K，流动性约 $94（RugCheck），24h 成交 $58K，买 1210 / 卖 936。\n24h -31.2%，无官网无社交账号。\nRugCheck：第一大户持仓 95.4%，创建者余额为 0，持有人 245。\n\nMuse短评：单一地址持仓 95.4%，筹码高度集中，随时可砸盘",
+      "comment": "单一地址持仓 95.4%，筹码高度集中，随时可砸盘",
+      "unverified": "税率、团队实名未核实"
+    },
+    "ca:pvaumusdgcaflwuzt3cxgyxu6duexdtp6yu6wd5gnvs": {
+      "score": 17,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $2.1K，流动性未给出，24h 成交 $2.2K，买 16 / 卖 14。\n24h -6.5%，无官网无社交账号，推文只有“这怎么可能这么低”。\n\nMuse短评：24h 仅 30 笔成交，基本没有流动性",
+      "comment": "24h 仅 30 笔成交，基本没有流动性",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:4mm3x5ps3pg2hwwxz4zksx31upgfoxbamsunzia7jtqd": {
+      "score": 24,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $2K，流动性未给出，24h 成交 $54K，买 1270 / 卖 963。\n24h -4.0%，无官网无社交账号，推文只有“我支持这个项目”。\n\nMuse短评：市值仅 $2K 的纯喊单 meme，无产品无团队信息",
+      "comment": "市值仅 $2K 的纯喊单 meme，无产品无团队信息",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:es5mzwsgez5hkqg8ge1e8j1zbb5zbiehncxat96qv5dj": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $2K，流动性未给出，24h 成交 $21K，买 265 / 卖 241。\n24h -8.9%，无官网无社交账号。\n\nMuse短评：市值仅 $2K、纯喊单 meme，无产品",
+      "comment": "市值仅 $2K、纯喊单 meme，无产品",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:3qcsnnkbnbxtmnlp9wwwleghpfps4zkko7fvtgdkblue": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $2K，流动性未给出，24h 成交 $19K，买 226 / 卖 255。\n24h -0.2%，卖盘多于买盘，无官网无社交账号。\n\nMuse短评：市值仅 $2K、卖盘多于买盘的纯喊单 meme",
+      "comment": "市值仅 $2K、卖盘多于买盘的纯喊单 meme",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:5zf6xu9xdb7qfg37zjrj7s7udwvjjhgliodrcjvvawdv": {
+      "score": 21,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $2K，流动性未给出，24h 成交 $36K，买 443 / 卖 602。\n24h -4.1%，卖盘明显多于买盘，无官网无社交账号。\n\nMuse短评：市值仅 $2K、卖盘压过买盘的纯喊单 meme",
+      "comment": "市值仅 $2K、卖盘压过买盘的纯喊单 meme",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:hmqeojggetcj3bvxmyruleocmj4lgynhjzvmrjywxugo": {
+      "score": 16,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $2K，流动性未给出，24h 成交 $3.3K，买 21 / 卖 26。\n24h -8.4%，无官网无社交账号，推文只有一个“lol”。\n\nMuse短评：24h 仅 47 笔成交，基本没有流动性",
+      "comment": "24h 仅 47 笔成交，基本没有流动性",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:93bcfvcxgczymmh8ninzi8cjlv1h5hsq1czx7uxfpawl": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $2K，流动性未给出，24h 成交 $21K，买 242 / 卖 250。\n24h -6.3%，无官网无社交账号；本批次内已有另一同名 PAWL。\n\nMuse短评：同名 PAWL 已有多个币，市值仅 $2K 的纯喊单 meme",
+      "comment": "同名 PAWL 已有多个币，市值仅 $2K 的纯喊单 meme",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:266edyjadt8zrnlkzvmmk2krpc3anbvmyjthv5yqzfg3": {
+      "score": 16,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $2K，流动性未给出，24h 成交 $4.3K，买 44 / 卖 86。\n24h -11.7%，卖盘近买盘两倍，无官网无社交账号。\n\nMuse短评：24h 仅 130 笔成交且卖盘占多数，无产品",
+      "comment": "24h 仅 130 笔成交且卖盘占多数，无产品",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:9phbllre556rxkdueqewvgtfrffqhqhkpg4xqzxnpcv9": {
+      "score": 19,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $2K，流动性未给出，24h 成交 $16K，买 129 / 卖 168。\n24h -51.2%，无官网无社交账号。\n\nMuse短评：24h 跌 51%，纯喊单 meme 无产品",
+      "comment": "24h 跌 51%，纯喊单 meme 无产品",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:bdu7ocnbb9kldvkabw9ajpqss44r7q2novltdecaart": {
+      "score": 21,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $2K，流动性未给出，24h 成交 $18K，买 358 / 卖 301。\n24h -19.5%，无官网无社交账号，推文称“网站做得很好”但无链接可核实。\n\nMuse短评：市值仅 $2K 的纯喊单 meme，所谓网站未核实",
+      "comment": "市值仅 $2K 的纯喊单 meme，所谓网站未核实",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:edeospywx9q68zugjrvatk7p85czfmnulv8dngwk1z9r": {
+      "score": 16,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $2K，流动性未给出，24h 成交 $2.4K，买 18 / 卖 27。\n24h -12.0%，无官网无社交账号。\n\nMuse短评：24h 仅 45 笔成交，基本没有流动性",
+      "comment": "24h 仅 45 笔成交，基本没有流动性",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:cityca4aqspmrzccnodpy9khrc3fzdwhzwt5smx7h2zq": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $2K，流动性未给出，24h 成交 $15K，买 244 / 卖 274。\n24h -7.0%，无官网无社交账号，推文称“每笔交易都是一次保险库尝试”但无产品可核实。\n\nMuse短评：市值仅 $2K 的纯喊单 meme，无产品",
+      "comment": "市值仅 $2K 的纯喊单 meme，无产品",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:stufwpaw8yhep4ccpbyjqpc7jjxnaa9vydy6blgqkqh": {
+      "score": 15,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $2K，流动性未给出，24h 成交 $2.4K，买 11 / 卖 18。\n24h -17.2%，无官网无社交账号。\n\nMuse短评：24h 仅 29 笔成交，基本没有流动性",
+      "comment": "24h 仅 29 笔成交，基本没有流动性",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:5bpxmml6xiqv7uxrb5zprmra7x3v2d6kmfxmmmgbbz3e": {
+      "score": 22,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $2K，流动性未给出，24h 成交 $26K，买 479 / 卖 413。\n24h -6.5%，无官网无社交账号。\n\nMuse短评：市值仅 $2K 的纯喊单 meme，无产品",
+      "comment": "市值仅 $2K 的纯喊单 meme，无产品",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:mono8rz95ysht4fauhhpzgu2dy2zmrq7xoog7ghgu3t": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $1.6K，流动性 $1.6K，24h 成交 $50K，买 1051 / 卖 1105。\n24h -94.8%，无官网无社交账号。\n\nMuse短评：24h 跌 95% 接近归零，纯喊单 meme",
+      "comment": "24h 跌 95% 接近归零，纯喊单 meme",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:gqzsep7ff2j4mmsnfgrql8ugksdbzvng3w7du8vvlh4w": {
+      "score": 19,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值 $1.2K，流动性 $2.4K，24h 成交 $36K，买 705 / 卖 635。\n24h -95.8%，无官网无社交账号；RugCheck 报告为空。\n本批次内已有另一同名 Cashr。\n\nMuse短评：24h 跌 96% 接近归零，且与另一同名 Cashr 撞名",
+      "comment": "24h 跌 96% 接近归零，且与另一同名 Cashr 撞名",
+      "unverified": "税率、团队实名、庄家行为未核实"
+    },
+    "ca:neardswawshb7tpbjsscfx5kt9qlpuc9kgoadspakzz": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值与成交额均未给出，24h 买 855 / 卖 598。\n无官网无社交账号，推文称“CEO 发布了一些关于这个的消息”但无链接可核实。\n\nMuse短评：无市值与成交额数据，无法核实池子真实规模",
+      "comment": "无市值与成交额数据，无法核实池子真实规模",
+      "unverified": "市值、流动性、成交额、税率、团队实名未核实"
+    },
+    "ca:6lngszrftsho7lnd522vpfkjtzswczz6x3s46qupmkid": {
+      "score": 17,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：市值与成交额均未给出，24h 买 53 / 卖 26。\n无官网无社交账号，推文称“已上线网页”但无链接可核实。\n\nMuse短评：无市值与成交额数据，24h 仅 79 笔成交",
+      "comment": "无市值与成交额数据，24h 仅 79 笔成交",
+      "unverified": "市值、流动性、成交额、税率、团队实名未核实"
+    },
+    "ca:8fgtyf6yt1m9dtppwdmgsgaazn39dfn382dvmedv7glr": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：Dexscreener 上查不到该 CA 的交易池，无市值、流动性、成交数据。\n\nMuse短评：Dexscreener 上查不到交易池，无法交易",
+      "comment": "Dexscreener 上查不到交易池，无法交易",
+      "unverified": "池子、税率、持仓、团队实名均未核实"
+    },
+    "ca:4m9fkcety6st9kk9teacvxnb1bcz3qy3rzeeaqzngmew": {
+      "score": 18,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：Dexscreener 上查不到该 CA 的交易池，无市值、流动性、成交数据。\n\nMuse短评：Dexscreener 上查不到交易池，无法交易",
+      "comment": "Dexscreener 上查不到交易池，无法交易",
+      "unverified": "池子、税率、持仓、团队实名均未核实"
+    },
+    "ca:2xzeohzmf8ca4eaasd5kti2gzei3a652vq9bn8fifqpg": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：Dexscreener 上查不到该 CA 的交易池，无市值、流动性、成交数据。\n\nMuse短评：Dexscreener 上查不到交易池，无法交易",
+      "comment": "Dexscreener 上查不到交易池，无法交易",
+      "unverified": "池子、税率、持仓、团队实名均未核实"
+    },
+    "ca:8jjwmdjfwirfgzqozfymgbrackxskvp6zhbj266floor": {
+      "score": 18,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：Dexscreener 上查不到该 CA 的交易池，无市值、流动性、成交数据。\n\nMuse短评：Dexscreener 上查不到交易池，无法交易",
+      "comment": "Dexscreener 上查不到交易池，无法交易",
+      "unverified": "池子、税率、持仓、团队实名均未核实"
+    },
+    "ca:9tmlpawcjzzigccqk8f4iavxi9rmro8evflv3yt3msxp": {
+      "score": 18,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:47 检查：Dexscreener 上查不到该 CA 的交易池，无市值、流动性、成交数据。\n\nMuse短评：Dexscreener 上查不到交易池，无法交易",
+      "comment": "Dexscreener 上查不到交易池，无法交易",
+      "unverified": "池子、税率、持仓、团队实名均未核实"
+    },
+    "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod": {
+      "score": 63,
+      "verdict": "观察",
+      "tags": [
+        "结论:观察",
+        "产品:OTC启动平台",
+        "LP已全烧"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 18,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 14,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 17,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 14,
+          "max": 20
+        }
+      ],
+      "analysis": "GMGN页面核查 2026-11-29 20:50-20:52 CST：市值约$55.3K，流动性约$16.5K，24h成交约$148.7K，持有人298，代币5小时，Raydium CPMM池。\n税1.3%/1.3%，LP 100%已烧，铸币权限已禁，无黑名单；前十持有人合计26.74%，开发钱包仅持0.02%，狙击0.02%、内部人0%。\n产品为OTC启动平台，官网 usepod.fun、文档与推特 @LaunchOnPod 均有；但钓鱼钱包占35.2%、捆绑钱包16.1%。\n\nMuse短评：税1.3%/1.3%、LP 100%已烧、铸币已禁；钓鱼钱包占35.2%偏高，捆绑16.1%，团队推特在但无实名",
+      "comment": "税1.3%/1.3%、LP 100%已烧、铸币已禁；钓鱼钱包占35.2%偏高，捆绑16.1%，团队推特在但无实名",
+      "unverified": "团队是否实名未核实；前十持有人各自占比页面未显示。"
+    },
+    "ca:57rlrpyjfjqtqsmpujpmlcoh3xffysx5dklnrjouiahm": {
+      "score": 35,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 12,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 9,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 9,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$26,030，24h成交约$36,641，24h买入259笔/卖出176笔，24h涨幅+1,061%。\n流动性未披露，Meteora DBC池子，无官网、无社媒链接。\n输入原文只有“这次的跑很艰难”，无任何产品描述。\n\nMuse短评：无官网、无社媒、无产品，纯喊单meme。",
+      "comment": "无官网、无社媒、无产品，纯喊单meme。",
+      "unverified": "流动性、税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:47p6y81cvucqfyguhhrjmyvphufkmtttyukxapb5ec1e": {
+      "score": 37,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 11,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 9,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 10,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 7,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$5,298，24h成交约$47,130，24h买入603笔/卖出367笔，24h涨幅+134%。\n流动性未披露，Meteora DBC池子，有官网 respawn.meme 与推特 @RespawnPad。\n输入称“几乎20%已锁定”，RugCheck未能生成报告，无法核实锁定情况。\n\nMuse短评：只有官网推特壳子、无产品，所谓20%锁定未核实。",
+      "comment": "只有官网推特壳子、无产品，所谓20%锁定未核实。",
+      "unverified": "税、铸币权限、LP锁定、团队实名、TOP持仓均未核实；RugCheck未能生成报告。"
+    },
+    "ca:dvavurcsl9h82jwpqfern5xuitgcvmtft56vhclkanza": {
+      "score": 31,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 10,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$3,138，24h成交约$18,391，24h买入218笔/卖出214笔，24h涨幅-5.2%。\nPump.fun盘，无官网、无社媒链接，1h成交几乎为零。\n输入原文连喊单者自己都在质疑GitHub上的CA是否合法。\n\nMuse短评：连喊单者自己都在质疑CA真假，无官网无社媒，纯meme。",
+      "comment": "连喊单者自己都在质疑CA真假，无官网无社媒，纯meme。",
+      "unverified": "税、铸币权限、LP锁定、团队、TOP持仓、官方CA真实性均未核实。"
+    },
+    "ca:bwqtsfqvxhtqqzs9fospk85txlv11gsrk2zigsld8spl": {
+      "score": 30,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 10,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$2,506，24h成交约$46,140，24h买入655笔/卖出548笔，24h涨幅-0.5%。\nPump.fun盘，无官网、无社媒链接，1h成交为零。\n输入原文只有“嗯，这很有趣”，无任何产品描述。\n\nMuse短评：无官网无社媒无产品，纯喊单meme。",
+      "comment": "无官网无社媒无产品，纯喊单meme。",
+      "unverified": "流动性、税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:4yhyztjkqwwqt8qgky39vj5pebutauxpxawytp85cduc": {
+      "score": 27,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 9,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$2,138，24h成交约$13,924，24h买入270笔/卖出223笔，24h涨幅+0.03%。\nPump.fun盘，无官网、无社媒链接，1h成交为零。\n输入原文只有“让我们出发 Miauuu”，无任何产品描述。\n\nMuse短评：市值仅两千美元的纯喊单猫meme，无产品无官网。",
+      "comment": "市值仅两千美元的纯喊单猫meme，无产品无官网。",
+      "unverified": "流动性、税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:72anxpbh3ar9d7sawc91gcxtp38enu5yhugbzaa12w8x": {
+      "score": 30,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 10,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$2,077，24h成交约$11,003，24h买入212笔/卖出188笔，24h涨幅-6.8%。\nPump.fun盘，无官网、无社媒链接。\n输入称持有可得$MURPH与$BTC交易费奖励、1%供应已发送，但无任何链接可核实。\n\nMuse短评：所谓交易费奖励无从核实，无官网无社媒，纯meme。",
+      "comment": "所谓交易费奖励无从核实，无官网无社媒，纯meme。",
+      "unverified": "流动性、税、铸币权限、LP锁定、团队、TOP持仓、奖励机制均未核实。"
+    },
+    "ca:73z1hyritmx4xikpggmvocjjdnpntymvgzhrokwxsale": {
+      "score": 28,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 9,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$2,016，24h成交约$23,858，24h买入391笔/卖出415笔，卖出多于买入，24h涨幅-1.4%。\nPump.fun盘，无官网、无社媒链接，1h成交为零。\n输入原文只有“现在就赌一把吧”，无任何产品描述。\n\nMuse短评：只有一句“赌一把”的喊单，无产品无官网。",
+      "comment": "只有一句“赌一把”的喊单，无产品无官网。",
+      "unverified": "流动性、税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:dceskk5d59grgz2ajhtgf7ls5jrxjjzjhqmvutiuouj5": {
+      "score": 31,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 10,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 6,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$2,002，24h成交约$12,489，24h买入220笔/卖出212笔，24h涨幅-21%。\nPump.fun盘，无官网、无社媒链接，1h成交几乎为零。\n输入称Solana团队做了ProofPay、持有者收益链上承诺，但无任何链接可核实。\n\nMuse短评：所谓链上收益承诺只是喊单文案，无官网无产品可核实。",
+      "comment": "所谓链上收益承诺只是喊单文案，无官网无产品可核实。",
+      "unverified": "流动性、税、铸币权限、LP锁定、团队、TOP持仓、产品真实性均未核实。"
+    },
+    "ca:688884udemaxnfdadmfswgh2a9hef7k1smn8tcbe6ygk": {
+      "score": 25,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 9,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$1,989，24h成交约$12,351，24h买入165笔/卖出159笔，24h涨幅-37.2%。\nPump.fun盘，无官网、无社媒链接，1h成交为零。\n输入原文只有“me fr”，无任何产品描述。\n\nMuse短评：无任何信息，只有一句“me fr”的喊单，纯空气meme。",
+      "comment": "无任何信息，只有一句“me fr”的喊单，纯空气meme。",
+      "unverified": "流动性、税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:ec9u9wsuy9ckrkmx2krhjmpwpvfh9roovcou9tqm4mfg": {
+      "score": 24,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$1,981，24h成交约$3,444，24h买入73笔/卖出69笔，24h涨幅+0.4%。\nPump.fun盘，无官网、无社媒链接，1h成交为零。\n输入称Eloncoin在付费广告投入数百万、这是付费推广，属付费喊单。\n\nMuse短评：付费推广的Elon蹭热meme，无产品无官网。",
+      "comment": "付费推广的Elon蹭热meme，无产品无官网。",
+      "unverified": "流动性、税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:laerybg9mknc2jb1bupk1y6rlk5hxlmpptmp16mhprk": {
+      "score": 23,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$1,978，24h成交约$3,282，24h买入26笔/卖出40笔，卖出多于买入，24h涨幅-11.8%。\nPump.fun盘，无官网、无社媒链接，1h成交为零。\n输入原文只有“LAERO 哈哈”，无任何产品描述。\n\nMuse短评：只有“哈哈”一句喊单，无产品无官网，成交极少。",
+      "comment": "只有“哈哈”一句喊单，无产品无官网，成交极少。",
+      "unverified": "流动性、税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:hridnswhf96jpxoskacyb61zd417abscudgkwsq3z5tf": {
+      "score": 24,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$1,973，24h成交约$3,518，24h买入24笔/卖出22笔，24h涨幅-11.9%。\nPump.fun盘，无官网、无社媒链接，1h成交为零。\n输入原文只有“这一个感觉不一样”，无任何产品描述。\n\nMuse短评：只有“感觉不一样”一句喊单，无产品无官网。",
+      "comment": "只有“感觉不一样”一句喊单，无产品无官网。",
+      "unverified": "流动性、税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:zitrdzembs2gd3scwmuuhstxwhksxw6usapgfqo1wza": {
+      "score": 22,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$1,970，24h成交约$2,301，24h买入16笔/卖出22笔，24h涨幅-17.2%。\nPump.fun盘，无官网、无社媒链接，1h成交为零。\n输入原文只有一个词“zitre”，无任何产品描述。\n\nMuse短评：只有名字一个词的喊单，无产品无官网。",
+      "comment": "只有名字一个词的喊单，无产品无官网。",
+      "unverified": "流动性、税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:fmerimq4ysfmdkkx2a5mnmmgbllrn98t6mhvhirqa1k6": {
+      "score": 22,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$1,969，24h成交约$1,990，24h买入11笔/卖出16笔，24h涨幅-6.3%。\nPump.fun盘，无官网、无社媒链接，1h成交为零。\n输入原文只有“这可能行得通”，无任何产品描述。\n\nMuse短评：只有“可能行得通”一句喊单，基本没有成交。",
+      "comment": "只有“可能行得通”一句喊单，基本没有成交。",
+      "unverified": "流动性、税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:8fcgzdfpvcyhzem6pbnz8pk2sdrd2v9j1sp5jzxiztcg": {
+      "score": 26,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 9,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$1,969，24h成交约$11,604，24h买入160笔/卖出201笔，卖出多于买入，24h涨幅-1%。\nPump.fun盘，无官网、无社媒链接，1h成交为零。\n输入原文称喊单者自己进去了、结果已经凉了。\n\nMuse短评：喊单者自己都说已经凉了，无产品无官网。",
+      "comment": "喊单者自己都说已经凉了，无产品无官网。",
+      "unverified": "流动性、税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:anon6lk588wynnnvpr7ygbwfoxy4lryaqe1wmsm6jjgx": {
+      "score": 28,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 9,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$1,968，24h成交约$13,388，24h买入212笔/卖出231笔，卖出多于买入，24h涨幅-6.8%。\nPump.fun盘，无官网、无社媒链接，1h成交为零。\n输入称这是给空白头像发帖者的匿名梗币，叙事本身就是匿名。\n\nMuse短评：匿名梗meme，无产品无官网，叙事就是匿名本身。",
+      "comment": "匿名梗meme，无产品无官网，叙事就是匿名本身。",
+      "unverified": "流动性、税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:cityqbf3ddererygrrpvdsuzk1ccyq7cr3h45kvwrxy": {
+      "score": 30,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 10,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$1,966，24h成交约$20,246且全部发生在1h内，24h买入250笔/卖出268笔，24h涨幅-5.2%。\nPump.fun盘，约20:24刚上线，无官网、无社媒链接。\nRugCheck报告：单一持有人占99.9%，仅40个持有人，铸币与冻结权限均已放弃。\n\nMuse短评：刚上线十几分钟的新盘，RugCheck显示单一持有人占99.9%，无官网无产品。",
+      "comment": "刚上线十几分钟的新盘，RugCheck显示单一持有人占99.9%，无官网无产品。",
+      "unverified": "税、LP锁定、团队实名未核实；RugCheck未提示风险但持仓极度集中。"
+    },
+    "ca:6xjxfpmuxxjhfahwrtzkjpad73vfy4ebfnnd6nnlfbzx": {
+      "score": 25,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 9,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$1,962，24h成交约$11,109，24h买入140笔/卖出148笔，24h涨幅-36.4%。\nPump.fun盘，无官网、无社媒链接，1h成交为零。\n输入原文只有“艺术币元！！！”，无任何产品描述。\n\nMuse短评：只有“艺术币”三个字的喊单，无产品无官网。",
+      "comment": "只有“艺术币”三个字的喊单，无产品无官网。",
+      "unverified": "流动性、税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:hapvbtcrjpuroqex8atdmbsoe5avla3qfpk1f9xqotzg": {
+      "score": 21,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$1,945，24h成交约$2,220，24h买入16笔/卖出13笔，24h涨幅-10.9%。\nPump.fun盘，无官网、无社媒链接，1h成交为零。\n输入原文只有一个词“Huge”，无任何产品描述。\n\nMuse短评：只有“Huge”一个词的喊单，基本没有成交。",
+      "comment": "只有“Huge”一个词的喊单，基本没有成交。",
+      "unverified": "流动性、税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:54gjvsrmqxpbcqeis8xqhexzk7gspj37h25neyhvvmtz": {
+      "score": 28,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 6,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$1,573，24h成交约$10,446，24h买入1,478笔/卖出1,071笔，24h涨幅+483%。\nMeteora DBC池子，有官网 solamiblockchain.com，但输入时市值约$30,138，现已大幅缩水。\nRugCheck报告：风险为LP大量未锁定、低流动性、LP提供者少；最大持有人占37.2%，铸币与冻结权限已放弃。\n\nMuse短评：RugCheck显示最大持有人占37%且LP未锁定，所谓奖励翻倍只是喊单文案。",
+      "comment": "RugCheck显示最大持有人占37%且LP未锁定，所谓奖励翻倍只是喊单文案。",
+      "unverified": "税、团队实名未核实；RugCheck已确认LP未锁定与持仓集中。"
+    },
+    "ca:3pgzftexhksa8qqmxacjx7w2satyubmog1wwnx7kff5f": {
+      "score": 24,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约$978，流动性约$1,923，24h成交约$27,054，24h买入526笔/卖出429笔，24h涨幅-95.2%。\nRaydium池子，无官网，只有一个推特帖子链接。\n输入为怀旧文案，称Raydium时代更好，无任何产品描述。\n\nMuse短评：只有一个推特帖子链接、无官网无产品，纯怀旧meme。",
+      "comment": "只有一个推特帖子链接、无官网无产品，纯怀旧meme。",
+      "unverified": "税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:anonscscqofr81zp6uc3ffbfabwstxxxrkpdd9gekmmg": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：Dexscreener上该CA市值、成交、涨幅均为空，仅有24h买入52笔/卖出51笔的交易笔数。\nPump.fun盘，无官网、无社媒链接。\n输入称“隐私匿名垫，在网站上发布了，并在X上”，但无任何链接可核实。\n\nMuse短评：Dexscreener上查不到市值与成交，所谓网站与X均无链接可核实。",
+      "comment": "Dexscreener上查不到市值与成交，所谓网站与X均无链接可核实。",
+      "unverified": "市值、流动性、税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:bidfcti6nbzfvfzq6ez9mukqpfujchsbxg5wqmjusync": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：Dexscreener上该CA市值、成交、涨幅均为空，仅有24h买入302笔/卖出286笔的交易笔数。\nPump.fun盘，无官网、无社媒链接。\n输入原文只有一句“克劳迪亚开发者？”，属猜测，无任何产品描述。\n\nMuse短评：Dexscreener上查不到市值与成交，只有一句“克劳迪亚开发者？”的猜测。",
+      "comment": "Dexscreener上查不到市值与成交，只有一句“克劳迪亚开发者？”的猜测。",
+      "unverified": "市值、流动性、税、铸币权限、LP锁定、团队、TOP持仓均未核实。"
+    },
+    "ca:8a9pqdjcljxym1l8pp4qpgk2v37uvfknwagv3nadu2mp": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：Dexscreener上查不到该CA的交易池，无市值、流动性与成交数据。\n输入称SPLIT奖励开发者与持有者，每笔交易0.40%分给创作者、0.40%分给持有者。\n无交易池即无法买卖，上述分润机制无从核实。\n\nMuse短评：Dexscreener上查不到交易池，无法买卖。",
+      "comment": "Dexscreener上查不到交易池，无法买卖。",
+      "unverified": "交易池、税、铸币权限、LP锁定、团队、TOP持仓、分润机制均未核实。"
+    },
+    "ca:3bug2wz3spmurxl5wsevic9x4ag9lkzn8n5vkkijtlny": {
+      "score": 18,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：Dexscreener上查不到该CA的交易池，无市值、流动性与成交数据。\n输入原文只有“新的Tek官方CA”一句。\n所谓官方CA无任何链接可核实。\n\nMuse短评：Dexscreener上查不到交易池，所谓官方CA无从核实。",
+      "comment": "Dexscreener上查不到交易池，所谓官方CA无从核实。",
+      "unverified": "交易池、税、铸币权限、LP锁定、团队、TOP持仓、官方身份均未核实。"
+    },
+    "ca:aqh3btvhip98ha8kvwh9an211dlgdbocxffcpcpcashr": {
+      "score": 18,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：Dexscreener上查不到该CA的交易池，无市值、流动性与成交数据。\n输入原文只有“目前对我来说，只有两样东西值得竞标。这是其中之一。”\n无任何产品、官网或社媒信息。\n\nMuse短评：Dexscreener上查不到交易池，无法买卖。",
+      "comment": "Dexscreener上查不到交易池，无法买卖。",
+      "unverified": "交易池、税、铸币权限、LP锁定、团队、TOP持仓、产品均未核实。"
+    },
+    "ca:apxdrnv3igpr3bkrhqxtg6ituhwydcvrnunkwbrqelmt": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：Dexscreener上查不到该CA的交易池，无市值、流动性与成交数据。\n输入原文只有“Element启动平台”一句。\n所谓启动平台无官网、无链接可核实。\n\nMuse短评：Dexscreener上查不到交易池，所谓启动平台无从核实。",
+      "comment": "Dexscreener上查不到交易池，所谓启动平台无从核实。",
+      "unverified": "交易池、税、铸币权限、LP锁定、团队、TOP持仓、产品均未核实。"
+    },
+    "ca:3lfdkgdng4qpennvcw1nk63xetwn8btb5rvug8ght3qi": {
+      "score": 15,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 5,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：Dexscreener上查不到该CA的交易池，无市值、流动性与成交数据。\n输入原文只有“瑞犬与瑞犬配对在瑞上”一句。\n无任何产品、官网或社媒信息。\n\nMuse短评：Dexscreener上查不到交易池，无法买卖。",
+      "comment": "Dexscreener上查不到交易池，无法买卖。",
+      "unverified": "交易池、税、铸币权限、LP锁定、团队、TOP持仓、产品均未核实。"
+    },
+    "ca:gpqw7afgghj7x3etz4p6mwdkg7eed4pjeqyvb5nshidd": {
+      "score": 18,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "池子枯竭"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 4,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 6,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约1.4万美元，流动性仅0.02美元\n24h成交仅0.25美元，买0笔/卖5笔，24h跌18.1%\n官网hidden1.xyz，推特@hidden1app\n\nMuse短评：池子只剩0.02美元，基本无法卖出",
+      "comment": "池子只剩0.02美元，基本无法卖出",
+      "unverified": "税率、持仓分布、团队实名均未核实"
+    },
+    "ca:diaxhgydtdupwkwn2dgnskwzg2nnhdwhhbyngsshf1wq": {
+      "score": 30,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微市值"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 9,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 6,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约5千美元，流动性未显示\n24h成交约8.7万美元，买1535笔/卖1194笔，24h涨152%\n无官网、无社媒；推文称“绿爪官推支持”，未核实\n\nMuse短评：纯喊单meme，无官网无社媒，产品未核实",
+      "comment": "纯喊单meme，无官网无社媒，产品未核实",
+      "unverified": "税率、持仓分布、团队实名、官推支持说法均未核实"
+    },
+    "ca:jj3h3zz7mvqru5eztdzk67yzt78agj3vylonpcksokb": {
+      "score": 26,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微市值"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约3.1千美元，流动性未显示\n24h成交约5.9万美元，买621笔/卖620笔，24h跌14.9%\n无官网、无社媒；推文蹭马斯克发帖\n\nMuse短评：蹭马斯克推文的纯meme，无官网无社媒",
+      "comment": "蹭马斯克推文的纯meme，无官网无社媒",
+      "unverified": "税率、持仓分布、团队实名均未核实"
+    },
+    "ca:h8ly9ihcwemc4dnq4fyymkgo8x9y1mks9macb4123hdc": {
+      "score": 24,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "暴跌"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 7,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约2.4千美元，流动性约2.2千美元\n24h成交约2.3万美元，买547笔/卖652笔，24h跌91.4%\n官网fill.fun，推特@JustFillFun\n\nMuse短评：24小时跌91%，只剩2千多美元市值，基本归零",
+      "comment": "24小时跌91%，只剩2千多美元市值，基本归零",
+      "unverified": "税率、持仓分布、团队实名、产品是否真实均未核实"
+    },
+    "ca:1ykdr9qcv6mrq8wgrwdx8qdfqfth2sragyqxxz9qcd": {
+      "score": 28,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微市值"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 7,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约2.1千美元，流动性未显示\n24h成交约4.9万美元，买819笔/卖562笔，24h涨6.6%\n官网barter.hot，推特@barterhot；推文称开发者上次币达亿级\n\nMuse短评：市值仅2千美元，所谓“上次亿级”开发者说法未核实",
+      "comment": "市值仅2千美元，所谓“上次亿级”开发者说法未核实",
+      "unverified": "税率、持仓分布、团队实名、开发者过往说法均未核实"
+    },
+    "ca:5et9t7engvnisvonkeery4cqdpynqokemwfr3jxi3woy": {
+      "score": 25,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微市值"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 7,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约2.1千美元，流动性未显示\n24h成交约7.2万美元，买1150笔/卖955笔，24h跌34.9%\n无官网、无社媒\n\nMuse短评：无官网无社媒的纯喊单meme，24小时跌35%",
+      "comment": "无官网无社媒的纯喊单meme，24小时跌35%",
+      "unverified": "税率、持仓分布、团队实名均未核实"
+    },
+    "ca:flkejst1xesrgsylhzuwysikztmslgeykhbebpwm4lzu": {
+      "score": 22,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微市值"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约2千美元，流动性未显示\n24h成交约2万美元，买206笔/卖182笔，24h涨0.3%\n无官网、无社媒\n\nMuse短评：市值仅2千美元、无官网无社媒的纯喊单meme",
+      "comment": "市值仅2千美元、无官网无社媒的纯喊单meme",
+      "unverified": "税率、持仓分布、团队实名均未核实"
+    },
+    "ca:5mffrrqbacapgdwvvjfm3h1wnqhoaltrehktxs3feagb": {
+      "score": 24,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微市值"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 6,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约2千美元，流动性未显示\n24h成交约1.6万美元，买253笔/卖222笔，24h跌4.3%\n官网gamball.fun，推特@Gamball_Fun\n\nMuse短评：市值仅2千美元的纯喊单meme，产品未核实",
+      "comment": "市值仅2千美元的纯喊单meme，产品未核实",
+      "unverified": "税率、持仓分布、团队实名、产品是否真实均未核实"
+    },
+    "ca:kqpa5xcjcau5zbzjvqvy5nybzynbqgxk3y333eckfun": {
+      "score": 22,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微市值"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约2千美元，流动性未显示\n24h成交约2.3万美元，买488笔/卖402笔，24h跌3.1%\n无官网、无社媒\n\nMuse短评：无官网无社媒、市值仅2千美元的纯喊单meme",
+      "comment": "无官网无社媒、市值仅2千美元的纯喊单meme",
+      "unverified": "税率、持仓分布、团队实名均未核实"
+    },
+    "ca:7oibt8gdxwkyxgmgtqtqwc77dcto4r9jw5bexkkzh76t": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微市值"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约2千美元，流动性未显示\n24h成交约1.2万美元，买237笔/卖212笔，24h跌11.7%\n无官网、无社媒\n\nMuse短评：市值仅2千美元、无任何官网社媒的纯喊单meme",
+      "comment": "市值仅2千美元、无任何官网社媒的纯喊单meme",
+      "unverified": "税率、持仓分布、团队实名均未核实"
+    },
+    "ca:mln5e1ndthujgku5t5jghtbme5qleey3qhyg9pyzxef": {
+      "score": 18,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "无成交"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 5,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约2千美元，流动性未显示\n24h成交约4.2千美元，买30笔/卖33笔，24h跌17%\n无官网、无社媒\n\nMuse短评：24小时成交仅4千美元，基本没有交易",
+      "comment": "24小时成交仅4千美元，基本没有交易",
+      "unverified": "税率、持仓分布、团队实名均未核实"
+    },
+    "ca:bradtxbr5wgstqrnlu54zvezfkdsz54sxnghq1ezsgx": {
+      "score": 22,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微市值"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约2千美元，流动性未显示\n24h成交约2.5万美元，买468笔/卖412笔，24h跌48.9%\n无官网、无社媒\n\nMuse短评：24小时跌49%、市值仅2千美元的纯喊单meme",
+      "comment": "24小时跌49%、市值仅2千美元的纯喊单meme",
+      "unverified": "税率、持仓分布、团队实名均未核实"
+    },
+    "ca:sen9djumfqwepxpun4c9jesngyulrl4ehrsgsmatxyl": {
+      "score": 16,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "无成交"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 5,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约2千美元，流动性未显示\n24h成交约2.6千美元，买17笔/卖14笔，24h跌9.2%\n无官网、无社媒\n\nMuse短评：24小时成交仅2千6百美元，基本没有交易",
+      "comment": "24小时成交仅2千6百美元，基本没有交易",
+      "unverified": "税率、持仓分布、团队实名均未核实"
+    },
+    "ca:uzyerwax5dkirqudli6grmcukfw9g6nimond6t4mpyc": {
+      "score": 16,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "无成交"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 5,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约2千美元，流动性未显示\n24h成交约2.2千美元，买16笔/卖20笔，24h跌12%\n无官网、无社媒\n\nMuse短评：24小时成交仅2千2百美元，基本没有交易",
+      "comment": "24小时成交仅2千2百美元，基本没有交易",
+      "unverified": "税率、持仓分布、团队实名均未核实"
+    },
+    "ca:oseehunar6drdczcawvmjzszkoi4kebcseh5h6x6kud": {
+      "score": 15,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "无成交"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 5,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 2,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约2千美元，流动性未显示\n24h成交约2.6千美元，买11笔/卖18笔，24h跌9.8%\n无官网、无社媒；推文只有一个青蛙表情\n\nMuse短评：一条青蛙表情就是全部内容，24小时成交仅2千6百美元",
+      "comment": "一条青蛙表情就是全部内容，24小时成交仅2千6百美元",
+      "unverified": "税率、持仓分布、团队实名均未核实"
+    },
+    "ca:5sqqpktfwhbtfez6p1wkhbeshmqxqqr1eb868bdrnqej": {
+      "score": 17,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "无成交"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 5,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约2千美元，流动性未显示\n24h成交约3.8千美元，买43笔/卖54笔，24h跌9.3%\n无官网、无社媒\n\nMuse短评：24小时成交仅4千美元、市值仅2千美元的纯喊单meme",
+      "comment": "24小时成交仅4千美元、市值仅2千美元的纯喊单meme",
+      "unverified": "税率、持仓分布、团队实名均未核实"
+    },
+    "ca:xlsxixescmatfxik6zfr4nbouxyav1zuuyj4uxjfcdq": {
+      "score": 23,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微市值"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约2千美元，流动性未显示\n24h成交约2.1万美元，买269笔/卖306笔，24h跌5.1%\n无官网、无社媒；RugCheck报告拉取失败\n\nMuse短评：无官网无社媒、市值仅2千美元的纯喊单meme",
+      "comment": "无官网无社媒、市值仅2千美元的纯喊单meme",
+      "unverified": "税率、持仓分布、团队实名均未核实"
+    },
+    "ca:3bocapaysqqwwpa9a2xtweeetuu9rdasnxenjtmuq3dl": {
+      "score": 24,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微市值"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约2千美元，流动性未显示\n24h成交约2.1万美元，买571笔/卖419笔，24h跌4.3%\n无官网、无社媒；推文只写“交易终端”\n\nMuse短评：所谓交易终端无官网无社媒可核实，市值仅2千美元",
+      "comment": "所谓交易终端无官网无社媒可核实，市值仅2千美元",
+      "unverified": "税率、持仓分布、团队实名、产品是否真实均未核实"
+    },
+    "ca:5ak7a3lnqgxva7rlrwg3sepdjvlhorddwjgpxk5fppxn": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "暴跌"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 5,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 6,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约1.8千美元，流动性约1.7千美元\n24h成交约2.3万美元，买374笔/卖461笔，24h跌93.8%\n无官网、无社媒；推文称AI代理做币、网站用Cloudflare\n\nMuse短评：24小时跌94%，只剩不到2千美元市值，基本归零",
+      "comment": "24小时跌94%，只剩不到2千美元市值，基本归零",
+      "unverified": "税率、持仓分布、团队实名、AI代理说法均未核实"
+    },
+    "ca:duqf15ttmz2wvdpg2pqqfrgkrg9ymcc84mjhphtno2a2": {
+      "score": 22,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "暴跌"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 5,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值约1.5千美元，流动性约2.7千美元\n24h成交约6.1万美元，买1666笔/卖1270笔，24h跌94.8%\n无官网、无社媒\n\nMuse短评：24小时跌95%、市值仅1千5百美元，基本归零",
+      "comment": "24小时跌95%、市值仅1千5百美元，基本归零",
+      "unverified": "税率、持仓分布、团队实名均未核实"
+    },
+    "ca:9ttpwerxuwomwf9by2a7ftm4b5pgbzcokyjl85vhdoor": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "池子枯竭"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 4,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值、流动性、成交均未显示\n24h买182笔/卖70笔；RugCheck评分3001，报Low Liquidity、流动性0美元\n持有人95个，创建者余额0；无官网、无社媒\n\nMuse短评：RugCheck报流动性为0美元，池子已空",
+      "comment": "RugCheck报流动性为0美元，池子已空",
+      "unverified": "税率、团队实名均未核实"
+    },
+    "ca:4blscjqcmzgprg3gkhxurqq8dglqsnkbzy5s7lym8gej": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "数据缺失"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 5,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值、流动性、成交均未显示\n24h买493笔/卖296笔；官网栏填的是比特币杂志术语页，非项目官网\n无项目社媒\n\nMuse短评：无真实官网、无市值无成交数据可核实，纯蹭名meme",
+      "comment": "无真实官网、无市值无成交数据可核实，纯蹭名meme",
+      "unverified": "税率、持仓分布、团队实名、真实市值均未核实"
+    },
+    "ca:2a68crvkhafhtzk3ov1rcfbhysfbhdlcm1rlysvvbhcj": {
+      "score": 21,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "数据缺失"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 5,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：市值、流动性、成交均未显示\n24h买575笔/卖424笔；推文称mert亲自赠送rings叙事的cashcat\n无官网、无社媒\n\nMuse短评：无市值无成交数据可核实，所谓名人赠送说法未核实",
+      "comment": "无市值无成交数据可核实，所谓名人赠送说法未核实",
+      "unverified": "税率、持仓分布、团队实名、名人赠送说法、真实市值均未核实"
+    },
+    "ca:2hz15rudktwceurwzzktrerck4qqziq2qbrkejkdfab1": {
+      "score": 22,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "无池子"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 7,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：Dexscreener上未找到可交易池子\n推文称将交易活动转化为自我增强流动性，用创作者费用买币并与SOL配对\n无市值、流动性、成交数据\n\nMuse短评：Dexscreener上找不到可交易池子，买不到",
+      "comment": "Dexscreener上找不到可交易池子，买不到",
+      "unverified": "池子、税率、持仓分布、团队实名、机制是否真实均未核实"
+    },
+    "ca:cbzqm16ydzadshq4apq9rfxkjcb7zybgvc8irjearmlz": {
+      "score": 18,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "无池子"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 5,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 6,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：Dexscreener上未找到可交易池子\n推文称“鲨鱼猫复兴”、回归传统\n无市值、流动性、成交数据\n\nMuse短评：Dexscreener上找不到可交易池子，买不到",
+      "comment": "Dexscreener上找不到可交易池子，买不到",
+      "unverified": "池子、税率、持仓分布、团队实名均未核实"
+    },
+    "ca:crakes4jae9t8wwk6luogg5zkf2bnczdju5dmryfosm2": {
+      "score": 17,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "无池子"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 5,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：Dexscreener上未找到可交易池子\n推文只说“对一种新概念进行赌博”，无任何细节\n无市值、流动性、成交数据\n\nMuse短评：Dexscreener上找不到可交易池子，买不到",
+      "comment": "Dexscreener上找不到可交易池子，买不到",
+      "unverified": "池子、税率、持仓分布、团队实名、新概念是什么均未核实"
+    },
+    "ca:gp3ea73e27rhwnatt7me6mvcuabqkgkwowcscsgwjepa": {
+      "score": 18,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "无池子"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 5,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 6,
+          "max": 20
+        }
+      ],
+      "analysis": "核查时间 2026-11-29 20:47 CST：Dexscreener上未找到可交易池子\n推文称Raydium吉祥物、常规发射实验室从未绑定\n无市值、流动性、成交数据\n\nMuse短评：Dexscreener上找不到可交易池子，买不到",
+      "comment": "Dexscreener上找不到可交易池子，买不到",
+      "unverified": "池子、税率、持仓分布、团队实名均未核实"
+    },
+    "ca:ikzec5dzkrcxx8j626aqwhqcrrtz4rfnsmvfd2spxmr": {
+      "score": 44,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "低流动性",
+        "隐私叙事未验证"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 16,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 12,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 11,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$11,035，流动性仅约$2,857（RugCheck），24h成交$105,471，24h涨+223%。\n24h买1,227笔/卖857笔，持有人312，铸币/冻结权限已撤销，RugCheck评分144（低流动性警告）。\n无官网、无社媒，所谓“门罗Sapling”隐私叙事无任何可验证产品。\n\nMuse短评：池子仅约2800美元，隐私叙事无任何可验证产品",
+      "comment": "池子仅约2800美元，隐私叙事无任何可验证产品",
+      "unverified": "税率、团队实名、隐私技术真实性未核实"
+    },
+    "ca:9kojwfzevfyjzr5ezctosyjbyh1hwcg5udtuyndfg8q3": {
+      "score": 36,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "政治meme",
+        "无产品"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 12,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 10,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 10,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$4,256，流动性未核实，24h成交$93,997，24h涨+36.4%。\n24h买1,308笔/卖1,005笔，无官网、无社媒，推文只有“等待催化剂”。\n纯政治meme，无产品。\n\nMuse短评：纯政治meme无产品无官网，市值仅4千美元",
+      "comment": "纯政治meme无产品无官网，市值仅4千美元",
+      "unverified": "税率、持仓分布、团队实名未核实"
+    },
+    "ca:3hztx1f8ixgszrv9a1e3fxj1gabyotw4zjiubsuudcty": {
+      "score": 28,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微盘meme",
+        "无产品"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 12,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$3,067，流动性未核实，24h成交$10,244，24h跌-26.7%。\n24h买124笔/卖124笔，无官网、无社媒。\n无产品，成交萎缩。\n\nMuse短评：市值仅3千美元、成交萎缩的无产品meme",
+      "comment": "市值仅3千美元、成交萎缩的无产品meme",
+      "unverified": "税率、持仓分布、团队实名未核实"
+    },
+    "ca:8jussrzwr1f373spmbspkpzgb7lgbhbqnnerhxq7bthb": {
+      "score": 31,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微盘meme",
+        "纯喊单"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 12,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$2,150，流动性未核实，24h成交$20,434，24h涨+7.8%。\n24h买323笔/卖234笔，无官网、无社媒，推文只有一句喊单。\n\nMuse短评：市值仅2千美元、无官网无社媒的纯喊单meme",
+      "comment": "市值仅2千美元、无官网无社媒的纯喊单meme",
+      "unverified": "税率、持仓分布、团队实名未核实"
+    },
+    "ca:6m2r2sirr8wsyjgywbvcbsazissqyhvcphyqkg5q9yuz": {
+      "score": 35,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微盘meme",
+        "竞猜玩法未验证"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 12,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 7,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$2,112，流动性未核实，24h成交$31,525，24h涨+0.6%。\n24h买571笔/卖505笔，无官网、无社媒。\n玩法是KOL竞猜、链上结算，但无任何可验证落地。\n\nMuse短评：市值仅2千美元，KOL竞猜玩法无任何可验证落地",
+      "comment": "市值仅2千美元，KOL竞猜玩法无任何可验证落地",
+      "unverified": "税率、持仓分布、团队实名、玩法落地未核实"
+    },
+    "ca:aydwxabdqahf1vw1cxfgpabl4mgzyeruycun3bjgy14e": {
+      "score": 33,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微盘meme",
+        "无产品信息"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 12,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 9,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 9,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$2,024，流动性未核实，24h成交$78,774，24h跌-0.6%。\n24h买1,502笔/卖1,244笔，无官网、无社媒，推文只有“Dex paid”。\n\nMuse短评：市值仅2千美元，除“Dex paid”外无任何产品信息",
+      "comment": "市值仅2千美元，除“Dex paid”外无任何产品信息",
+      "unverified": "税率、持仓分布、团队实名未核实"
+    },
+    "ca:flke14xjkagcknhvz9kizgoevaxycmnjirvjndwjtqad": {
+      "score": 31,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微盘meme",
+        "纯喊单"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 12,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$2,010，流动性未核实，24h成交$26,189，24h涨+0.3%。\n24h买455笔/卖438笔，无官网、无社媒。\n\nMuse短评：市值仅2千美元的纯喊单meme，无产品无官网",
+      "comment": "市值仅2千美元的纯喊单meme，无产品无官网",
+      "unverified": "税率、持仓分布、团队实名未核实"
+    },
+    "ca:62wklglegdx1bmdgvv6ljihefuuguheypw7c9u6flvmk": {
+      "score": 21,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "筹码高度集中",
+        "流动性枯竭"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$1,997，流动性仅$15（RugCheck），24h成交$117,235，24h涨+1.2%。\n24h买1,890笔/卖1,476笔，持有人272，第一持有人占99.21%，铸币权限已撤销。\n\nMuse短评：第一持有人占99.21%，筹码完全集中，随时可砸盘",
+      "comment": "第一持有人占99.21%，筹码完全集中，随时可砸盘",
+      "unverified": "税率、第一持有人身份、团队实名未核实"
+    },
+    "ca:9hrto9qsmpaxw4be9mpmgrqvnd6uts59hxcvlx8rblox": {
+      "score": 30,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "刚上线",
+        "无信息"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 11,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$1,985，流动性未核实，24h成交$32,904，全部集中在近1小时内（买594笔/卖479笔）。\n上线约1小时，无官网、无社媒，推文只有一个鲸鱼表情。\n\nMuse短评：刚上线1小时的无信息meme，24h成交全在1小时内",
+      "comment": "刚上线1小时的无信息meme，24h成交全在1小时内",
+      "unverified": "税率、持仓分布、团队实名未核实；RugCheck无报告"
+    },
+    "ca:7xpneqmpwwkw5w8wmsxcn51s9442t9mphfcdbn4p7u9e": {
+      "score": 25,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微盘meme",
+        "成交枯竭"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 11,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$1,978，流动性未核实，24h成交$5,664，24h跌-0.4%。\n24h买107笔/卖114笔，无官网、无社媒。\n\nMuse短评：市值2千美元、24h成交仅5千美元，基本没人交易",
+      "comment": "市值2千美元、24h成交仅5千美元，基本没人交易",
+      "unverified": "税率、持仓分布、团队实名未核实"
+    },
+    "ca:stou3bkhelsxfcqj7lw15x7njkurvujdrrokywn9eut": {
+      "score": 24,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微盘meme",
+        "成交枯竭"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 11,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$1,974，流动性未核实，24h成交$4,691，24h跌-10.6%。\n24h仅88笔交易，无官网、无社媒。\n\nMuse短评：市值2千美元、24h仅88笔交易，基本无人问津",
+      "comment": "市值2千美元、24h仅88笔交易，基本无人问津",
+      "unverified": "税率、持仓分布、团队实名未核实"
+    },
+    "ca:fp9dh4rkl7t2vsxpn3xz7q5vp7mqqjdbg2kp1h3etzp2": {
+      "score": 25,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微盘meme",
+        "卖多买少"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 11,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$1,972，流动性未核实，24h成交$5,842，24h跌-7.3%。\n24h买68笔/卖88笔，卖多买少，无官网、无社媒。\n\nMuse短评：市值2千美元、卖多买少的无产品meme",
+      "comment": "市值2千美元、卖多买少的无产品meme",
+      "unverified": "税率、持仓分布、团队实名未核实"
+    },
+    "ca:truhk2zqnvwr4yi2iqv6jwonvag7sj4wkkti2pjwrt5": {
+      "score": 24,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微盘meme",
+        "成交枯竭"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 11,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$1,970，流动性未核实，24h成交$5,354，24h跌-17.6%。\n24h买43笔/卖69笔，无官网、无社媒，推文只有一个表情。\n\nMuse短评：市值2千美元、24h仅112笔交易且跌17%，无人接盘",
+      "comment": "市值2千美元、24h仅112笔交易且跌17%，无人接盘",
+      "unverified": "税率、持仓分布、团队实名未核实"
+    },
+    "ca:bwspcycbhnk1svykcre33fnnkxr4jezgve38vmnvoooo": {
+      "score": 28,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微盘meme",
+        "卖多买少"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 12,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$1,969，流动性未核实，24h成交$24,214，24h跌-4.2%。\n24h买325笔/卖436笔，卖多买少，无官网、无社媒。\n\nMuse短评：市值2千美元、卖盘多于买盘的无产品meme",
+      "comment": "市值2千美元、卖盘多于买盘的无产品meme",
+      "unverified": "税率、持仓分布、团队实名未核实"
+    },
+    "ca:fuggz1sx8sqpcncdceuepzkbywgflodpjsnxqhvwwhfj": {
+      "score": 29,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微盘meme",
+        "纯梗"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 12,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$1,969，流动性未核实，24h成交$15,317，24h跌-5.4%。\n24h买225笔/卖270笔，无官网、无社媒。\n\nMuse短评：市值2千美元的纯梗meme，无产品无官网",
+      "comment": "市值2千美元的纯梗meme，无产品无官网",
+      "unverified": "税率、持仓分布、团队实名未核实"
+    },
+    "ca:cmbzie3f7x1ucmmaunpyfvysnwpa4sk75pahf4pw3n4f": {
+      "score": 32,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微盘meme",
+        "大跌"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 12,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$1,967，流动性未核实，24h成交$95,246，24h跌-38.0%。\n24h买1,661笔/卖1,397笔，无官网、无社媒。\n\nMuse短评：24h跌38%的青蛙meme，无产品无官网",
+      "comment": "24h跌38%的青蛙meme，无产品无官网",
+      "unverified": "税率、持仓分布、团队实名未核实"
+    },
+    "ca:fs88bnnrppefnnr4gv6d4wr6lz5wh3u3vsnfbbghrift": {
+      "score": 14,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "筹码完全集中",
+        "流动性枯竭"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 4,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$1,965，流动性几乎为零（RugCheck），24h成交$3,990，24h跌-6.3%。\n仅3个持有人，第一持有人占100%，铸币权限已撤销。\n\nMuse短评：仅3个持有人、第一持有人占100%，池子几乎为零",
+      "comment": "仅3个持有人、第一持有人占100%，池子几乎为零",
+      "unverified": "税率、团队实名未核实"
+    },
+    "ca:7ffqhyf5gecctfojdv5pe5m6wmdnzkeqdtrv8qampack": {
+      "score": 29,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微盘meme",
+        "纯喊单"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 12,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$1,959，流动性未核实，24h成交$20,022，24h跌-2.8%。\n24h买368笔/卖432笔，无官网、无社媒。\n\nMuse短评：市值2千美元的纯喊单meme，无产品无官网",
+      "comment": "市值2千美元的纯喊单meme，无产品无官网",
+      "unverified": "税率、持仓分布、团队实名未核实"
+    },
+    "ca:xtmeyjjrszannvmigyu8t5zzhcrf7wzctekyefpsolo": {
+      "score": 27,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "暴跌94%",
+        "归零边缘"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 10,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$1,693，流动性$1,665，24h成交$98,486，24h跌-94.3%。\n24h买883笔/卖1,021笔，官网solana0.com与推特存在。\n\nMuse短评：24h暴跌94%的归零边缘币，池子仅1.6千美元",
+      "comment": "24h暴跌94%的归零边缘币，池子仅1.6千美元",
+      "unverified": "税率、持仓分布、团队实名未核实"
+    },
+    "ca:fcmrzxopg78tjem4kq66jqj8yjfdsamwnet83fexvuqk": {
+      "score": 26,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "暴跌95%",
+        "归零边缘"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 10,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值$1,405，流动性$2,649，24h成交$65,049，24h跌-95.1%。\n24h买985笔/卖899笔，无官网、无社媒。\n\nMuse短评：24h暴跌95%的归零边缘币，池子仅2.6千美元",
+      "comment": "24h暴跌95%的归零边缘币，池子仅2.6千美元",
+      "unverified": "税率、持仓分布、团队实名未核实"
+    },
+    "ca:8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u": {
+      "score": 36,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "持有人集中",
+        "隐私应用未验证"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 14,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 7,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 7,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值未核实（Dexscreener无市值数据），流动性约$4,627（RugCheck），24h跌-43.1%。\n24h买717笔/卖514笔，持有人680，第一持有人占31.4%，铸币权限已撤销。\n官网nyxterm.xyz与推特存在，隐私应用定位，但真实用户未验证。\n\nMuse短评：第一持有人占31.4%、24h跌43%，产品真实性未核实",
+      "comment": "第一持有人占31.4%、24h跌43%，产品真实性未核实",
+      "unverified": "市值、24h成交、税率、团队实名未核实"
+    },
+    "ca:4wmhvjbevngsiwnfmuu353bsekdkfhcthfkmzzjxed3f": {
+      "score": 25,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "微盘meme",
+        "数据缺失"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 10,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：市值、流动性、24h成交均无数据（Dexscreener无数值）。\n24h买495笔/卖417笔，无官网、无社媒。\n\nMuse短评：无市值无成交数据的纯喊单meme，什么信息都没有",
+      "comment": "无市值无成交数据的纯喊单meme，什么信息都没有",
+      "unverified": "市值、流动性、税率、持仓分布、团队实名未核实"
+    },
+    "ca:dh9wujpmgldvahq6d3nagrark98afcbozhns8nncnlbv": {
+      "score": 20,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "无交易池",
+        "无法交易"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：Dexscreener上查不到交易池，无市值、流动性、成交数据。\n推文称“这是你的项目”，疑似与@3hree6ixhrs有关，但无法核实。\n\nMuse短评：Dexscreener上查不到交易池，无法交易",
+      "comment": "Dexscreener上查不到交易池，无法交易",
+      "unverified": "全部数据未核实"
+    },
+    "ca:httzm1kkvs9tq1i1th9crnjwzy7bvgxgarrn4ku9rray": {
+      "score": 18,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "无交易池",
+        "无法交易"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：Dexscreener上查不到交易池，无市值、流动性、成交数据。\n推文只有“Ca发布了”，无任何产品信息。\n\nMuse短评：Dexscreener上查不到交易池，无法交易",
+      "comment": "Dexscreener上查不到交易池，无法交易",
+      "unverified": "全部数据未核实"
+    },
+    "ca:aadx77rhvcimkzh26pfzznwv37sm3skbt8yyoauheg4r": {
+      "score": 18,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "无交易池",
+        "无法交易"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：Dexscreener上查不到交易池，无市值、流动性、成交数据。\n推文只有“他们发布了关于X的消息”，无任何产品信息。\n\nMuse短评：Dexscreener上查不到交易池，无法交易",
+      "comment": "Dexscreener上查不到交易池，无法交易",
+      "unverified": "全部数据未核实"
+    },
+    "ca:9sierdwh8gikfuhummntwxnk6zzehckmpeqohq57oskb": {
+      "score": 18,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "无交易池",
+        "无法交易"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：Dexscreener上查不到交易池，无市值、流动性、成交数据。\n推文只有“Ca发布了”，无任何产品信息。\n\nMuse短评：Dexscreener上查不到交易池，无法交易",
+      "comment": "Dexscreener上查不到交易池，无法交易",
+      "unverified": "全部数据未核实"
+    },
+    "ca:giupeeh93e5j5gqvgjb8v6rkx1guapr7zu2easpptx9q": {
+      "score": 18,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "无交易池",
+        "无法交易"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 3,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 3,
+          "max": 20
+        }
+      ],
+      "analysis": "2026-11-29 20:50 CST核查：Dexscreener上查不到交易池，无市值、流动性、成交数据。\n推文只有“万能币”，无任何产品信息。\n\nMuse短评：Dexscreener上查不到交易池，无法交易",
+      "comment": "Dexscreener上查不到交易池，无法交易",
+      "unverified": "全部数据未核实"
     }
   }
 }
