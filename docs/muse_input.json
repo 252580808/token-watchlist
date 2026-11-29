@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 20:01:07",
+  "generated": "2026-11-29 20:03:41",
   "ca_list": [
     {
       "key": "ca:fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab",
@@ -159,25 +159,6 @@
       "author_name": "",
       "text": "$Vicewire brings GTA VI into the crypto world. | | A custom GTA VI PC build where real SOL powers the in-game economy, with on-chain payments and the ability to launch coins directly from the in-game phone. | | Gaming and crypto coming together in a unique way. The concept is definitely worth watching. | | CA: | viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6 | | Chart: | t.co/T1Q1UUH2yC | | GitHub: | t.co/j9ZkE4Devn | | DYOR & NFA.",
       "zh": "Vicewire将GTA VI带入加密货币世界。| | 一个定制的GTA VI PC构建，其中真实的SOL为游戏内的经济提供动力，支持链上支付，并能够直接从游戏手机中启动代币。| | 游戏和加密货币以一种独特的方式结合在一起。这个概念绝对值得一看。"
-    },
-    {
-      "key": "ca:0xfd2af9a725c049d304701f4f5e7a84d9b9f79b42",
-      "ca": "0xfd2af9a725c049d304701f4f5e7a84d9b9f79b42",
-      "symbol": "CORES",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0xfd2af9a725c049d304701f4f5e7a84d9b9f79b42",
-      "mcap": 13323.130999999987,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · LucidityFNF",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "LucidityFNF",
-      "text": "",
-      "zh": ""
     }
   ],
   "keyword_list": [
