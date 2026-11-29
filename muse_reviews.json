@@ -5373,6 +5373,42 @@
    "analysis": "nv1（nv-1 agents），Pump.fun 池子，2026-11-29 22:23:55 建池，检查时约 5 分钟大。推文只有一句喊单「去到 1m」，无官网、无产品、无团队信息。检查时市值约 $2,015，约 3 分钟前看板记录 $9,121，短时间内跌去约 78%；24h 成交约 $18,325，买 278 笔、卖 279 笔，买卖几乎对半。RugCheck 未返回报告（太新未收录）。\n\nMuse短评：上线几分钟就从约 $9,121 跌到约 $2,000，纯喊单壳子，无产品、无团队可查。",
    "unverified": "开发者历史、捆绑钱包、持仓分布、税率未核实（RugCheck 未收录，Dexscreener 未提供持仓数据）。",
    "comment": "上线几分钟就从约 $9,121 跌到约 $2,000，纯喊单壳子，无产品、无团队可查。"
+  },
+  "kw:2127050021636121066": {
+   "score": 56,
+   "verdict": "不碰",
+   "tags": [
+    "关键词入口",
+    "老项目",
+    "回购销毁"
+   ],
+   "date": "2026-11-29",
+   "items": [
+    {
+     "name": "来源",
+     "score": 17,
+     "max": 25
+    },
+    {
+     "name": "叙事",
+     "score": 15,
+     "max": 25
+    },
+    {
+     "name": "可验证性",
+     "score": 16,
+     "max": 25
+    },
+    {
+     "name": "热度",
+     "score": 8,
+     "max": 25
+    }
+   ],
+   "analysis": "推文作者 Liam Visionary 就是 HivemindOS 的作者（官网域名 hivemindos.liamvisionary.com、文档站 liamvisionary.github.io 均为其名下）。HivemindOS 是 AI 智能体操作系统：付费应用（Copytrader、SuperAgent API 等）+ HiveVerse 游戏世界（钓鱼、建家、交易）。这条推文只是 HiveVerse 里 Hivepunk 区的钓鱼德比更新（每周日比赛、赢 1500 nectar），不是新模式、新资产发行。\n回购机制经官网文档核实是真的：每项付费服务收入的 15% 每周在 Base 上回购 HIVE 并销毁（2026-09-30 起），官网称已回购 2.2719 亿、销毁 29.9 亿，每笔有公开账本；HiveVerse 房屋升级收入 40% 进回购销毁、40% 进 HivePunks 奖池。\n标的：HIVE 已有币，Base 链 0xA382c83e2a3B79368f372c2EB9b6925ffAf45bA3（官网公布，与 Dexscreener 一致）；2026-11-29 22:50 Dexscreener：市值约 $8.3 万、流动性约 $5.8 万、24h 成交仅 $935、h24 -5.83%，交易极冷。\n团队：化名，有真实产品、文档和公开回购账本可查，实名未核实。\n\nMuse短评：玩法：老项目的新内容更新——HivemindOS 是 AI 智能体操作系统+HiveVerse 游戏世界，这条只是钓鱼德比活动，不是新模式新资产；团队：Liam Visionary 是项目作者，化名但产品、文档、回购账本都可查，实名未核实；隐藏点：15% 付费收入每周回购 HIVE 并销毁，官网账本可查，但这条推文本身不产生新买盘；标的：已有币 HIVE，可买但交易极冷。",
+   "unverified": "Liam Visionary 真实姓名；回购账本最新一笔执行情况；HiveVerse 实际活跃用户数。",
+   "comment": "玩法：老项目的新内容更新——HivemindOS 是 AI 智能体操作系统+HiveVerse 游戏世界，这条只是钓鱼德比活动，不是新模式新资产；团队：Liam Visionary 是项目作者，化名但产品、文档、回购账本都可查，实名未核实；隐藏点：15% 付费收入每周回购 HIVE 并销毁，官网账本可查，但这条推文本身不产生新买盘；标的：已有币 HIVE，可买但交易极冷。",
+   "team_status": "checked_pseudonymous"
   }
  }
 }
