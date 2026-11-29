@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-30 01:46:15",
+  "generated": "2026-11-30 01:48:51",
   "ca_list": [
+    {
+      "key": "ca:e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
+      "ca": "e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
+      "symbol": "SS",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/E2EVwNGgkT6UHUEqpyeXkHBKAUVtTVESemohNrZngSC6",
+      "mcap": 46077.74137063199,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-30 01:46",
+      "author": "",
+      "author_name": "",
+      "text": "稳定的启动平台竞赛，这个币到目前为止是第一名。",
+      "zh": ""
+    },
     {
       "key": "ca:avvxpcvph4ptj5urfhetpkdzyh8o4uw7cawua2mk8hft",
       "ca": "avvxpcvph4ptj5urfhetpkdzyh8o4uw7cawua2mk8hft",
@@ -63,25 +82,6 @@
       "author": "",
       "author_name": "",
       "text": "Giga和被低估的",
-      "zh": ""
-    },
-    {
-      "key": "ca:e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
-      "ca": "e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
-      "symbol": "SS",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/E2EVwNGgkT6UHUEqpyeXkHBKAUVtTVESemohNrZngSC6",
-      "mcap": 46077.74137063199,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-30 01:33",
-      "author": "",
-      "author_name": "",
-      "text": "慢慢稳稳地赢得比赛",
       "zh": ""
     },
     {
@@ -1727,6 +1727,11 @@
       "score": 60,
       "verdict": "观察",
       "comment": "税：顶部栏 2%/2%，审计栏却写 0%/0%，对不上。庄家：开发者现持 0%（是否卖出未核实），前 70 名买家 57 个已全卖、仅剩 11.29%，近 5 分钟净卖出、无回购。团队：推特 @Ceideon 在，但找不到真人、无实名。隐藏点：产品是真的（四个 Elysium 场所收益率实时排行工具、官网可跑）；但币本身按官网说法不承诺任何回报、不分红；钓鱼仅 3.3%、LP 已烧 95%。"
+    },
+    "ca:0x597e37295e8ee74d55969def5007dd5afb3a6b2a": {
+      "score": 69,
+      "verdict": "观察",
+      "comment": "税：顶部栏 3%/3%，审计栏却写 0%/0%，对不上。庄家：开发 1.36% 一股未卖，15 分钟一次的销毁真实发生，3 分钟前刚烧 42.5 万枚；前 70 名买家 49 人已清仓。团队：推特在，实名未核实。隐藏点：钓鱼钱包占 53.3%；合约未经第三方审计；HyperCore 升级未到，部分功能仍在等。"
     }
   }
 }
