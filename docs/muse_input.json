@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-30 01:21:11",
+  "generated": "2026-11-30 01:26:02",
   "ca_list": [
+    {
+      "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
+      "ca": "2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
+      "symbol": "BOPZOP",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX",
+      "mcap": 183847.12,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-30 01:24",
+      "author": "",
+      "author_name": "",
+      "text": "Praying",
+      "zh": ""
+    },
     {
       "key": "ca:0x7eb7765af4c83b7b76bb26ad5fa5eb3eec43ef45",
       "ca": "0x7eb7765af4c83b7b76bb26ad5fa5eb3eec43ef45",
@@ -44,25 +63,6 @@
       "author": "",
       "author_name": "LucidityFNF",
       "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
-      "ca": "2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
-      "symbol": "BOPZOP",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX",
-      "mcap": 183847.12,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-30 01:15",
-      "author": "",
-      "author_name": "",
-      "text": "开发团队交付 https://x.com/bopzopapp/status/2127088974447673446?a=C2sun2fXTSmVN_yeUQo&s=46",
       "zh": ""
     },
     {
@@ -299,8 +299,8 @@
       "symbol": "ICE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
-      "mcap": 1220508,
-      "liq": 137509.55,
+      "mcap": 1390581,
+      "liq": 147621.6,
       "price": null,
       "holders": null,
       "dev_count": null,
