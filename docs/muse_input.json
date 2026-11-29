@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-30 02:17:55",
+  "generated": "2026-11-30 02:21:03",
   "ca_list": [
+    {
+      "key": "ca:e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
+      "ca": "e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
+      "symbol": "SS",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/E2EVwNGgkT6UHUEqpyeXkHBKAUVtTVESemohNrZngSC6",
+      "mcap": 46077.74137063199,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-30 02:19",
+      "author": "",
+      "author_name": "",
+      "text": "Steady 一定会达到数百万！SS 目前是主要币种。SS 爆发只是时间问题！",
+      "zh": ""
+    },
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
       "ca": "2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -44,25 +63,6 @@
       "author": "",
       "author_name": "",
       "text": "看看我的作品。不会低于百万就卖掉。PONS在发布时也遇到了同样的问题，每个人都开始恶意中伤...剩下的就是历史了。",
-      "zh": ""
-    },
-    {
-      "key": "ca:e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
-      "ca": "e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6",
-      "symbol": "SS",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/E2EVwNGgkT6UHUEqpyeXkHBKAUVtTVESemohNrZngSC6",
-      "mcap": 46077.74137063199,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-30 02:14",
-      "author": "",
-      "author_name": "",
-      "text": "超早入场，从费用中稳定回购 🚀",
       "zh": ""
     },
     {
