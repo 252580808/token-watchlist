@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 18:41:46",
+  "generated": "2026-11-29 18:45:24",
   "ca_list": [
     {
       "key": "ca:0x4643d8eaa4adc2ce361331b831ea6335742a29a1",
@@ -181,6 +181,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2126989983081009203",
+      "ca": "",
+      "symbol": "🔝芒种金狗👑",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:第一个 · 入口：官网 toutiao.com",
+      "source_url": "https://x.com/i/status/2126989983081009203",
+      "time": "11-29 18:41",
+      "author": "MangZGW_WEB3",
+      "author_name": "🔝芒种金狗👑",
+      "text": "大角度!!! oppo联合火山引擎，中国信息院，西安交通大学推出全球第一款AI链!云-信-链! 还没被发射！ 行业内第一个“AI服务去中心化验证能力”——用户能自己核验AI云服务的安全性，链上数据由多方共同维护。 新闻链接: https://www.toutiao.com/article/7712409019222065698/?&source=m_redirect 官网：https://proof.trustpcc.com",
+      "zh": ""
+    },
     {
       "key": "kw:2126985848805884114",
       "ca": "",
