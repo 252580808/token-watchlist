@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 21:51:15",
+  "generated": "2026-11-29 21:54:03",
   "ca_list": [
     {
       "key": "ca:bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm",
@@ -3519,6 +3519,11 @@
       "score": 28,
       "verdict": "不碰",
       "comment": "池子只剩 15 美元流动性，Dexscreener 查不到交易对，基本卖不出去。"
+    },
+    "kw:2127035909086360042": {
+      "score": 46,
+      "verdict": "不碰",
+      "comment": "标的：没有币可买——这是 Google 封号风险提醒，不是代币；玩法：Antigravity 接第三方工具触发封号是真风险，但不是新玩法、新资产发行。"
     }
   }
 }
