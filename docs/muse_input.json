@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 20:22:54",
+  "generated": "2026-11-29 20:26:14",
   "ca_list": [
     {
       "key": "ca:fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab",
@@ -90,8 +90,8 @@
       "symbol": "ICE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
-      "mcap": 1421456,
-      "liq": 144024.66,
+      "mcap": 1356644,
+      "liq": 140623.68,
       "price": null,
       "holders": null,
       "dev_count": null,
