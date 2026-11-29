@@ -25,27 +25,8 @@
       }
     }
   },
-  "generated": "2026-11-30 04:24:32",
+  "generated": "2026-11-30 04:26:46",
   "ca_list": [
-    {
-      "key": "ca:fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab",
-      "ca": "fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab",
-      "symbol": "FAUCET",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
-      "mcap": 245844.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-30 04:20",
-      "author": "",
-      "author_name": "",
-      "text": "Send it",
-      "zh": ""
-    },
     {
       "key": "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
       "ca": "adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
@@ -59,10 +40,29 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-30 04:19",
+      "time": "11-30 04:23",
       "author": "",
       "author_name": "",
-      "text": "Lame",
+      "text": "@[Kimchi](ea1951bf-9885-4dca-9f28-82830824ce3c) 开发者 5% 他有",
+      "zh": ""
+    },
+    {
+      "key": "ca:fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab",
+      "ca": "fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab",
+      "symbol": "FAUCET",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
+      "mcap": 245844.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-30 04:23",
+      "author": "",
+      "author_name": "",
+      "text": "现在持有者也可以在龙头网站上申请奖励。查看Cupsey分享的链接。",
       "zh": ""
     },
     {
