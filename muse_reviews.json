@@ -1,0 +1,15 @@
+{
+  "_说明": "Muse 评分文件：给每个 CA精选/关键词推文打分和写评论。key 格式：ca:<CA地址> 或 kw:<推文ID>。score 1-10，comment 中文简洁。",
+  "_看板数据": "https://ca-hot-rank.pages.dev/muse_input.json （Muse 请读这个文件了解当前 CA 和关键词）",
+  "_提交方式": "把你的评分填到 reviews 里，把这个文件保存到 GitHub 仓库的同名文件 muse_reviews.json（main 分支）。看板每5分钟自动拉取显示。",
+  "reviews": {
+    "ca:0xe7f2fd9c17ec5488358d41b44e5526f748e0063a": {
+      "score": 8,
+      "comment": "示例：创始人实名，链上活跃，建议重点跟踪"
+    },
+    "kw:1234567890123456789": {
+      "score": 6,
+      "comment": "示例：新项目入口清晰，但团队匿名，观察"
+    }
+  }
+}
