@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 19:56:06",
+  "generated": "2026-11-29 19:57:55",
   "ca_list": [
     {
       "key": "ca:fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab",
@@ -82,25 +82,6 @@
       "author": "",
       "author_name": "LucidityFNF",
       "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x342e41d710b7e03a18cbe0feadb356884a673a0f",
-      "ca": "0x342e41d710b7e03a18cbe0feadb356884a673a0f",
-      "symbol": "VELUM",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x342e41d710b7e03a18cbe0feadb356884a673a0f",
-      "mcap": null,
-      "liq": 7599.6729,
-      "price": null,
-      "holders": 100,
-      "dev_count": 2,
-      "source": "主力池",
-      "source_url": "https://x.com/Aaron0x666/status/2126660905522151708",
-      "time": "11-29 10:01",
-      "author": "Aaron0x666",
-      "author_name": "Aaron何川池",
-      "text": "elysium新出来的好东西 无脑上 | 0x342e41d710b7e03a18cbe0feadb356884a673a0f",
       "zh": ""
     },
     {
