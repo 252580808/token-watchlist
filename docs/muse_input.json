@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 03:01:47",
+  "generated": "2026-11-30 03:03:37",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-30 02:59",
+      "time": "11-30 03:01",
       "author": "",
       "author_name": "",
-      "text": "https://x.com/bopzopapp/status/2127114969212760538?a=QLTL4kUy1Ch8W9xyVDg&s=19 哇，像insa吗？",
+      "text": "感谢这次回调",
       "zh": ""
     },
     {
@@ -1756,6 +1756,21 @@
       "score": 30,
       "verdict": "不碰",
       "comment": "上线约 2 小时即跌 98%、市值只剩约 $4.8K，池子基本归零。"
+    },
+    "ca:0x2bd43bc379b8e845fc075f9383ffdd652c1fb24c": {
+      "score": 34,
+      "verdict": "不碰",
+      "comment": "无产品、无团队可查的纯 meme，推文除了一句脏话外没有任何项目信息。"
+    },
+    "kw:2127111671575351686": {
+      "score": 24,
+      "verdict": "不碰",
+      "comment": "标的：无币可买，只是洛杉矶山火疏散新闻，关键词 burn 误触，与加密无关。"
+    },
+    "kw:2127112262783770748": {
+      "score": 60,
+      "verdict": "观察",
+      "comment": "玩法：自建 Uniswap v4 发射台已上线 Base，创作者拿 80% 手续费、流动性永久锁定，$QUADRA 手续费进 QuadraFurnace 销毁，新模式；团队：作者 Shun Tr 化名，官网无任何团队成员姓名；隐藏点：已发 25 个币、639 笔池交易，立即销毁 383.9 万枚属实，但回购与 Backstop 销毁均为 0，推文说的 47 股票对、反狙击 hook 在官网找不到；标的：已有币 $QUADRA（Base 0xB200…15d7F）。"
     }
   }
 }
