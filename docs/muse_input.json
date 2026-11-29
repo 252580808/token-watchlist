@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 00:21:14",
+  "generated": "2026-11-30 00:24:01",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -1474,6 +1474,11 @@
       "score": 52,
       "verdict": "不碰",
       "comment": "玩法：Solana 富豪榜杂志，每月按链上已实现盈利排 pump.fun 前 40 钱包，概念是新的，但第 1 期还没出，全站都是样例数据；团队：找不到实名团队，未核实；隐藏点：官网说代币在 Solana pump.fun 上发，推文贴的 CA 却在 Elysium 链、市值仅 $2.8K，是不是官方的未核实；标的：有币但 CA 存疑，别按推文 CA 买。"
+    },
+    "ca:0xea36af87df952fd4c9a05cd792d370909bbda8db": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "24h 成交仅 $179、近 1 小时零交易，基本无人交易；2025 年 7 月的老币，无产品、无新动向。"
     }
   }
 }
