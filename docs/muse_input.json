@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 23:26:22",
+  "generated": "2026-11-29 23:28:54",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-29 23:25",
+      "time": "11-29 23:26",
       "author": "",
       "author_name": "",
-      "text": "当它起飞时这将呈抛物线状！！！",
+      "text": "🔥🔥🔥🔥",
       "zh": ""
     },
     {
@@ -110,9 +110,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
       "mcap": 122457.2699,
-      "liq": 16010.5322,
+      "liq": 15431.2843,
       "price": 0.0001,
-      "holders": 1131,
+      "holders": 1113,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/VIP10089/status/2126932260721250642",
@@ -261,8 +261,8 @@
       "symbol": "ICE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
-      "mcap": 1145400,
-      "liq": 130624.57,
+      "mcap": 1140988,
+      "liq": 130745.63,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -1678,6 +1678,11 @@
       "score": 67,
       "verdict": "观察",
       "comment": "玩法：Hyperliquid 隐私永续层，新东西，Eclipse 已上线、股票永续 HIP-3 今天刚接，产品是真的，三天连发三个版本；团队：推特上找不到真人，完全匿名；隐藏点：HYPE 退出费回购销毁，但金库存款、真实交易量都没公开数据，开盘 62.4% 筹码集中在 72 个关联钱包；标的：已有币 UNSEEN（Elysium 0x6d15…2819）。"
+    },
+    "kw:2127057673732661616": {
+      "score": 42,
+      "verdict": "不碰",
+      "comment": "标的：有币但只是赌博 CA，池子仅 $2.8K、上线 20 分钟；玩法：Solana 富豪榜网站真实存在，但币却发在 Elysium 链上，对不上。"
     }
   }
 }
