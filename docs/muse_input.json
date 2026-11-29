@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 06:11:43",
+  "generated": "2026-11-30 06:16:43",
   "ca_list": [
     {
       "key": "ca:54gjvsrmqxpbcqeis8xqhexzk7gspj37h25neyhvvmtz",
@@ -352,6 +352,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127163599965544905",
+      "ca": "",
+      "symbol": "cooldev",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:buyback 高:burn · 入口：官网 usdpair.fun",
+      "source_url": "https://x.com/i/status/2127163599965544905",
+      "time": "11-30 06:11",
+      "author": "cooldevisback",
+      "author_name": "cooldev",
+      "text": "What if I told you the trenches are missing out on 7-8 figures in liquidity injected back into their own pockets every week? Literally WASTED. I'm not joking. We keep pairing all our tokens to SOL or USDC, but these coins do nothing for our tokens in return and we keep wasting on major liquidity inflows back into our ecosystem. Now what if I told you I found a way to reinject that 7-8 figures wasted every week directly back into all tokens paired to it leading to massive buy backs and burns, meaning your bags go up with zero downside risk? The most beautiful part here is that all tokens paired to Useless Shit Dollar can still enable their holder rewards and Useless Shit Dollar will not only buy back and burn their bags, but also apply volume leading to more holder rewards overtime + deflationary mechanics + buy pressure. EVERY 60 SECONDS FOREVER. On top of that, if this gets the motion it deserves, every coins paired to it will fly automatically instead of following Solana's price action. Sol been going down only. USDC is pegged to the US dollar which lost 97% of its buying power since 1913. You're literally trusting a currency minting unlimited supply and inflating your pockets. That would never happen in crypto. Last month, I built https://www.usdpair.fun/ The Lore: Fuck conventional currencies. Fuck the US dollar. Our Useless Shit Dollar has better fundamentals and is useful to our ecosystem by buying and burning all tokens paired to it + buying and burning itself constantly. Since $USD is the native token of the Useless Shit Dollar ecosystem, everything happening within that ecosystem moves through it leading to massive inflows and volume. Pair your coins to SOL or USDC -> You get nothing and your coin goes down in value overtime Pair your coins to $USD (Useless Shit Dollar) -> Your coin gets bought back and burned for FREE leading to buy pressure and decreasing maximum supply + Useless Shit Dollar is not pegged to 1$ so your coin will go up following $USD growth The tech: > Every 60 seconds: Claims the SOL creator fees from the coin. If there's less than 0.05 SOL to claim, it skips the round. Keeps 20% of the SOL for gas and uses 80% to buy $USD. Burns 50% of that $USD in the same transaction. Spends the other 50% buying the backed coins that traded since the last round. Each coin's share depends on its trading volume. Burns every backed coin it just bought. If no backed coin traded that round, its $USD waits in the wallet as a \"pot\". The whole pot goes into the next backed coin that trades. The keeper never sells $USD. On paper, the Useless Shit Dollar brings much more value than SOL or USDC and has a real use-case for the trenches. Now if we add the currency lore + inflation + market crashing this can reach insane levels. It's also a GIGA finance meme that could lead to real-world events if it becomes big enough. *notes: / Tech starts working after I sell my dev wallet after token is deployed. I will sell instantly / If no token paired to Useless Shit Dollar yet, the buyback pot keeps increasing until the first batch of tokens paired to USD roll in / Tech works 24/7 automatically / This can literally be massive and it's a FREE way to pair all our coins to a currency that actually goes UP and that buys back and burns all tokens paired to it leading to an impressive amount of liquidity back in our pockets.",
+      "zh": "如果我告诉你，前线士兵每周都错失七八位数的流动资金，这些资金本应重新注入他们的口袋，你会作何感想？简直是浪费！\n\n我不是在开玩笑。我们一直把所有代币都和 SOL 或 USDC 配对，但这些代币对我们的代币没有任何回报，我们反而白白浪费了大量流动性流入我们的生态系统。\n\n如果我告诉你，我找到了一种方法，可以将每周浪费的 7-8 位数资金直接重新注入到所有与之配对的代币中，从而进行大规模的回购和销毁，这意味着你的资金会上涨而没有任何下行风险，你会怎么想？\n\n最妙的是，所有与“无用垃圾美元”挂钩的代币仍然可以激活其持有者奖励，“无用垃圾美元”不仅会回购并销毁这些代币，还会增加交易量，从而随着时间的推移，通过通缩机制和买盘压力，为持有者带来更多奖励。每60秒持续一次，永不停歇。\n\n此外，如果该代币获得应有的涨幅，所有与其配对的代币都将自动上涨，而不是跟随 Solana 的价格走势。\n\n太阳一直在下降。\nUSDC与美元挂钩，而美元自1913年以来购买力已缩水97%。你实际上是在信任一种无限增发、让你口袋膨胀的货币。这种情况在加密货币领域绝不会发生。\n\n上个月，我创建了 https://www.usdpair.fun/\n\n背景故事：\n去他妈的传统货币。去他妈的美元。\n\n我们的“无用垃圾美元”基本面更好，并且通过不断购买和销毁与其配对的所有代币以及不断购买和销毁自身，对我们的生态系统很有用。\n\n由于 $USD 是 Useless Shit Dollar 生态系统的原生代币，该生态系统内发生的一切都通过它进行，从而导致大量的资金流入和交易量。\n\n将您的代币与 SOL 或 USDC 配对 -> 您什么也得不到，而且您的代币价值还会随着时间推移而下降。\n\n将您的代币与美元（无用之币）配对 -> 您的代币将被免费回购并销毁，从而增加买盘压力并减少最大供应量 + 由于美元并非与 1 美元挂钩，因此您的代币价格将随美元上涨而上涨\n\n技术方面：\n每 60 秒：\n从代币中提取 SOL 创建者费用。如果可提取的 SOL 少于 0.05 个，则跳过此轮。\n保留 20% 的 SOL 用于支付 Gas 费用，并用 80% 的 SOL 购买美元。\n在同一笔交易中烧掉50%的美元。\n剩余的50%用于购买自上一轮以来交易过的已发行代币。每种代币的份额取决于其交易量。\n烧毁它刚刚购买的所有有抵押的硬币。\n\n如果该轮交易中没有对应的加密货币成交，那么这笔美元就会作为“资金池”留在钱包里。当下一轮有加密货币成交时，这笔资金池里的所有美元都会被投入到下一轮交易中。持有者永远不会出售这笔美元。\n\n从理论上讲，无用废钱美元比 SOL 或 USDC 更有价值，并且在战壕中具有真正的用途。\n\n如果再加上货币神话、通货膨胀和市场崩盘等因素，情况可能会变得非常糟糕。\n\n它也是一个规模巨大的金融梗，如果发展到足够大的程度，可能会引发现实世界的事件。\n\n*笔记：\n代币部署完成后，我会立即出售我的开发者钱包，之后技术才能开始运行。我会立即出售。\n如果还没有代币与无用美元配对，回购池将持续增加，直到第一批与美元配对的代币到账为止。\n技术全天候自动运行。\n/ 这确实可以带来巨大的收益，而且这是一种免费的方式，可以将我们所有的代币与一种实际上涨的货币配对，这种货币会回购并销毁所有与其配对的代币，从而为我们带来可观的流动性。"
+    },
     {
       "key": "kw:2127150627343974836",
       "ca": "",
