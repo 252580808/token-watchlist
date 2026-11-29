@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:26:04.277041Z",
+  "generated_at": "2026-11-29T13:36:13.090230Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
@@ -7,34 +7,34 @@
   "stats": {
     "signals_total": 685,
     "with_ca": 155,
-    "list_posts_total": 3740,
-    "unique_cas": 1473,
-    "dedup_merged_posts": 2267,
-    "passed": 6,
+    "list_posts_total": 3754,
+    "unique_cas": 1479,
+    "dedup_merged_posts": 2275,
+    "passed": 5,
     "dropped_dev": 39,
     "dropped_old": 208,
-    "dropped_no_time": 317,
+    "dropped_no_time": 319,
     "dropped_dev_unknown": 54,
     "dropped_fake_site": 4,
     "pending_retry": 0,
-    "verdict_cached": 718,
+    "verdict_cached": 720,
     "tags_refreshed": 20,
-    "dev_rechecked": 1,
+    "dev_rechecked": 2,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 0,
     "site_rechecked": 1,
     "site_recheck_blocked": 0,
     "site_blocked_live": 5,
-    "dead_blocked_live": 76,
+    "dead_blocked_live": 77,
     "pool_too_old_live": 4,
-    "v9_rechecked": 1,
+    "v9_rechecked": 3,
     "v9_ready": 0,
-    "v9_not_ready": 4,
-    "security_unknown": 0,
+    "v9_not_ready": 5,
+    "security_unknown": 1,
     "dropped_detail": {
-      "l2_suffix": 754,
+      "l2_suffix": 757,
       "old": 208,
-      "no_pool": 314,
+      "no_pool": 316,
       "dev_blacklist": 20,
       "dev_over": 39,
       "fake_website:youtube.com": 1,
@@ -45,7 +45,7 @@
       "mcap_liq_high": 11,
       "liq_mcap_high": 1
     },
-    "today_new": 14,
+    "today_new": 15,
     "today_pushed": 4,
     "v9_new_protected": 2
   },
@@ -143,59 +143,6 @@
           "post_time": "2026-11-28T11:32:47Z",
           "text_clean": "$Vicewire brings GTA VI into the crypto world. | | A custom GTA VI PC build where real SOL powers the in-game economy, with on-chain payments and the ability to launch coins directly from the in-game phone. | | Gaming and crypto coming together in a unique way. The concept is definitely worth watching. | | CA: | viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6 | | Chart: | t.co/T1Q1UUH2yC | | GitHub: | t.co/j9ZkE4Devn | | DYOR & NFA.",
           "tweet_url": "https://x.com/MaxelRowan/status/2126640442989277526"
-        }
-      ]
-    },
-    {
-      "ca": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9",
-      "chain": "elysium",
-      "symbol": "TANGENT",
-      "dev_count": 1,
-      "dev_blocked": false,
-      "dev_blocked_at": "",
-      "dev_check_at": "2026-11-29T08:10:02.001972Z",
-      "smart_degen_count": 2,
-      "renowned_count": 0,
-      "ready_to_push": true,
-      "net_buy_count": 2,
-      "net_buy_pass": true,
-      "net_buy_source": "web_free_holding",
-      "social_ok": true,
-      "v9_reasons": [],
-      "v9_check_at": "2026-11-28T12:09:11.736373Z",
-      "pair_created_at": "2026-11-28T07:01:19Z",
-      "freshness": "24h",
-      "first_seen_at": "2026-11-28T07:11:14Z",
-      "post_count": 4,
-      "unique_authors": 1,
-      "posts": [
-        {
-          "author": "mewudi669",
-          "author_name": "mewudi669",
-          "post_time": "2026-11-28T07:11:14Z",
-          "text_clean": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9 | | 这个是目前为止 我看到的 在 elysium上关于hype最顶的叙事了。 | | 它是一个把 Hyperliquid 订单簿流动性 搬到链上的 DeFi 产品，部署在 Elysium。 | | 一个建在 Elysium 上的多品种做市台， | | 它把 Hyperliquid 的深度流动性做成链上可组合的合约形式，主打： | | Spot（现货） | RFQ（Request for Quote，询价交易） | Options（期权） | Tranches（分层/结构化产品） | 以及 Oracle标 | | 「Hyperliquid 的订单簿，现在是以太坊上（Elysium）的一个合约四类产品 | | 每一个单位都在 Hyperliquid 上对冲； 前端有 AMM / RFQ 两个标签 | | Tangent 把 Hyperliquid 的订单簿能力以合约形式暴露在 Elysium 上，用户可以在链上直接交易，同时底层风险完全对冲到 Hyperliquid。",
-          "tweet_url": "https://x.com/mewudi669/status/2126574623664029812"
-        },
-        {
-          "author": "mewudi669",
-          "author_name": "mewudi669",
-          "post_time": "2026-11-28T07:40:23Z",
-          "text_clean": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9 | | @deadshotXBT @iruletrenches @BigSlimeBoi @BitmanTW",
-          "tweet_url": "https://x.com/mewudi669/status/2126581959090716927"
-        },
-        {
-          "author": "mewudi669",
-          "author_name": "mewudi669",
-          "post_time": "2026-11-28T08:04:33Z",
-          "text_clean": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9 | | If you don't understand this token yet, I think you're missing out on Elysium's biggest opportunity. (@0xOmnia likes this)",
-          "tweet_url": "https://x.com/mewudi669/status/2126588040646930675"
-        },
-        {
-          "author": "mewudi669",
-          "author_name": "mewudi669",
-          "post_time": "2026-11-28T09:54:14Z",
-          "text_clean": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9 | | 持币送合约持仓 | | 这是我玩了 差不多半个月来 第一次看到 | | 起码 这个叙事 从来没有过 在 @Enter_Elysium",
-          "tweet_url": "https://x.com/mewudi669/status/2126615641323094446"
         }
       ]
     },
