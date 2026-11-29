@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 19:57:55",
+  "generated": "2026-11-29 20:01:07",
   "ca_list": [
     {
       "key": "ca:fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab",
@@ -34,9 +34,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
       "mcap": 122457.2699,
-      "liq": 20331.7002,
+      "liq": 20153.7954,
       "price": 0.0001,
-      "holders": 1234,
+      "holders": 1222,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/VIP10089/status/2126932260721250642",
@@ -53,9 +53,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x9f673757a92727ff8cb0bec1e698ad17d71c65af",
       "mcap": 11900.089,
-      "liq": 13097.2126,
+      "liq": 13008.3634,
       "price": 0.0,
-      "holders": 1003,
+      "holders": 1047,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/n37834743/status/2126926547030581691",
@@ -90,8 +90,8 @@
       "symbol": "ICE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
-      "mcap": 1339977,
-      "liq": 139098.02,
+      "mcap": 1415111,
+      "liq": 143328.88,
       "price": null,
       "holders": null,
       "dev_count": null,
