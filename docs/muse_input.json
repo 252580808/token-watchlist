@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 18:19:44",
+  "generated": "2026-11-29 18:20:30",
   "ca_list": [
     {
       "key": "ca:0x4643d8eaa4adc2ce361331b831ea6335742a29a1",
@@ -66,6 +66,25 @@
       "zh": ""
     },
     {
+      "key": "ca:0x49c08c6bb912f512a467a2973fb93cb2c91436de",
+      "ca": "0x49c08c6bb912f512a467a2973fb93cb2c91436de",
+      "symbol": "ICE",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
+      "mcap": 1389793,
+      "liq": 141846.22,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "新潜力推群",
+      "source_url": "https://dexscreener.com/elysium/0x49c08c6bb912f512a467a2973fb93cb2c91436de",
+      "time": "2026-11-29 06:42",
+      "author": "",
+      "author_name": "",
+      "text": "净买入 KOL+聪明钱 2 ≥ 2（KOL 2 · 聪明钱 0；地板 流动 $158,840 / 24h 量 $2,823,078）",
+      "zh": ""
+    },
+    {
       "key": "ca:0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f",
       "ca": "0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f",
       "symbol": "CLOCKD",
@@ -101,25 +120,6 @@
       "author": "abhao92702",
       "author_name": "打枣熊sniper.",
       "text": "0xadc00e1fa7f44d8cba1a6916bd779a72f2a724e5 | 看着很好",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x5576916a6a2cc04793ea82dbc4c526ac72e819de",
-      "ca": "0x5576916a6a2cc04793ea82dbc4c526ac72e819de",
-      "symbol": "FIDES",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x5576916a6a2cc04793ea82dbc4c526ac72e819de",
-      "mcap": 16180.767999999984,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · JSR - Jawa Sneper Rekt",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "JSR - Jawa Sneper Rekt",
-      "text": "",
       "zh": ""
     }
   ],
