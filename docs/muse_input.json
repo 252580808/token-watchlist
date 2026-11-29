@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-29 21:56:17",
+  "generated": "2026-11-29 22:01:22",
   "ca_list": [
     {
       "key": "ca:bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-29 21:46",
+      "time": "11-29 21:55",
       "author": "",
       "author_name": "",
-      "text": "让我们享受rizz、社交训练和启动平台",
+      "text": "Rizz将会得到关注。",
       "zh": ""
     },
     {
@@ -319,9 +319,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
       "mcap": 122457.2699,
-      "liq": 21153.6685,
+      "liq": 22516.1432,
       "price": 0.0001,
-      "holders": 1191,
+      "holders": 1172,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/VIP10089/status/2126932260721250642",
