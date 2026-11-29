@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 00:16:22",
+  "generated": "2026-11-30 00:20:06",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -53,9 +53,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
       "mcap": 122457.2699,
-      "liq": 15395.5938,
+      "liq": 15350.1885,
       "price": 0.0001,
-      "holders": 1094,
+      "holders": 1089,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/VIP10089/status/2126932260721250642",
@@ -167,7 +167,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/E2EVwNGgkT6UHUEqpyeXkHBKAUVtTVESemohNrZngSC6",
       "mcap": 48408.0,
-      "liq": 20301.56,
+      "liq": 20099.23,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -816,9 +816,9 @@
       "comment": "税：顶部栏 3%/3%，审计栏却写 0%/0%，对不上。庄家：首批 70 个买家 52 个已清仓，开发者 0.09% 还没卖。团队：网上关于团队零信息，官网也无团队内容。隐藏点：钓鱼占比 27.9%，LP 已烧 95%。"
     },
     "ca:fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab": {
-      "score": 45,
+      "score": 53,
       "verdict": "不碰",
-      "comment": "上线一天就崩盘，没人接盘。"
+      "comment": "税：1%/1%，无异常。庄家：开发与早期买家已全部清仓，现为散户小额接盘，无回购/空投。团队：推特在，无实名，与 Sidoor 的关系未核实。隐藏点：钓鱼仅 6.1%，捆绑 10.5%，早期筹码已出清但无人接大盘。"
     },
     "kw:2127013254849577064": {
       "score": 46,
@@ -976,9 +976,9 @@
       "comment": "Dexscreener 上查不到交易池，无法交易"
     },
     "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod": {
-      "score": 63,
-      "verdict": "观察",
-      "comment": "税1.3%/1.3%、LP 100%已烧、铸币已禁；钓鱼钱包占35.2%偏高，捆绑16.1%，团队推特在但无实名"
+      "score": 56,
+      "verdict": "不碰",
+      "comment": "税：1.3%/1.3%，LP 100%已烧、铸币已禁，无变化。庄家：开发已基本清仓（仅剩 0.02%，已赚 169% 离场），近 5 分钟净卖出，无回购。团队：推特在但无实名。隐藏点：钓鱼钱包占 33.4% 仍偏高。"
     },
     "ca:57rlrpyjfjqtqsmpujpmlcoh3xffysx5dklnrjouiahm": {
       "score": 35,
