@@ -369,6 +369,272 @@
       ],
       "analysis": "有效利他主义EA长文：从非洲买蚊帐的慈善运动到硅谷思想权力网络的分析文章，无代币、无项目入口。",
       "comment": "长文分析，无标的"
+    },
+    "ca:0x4643d8eaa4adc2ce361331b831ea6335742a29a1": {
+      "score": 42,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 16,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 10,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 8,
+          "max": 20
+        }
+      ],
+      "analysis": "HAGI，Robinhood链，市值约$34,225，流动性约$13,871，24h成交约$32,431，跌16.89%。",
+      "unverified": "部署者、持仓、官网社媒均未核实。",
+      "comment": "市值3.4万且在跌，不碰"
+    },
+    "ca:0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f": {
+      "score": 61,
+      "verdict": "观察",
+      "tags": [
+        "结论:观察",
+        "有真产品"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 22,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 13,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 14,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 12,
+          "max": 20
+        }
+      ],
+      "analysis": "CLOCKD，Elysium，市值约$42,051，流动性约$18,506，24h成交约$107,273，涨781%。有真产品 clockd.money，观察不追高。",
+      "unverified": "部署者历史、持仓集中度未核实。",
+      "comment": "有真产品，观察不追高"
+    },
+    "ca:0x5576916a6a2cc04793ea82dbc4c526ac72e819de": {
+      "score": 25,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "市值过小"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "安全",
+          "score": 12,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 5,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 4,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 4,
+          "max": 20
+        }
+      ],
+      "analysis": "FIDES，Elysium，市值约$2,679，流动性约$2,678，24h成交约$109,342，跌3.12%。市值只有两千多，基本是空壳。",
+      "unverified": "部署者、持仓、官网社媒均未核实。",
+      "comment": "市值2千多，不碰"
+    },
+    "kw:2126967901982962048": {
+      "score": 64,
+      "verdict": "观察",
+      "tags": [
+        "关键词入口",
+        "发射台"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "来源",
+          "score": 16,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 20,
+          "max": 25
+        },
+        {
+          "name": "可验证性",
+          "score": 15,
+          "max": 25
+        },
+        {
+          "name": "热度",
+          "score": 13,
+          "max": 25
+        }
+      ],
+      "analysis": "Sidoor：Solana发射台赛道，叙事是反KOL、链上规则锁定、持有者优先，团队从Arc迁移后迭代快，已有真实回购和收入数据。Sidoor Terminal今天11月29日上线Beta，是Solana首个协作式交易终端，CA zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor。",
+      "comment": "有回购和收入，Terminal刚上线，观察"
+    },
+    "kw:2126962105450717677": {
+      "score": 55,
+      "verdict": "观察",
+      "tags": [
+        "关键词入口",
+        "发射台"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "来源",
+          "score": 14,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 16,
+          "max": 25
+        },
+        {
+          "name": "可验证性",
+          "score": 13,
+          "max": 25
+        },
+        {
+          "name": "热度",
+          "score": 12,
+          "max": 25
+        }
+      ],
+      "analysis": "CheesePad：基于BNB Chain，首个经过AI审计的启动平台，安全透明的LP锁定机制，官网cheesepad.ai。作者在曼谷现场见到团队。",
+      "comment": "AI审计+LP锁定，观察"
+    },
+    "kw:2126960052183380179": {
+      "score": 48,
+      "verdict": "不碰",
+      "tags": [
+        "关键词入口",
+        "想法"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "来源",
+          "score": 12,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 14,
+          "max": 25
+        },
+        {
+          "name": "可验证性",
+          "score": 11,
+          "max": 25
+        },
+        {
+          "name": "热度",
+          "score": 11,
+          "max": 25
+        }
+      ],
+      "analysis": "作者要自己在Pump.fun上建一层：多年来Block 0捆绑、PvP、开发者抽费毁掉了不少有潜力的meme币，大家都在抱怨但没人动手。这只是个想法，没有币也没有产品。",
+      "comment": "只是想法，无标的"
+    },
+    "kw:2126952678366584906": {
+      "score": 60,
+      "verdict": "观察",
+      "tags": [
+        "关键词入口",
+        "Sidoor"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "来源",
+          "score": 15,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 17,
+          "max": 25
+        },
+        {
+          "name": "可验证性",
+          "score": 14,
+          "max": 25
+        },
+        {
+          "name": "热度",
+          "score": 14,
+          "max": 25
+        }
+      ],
+      "analysis": "Sidoor：作者在市值15万-30万美元区间建仓后连续突破，新高约137万美元。Solana：zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor。",
+      "comment": "已涨到137万新高，观察不追高"
+    },
+    "kw:2126945597341192541": {
+      "score": 38,
+      "verdict": "不碰",
+      "tags": [
+        "关键词入口",
+        "信号群"
+      ],
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "来源",
+          "score": 10,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 10,
+          "max": 25
+        },
+        {
+          "name": "可验证性",
+          "score": 9,
+          "max": 25
+        },
+        {
+          "name": "热度",
+          "score": 9,
+          "max": 25
+        }
+      ],
+      "analysis": "聚群juhequn.com：多个核心群（0xSun、镭射猫）消息零延迟聚合，覆盖打新、空投、土狗、二级、美股，免费试用。是信号群聚合推广，不是币。",
+      "comment": "信号群推广，不是币"
     }
   }
 }
