@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 18:06:46",
+  "generated": "2026-11-30 18:09:33",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -110,9 +110,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
       "mcap": null,
-      "liq": 20662.4248,
+      "liq": 21444.2972,
       "price": null,
-      "holders": 2169,
+      "holders": 2167,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/JITUI_Bnb/status/2127129107427467338",
@@ -1849,6 +1849,11 @@
       "score": 69,
       "verdict": "观察",
       "comment": "只看不买：够新值得盯，实锤之前不动手。"
+    },
+    "kw:2127340762492961096": {
+      "score": 56,
+      "verdict": "不碰",
+      "comment": "只看不买：框架是对的，但买点不在这条推文里。"
     }
   }
 }
