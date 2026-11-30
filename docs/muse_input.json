@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 21:00:15",
+  "generated": "2026-11-30 21:07:29",
   "ca_list": [
     {
       "key": "ca:0x180a40bb471a7d238c83c829694988d40ebb212f",
@@ -34,9 +34,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x180a40bb471a7d238c83c829694988d40ebb212f",
       "mcap": 28720.055,
-      "liq": 25284.4654,
+      "liq": 25462.0095,
       "price": 0.0,
-      "holders": 262,
+      "holders": 263,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/BitmanTW/status/2127297835549045060",
@@ -185,8 +185,8 @@
       "symbol": "UNSEEN",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "mcap": 1253115,
-      "liq": 115027.56,
+      "mcap": 1271692,
+      "liq": 115630.04,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -223,8 +223,8 @@
       "symbol": "Pеrp",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x4ca45116bd1c26a803fbeae6101ab8aaa331375c",
-      "mcap": 179659,
-      "liq": 34527.25,
+      "mcap": 189673,
+      "liq": 35576.07,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -238,6 +238,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127387851046404192",
+      "ca": "",
+      "symbol": "赵大雷",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:创始人 · 入口：官网 relay.link",
+      "source_url": "https://x.com/i/status/2127387851046404192",
+      "time": "11-30 21:02",
+      "author": "zhaodalei_bsc",
+      "author_name": "赵大雷",
+      "text": "0xf4079fd5bcb59a5c370eabee61cec2b4fc3d7bd0 创始人的地址跨了0.1hype到这个地址发的币0xecf734601d30dfa2d511439768ae7afffe368ceb 目前唯一一个和官方人员相关的代币了 还db了一笔 https://relay.link/transaction/0x17959455467042e0478d4a30364689c075dff89967d12cf52401104403bda86a",
+      "zh": "0xf4079fd5bcb59a5c370eabee61cec2b4fc3d7bd0 创始人的地址跨了0.1hype到这个地址发的币0xecf734601d30dfa2d511439768ae7afffe368ceb\n目前唯一一个和官方人员相关的代币了 还db了一笔\n\nhttps://relay.link/transaction/0x17959455467042e0478d4a30364689c075dff89967d12cf52401104403bda86a"
+    },
     {
       "key": "kw:2127382158805434446",
       "ca": "",
@@ -807,25 +826,6 @@
       "author_name": "Shun Tr",
       "text": "$QUADRA didn't launch on o1 - i built our own Uniswap v4 launchpad on Base so creators get 80% fees, 47 stock pairs, and anti-sniper hook $QUADRA's own 80% routes straight to QuadraFurnace for burn and buyback: https://quadracomputer.xyz/about",
       "zh": "$QUADRA 没有在 O1 上线——我们在 Base 上搭建了自己的 Uniswap v4 启动平台，这样创建者可以获得 80% 的手续费，支持 47 个股票交易对，并且有反狙击钩。\n\n$QUADRA 80% 的收益直接流向 QuadraFurnace 进行销毁和回购：https://quadracomputer.xyz/about"
-    },
-    {
-      "key": "kw:2127111671575351686",
-      "ca": "",
-      "symbol": "Los Angeles Times",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 latimes.com",
-      "source_url": "https://x.com/i/status/2127111671575351686",
-      "time": "11-30 02:45",
-      "author": "latimes",
-      "author_name": "Los Angeles Times",
-      "text": "L.A. County burn scars under evacuation warning again as SoCal prepares for more rain https://www.latimes.com/california/story/2026-11-29/la-county-burn-scars-under-evacuation-warning-again-as-socal-prepares-for-more-rain",
-      "zh": "洛杉矶县火灾后地区再次发布疏散警告，南加州准备迎接更多降雨 https://www.latimes.com/california/story/2026-11-29/la-county-burn-scars-under-evacuation-warning-again-as-socal-prepares-for-more-rain"
     }
   ],
   "_已有评分对照": {
