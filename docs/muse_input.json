@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 20:42:38",
+  "generated": "2026-11-30 20:47:28",
   "ca_list": [
     {
       "key": "ca:0x180a40bb471a7d238c83c829694988d40ebb212f",
@@ -238,6 +238,44 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127382158805434446",
+      "ca": "",
+      "symbol": "蛙丑丑",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:销毁 · 入口：官网 montra-24-vpdv.pages.grok.bot",
+      "source_url": "https://x.com/i/status/2127382158805434446",
+      "time": "11-30 20:40",
+      "author": "zhuilong888",
+      "author_name": "蛙丑丑",
+      "text": "$MONTRA 看板已经出炉，包含销毁数据，前10排名代币的叙事，前10热度代币。 看板链接： https://montra-24-vpdv.pages.grok.bot/ 0x063f7cc5339f92a5fd7baf3d22233044fda1f327",
+      "zh": ""
+    },
+    {
+      "key": "kw:2127382134608495002",
+      "ca": "",
+      "symbol": "Leo｜LeoLabs.me",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 testnet.tzer0.fun",
+      "source_url": "https://x.com/i/status/2127382134608495002",
+      "time": "11-30 20:40",
+      "author": "runes_leo",
+      "author_name": "Leo｜LeoLabs.me",
+      "text": "Zero 计划今天上线，我刚查了它生态里的 Launchpad @T0dotfun。 Base Sepolia 上的 Launchpad、T0 测试代币和质押合约都能读到实际链上代码。但测试网积分页面已经显示 Season 0 sealed，榜单封存；主网页仍显示积分活动尚未开放。 这意味着现在能打开测试网页，不等于还能获得第一季权益。 我会关注新链真正开通之后，第一批应用的交易量、费用分配和下一轮参与规则。比起追着过期任务刷积分，先把这三个状态分清楚：合约存在、产品可用、奖励仍有效。 https://testnet.tzer0.fun/points",
+      "zh": ""
+    },
     {
       "key": "kw:2127380692917190937",
       "ca": "",
@@ -788,44 +826,6 @@
       "author_name": "Los Angeles Times",
       "text": "L.A. County burn scars under evacuation warning again as SoCal prepares for more rain https://www.latimes.com/california/story/2026-11-29/la-county-burn-scars-under-evacuation-warning-again-as-socal-prepares-for-more-rain",
       "zh": "洛杉矶县火灾后地区再次发布疏散警告，南加州准备迎接更多降雨 https://www.latimes.com/california/story/2026-11-29/la-county-burn-scars-under-evacuation-warning-again-as-socal-prepares-for-more-rain"
-    },
-    {
-      "key": "kw:2127089952684958061",
-      "ca": "",
-      "symbol": "nostalgicgareth",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad 高:burn · 入口：官网 usesupernova.bond",
-      "source_url": "https://x.com/i/status/2127089952684958061",
-      "time": "11-30 01:18",
-      "author": "Nostalgicgareth",
-      "author_name": "nostalgicgareth",
-      "text": "supernova is a launchpad where every coin's first hour is the whole game. a 1% trading fee streams into an on-chain vault for exactly 60 minutes. when the clock hits zero, the vault detonates. the share that fires scales with how hard the coin traded: 40% baseline, up to 100% at full fuse. half of that market-buys and burns supply, half is added as permanent locked liquidity. a big blast into a thin pool moves price the way real constant-product math says it should. so the first hour isn't just hype. it's measured, and it pays out into a burn and a floor. http://usesupernova.bond",
-      "zh": "超新星是一个启动平台，每个硬币的第一个小时就是整个游戏。\n\n1% 的交易费将流入链上金库，持续 60 分钟。\n\n当倒计时归零时，金库就会爆炸。\n\n触发事件的份额与该代币的交易活跃程度成正比：\n基准值为 40%，完全熔断时可达 100%。\n\n市场买入并销毁一半的供应，另一半则作为永久锁定流动性增加。\n向一个狭窄的水池中注入大量能量，其价格变化符合真实常数乘积数学的规律。\n\n所以第一小时并非只是炒作。\n它是经过计量的，最终会变成燃烧和地板。\n\nhttp://usesupernova.bond"
-    },
-    {
-      "key": "kw:2127089414463484268",
-      "ca": "",
-      "symbol": "Potato",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 argus.world",
-      "source_url": "https://x.com/i/status/2127089414463484268",
-      "time": "11-30 01:16",
-      "author": "rdbotato",
-      "author_name": "Potato",
-      "text": "founders vest their shares. token founders never had to. now they can. vesting is live on @Arguspad: whether you're launching a startup or a memecoin on @arc, release tokens over time, on a schedule set at launch, visible to anyone. until today a lock was a cliff or a burn. now it's a schedule you can read. one step closer to portal 9. http://argus.world",
-      "zh": "创始人需要自行归属其股份，而代币创始人则无需如此。\n\n现在他们可以了。@Arguspad 上的代币解锁功能已上线：无论您是在 @arc 上推出创业公司还是模因币，都可以按照上线时设定的时间表，分阶段释放代币，任何人都可以查看。\n\n直到今天，船闸还只是悬崖或溪流。现在，它变成了一份你可以阅读的时间表。\n\n离传送门9又近了一步。http://argus.world"
     },
     {
       "key": "kw:2127022451825778867",
