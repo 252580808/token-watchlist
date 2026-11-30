@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 02:27:33",
+  "generated": "2026-12-01 02:32:32",
   "ca_list": [
     {
       "key": "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
@@ -242,8 +242,8 @@
       "symbol": "UNSEEN",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "mcap": 2368533,
-      "liq": 158122.52,
+      "mcap": 2177778,
+      "liq": 152050.15,
       "price": null,
       "holders": null,
       "dev_count": null,
