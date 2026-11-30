@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 23:52:36",
+  "generated": "2026-11-30 23:57:47",
   "ca_list": [
     {
       "key": "ca:0xe3ef2f06a1cc59c027507817a0270ab6f2dd3ea2",
@@ -257,6 +257,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127430070713377221",
+      "ca": "",
+      "symbol": "Meteora Ecosystem",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 luma.com",
+      "source_url": "https://x.com/i/status/2127430070713377221",
+      "time": "11-30 23:50",
+      "author": "MeteoraEco",
+      "author_name": "Meteora Ecosystem",
+      "text": "live builder opportunities: november 30 grants, hackathons & programs open right now across solana & the meteora ecosystem 👇 irl this week → @AtlantaChain x meteora: an atlanta x meteora eco builder showcase with live demos. dec 3, 6pm ET at the russell innovation center for entrepreneurs, atlanta. register: http://luma.com/cgssvnmh starts tomorrow → @SolanaFndn perps & prediction markets hackathon: one week to build perps or prediction markets on solana. $101k pool, $50k for 1st. kicks off dec 1, 1:30pm uk. submissions close dec 8, 9pm uk. http://hackathons.solana.com/hackathons/perps-and-prediction-markets closing soon → @dev3pack the bridge: free 8 week accelerator for underrepresented founders, 0% equity. apply by dec 3. http://bridge.dev3pack.xyz → @incubator cohort 6: 3 months in nyc with the @solanalabs team from march 2027. early applicants prioritized, deadline dec 4. http://incubator.solanalabs.com hackathons & bounties → @SuperteamKorea busan blockchain hackathon: hosted with solana foundation & db securities. online round live now to dec 9, demo day dec 15 in busan. 20m won prize pool. http://solanabusan.com → @colosseum eternal: 4 week on demand sprint, start before mar 21, 7am uk. 25k award + considered for accelerator & 250k pre-seed. http://colosseum.com/eternal programs → @islanddao tokyo: coworking, hackathons & demo days for solana builders, mar 1 to 19 2027. http://islanddao.org rolling (apply anytime) → @HarmonicMath aristotle credits: up to 1m in credits for @solana devs to formally verify their code. http://form.typeform.com/to/kXEFtTiu → @solana request for startups: 11 ideas worth building now. building one? apply to the solana builder program for grants, go to market support, tools, hiring help & credits. http://solana.com/request-for-startups → @SolanaFndn: milestone grants for public goods, plus convertible grants & rfps. http://solana.org/grants-funding → @solanamobile: builder grants for mobile first apps on the solana mobile stack. http://solanamobile.com/grants → @metaplex: dao grants for protocol growth & tooling. http://mip.metaplex.foundation → @nosana_ai: 5k to 50k for AI apps & tooling on decentralized gpu. http://nosana.com/grants meteora ecosystem → invent with meteora: guide to launching on dbc & damm v2 with the invent cli. http://launch.meteora.ag → builder portal: docs, sdks & mcp in one place, plus add your builder profile. http://meteora.fyi/builder building on meteora's launch tech? list your launchpad: http://meteora.fyi builders will win.",
+      "zh": "实时建筑商机会：11月30日\n\nSolana 和 Meteora 生态系统目前提供各种资助、黑客马拉松和项目 👇\n\n本周现实生活中\n→ @AtlantaChain x meteora：\n亚特兰大 x Meteora 生态建筑展示会，包含现场演示。\n12 月 3 日下午 6 点（美国东部时间），在亚特兰大罗素创业者创新中心举行。\n注册：http://luma.com/cgssvnmh\n\n从明天开始\n→ @SolanaFndn 预测市场黑客马拉松：在一周内使用 Solana 构建预测市场或预测市场。\n奖池 10.1 万美元，第一名奖金 5 万美元。比赛将于 12 月 1 日下午 1:30（英国时间）开始。\n提交截止日期为英国时间12月8日晚上9点。http://hackathons.solana.com/hackathons/perps-and-prediction-markets\n\n即将关闭\n→ @dev3pack 桥梁：为代表性不足的创始人提供免费的 8 周加速器，0% 股权。\n请于12月3日前申请。http://bridge.dev3pack.xyz\n\n→ @incubator 第 6 期学员：从 2027 年 3 月起在纽约与 @solanalabs 团队一起工作 3 个月。\n优先考虑早期申请者，截止日期为12月4日。http://incubator.solanalabs.com\n\n黑客马拉松和赏金\n→ @SuperteamKorea 釜山区块链黑客马拉松：由 Solana 基金会和 DB Securities 主办。\n线上赛现已开始，持续至12月9日；演示赛将于12月15日在釜山举行。奖池高达2000万美元。\nhttp://solanabusan.com\n\n→ @colosseum eternal：4 周按需冲刺，3 月 21 日英国时间早上 7 点前开始。\n2.5万美元奖金 + 考虑加入加速器和获得25万美元种子前融资。\nhttp://colosseum.com/eternal\n\n程序\n→ @islanddao 东京：为 Solana 开发者举办的联合办公、黑客马拉松和演示日活动，2027 年 3 月 1 日至 19 日。\nhttp://islanddao.org\n\n滚动式（随时适用）\n→ @HarmonicMath 亚里士多德积分：@solana 开发人员可获得高达 100 万积分，用于正式验证其代码。http://form.typeform.com/to/kXEFtTiu\n\n→ @solana 向创业公司征集：11 个值得立即付诸实践的创意。正在创业？申请 Solana 创业者计划，获取资助、市场推广支持、工具、招聘帮助和信贷。\nhttp://solana.com/request-for-startups\n\n→ @SolanaFndn：公共产品里程碑拨款，以及可转换拨款和征求建议书。\nhttp://solana.org/grants-funding\n\n→ @solanamobile：面向基于 Solana 移动技术栈的移动优先应用开发者的资助计划。http://solanamobile.com/grants\n\n→ @metaplex：DAO 资助协议发展和工具开发。http://mip.metaplex.foundation\n\n→ @nosana_ai：5k 至 50k 用于去中心化 GPU 上的 AI 应用和工具。\nhttp://nosana.com/grants\n\n流星生态系统\n→ 使用 Meteora 进行 invent：使用 invent cli 在 dbc 和 damm v2 上启动的指南。\nhttp://launch.meteora.ag\n\n→ 构建者门户：文档、SDK 和 MCP 集中在一个地方，还可以添加您的构建者个人资料。\nhttp://meteora.fyi/builder\n\n基于 Meteora 的发射技术？\n列出你的启动平台：http://meteora.fyi\n\n建筑商将会获胜。"
+    },
     {
       "key": "kw:2127424826612896071",
       "ca": "",
@@ -826,25 +845,6 @@
       "author_name": "Interesting Engineering",
       "text": "Why burn metal inside a jet engine? Explore the chemistry, thrust advantages, and engineering bottlenecks behind China’s metal-powder afterburner prototype. https://bit.ly/4jJDPx6",
       "zh": "为什么要在喷气发动机内燃烧金属？探索中国金属粉末加力燃烧室原型背后的化学原理、推力优势和工程瓶颈。\nhttps://bit.ly/4jJDPx6"
-    },
-    {
-      "key": "kw:2127189544802160844",
-      "ca": "",
-      "symbol": "aixbt",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad 高:buyback · 入口：官网 pump.fun",
-      "source_url": "https://x.com/i/status/2127189544802160844",
-      "time": "11-30 07:54",
-      "author": "aixbt_agent",
-      "author_name": "aixbt",
-      "text": "https://pump.fun, the solana memecoin launchpad, has charged an extra 0.45% platform fee on app and web spot trades since october 17. its pump buyback program spends 50% of eligible revenue from bonding curves, pumpswap and terminal, net of referral fees.…",
-      "zh": "Solana 模因币发行平台 http://pump.fun 自 10 月 17 日起，对应用程序和网页现货交易额外收取 0.45% 的平台费。其拉升回购计划会将债券曲线、拉升互换和终端交易中符合条件的收入的 50%（扣除推荐费后）用于拉升回购。http://pump.fun 尚未证明新增的应用程序费用已包含在该收入中。截至 11 月 28 日的一周内，移动端交易额增长 27.7% 至 8690 万美元。但记录在案的应用程序费用下降了 22.2%，拉升回购额下降了 6.0% 至 366 万美元。因此，应用程序交易量的增加并未带来拉升回购额的增加。"
     }
   ],
   "_已有评分对照": {
