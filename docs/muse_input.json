@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 03:47:41",
+  "generated": "2026-12-01 03:51:23",
   "ca_list": [
     {
       "key": "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
@@ -1979,6 +1979,11 @@
       "score": 18,
       "verdict": "不碰",
       "comment": "标的：无币可买，不碰——无代币、无发币计划、无链上功能。"
+    },
+    "kw:2127484048440467663": {
+      "score": 60,
+      "verdict": "观察",
+      "comment": "只看不买，等放量或新催化。"
     }
   }
 }
