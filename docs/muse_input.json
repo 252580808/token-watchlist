@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 08:46:45",
+  "generated": "2026-11-30 08:51:46",
   "ca_list": [
     {
       "key": "ca:0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
@@ -242,8 +242,8 @@
       "symbol": "Pеrp",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x4ca45116bd1c26a803fbeae6101ab8aaa331375c",
-      "mcap": 290429,
-      "liq": 44555.19,
+      "mcap": 347317,
+      "liq": 49080.04,
       "price": null,
       "holders": null,
       "dev_count": null,
