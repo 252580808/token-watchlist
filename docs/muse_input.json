@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 10:56:48",
+  "generated": "2026-11-30 11:01:45",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -72,9 +72,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
       "mcap": null,
-      "liq": 17774.4633,
+      "liq": 17252.2917,
       "price": null,
-      "holders": 2297,
+      "holders": 2277,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/JITUI_Bnb/status/2127129107427467338",
