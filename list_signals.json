@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-11-30T10:17:33.267752Z",
+  "generated_at": "2026-11-30T10:40:15.597113Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
   "stats_note": "signals_total/with_ca 来自主库 signals(只存命中规则的推文)；list_posts_total/unique_cas 来自独立新库(全量带CA推文)，两者口径不同。筛选层按 CA 去重：dedup_merged_posts 是被合并的重复帖子数，原始帖子全保留在 posts 供计票。verdict_cached=本轮照抄历史结论、零接口请求的 CA 数；pending_retry=网络/接口异常、下轮会继续查的 CA 数；tags_refreshed=本轮刷新了聪明钱/KOL 活数的入选币数；dev_rechecked=本轮复查了 dev 的入选币数；dev_recheck_blocked=本轮因 dev 涨过 3 新被屏蔽的币数；dev_blocked_live=当前处于屏蔽状态(dev_blocked=true)的币数。池龄与首筛结论记一次不复查，dev 会定期复查(涨过 3 就屏蔽)，入选币会一直保留到 7 天推文窗口把它滚出去",
   "stats": {
-    "signals_total": 605,
+    "signals_total": 601,
     "with_ca": 146,
-    "list_posts_total": 3680,
-    "unique_cas": 1426,
-    "dedup_merged_posts": 2254,
-    "passed": 9,
+    "list_posts_total": 3676,
+    "unique_cas": 1423,
+    "dedup_merged_posts": 2253,
+    "passed": 10,
     "dropped_dev": 41,
     "dropped_old": 213,
-    "dropped_no_time": 294,
+    "dropped_no_time": 291,
     "dropped_dev_unknown": 60,
     "dropped_fake_site": 4,
     "pending_retry": 0,
-    "verdict_cached": 717,
+    "verdict_cached": 714,
     "tags_refreshed": 20,
-    "dev_rechecked": 2,
+    "dev_rechecked": 0,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 0,
     "site_rechecked": 0,
@@ -27,15 +27,15 @@
     "site_blocked_live": 4,
     "dead_blocked_live": 79,
     "pool_too_old_live": 8,
-    "v9_rechecked": 0,
-    "v9_ready": 0,
-    "v9_not_ready": 4,
+    "v9_rechecked": 6,
+    "v9_ready": 1,
+    "v9_not_ready": 3,
     "security_unknown": 0,
     "dropped_detail": {
-      "old": 213,
-      "no_pool": 292,
       "l2_suffix": 709,
+      "old": 213,
       "fake_website:linktr.ee": 2,
+      "no_pool": 289,
       "fake_website:youtube.com": 1,
       "dev_blacklist": 19,
       "holders_low": 29,
@@ -50,6 +50,38 @@
     "v9_new_protected": 1
   },
   "items": [
+    {
+      "ca": "2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX",
+      "chain": "solana",
+      "symbol": "BOPZOP",
+      "dev_count": 0,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "",
+      "smart_degen_count": 48,
+      "renowned_count": 2,
+      "ready_to_push": true,
+      "net_buy_count": 50,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-11-30T10:39:17.932457Z",
+      "pair_created_at": "2026-11-29T15:00:36Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-11-30T05:37:14Z",
+      "post_count": 1,
+      "unique_authors": 1,
+      "posts": [
+        {
+          "author": "52Hz_eth",
+          "author_name": "52Hz_eth",
+          "post_time": "2026-11-30T05:37:14Z",
+          "text_clean": "$HEY 引来了图一中这位AI领域大神的关注，他曾在NASA、Google、Meta、Snap、Lyft工作，拥有扎实的科技和大厂背景； | | solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX 是Sol上的社交交易终端，核心不同在于深度整合社交功能。减少在Telegram/Dexscreener/X间反复切换。DEV实名@TraderDahhan，西班牙Sol生态成员，目前已把产品做出来了； | | 图二是在FOMO上几位优质交易大神罕见同车 solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX , @iruletrenches @31337___ @leyten @BitmanTW ,所以我也跟着一起和他们合个影； | | solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX | 2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX | | $HEY | 0xb33eb16782776b4d738c0fd643577cb0284db610",
+          "tweet_url": "https://x.com/52Hz_eth/status/2127275741838713036"
+        }
+      ]
+    },
     {
       "ca": "0xfe01996ac68a3edca03156c6579b972865689e6d",
       "chain": "elysium",
@@ -399,8 +431,8 @@
       "pair_created_at": "2026-11-27T17:13:09Z",
       "freshness": "24h",
       "first_seen_at": "2026-11-27T17:24:25Z",
-      "post_count": 6,
-      "unique_authors": 3,
+      "post_count": 7,
+      "unique_authors": 4,
       "posts": [
         {
           "author": "EzMoneyGems",
@@ -443,6 +475,13 @@
           "post_time": "2026-11-30T08:49:18Z",
           "text_clean": "$UNSEEN: From Hyperliquid Privacy Trading Layer to Cross-Asset Private Trading Infrastructure | | 0x6d1523348ad84210ee51d08676618ff5dd2b2819 | | I believe the most important development for UNSEEN this time is not simply the addition of ten stock markets. Rather, the project is gradually evolving from a privacy trading tool serving Hyperliquid into a private trading infrastructure covering both crypto assets and traditional financial assets. | | When I first researched UNSEEN, the core thesis I saw was its ability to solve a persistent problem on Hyperliquid: onchain trading is simply too transparent. | | Users' position sizes, entry prices, liquidation prices, and trading histories can all be tracked through their public wallet addresses. For ordinary traders, this may just be a privacy concern. But for large capital players and high-frequency traders, publicly visible trading records can become a trading disadvantage in themselves. | | Unseen's original product concept was straightforward: users deposit funds into a privacy vault on Elysium, then access Hyperliquid through intermediary addresses and cross-chain bridging. This way, their original wallet addresses are no longer directly attached to every trade. | | But the truly important upgrade this time is Eclipse. | | On November 28, Unseen officially launched Eclipse, routing all Unseen users' trades through a protocol-controlled shared smart contract account. From Hyperliquid's perspective, the trading activity comes from Unseen's shared trading account rather than each user's original wallet. | | There is an interesting implication here: the more users join, the more participants exist behind the shared account, making it harder for outside observers to identify who is responsible for any particular trade. | | And this goes beyond improving privacy. When different users place opposing orders, Eclipse can first match them internally at Hyperliquid's mid-market price. Only the net amount needs to be sent to Hyperliquid. These internal matches do not incur additional exchange trading fees. | | All users can also benefit from the same account-level fee tier, giving smaller traders access to fee advantages based on the overall trading volume of the shared account. | | What I particularly like about this design is that it is not simply adding another privacy layer. It is simultaneously trying to improve trading costs, order matching, and account management. The project has also stated that no operator can directly place orders on behalf of users, while contract upgrades are subject to a 48-hour timelock. These mechanisms give Unseen the characteristics of a more complete trading infrastructure. | | However, what really makes the market reconsider UNSEEN is the HIP-3 update on November 29. | | Unseen has officially integrated tradexyz's HIP-3 markets on Hyperliquid, initially offering ten stock and index perpetual markets, including NVDA, AAPL, TSLA, GOOGL, META, MSFT, AMZN, MU, SP500, and XYZ100. Leverage goes up to 10x, while NVDA and MU offer up to 6.67x. | | This is an important step. | | Previously, Unseen's demand mainly came from crypto traders who did not want their BTC, ETH, SOL, and HYPE positions or trading strategies to be publicly tracked. Now, it is beginning to serve stock and index traders as well. | | Stock trading actually faces the same problem. If a large account publicly holds a significant NVIDIA short position or an S&P 500 long position, along with its exact entry and liquidation prices, other traders can use onchain data to infer its trading intentions. | | This is exactly the problem Unseen is trying to solve. | | HIP-3 provides the stock and index markets, tradexyz provides the corresponding markets, Hyperliquid provides the trading engine, Eclipse handles account separation and trade execution, and Elysium Vault serves as the unified private funding layer. | | This combination offers much greater potential than simply providing privacy for crypto trading. | | There is another detail that I think the market may be underestimating: One Balance. | | Users can now use the same private balance on Elysium to fund separate trading accounts for both crypto and stock markets. | | For example, they can go long BTC while shorting the S&P 500. Both accounts are executed through Eclipse, but the funds come from the same private balance, without requiring users to expose another wallet. | | Of course, this does not mean cross-market unified margin has already been implemented. The stock and crypto accounts still maintain separate ledgers, insurance funds, and trading balances. It should not be interpreted as automatic shared margin across the two markets. | | But from a user experience perspective, this is already starting to look like a private trading gateway across multiple asset classes, rather than just an anonymous trading tool for Hyperliquid. | | Another point worth noting is that stock perpetuals can trade around the clock, including weekends and US market holidays. However, these contracts are not equivalent to actual stocks. Holding them does not provide dividends or voting rights. During weekends, tradexyz uses its own internal pricing mechanism, and opening positions requires higher margin. Prices may also catch up rapidly when regular market trading resumes. | | So 24/7 trading is an advantage, but it does not eliminate weekend pricing risks. | | According to the data currently displayed on the official website, Unseen supports 14 markets, consisting of four crypto assets and ten stock and index markets, with leverage of up to 10x. | | What I care more about, however, is Unseen's own active trading accounts, Vault balances, capital deployed into stock accounts, and actual protocol revenue. Launching a product is only the first step. What ultimately matters is whether people actually use it. | | Now, let's come back to the token itself. | | The previously disclosed token value-capture mechanism charges a 1% fee when funds leave the Vault. Half of the withdrawal fees denominated in HYPE are used to buy back and burn UNSEEN, while the other half goes to the Treasury. In addition, withdrawal fees denominated in USDC go entirely to the Treasury, while the 0.025% trading fee on each trade goes into the Eclipse insurance fund. | | There is one distinction I want to emphasize because it is easy to overlook: not 50% of all protocol revenue goes toward buying back UNSEEN. Only withdrawal fees denominated in HYPE participate in buybacks. Holding UNSEEN also does not grant holders rights to protocol revenue, and users do not need to hold the token to use the product. | | This is why I believe the product fundamentals are improving faster than the token's value-capture mechanism. | | The expansion into stock trading definitely increases the potential user base and trading demand. But whether the additional trading volume can translate into sustained buying pressure for UNSEEN still depends on actual fee revenue and buyback data. | | Going forward, there are three areas I will be paying close attention to. | | First, the actual adoption of HIP-3. If more stock traders start using Unseen and trading account numbers and trading volume continue to grow, its user base will no longer be limited to the crypto community. This could represent a genuine expansion of its addressable market. | | Second, the network effects of Eclipse's shared account model. Whether increasing user numbers can create a larger privacy set, better internal order-matching efficiency, and more competitive trading fees will determine whether the product can develop sustainable network effects. | | Finally, Kinetiq's HyperCore Precompiles. The team has mentioned plans to enable real-time order book access and order execution on Elysium within approximately 100ms, bringing margin management closer to the private Vault. If this is successfully implemented, capital efficiency and execution experience could improve significantly in the next phase. | | Of course, the risks should not be overlooked. | | Unseen does not make all onchain data completely invisible. Original wallet deposits, amounts, and timestamps remain public. Positions, orders, liquidation prices, and PnL in the trading account can also still be viewed. What Unseen hides is the direct relationship between the original wallet and the trading account, not the trading activity itself. If user numbers remain low, or deposit and withdrawal amounts and timings are too similar, the effectiveness of its privacy model can still be weakened. | | In addition, stock markets involve weekend internal pricing, margin adjustments, corporate actions, and market exposure limits. There are also underlying smart contract, bridging, and insurance fund risks. The more markets the product supports, the higher the demands on execution and risk management. | | Overall, compared with our previous analysis, I believe UNSEEN's fundamentals have strengthened significantly. | | Previously, the market was mainly pricing in the early product thesis of a privacy trading layer. Now, the updates to Eclipse and HIP-3 are giving Unseen the foundations of cross-asset trading infrastructure. It is no longer just helping Hyperliquid users hide their wallet addresses. It is attempting to let users access different markets, including crypto and stocks, through a single private balance. | | As for this rally, I am more inclined to attribute it to the combined catalysts of Eclipse's official upgrade on November 28 and the HIP-3 stock market integration on November 29. In particular, the new use case of private stock trading has given the market a glimpse of growth opportunities beyond crypto privacy trading. | | However, I would not assume that UNSEEN has already completed its valuation re-rating simply because of these product upgrades. What ultimately determines how far it can go is whether its user base continues to grow, trading volume accumulates, protocol revenue increases, and that revenue can eventually translate into actual token buybacks. | | What I find most promising about Unseen is its potential to turn privacy from an additional feature for crypto traders into infrastructure that multiple financial markets may need. | | The question is: when stocks, indices, and cryptocurrencies can all be traded using the same private balance, will Unseen ultimately remain a niche privacy tool, or will it become a trading gateway capable of facilitating capital flows across multiple markets? | | That answer may be the real valuation dividing line for UNSEEN's next stage. | | chart: t.co/25RivQDsH8",
           "tweet_url": "https://x.com/cfm_sol/status/2127324079128723830"
+        },
+        {
+          "author": "Motier_crypto",
+          "author_name": "Motier_crypto",
+          "post_time": "2026-11-30T09:34:59Z",
+          "text_clean": "$Unseen 1.3M | | 0x6d1523348ad84210ee51d08676618ff5dd2b2819 | | OKX wallet:t.co/2ipREEaWI1 | | One of Hyperliquid's biggest pain points is that whales' positions, entry costs, and liquidation prices are almost fully exposed on-chain, and $UNSEEN is tackling trading privacy. | | Unseen builds a privacy trading layer on Elysium. Through Eclipse smart contracts, it shares trading accounts, preserving Hyperliquid's native order book liquidity while severing the link between trading positions and user wallets. | | It launched Eclipse on November 28 and completed HIP-3 market integration on the 29th. It currently supports 14 trading markets, covering BTC, ETH, SOL, and HYPE, as well as perpetual contracts on U.S. stocks and indices like Nvidia, Tesla, and the S&P 500. | | The shared account mechanism also has scale effects: as more traders join, privacy improves, and cumulative trading volume could help push overall fees down. | | On the token side, the protocol uses 50% of the fees from transferring HYPE vault funds out for buying back and burning $UNSEEN, giving product usage a real path to token value. | | What's worth watching in the next phase is Kinetiq's HyperCore precompile feature. Once it lands, it's expected to enable margin top-ups in a single transaction and further reduce order execution latency. | | Privacy trading, on-chain U.S. stocks, the Hyperliquid ecosystem, and protocol buyback-and-burn—four narratives converge on one asset. | | Next, watch whether actual capital inflows, shared-account trading volume, and on-chain buyback scale can keep growing.",
+          "tweet_url": "https://x.com/Motier_crypto/status/2127335573224656926"
         }
       ]
     },
@@ -466,7 +505,7 @@
       "pair_created_at": "2026-11-27T10:57:38Z",
       "freshness": "24h",
       "first_seen_at": "2026-11-27T13:06:22Z",
-      "post_count": 26,
+      "post_count": 27,
       "unique_authors": 3,
       "posts": [
         {
@@ -650,6 +689,13 @@
           "post_time": "2026-11-29T22:48:55Z",
           "text_clean": "so this infra that doesn't pocket the revenue from any stream | | feeds an entire machine and gives back to their community | | there's hope | | at this pace before hypercore will go gazili | | $TROY | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
           "tweet_url": "https://x.com/hurricane_xbt/status/2127172985924804777"
+        },
+        {
+          "author": "hurricane_xbt",
+          "author_name": "hurricane_xbt",
+          "post_time": "2026-11-30T09:31:35Z",
+          "text_clean": "$troy got a nice update before hypercore | | huge for propamms, lending, options | | just a matter of time &gt; | | $TROY | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
+          "tweet_url": "https://x.com/hurricane_xbt/status/2127334716881916326"
         }
       ]
     }
