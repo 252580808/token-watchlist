@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 20:47:28",
+  "generated": "2026-11-30 20:52:26",
   "ca_list": [
     {
       "key": "ca:0x180a40bb471a7d238c83c829694988d40ebb212f",
@@ -826,25 +826,6 @@
       "author_name": "Los Angeles Times",
       "text": "L.A. County burn scars under evacuation warning again as SoCal prepares for more rain https://www.latimes.com/california/story/2026-11-29/la-county-burn-scars-under-evacuation-warning-again-as-socal-prepares-for-more-rain",
       "zh": "洛杉矶县火灾后地区再次发布疏散警告，南加州准备迎接更多降雨 https://www.latimes.com/california/story/2026-11-29/la-county-burn-scars-under-evacuation-warning-again-as-socal-prepares-for-more-rain"
-    },
-    {
-      "key": "kw:2127022451825778867",
-      "ca": "",
-      "symbol": "爱吃秋刀鱼的猫",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:新币 · 入口：官网 a8journey.com",
-      "source_url": "https://x.com/lenlen828/status/2127022451825778867",
-      "time": "11-29 20:50",
-      "author": "lenlen828",
-      "author_name": "爱吃秋刀鱼的猫",
-      "text": "我在用 A8之路 的链上雷达：NFT 铸造、新币、项目雷达一屏看全 @naodai87 | #A8之路 a8journey.com | 验证码 A8-3VZCYA",
-      "zh": ""
     }
   ],
   "_已有评分对照": {
@@ -1932,6 +1913,11 @@
       "score": 63,
       "verdict": "观察",
       "comment": "只看不买：产品是真的，但承诺还没变成链上事实，现在不是买点。"
+    },
+    "kw:2127380692917190937": {
+      "score": 54,
+      "verdict": "不碰",
+      "comment": "只看不买：现在不是买点，等承诺兑现再看。"
     }
   }
 }
