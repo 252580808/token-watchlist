@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 04:22:47",
+  "generated": "2026-12-01 04:27:31",
   "ca_list": [
     {
       "key": "ca:0xe3ef2f06a1cc59c027507817a0270ab6f2dd3ea2",
@@ -44,6 +44,25 @@
       "author": "mewudi669",
       "author_name": "底部筹码 | Golden.S",
       "text": "0xe3ef2f06a1cc59c027507817a0270ab6f2dd3ea2 | | Privacy will be the next biggest narrative of hype. This project is very good.",
+      "zh": ""
+    },
+    {
+      "key": "ca:0x067d37c945f53af8f6e17a64f9f6ac110220486d",
+      "ca": "0x067d37c945f53af8f6e17a64f9f6ac110220486d",
+      "symbol": "Leyora",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x067d37c945f53af8f6e17a64f9f6ac110220486d",
+      "mcap": 15674.264999999985,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · Exclusive",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "Exclusive",
+      "text": "",
       "zh": ""
     },
     {
