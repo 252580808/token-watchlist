@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:43:47.439714Z",
+  "generated_at": "2026-11-30T07:53:06.312340Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
@@ -7,10 +7,10 @@
   "stats": {
     "signals_total": 638,
     "with_ca": 151,
-    "list_posts_total": 3670,
-    "unique_cas": 1423,
-    "dedup_merged_posts": 2247,
-    "passed": 9,
+    "list_posts_total": 3671,
+    "unique_cas": 1422,
+    "dedup_merged_posts": 2249,
+    "passed": 10,
     "dropped_dev": 40,
     "dropped_old": 212,
     "dropped_no_time": 300,
@@ -19,7 +19,7 @@
     "pending_retry": 0,
     "verdict_cached": 716,
     "tags_refreshed": 20,
-    "dev_rechecked": 2,
+    "dev_rechecked": 0,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 0,
     "site_rechecked": 0,
@@ -27,13 +27,13 @@
     "site_blocked_live": 4,
     "dead_blocked_live": 76,
     "pool_too_old_live": 9,
-    "v9_rechecked": 0,
-    "v9_ready": 0,
-    "v9_not_ready": 3,
+    "v9_rechecked": 6,
+    "v9_ready": 1,
+    "v9_not_ready": 2,
     "security_unknown": 0,
     "dropped_detail": {
-      "l2_suffix": 707,
       "old": 212,
+      "l2_suffix": 706,
       "no_created_at": 3,
       "no_pool": 297,
       "fake_website:linktr.ee": 2,
@@ -50,6 +50,52 @@
     "v9_new_protected": 2
   },
   "items": [
+    {
+      "ca": "0xfe01996ac68a3edca03156c6579b972865689e6d",
+      "chain": "elysium",
+      "symbol": "RBTQ",
+      "dev_count": 1,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "",
+      "smart_degen_count": 2,
+      "renowned_count": 0,
+      "ready_to_push": true,
+      "net_buy_count": 2,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-11-30T07:52:42.360844Z",
+      "pair_created_at": "2026-11-30T02:48:26Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-11-30T03:02:22Z",
+      "post_count": 3,
+      "unique_authors": 1,
+      "posts": [
+        {
+          "author": "mewudi669",
+          "author_name": "mewudi669",
+          "post_time": "2026-11-30T03:02:22Z",
+          "text_clean": "0xfe01996ac68a3edca03156c6579b972865689e6d | | Rebatiq 是一个基于 Hyperliquid 的期权/方向交易平台，主打“带安全网的交易”。 | | 选方向 + 定地板 + 触及即平 + 上行不封顶 是这一周第一个「Hyperliquid 期权空投」项目，选方向 + 定地板 + 触及即平 + 上行不封顶，即「用永续合成期权」）， | | 唯一的新增是一层「亏损返还池」 实测 /api/pool 是活的——返还率 25.15% 与宣称一致，历史上确实发生过 1 笔 25% 的返还（亏 0.00414、返 0.001035），池子钱包在 Hyperliquid 上锁了 170.58 USDC，57,906 枚 $RBTQ 已销毁且销毁交易我在 Elysium 上核到（块 13,368,567，成功） | | 核心卖点是：你可以选涨/跌方向交易（支持 BTC、ETH、SOL、HYPE 等），设定最大亏损（止损线），如果亏了，系统会从公共池子里自动返还 25%～40% 的亏损金额；如果赚了，则全部利润归你 期权工作台 8k付dex。烧币 没毛病",
+          "tweet_url": "https://x.com/mewudi669/status/2127236767082553731"
+        },
+        {
+          "author": "mewudi669",
+          "author_name": "mewudi669",
+          "post_time": "2026-11-30T03:31:38Z",
+          "text_clean": "目前独属于 @Enter_Elysium 我认为最好的代币（低市值）： | | 0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9 | | @Enter_Elysium 官方人员点赞了 做的非常棒！ 预编译 网站数据 和lp 太屌了 | | 0x65adf7baf31087a6209eca153682c7475c15f8b4 | | 期权交易 个人觉得比 $YTR 更好 首先这个是 全链 第一个期权交易 并且 数据面版来看更好 | | 0xfe01996ac68a3edca03156c6579b972865689e6d | | 期权工作台 ➕ 空投协议 做的非常好 机制非常有效",
+          "tweet_url": "https://x.com/mewudi669/status/2127244133119176710"
+        },
+        {
+          "author": "mewudi669",
+          "author_name": "mewudi669",
+          "post_time": "2026-11-30T04:42:00Z",
+          "text_clean": "0xfe01996ac68a3edca03156c6579b972865689e6d | | Once people realize what this is, it’s going to be huge.",
+          "tweet_url": "https://x.com/mewudi669/status/2127261840795369779"
+        }
+      ]
+    },
     {
       "ca": "0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
       "chain": "elysium",
