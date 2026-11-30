@@ -6532,6 +6532,38 @@
       "comment": "标的：无币可买——塔塔集团董事会上市与股权回购新闻，纯传统金融，与发币零关联；官网真实性：CNBC-TV18 报道属实，路透社等多家媒体同日证实。",
       "unverified": "无加密/发币相关信息可核实（推文本身不涉及代币）；Tata Sons 上市时间表未定（董事会今日讨论，RBI 要求 12 月 11 日前通报合规路径）。",
       "team_status": "real"
+    },
+    "kw:2127287004643897378": {
+      "analysis": "Entropy（entropy.io，@entropyIO）：Hyperliquid HIP-3 上的 Pre-IPO 永续发行方，部署者代号 io。把 OpenAI、Anthropic 等未上市公司做成链上永续合约交易，报价按公司整体估值计价（$1 = 10 亿美元），而不是按股计价；预言机每约 3 秒混合自家订单簿均价与私募市场数据（RedStone 维护）。2026-11-04 快照时 14 个市场在线，io:ANTH 单日成交约 $58M、io:OAI 约 $1M，是 Hyperliquid 上最活跃的 Pre-IPO 永续。推文是社区成员 @RXu107 写的中文新手参与指南（tinyurl.com/EntropyCN），不是官方公告。\n玩法上是真新东西：未上市公司永续是 HIP-3 出现后才有的新资产发行模式，8 月上线至今真实成交、有真实量；但没有代币、没有发币计划公布，现在没有可买可推的标的，只能参与其永续市场，时间折扣已扣。\n官网真实性：entropy.io 与 docs.entropy.io 真实存在，Hyperliquid API 可查到 io:OAI、io:ANTH 今日仍在交易、有持仓与成交量，产品是真的、已上线可用。\n团队：据 Brownstone Research 报道，创始团队来自 Citadel Securities、Optiver、Millennium，机构背景可信；但具体实名创始人姓名未核实到，官网也不写团队。\n标的：暂无代币可买；可参与的是 io:OAI、io:ANTH 等 Pre-IPO 永续，不是股票、没有 IPO 配额，若公司一直不上市则按期现金结算。\n\nMuse短评：玩法：Hyperliquid HIP-3 上首个 Pre-IPO 永续发行方，OpenAI/Anthropic 等未上市公司可链上交易，模式新且已真实成交；团队：据报道创始团队来自 Citadel Securities、Optiver、Millennium，但具体实名创始人未核实；隐藏点：io:ANTH 曾单日成交约 $58M，是 Hyperliquid 上最活跃的 Pre-IPO 永续，但报价按估值计价（$1=10 亿美元）、无 IPO 时按期现金结算，不是股票；标的：暂无代币可买，只能参与其永续市场。\n距70还差：核实团队实名，并公布代币/发币计划（或出现可参与的标的）。",
+      "comment": "玩法：Hyperliquid HIP-3 上首个 Pre-IPO 永续发行方，OpenAI/Anthropic 等未上市公司可链上交易，模式新且已真实成交；团队：据报道创始团队来自 Citadel Securities、Optiver、Millennium，但具体实名创始人未核实；隐藏点：io:ANTH 曾单日成交约 $58M，是 Hyperliquid 上最活跃的 Pre-IPO 永续，但报价按估值计价（$1=10 亿美元）、无 IPO 时按期现金结算，不是股票；标的：暂无代币可买，只能参与其永续市场。",
+      "date": "2026-11-30",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 32
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 22
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 15
+        }
+      ],
+      "score": 69,
+      "tags": [
+        "观察",
+        "新玩法",
+        "Pre-IPO永续"
+      ],
+      "team_status": "checked_none",
+      "to70": "核实团队实名，并公布代币/发币计划（或出现可参与的标的）。",
+      "unverified": "团队具体实名创始人姓名；代币/发币计划（官网与公开材料均未见）；中文指南作者 @RXu107 与官方的关系（社区成员，非官方账号）。",
+      "verdict": "观察"
     }
   }
 }
