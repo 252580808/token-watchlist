@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 11:01:45",
+  "generated": "2026-11-30 11:06:48",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -191,12 +191,12 @@
       "holders": 2745,
       "dev_count": 1,
       "source": "主力池",
-      "source_url": "https://x.com/Motier_crypto/status/2127028742174482529",
+      "source_url": "https://x.com/btc2ai/status/2127227192887366073",
       "time": "11-30 01:37",
-      "author": "Motier_crypto",
-      "author_name": "",
-      "text": "$STEADY 479K | AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT | | OKX wallet:t.co/k081MZALa3 | | Another launch platform with a differentiated mechanism has appeared on Solana: $STEADY. | | Built on Raydium LaunchLab, it directly targets three pain points: low-price chip grabbing in the internal market, developer dumping, and insufficient liquidity in the external market. | | ▪️ The internal market uses a flat price curve, with the price gap between the first and last buyers capped at no more than 1%, greatly reducing the cost advantage of front-running | | ▪️ A 140 SOL graduation threshold, with roughly half of the initial market cap injected into the liquidity pool as pairing capital at graduation | | ▪️ Developer allocation capped at 20%, locked for 30 days after graduation, then released linearly over 90 days | | ▪️ 0.25% of each trade's amount on other platform tokens is used to buy back and burn $STEADY, and 75% of its own trading fees also go toward buyback and burn | | The official page currently shows 5.21% of $STEADY's initial supply has been burned. The platform has also launched a developer competition with a weekly 50 SOL reward, and multiple ecosystem tokens have already completed graduation. | | What's worth watching next is whether the platform can produce its first ecosystem leader with real market influence. Once issuance volume and trading volume keep growing, $STEADY has a chance to capture the trading value of the entire launch platform through cross-token fees. | | DYOR",
-      "zh": "$STEADY 479K | AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT | | OKX钱包:t.co/k081MZALa3 | | 另一个具有差异化机制的启动平台出现在Solana上：$STEADY。| | 基于 Raydium LaunchLab 构建，它直接针对三个痛点：在内部市场低价抢购芯片"
+      "author": "btc2ai",
+      "author_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
+      "text": "#北斗Radar | 新进重点Alpha项目盘点 - 029期 | 今日Meme情绪值：30 | | 《新进重点 Alpha 项目》：整理成图鉴，是想减少大家挖掘优质二段项目的时间和精力。部分项目可能已进入衰退期，请结合当前数据再做研判。 | | ✦ $Fortnite2 | 《堡垒之夜 2》要来了？一段主播聊天片段传开后，有人在 X 上追问“这怎么还没人发币”，这条帖子成了 Fortnite2 的梗源。如果这个游戏确认了发布日，将会有GTA6 一样，又会有一批Meme出来，关注方向。 | CA: Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw | | ✦ $KarenBench | 马斯克提议测测 AI 有多爱挑刺，社区把 KarenBench 画成一张不让人坐、还嚷着要找经理的公园长椅。 | CA: 6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump | | ✦ $STEADY | STEADY 是 Steadypad 的平台币。平台新币进入自由交易前，首尾买家价差最多 1%，进入自由交易后，部分交易费会用于回购并销毁 STEADY。 | CA: AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT | | ✦ $MoonBoy | MoonBoy 主打登月题材的独立艺术。DEV之前发过 $TOOKER，旧币在 2024 年的峰值市值估计为 1.34–1.50 亿美元。开发者退出旧项目运营宜谨慎研判。 | CA: GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump | | 图鉴作者：北斗 @btc2ai · DYOR",
+      "zh": ""
     },
     {
       "key": "ca:0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
@@ -242,8 +242,8 @@
       "symbol": "Pеrp",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x4ca45116bd1c26a803fbeae6101ab8aaa331375c",
-      "mcap": 286363,
-      "liq": 44923.15,
+      "mcap": 291258,
+      "liq": 45337.65,
       "price": null,
       "holders": null,
       "dev_count": null,
