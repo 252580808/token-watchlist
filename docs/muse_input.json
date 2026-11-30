@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 07:33:12",
+  "generated": "2026-12-01 07:37:36",
   "ca_list": [
     {
       "key": "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
@@ -53,9 +53,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x21436b58f67724025a53c396f796dcd50c6d4f44",
       "mcap": null,
-      "liq": 58587.1269,
+      "liq": 57715.2186,
       "price": null,
-      "holders": 412,
+      "holders": 414,
       "dev_count": 2,
       "source": "主力池",
       "source_url": "https://x.com/OhMyJack/status/2127488984624546153",
