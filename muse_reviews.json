@@ -7137,6 +7137,37 @@
       "to70": "首笔资金费收益到账且回购上链，税的两处口径统一，团队可验证身份。",
       "unverified": "团队实名；税以哪处数字为准；净买入金额（只有买卖笔数）；前十持有人各自占比；金库实际存款与资金费到账情况。",
       "verdict": "观察"
+    },
+    "kw:2127380692917190937": {
+      "score": 54,
+      "verdict": "不碰",
+      "tags": [
+        "不碰",
+        "关键词入口",
+        "代币化股票发射台"
+      ],
+      "date": "2026-11-30",
+      "items": [
+        {
+          "name": "玩法",
+          "score": 28,
+          "max": 50
+        },
+        {
+          "name": "官网真实性",
+          "score": 19,
+          "max": 25
+        },
+        {
+          "name": "团队",
+          "score": 7,
+          "max": 25
+        }
+      ],
+      "analysis": "Stoxes.fun 是 BNB Chain 上与股票配对的代币发射台，STX 11 月 7 日建池，约一个月。\n网站真实可用：61 个代币、2 个已毕业，bonding curve 满 300 资产毕业上 PancakeSwap，STX 合约与官网一致、税 0/0%。\n问题在核心卖点打折：所谓可赎回储备靠第三方 Backed、赎回不保证；文档自认 Factory owner 可提走全部 Floor Reserve；团队完全匿名。\n标的：STX 已上线可买。\n\nMuse短评：只看不买：现在不是买点，等承诺兑现再看。",
+      "comment": "只看不买：现在不是买点，等承诺兑现再看。",
+      "unverified": "团队身份；Kairos Lab 审计报告内容；分红是否实际发放过；Floor Reserve 当前余额。",
+      "team_status": "checked_none"
     }
   }
 }
