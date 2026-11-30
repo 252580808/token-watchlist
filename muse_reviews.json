@@ -6598,8 +6598,8 @@
       "comment": "Hook 未审计且站点显示暂无真实放贷，团队匿名——概念是新的，产品还没落地。"
     },
     "kw:2127297795950612600": {
-      "analysis": "Arc（@Arcanemeta_）转推 Elypay（ELYPAY，Elysium，CA 0x729a331f73419ce03d1db5d91774aa09aaf45239）：开发商称已领取 payout 并回购销毁；币 11-30 07:51 CST 上线，不到 8 小时，三天以内。\n两笔交易链上核实为真：burn 交易把 2,084,237 枚 ELYPAY 转入 dead 地址，claim 交易已确认。\n但销毁只占总量约 0.21%，claim 仅 15.79 单位，金额象征性；回购销毁是 Elysium 上已有玩法（KNTQ 机制的 app 版），不算新东西。\n官网 Elypay.trade 在 Dexscreener 有登记但抓取返回 403、内容未核实；推特 @elypaytrade 存在；团队完全匿名，只有两个开发钱包地址。\n标的：有币可买但极小极新，40 分不碰。不要和 Robinhood 链上还未上线的 ARC（Accelerated Return Cycle）搞混。\n\nMuse短评：标的：有币但不能买——匿名团队，池子仅 $21K，所谓回购只烧了 0.21% 供应量，噱头大于实质。",
-      "comment": "标的：有币但不能买——匿名团队，池子仅 $21K，所谓回购只烧了 0.21% 供应量，噱头大于实质。",
+      "analysis": "Arc（@Arcanemeta_）转推 Elypay（ELYPAY，Elysium，CA 0x729a331f73419ce03d1db5d91774aa09aaf45239）：开发商称已领取 payout 并回购销毁；币 11-30 07:51 CST 上线，不到 8 小时，三天以内。\n两笔交易链上核实为真：burn 交易把 2,084,237 枚 ELYPAY 转入 dead 地址，claim 交易已确认。\n但销毁只占总量约 0.21%，claim 仅 15.79 单位，金额象征性；回购销毁是 Elysium 上已有玩法（KNTQ 机制的 app 版），不算新东西。\n官网 Elypay.trade 在 Dexscreener 有登记，内容未核实；推特 @elypaytrade 存在；团队完全匿名，只有两个开发钱包地址。\n标的：有币可买但极小极新，40 分不碰。不要和 Robinhood 链上还未上线的 ARC（Accelerated Return Cycle）搞混。\n\nMuse短评：标的：有币但不能买——匿名团队，池子仅 $21K，所谓回购烧掉的量微不足道，噱头大于实质。",
+      "comment": "标的：有币但不能买——匿名团队，池子仅 $21K，所谓回购烧掉的量微不足道，噱头大于实质。",
       "date": "2026-11-30",
       "items": [
         {
