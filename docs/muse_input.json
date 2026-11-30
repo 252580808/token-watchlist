@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 06:37:34",
+  "generated": "2026-12-01 06:46:14",
   "ca_list": [
     {
       "key": "ca:0x21436b58f67724025a53c396f796dcd50c6d4f44",
@@ -34,9 +34,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x21436b58f67724025a53c396f796dcd50c6d4f44",
       "mcap": null,
-      "liq": 54198.5517,
+      "liq": 52072.8637,
       "price": null,
-      "holders": 329,
+      "holders": 364,
       "dev_count": 2,
       "source": "主力池",
       "source_url": "https://x.com/OhMyJack/status/2127488984624546153",
@@ -219,6 +219,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127533845465493955",
+      "ca": "",
+      "symbol": "rayblanco.eth",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 proofofdev.xyz",
+      "source_url": "https://x.com/i/status/2127533845465493955",
+      "time": "12-01 06:42",
+      "author": "Rayblancoeth",
+      "author_name": "rayblanco.eth",
+      "text": "First use case for @bankrbot launchpad proof of dev. https://www.proofofdev.xyz Bankr can you explain what it does?",
+      "zh": "@bankrbot launchpad 的第一个用例，开发证明。\n\nhttps://www.proofofdev.xyz\n\nBankr，你能解释一下它是做什么的吗？"
+    },
     {
       "key": "kw:2127519323086270818",
       "ca": "",
@@ -788,25 +807,6 @@
       "author_name": "爱因斯坦一撇",
       "text": "买了，跟上998 @AscendLaunch 的 King of the Hill ，给三个名额，按照一周市值、交易量等排名，决出三名，获得初始奖金和平台手续费的百分比用来回购相应代币，其中2个名额给到 $KNTQ 池子，1个名额给到 $HYPE 池子的。 目前 $KNTQ 池子排名情况如下： 第一是 $ICE @Icebergdotcash ,应用币，dev @anapneo 第二是 $Melyon @melyonxyz ,应用币，dev @369MdV 第三名 $Perp @perponascend ，meme 需要说明的是比赛还有5天半，目前2,3名差距并不大，最终结果还有很大变数 比赛情况链接：https://app.ascendlaunch.xyz/points",
       "zh": ""
-    },
-    {
-      "key": "kw:2127297795950612600",
-      "ca": "",
-      "symbol": "Arc",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 elysium.kinetiq.xyz",
-      "source_url": "https://x.com/i/status/2127297795950612600",
-      "time": "11-30 15:04",
-      "author": "Arcanemeta_",
-      "author_name": "Arc",
-      "text": "The dev claim just paidout on Elypay, dev bought back and burnt supply as well Claim: https://elysium.kinetiq.xyz/tx/0x7b30321d2033c44d4a60345a8c62c512656b672ffbcc10b2004268fae4a38df5 Burn: https://elysium.kinetiq.xyz/tx/0x2c68c66143e11c7c7516d0cb34be3acf568bb0dac0ae30d9a52e522fbcab2858",
-      "zh": "开发商刚刚通过 Elypay 支付了款项，开发商也回购并销毁了部分库存。\n\n宣称：\nhttps://elysium.kinetiq.xyz/tx/0x7b30321d2033c44d4a60345a8c62c512656b672ffbcc10b2004268fae4a38df5\n\n烧伤：\nhttps://elysium.kinetiq.xyz/tx/0x2c68c66143e11c7c7516d0cb34be3acf568bb0dac0ae30d9a52e522fbcab2858"
     }
   ],
   "_已有评分对照": {
@@ -1994,6 +1994,11 @@
       "score": 35,
       "verdict": "不碰",
       "comment": "标的：无币可买——纯 Web2 影视资讯，不上板。"
+    },
+    "ca:0x21436b58f67724025a53c396f796dcd50c6d4f44": {
+      "score": 64,
+      "verdict": "观察",
+      "comment": "产品是真的、筹码也干净，但团队匿名、涨完正在回落——只看不买，等企稳再说。"
     }
   }
 }
