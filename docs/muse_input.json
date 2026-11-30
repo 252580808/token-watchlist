@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 17:21:45",
+  "generated": "2026-11-30 17:25:37",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -129,7 +129,7 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
       "mcap": null,
-      "liq": 19021.9081,
+      "liq": 20790.1018,
       "price": null,
       "holders": 2166,
       "dev_count": 1,
@@ -257,6 +257,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127331525188268331",
+      "ca": "",
+      "symbol": "MetaHuman",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:burn · 入口：官网 zingy-capybara-7197d8.netlify.app",
+      "source_url": "https://x.com/i/status/2127331525188268331",
+      "time": "11-30 17:18",
+      "author": "xXx_XUnkown",
+      "author_name": "MetaHuman",
+      "text": "ok so ppl keep asking how $Holders works and why we made it. long post. sorry. WHY every chain has a token that brags about market cap. nobody brags about the dumbest, most honest number there is: how many wallets actually hold the thing. elysium is new. the holder record on it is basically up for grabs. so we made a token with exactly one job: have more holders than any other token on elysium. no roadmap. no utility. no \"ecosystem\". one number, and it goes up. HOW IT WORKS 1. $Holders trades on montra with a 2% fee. 2. most of that fee goes to the creator wallet. normally a dev just keeps it. we dont. a bot claims it every 60 seconds. 3. the bot takes that fee and buys $Holders on the open market. same pool as everyone else, same price as everyone else. 4. the bot sends what it bought to wallets that have been active on elysium. 1,000 $Holders each. hundreds of wallets per transaction. 5. those wallets are now holders. counter goes up. repeat. so every trade, buy or sell, turns into more holders. volume is the fuel. WHAT THE BOT DOES NOT DO - it does not spend anything except the fees it claimed - it does not touch the dev's own tokens - it never sends to the same wallet twice - it does not sell. ever. it only buys and gives away WHO GETS TOKENS wallets that actually traded on elysium recently, on more than one day. real wallets, not contracts. we scan the chain for them and work down the list, most active first. the list gets rescanned so new people get added. if u got 1,000 $Holders out of nowhere, thats why. u dont owe anything and u dont have to do anything. WHY ELYSIUM sending tokens to 200 wallets costs a fraction of a cent here. on most chains this idea would burn more in gas than it gives away. here almost all of the fee turns into tokens in people's wallets. CAN I CHECK ALL THIS yes, thats the point. everything is on chain: - every claim, every buy, every send is a public transaction from the creator wallet - the website shows the live holder count and the list of who got tokens, with a link to each transaction - paste ur wallet on the site to see if u got some. it only reads the chain. it never asks u to connect anything website: https://zingy-capybara-7197d8.netlify.app ca: 0x257Db14CB416846629284864BAEC61F8d8000000 (the real one ends in six zeros) THE HONEST PART this is a meme token and an experiment. the code is not audited. the giveaway only runs while there are fees, so if nobody trades, nobody gets sent anything. we are not promising a price, a listing, or that u will be next on the list. we are promising one thing: every fee this token earns gets turned into holders. thats it. thats the whole plan.",
+      "zh": "好的，很多人问$Holders是怎么运作的，以及我们为什么要开发它。帖子有点长，抱歉。\n\n为什么\n\n每条区块链都有一个代币，用来吹嘘市值。但没有人会吹嘘最愚蠢、最诚实的数字：实际持有该代币的钱包数量。\n\nElysium 是一个全新的平台，其持有者数量基本上处于待定状态。因此，我们创建了一种代币，其目标只有一个：拥有比 Elysium 上任何其他代币都多的持有者。\n\n没有路线图，没有实用功能，没有“生态系统”，只有一个数字，而且还在不断上涨。\n\n工作原理\n\n1. $Holders 在 Montra 上交易，手续费为 2%。\n\n2. 这笔费用大部分会进入创作者的钱包。通常开发者会自己保留，但我们不会。我们会让机器人每 60 秒领取一次。\n\n3. 机器人收取手续费后，在公开市场上购买 $Holders。和其他所有人一样，使用同一个资金池，价格也一样。\n\n4. 机器人会将购买的物品发送到在 Elysium 上活跃的钱包。每个钱包 1000 个 $Holders。每次交易涉及数百个钱包。\n\n5. 这些钱包现在变成了持有者。计数器增加。重复。\n\n所以每一笔交易，无论是买入还是卖出，都会增加持有者的数量。交易量就是燃料。\n\n机器人不会做什么\n\n除了所申报的费用外，它没有花费任何其他费用。\n- 它不会触及开发者自己的令牌\n它绝不会向同一个钱包发送两次\n它从不出售任何东西。它只买入，然后赠送出去。\n\n谁能获得代币\n\n我们筛选近期在 Elysium 上进行过交易（超过一天）的钱包。注意，是真实的钱包，而非合约。我们会扫描区块链，并按活跃度从高到低依次筛选。列表会定期更新，以便添加新用户。\n\n如果你凭空获得了1000个$Holders，那就是原因了。你不欠任何东西，也不用做任何事。\n\n为什么选择极乐世界\n\n在这里，向 200 个钱包发送代币只需不到一美分。在大多数区块链上，这种做法消耗的 gas 费用会比收益还多。而在这里，几乎所有费用都会转化为用户钱包中的代币。\n\n我可以检查所有这些吗？\n\n没错，这就是重点。一切都在链式关系中：\n每一次认购、每一次购买、每一次发送，都是创建者钱包中的公开交易。\n该网站显示实时持有者数量和代币获得者列表，并提供每笔交易的链接。\n- 把你的钱包地址粘贴到网站上看看有没有收到。它只会读取区块链，不会要求你连接任何东西。\n\n网站：https://zingy-capybara-7197d8.netlify.app\nca: 0x257Db14CB416846629284864BAEC61F8d8000000\n（实际的那个以六个零结尾）\n\n诚实的部分\n\n这是一个梗图代币，也是一个实验项目。代码未经审计。赠送活动仅在有手续费时进行，因此如果没有人交易，就不会有人收到任何东西。我们不承诺价格、上架，也不保证您会是下一个获得者。\n\n我们承诺一件事：该代币所赚取的每一笔费用都将转化为持有者的收益。\n\n就是这样。这就是全部计划。"
+    },
     {
       "key": "kw:2127330279237026019",
       "ca": "",
@@ -826,25 +845,6 @@
       "author_name": "吴说区块链",
       "text": "《永续合约十年进化史：每一套风控机制背后都有一场危机》（作者 @agintender） 文章回顾 2016 至 2026 年加密永续合约从 BitMEX XBTUSD 到全球主流衍生品市场的演进，指出标记价格、保险基金、ADL、阶梯式清算、U 本位和组合保证金等机制， largely 都是在穿仓、流动性危机与极端行情中逐步形成。随着 TRB、ALPACA 等事件出现，资金费率乃至交易所风控规则本身也开始成为博弈工具，推动行业继续调整定价与清算机制。文章进一步认为，高 FDV、低流通和筹码集中的新币结构正在把风险前移至现货指数端，使单纯强化合约风控越来越难以解决长尾资产的系统性操纵问题。 阅读全文：https://www.wublock123.com/articles/article-59921",
       "zh": ""
-    },
-    {
-      "key": "kw:2126989983081009203",
-      "ca": "",
-      "symbol": "🔝芒种金狗👑",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:第一个 · 入口：官网 toutiao.com",
-      "source_url": "https://x.com/i/status/2126989983081009203",
-      "time": "11-29 18:41",
-      "author": "MangZGW_WEB3",
-      "author_name": "🔝芒种金狗👑",
-      "text": "大角度!!! oppo联合火山引擎，中国信息院，西安交通大学推出全球第一款AI链!云-信-链! 还没被发射！ 行业内第一个“AI服务去中心化验证能力”——用户能自己核验AI云服务的安全性，链上数据由多方共同维护。 新闻链接: https://www.toutiao.com/article/7712409019222065698/?&source=m_redirect 官网：https://proof.trustpcc.com",
-      "zh": ""
     }
   ],
   "_已有评分对照": {
@@ -919,7 +919,7 @@
       "comment": "空壳一个，产品、团队、官网社媒什么都查不到。"
     },
     "kw:2126967901982962048": {
-      "score": 64,
+      "score": 60,
       "verdict": "观察",
       "comment": "只看不买：不确定性太多，关键说法落定前等不起。"
     },
@@ -1714,9 +1714,9 @@
       "comment": "标的：无币可买，只是印度传统公司塔塔回购旧闻，与加密无关；玩法：传统股权回购，不是新玩法。"
     },
     "kw:2127089952684958061": {
-      "score": 62,
-      "verdict": "观察",
-      "comment": "只看不买：现在还只是个说法，等它落地再看。"
+      "score": 55,
+      "verdict": "不碰",
+      "comment": "不碰：程序没部署、引爆全是模拟，等上线再说。"
     },
     "kw:2127089414463484268": {
       "score": 56,
