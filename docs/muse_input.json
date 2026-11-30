@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 15:21:49",
+  "generated": "2026-11-30 15:23:31",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -91,9 +91,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
       "mcap": null,
-      "liq": 17390.2493,
+      "liq": 17484.0236,
       "price": null,
-      "holders": 2188,
+      "holders": 2184,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/JITUI_Bnb/status/2127129107427467338",
@@ -1053,7 +1053,7 @@
     "kw:2126719979018158217": {
       "score": 69,
       "verdict": "观察",
-      "comment": "玩法：Robinhood 链首个开发者验证层，产品是真的，新东西；团队：化名 r00k+Arvin，无实名，但 GitHub 审计记录可验证；隐藏点：Blockscout 官方博客证实产品在用，30 天约 78 万次 API 请求；$HEY 已明确用途（付费上架、研究赏金、结论保证金）；GMGN 显示已销毁 95%，税顶部栏 3%/3% 与审计栏 0%/0% 对不上，24h 净买入 -$1K 转负；Robinhood 链测试网已上线，Arbitrum 开发者计划 12 月 6 日截止；标的：已有代币 HEY。"
+      "comment": "玩法：Robinhood 链首个开发者验证层，产品是真的，新东西；团队：化名 r00k+Arvin，无实名，但 GitHub 审计记录可验证；隐藏点：Blockscout 官方博客证实产品在用，30 天约 78 万次 API 请求；$HEY 已明确用途（付费上架、研究赏金、结论保证金）；税率已核实：GoPlus 合约层买/卖税均为 0、无蜜罐、不可增发，GMGN 顶部栏 3%/3% 与合约税无关；但流动性未锁定且仅 1 个 LP 持有者，可撤池；24h 净买入 -$4K；标的：已有代币 HEY，约两个半月。"
     },
     "kw:2126706446834311457": {
       "score": 58,
