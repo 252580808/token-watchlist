@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 16:16:52",
+  "generated": "2026-11-30 16:18:32",
   "ca_list": [
     {
       "key": "ca:0xfe01996ac68a3edca03156c6579b972865689e6d",
@@ -110,9 +110,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
       "mcap": null,
-      "liq": 20344.3824,
+      "liq": 20120.5417,
       "price": null,
-      "holders": 2184,
+      "holders": 2180,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/JITUI_Bnb/status/2127129107427467338",
@@ -257,6 +257,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127313368596058314",
+      "ca": "",
+      "symbol": "MoonBit💧",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:回购 高:销毁 · 入口：官网 flap.sh",
+      "source_url": "https://x.com/i/status/2127313368596058314",
+      "time": "11-30 16:06",
+      "author": "MMoonbit",
+      "author_name": "MoonBit💧",
+      "text": "蝴蝶上最牛机制，没有之一，感谢蝴蝶这么好的平台，让创作者自由发挥！ ca:0x454faa7ffe7e4adcff9465b6d89144d4be1f7777 🚀 SI永动机 资金循环｜持续回购｜回购通缩｜动态托底 💎 SI永动机五大核心机制 ❶ 1.2倍排队出局目标 ❷ 持续融资·持续回购 ❸ 回购通缩·托底储备 ❹ 12小时大逃杀 ❺ 72小时动态托底 🔥 核心逻辑｜链上资金循环 参与资金注入 → 部分资金回购代币 → 销毁通缩＋托底储备积累 🦋 蝴蝶平台链上合约执行，无需外部DApp。 让资金循环，让机制运转，让共识凝聚！ QQ群：823584606 1102382184 #FLAP @flapdotsh @eth_cedric @webhogwatrs https://flap.sh/bnb/0x454faa7ffe7e4adcff9465b6d89144d4be1f7777/taxinfo?lang=zh&utm_source=tokenpocket",
+      "zh": ""
+    },
     {
       "key": "kw:2127312756105941123",
       "ca": "",
@@ -826,25 +845,6 @@
       "author_name": "clanker.world",
       "text": "BURN is launching on Base with ETH as the pair, swapped in for NVDA. The burn wallet now has fees to watch. https://www.clanker.world/clanker/0xBC0478a900Aff680a24985506a7dB4E670CECcCc CA: 0xBC0478a900Aff680a24985506a7dB4E670CECcCc",
       "zh": "BURN 功能已在 Base 上线，交易对为 ETH，兑换为 NVDA。请注意，BURN 钱包现在会收取手续费。\n\nhttps://www.clanker.world/clanker/0xBC0478a900Aff680a24985506a7dB4E670CECcCc\nCA：0xBC0478a900Aff680a24985506a7dB4E670CECcCc"
-    },
-    {
-      "key": "kw:2126967901982962048",
-      "ca": "",
-      "symbol": "Crypto北斗 · ᵃˡᵖʰᵃ",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:首个 高:回购 · 入口：官网 sidoor.trade",
-      "source_url": "https://x.com/i/status/2126967901982962048",
-      "time": "11-29 17:13",
-      "author": "btc2ai",
-      "author_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
-      "text": "$Sidoor 是目前 Solana 发射台赛道中叙事较独特的一个： 反 KOL + 链上规则锁定 + 持有者优先 + 协作交易终端 zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor 团队执行速度较快（从 Arc 迁移过来后快速迭代），已有真实回购和收入数据。Terminal 是近期最大催化剂。 Sidoor Terminal（重大更新）： 今天（11月29日）正式上线 Beta（https://sidoor.trade 或相关链接）。 这是 Solana 上首个协作式交易终端：",
-      "zh": ""
     }
   ],
   "_已有评分对照": {
