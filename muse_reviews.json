@@ -7545,6 +7545,37 @@
       "comment": "不碰——黑历史操盘手的超小盘，跑路成本太低。",
       "unverified": "池子实际创建时间未核实（Dexscreener 查无交易对），年龄以 11-30 推文为首次公开覆盖；官网自称 24h 交易量约 $32.7K、APR 约 2150%、3.0K+ 用户未独立核实；完整 CA 未在官网公示（仅截断显示）；Jarett Dunn 当前案件状态未核实。",
       "team_status": "real"
+    },
+    "kw:2127438686425903307": {
+      "analysis": "第三方看板 venicestats.com/minds，追踪 Venice AI Minds 各 Mind 的 VVV 销毁量；半个月（Minds 2026-11-17 上线，VVV 本体 2025-01-27 上线）。\n好的地方：网站真实可打开，被第三方指标站引用为销毁数据源；Venice 团队实名，创始人 Erik Voorhees，7 月完成 6500 万美元 A 轮。\n问题：这只是数据看板，不是新玩法、新资产发行；Minds 至今累计只烧 54 VVV，销毁量可忽略；VVV 今年已涨约 700%，没有先手。\n标的：VVV 是已上线 10 个月的老币，本条目无新币可买。\n\nMuse短评：只看不买——给已涨过的老币做数据统计，等不到新东西。",
+      "comment": "只看不买——给已涨过的老币做数据统计，等不到新东西。",
+      "date": "2026-12-01",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 20
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 20
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 18
+        }
+      ],
+      "score": 58,
+      "tags": [
+        "不碰",
+        "Venice",
+        "数据看板"
+      ],
+      "team_status": "real",
+      "unverified": "Minds 各 Mind 的销毁计数器本次抓取未渲染；VeniceStats 作者身份未核实；推文所述销毁量未独立核对链上数据。",
+      "verdict": "不碰"
     }
   }
 }
