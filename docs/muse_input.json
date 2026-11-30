@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 22:42:44",
+  "generated": "2026-11-30 22:47:59",
   "ca_list": [
     {
       "key": "ca:0xe3ef2f06a1cc59c027507817a0270ab6f2dd3ea2",
@@ -257,6 +257,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127413162169467008",
+      "ca": "",
+      "symbol": "鲁与班|Bird🕊️",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:第一个 · 入口：官网 satsea.xyz",
+      "source_url": "https://x.com/i/status/2127413162169467008",
+      "time": "11-30 22:43",
+      "author": "luyuban69",
+      "author_name": "鲁与班|Bird🕊️",
+      "text": "今晚 23:00，UNSEEN 开铸 比特币第一个真正私密的 NFT 系列，9 个艺术家，4 个月准备，每件手工画 铸造：https://satsea.xyz 白名单：https://unseen.am 价格和总量原推没写，先报个信，打不打自己定 DYOR",
+      "zh": ""
+    },
     {
       "key": "kw:2127402419135156225",
       "ca": "",
@@ -826,25 +845,6 @@
       "author_name": "Jarett Dunn \"Longshanks\" of Nova Scotia",
       "text": "1) What https://torosol.fun/?tab=fleet Every fee lever under 12Nqk2jy &amp; 331nEBz4 tuned on-chain: 25% max protocol rake across 133 active pools, dynamic clearing-fee surfing, +6,496 bp FLY hook dislocation surveillance, 13 locked cross-AMM LPs, and toroSOL's 16.7x burn-to-bait Muleta…",
       "zh": "1）什么\nhttps://torosol.fun/?tab=fleet\n12Nqk2jy 和 331nEBz4 下的每个费用杠杆均已在链上调整：133 个活跃池中 25% 的最大协议抽水、动态清算费用冲浪、+6,496 bp FLY 钩错位监控、13 个锁定的跨 AMM LP，以及 toroSOL 的 16.7 倍销毁诱饵 Muleta 引擎。\nGmd2K22WVRjhMH7eFfAWNa2y782zKSgHcgd8Gd457Mzt"
-    },
-    {
-      "key": "kw:2127144859219681584",
-      "ca": "",
-      "symbol": "Prem Makeig / premm.eth",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 adapterscan.com",
-      "source_url": "https://x.com/i/status/2127144859219681584",
-      "time": "11-30 04:57",
-      "author": "nxt3d",
-      "author_name": "Prem Makeig / premm.eth",
-      "text": "A launchpad for decentralized agent swarms. The agents have 721T NFT identities. The swarm launches with a network token to use for organizing the individual agents around goals or bounties. Adapter is a protocol for agent identity and reputation. Each of the swarm agents can rate and review each other. http://Adapterscan.com",
-      "zh": "这是一个用于启动去中心化代理集群的平台。这些代理拥有 721T NFT 身份。集群启动时会生成一个网络代币，用于围绕目标或赏金组织各个代理。\n\n适配器是用于代理身份和信誉的协议。集群中的每个代理都可以对其他代理进行评分和评价。\n\nhttp://Adapterscan.com"
     }
   ],
   "_已有评分对照": {
