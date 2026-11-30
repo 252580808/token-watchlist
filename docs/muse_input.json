@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 13:41:48",
+  "generated": "2026-11-30 13:46:51",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-30 13:31",
+      "time": "11-30 13:41",
       "author": "",
       "author_name": "",
-      "text": "逃过了狙击手卖出、鲸鱼剪辑、捆绑和Jeets。依然坚挺，是时候行动了",
+      "text": "顶尖，难得和你们几位大神同车 https://x.com/52Hz_eth/status/2127275741838713036?a=5menV9d8XFeDcOSc4jQ&s=20",
       "zh": ""
     },
     {
@@ -147,8 +147,8 @@
       "symbol": "UNSEEN",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "mcap": 1700632,
-      "liq": 136474.26,
+      "mcap": 1760586,
+      "liq": 138727.2,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -242,8 +242,8 @@
       "symbol": "Pеrp",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x4ca45116bd1c26a803fbeae6101ab8aaa331375c",
-      "mcap": 199028,
-      "liq": 37446.55,
+      "mcap": 192754,
+      "liq": 36758.32,
       "price": null,
       "holders": null,
       "dev_count": null,
