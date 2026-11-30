@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 22:17:02",
+  "generated": "2026-11-30 22:22:42",
   "ca_list": [
     {
       "key": "ca:0x180a40bb471a7d238c83c829694988d40ebb212f",
@@ -185,8 +185,8 @@
       "symbol": "UNSEEN",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "mcap": 1280972,
-      "liq": 115546.61,
+      "mcap": 1216318,
+      "liq": 112267.74,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -223,8 +223,8 @@
       "symbol": "Pеrp",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x4ca45116bd1c26a803fbeae6101ab8aaa331375c",
-      "mcap": 180455,
-      "liq": 34474.47,
+      "mcap": 187395,
+      "liq": 34968.35,
       "price": null,
       "holders": null,
       "dev_count": null,
