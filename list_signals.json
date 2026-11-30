@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-11-30T10:55:52.212694Z",
+  "generated_at": "2026-11-30T11:01:49.967653Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
   "stats_note": "signals_total/with_ca 来自主库 signals(只存命中规则的推文)；list_posts_total/unique_cas 来自独立新库(全量带CA推文)，两者口径不同。筛选层按 CA 去重：dedup_merged_posts 是被合并的重复帖子数，原始帖子全保留在 posts 供计票。verdict_cached=本轮照抄历史结论、零接口请求的 CA 数；pending_retry=网络/接口异常、下轮会继续查的 CA 数；tags_refreshed=本轮刷新了聪明钱/KOL 活数的入选币数；dev_rechecked=本轮复查了 dev 的入选币数；dev_recheck_blocked=本轮因 dev 涨过 3 新被屏蔽的币数；dev_blocked_live=当前处于屏蔽状态(dev_blocked=true)的币数。池龄与首筛结论记一次不复查，dev 会定期复查(涨过 3 就屏蔽)，入选币会一直保留到 7 天推文窗口把它滚出去",
   "stats": {
-    "signals_total": 599,
-    "with_ca": 145,
-    "list_posts_total": 3671,
+    "signals_total": 597,
+    "with_ca": 144,
+    "list_posts_total": 3669,
     "unique_cas": 1421,
-    "dedup_merged_posts": 2250,
-    "passed": 9,
+    "dedup_merged_posts": 2248,
+    "passed": 8,
     "dropped_dev": 41,
     "dropped_old": 213,
-    "dropped_no_time": 291,
+    "dropped_no_time": 290,
     "dropped_dev_unknown": 60,
     "dropped_fake_site": 3,
     "pending_retry": 0,
-    "verdict_cached": 713,
+    "verdict_cached": 712,
     "tags_refreshed": 20,
-    "dev_rechecked": 3,
+    "dev_rechecked": 0,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 0,
     "site_rechecked": 0,
     "site_recheck_blocked": 0,
     "site_blocked_live": 4,
     "dead_blocked_live": 80,
-    "pool_too_old_live": 8,
-    "v9_rechecked": 2,
+    "pool_too_old_live": 9,
+    "v9_rechecked": 0,
     "v9_ready": 0,
     "v9_not_ready": 3,
     "security_unknown": 0,
     "dropped_detail": {
-      "old": 213,
-      "no_pool": 289,
-      "l2_suffix": 708,
+      "l2_suffix": 709,
       "fake_website:youtube.com": 1,
+      "old": 213,
+      "no_pool": 288,
       "dev_blacklist": 19,
       "holders_low": 29,
       "fake_website:solana.com": 1,
@@ -304,8 +304,8 @@
       "pair_created_at": "2026-11-28T07:01:19Z",
       "freshness": "24h",
       "first_seen_at": "2026-11-28T07:11:14Z",
-      "post_count": 10,
-      "unique_authors": 1,
+      "post_count": 11,
+      "unique_authors": 2,
       "posts": [
         {
           "author": "mewudi669",
@@ -376,6 +376,13 @@
           "post_time": "2026-11-30T08:23:56Z",
           "text_clean": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9 | | If you didn’t quite catch it: this is the biggest pre-programmed \"runner\" on Elysium—and pre-programming is the central narrative driving the entire Elysium platform, further amplified by the hype.",
           "tweet_url": "https://x.com/mewudi669/status/2127317693732970730"
+        },
+        {
+          "author": "sharkapescall",
+          "author_name": "sharkapescall",
+          "post_time": "2026-11-30T09:56:09Z",
+          "text_clean": "🚀🚀 $TANGENT hits 24.7x from our call | | CA: 0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9 | | Called $8.3k → $205k (x) | | Chart + trade : gmgn.ai/elysium/token/EkzrgkGr_0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9 | | Bot signal: t.me/ElysiumPremiumSignal/2474 x.com/sharkapescall/status/2127340899848118681/photo/1",
+          "tweet_url": "https://x.com/sharkapescall/status/2127340899848118681"
         }
       ]
     },
@@ -450,220 +457,6 @@
           "post_time": "2026-11-30T09:34:59Z",
           "text_clean": "$Unseen 1.3M | | 0x6d1523348ad84210ee51d08676618ff5dd2b2819 | | OKX wallet:t.co/2ipREEaWI1 | | One of Hyperliquid's biggest pain points is that whales' positions, entry costs, and liquidation prices are almost fully exposed on-chain, and $UNSEEN is tackling trading privacy. | | Unseen builds a privacy trading layer on Elysium. Through Eclipse smart contracts, it shares trading accounts, preserving Hyperliquid's native order book liquidity while severing the link between trading positions and user wallets. | | It launched Eclipse on November 28 and completed HIP-3 market integration on the 29th. It currently supports 14 trading markets, covering BTC, ETH, SOL, and HYPE, as well as perpetual contracts on U.S. stocks and indices like Nvidia, Tesla, and the S&P 500. | | The shared account mechanism also has scale effects: as more traders join, privacy improves, and cumulative trading volume could help push overall fees down. | | On the token side, the protocol uses 50% of the fees from transferring HYPE vault funds out for buying back and burning $UNSEEN, giving product usage a real path to token value. | | What's worth watching in the next phase is Kinetiq's HyperCore precompile feature. Once it lands, it's expected to enable margin top-ups in a single transaction and further reduce order execution latency. | | Privacy trading, on-chain U.S. stocks, the Hyperliquid ecosystem, and protocol buyback-and-burn—four narratives converge on one asset. | | Next, watch whether actual capital inflows, shared-account trading volume, and on-chain buyback scale can keep growing.",
           "tweet_url": "https://x.com/Motier_crypto/status/2127335573224656926"
-        }
-      ]
-    },
-    {
-      "ca": "0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
-      "chain": "elysium",
-      "symbol": "Troy",
-      "dev_count": 1,
-      "dev_blocked": false,
-      "dev_blocked_at": "",
-      "dev_check_at": "2026-11-30T01:43:01.217158Z",
-      "smart_degen_count": 1,
-      "renowned_count": 1,
-      "ready_to_push": true,
-      "net_buy_count": 2,
-      "net_buy_pass": true,
-      "net_buy_source": "web_free_holding",
-      "social_ok": true,
-      "v9_reasons": [],
-      "v9_check_at": "2026-11-29T17:28:28.058597Z",
-      "pair_created_at": "2026-11-27T10:57:38Z",
-      "freshness": "24h",
-      "first_seen_at": "2026-11-27T13:06:22Z",
-      "post_count": 27,
-      "unique_authors": 3,
-      "posts": [
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-27T13:06:22Z",
-          "text_clean": "@Uniswap v4 hooks on elysium that give the arbitrage back to the pools. | | open source, verified on chain, and $TROY runs on it: | | 8M burned, 6 HYPE airdropped to holders in the first 2 hours, #3 trending on dexscreener 🐴 | | @spinor_ might wanna check @troy_protocol | | $TROY | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a | | t.co/kjM5AfmKFM",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126301608199725215"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-27T13:28:28Z",
-          "text_clean": "not bullish enough on $TROY | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126307166898249972"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-27T16:38:35Z",
-          "text_clean": "everyone on ct asking what the first real app on elysium is | | its already live | | $TROY launched on @MontraXYZ this morning and printed a $125k ath on day one $MONTRA | | but the chart isnt the story. the engine is: | > 22.6M $TROY burned, 2.26% of supply, every 15 min, no hands | > 20.9 $HYPE streamed straight to holders | > 9.25 $HYPE locked as liquidity that never comes out | | and then theres hermes. | | a @Uniswap hook that closes the price gap between pools inside the swap and pays LPs what arb bots used to take. 65 captures already | | @0xOmnia called hooks one of the biggest growth arms for elysium. troy is that thesis running in real pools today | | to be fair its day one and its small cap @spinor_ | | the smart money are already in, the code is open source, and every number is on-chain | | $TROY doesnt stay at six figures for long | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126355011420467636"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-27T17:25:34Z",
-          "text_clean": "0x597e37295e8ee74d55969def5007dd5afb3a6b2a | | $TROY is looking like a good tech",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126366836094889999"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-27T17:59:18Z",
-          "text_clean": "read this twice | | launchpads, LPs, traders and agents all getting paid off the same trades | | troy is quietly becoming elysium's plumbing | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a | | $TROY",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126375324355346714"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-27T19:47:45Z",
-          "text_clean": "$TROY has them all | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126402620243820961"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-27T21:25:18Z",
-          "text_clean": "read the rings from the inside out | | one coin, one live hook, already paying LPs and holders on day one | | every ring after that is the same code shipped wider. $TROY at this mcap is the smallest it will ever be | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126427169262076374"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-27T21:58:28Z",
-          "text_clean": "when hypercore gates open on @Enter_Elysium | | TROY is the first one through | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126435515197005980"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-28T07:55:17Z",
-          "text_clean": "gm heard some rumors about troy 👀 | | devs are up and running | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a | | x.com/troy_protocol/status/2126568019422064817",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126585706147410176"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-28T09:18:27Z",
-          "text_clean": "one at the time | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126606637351993663"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-28T12:19:07Z",
-          "text_clean": "0x597e37295e8ee74d55969def5007dd5afb3a6b2a | | TROY | | yesterday i said $TROY doesnt stay at six figures for long. day 2 update, because the engine didnt sleep | | > 28.5M $TROY burned, 2.85% of supply, every 15 min, no hands | > 41.5 $HYPE streamed to holders, double yesterday | > liquidity now locks every hour into the main @MontraXYZ pool through a contract with no withdraw function. less slippage every hour, forever | | and hermes went from one pool to eight | | a @Uniswap v4 hook that closes the price gap inside the swap and pays LPs what arb bots used to take. 121 captures on $TROY's pool alone, and now 7 other montra projects plugged in, $TOKOS $YTR $PANTHEON $Unseen $LiquidV $TAIL | | they even shipped a keeper that closes every gap 24/7, and aggregators already route trades through hermes pools | | @0xOmnia called hooks one of the biggest growth arms for elysium. 48 hours in, troy has 7 projects running on it | | to be fair still small cap and still early @spinor_ | | but every coin that plugs in feeds $TROY $MONTRA",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126652105351966903"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-28T15:14:42Z",
-          "text_clean": "as planned stick to the plan | | devs are shipping | | $TROY | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a x.com/hurricane_xbt/status/2126696291535110296/photo/1",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126696291535110296"
-        },
-        {
-          "author": "sharkapescall",
-          "author_name": "sharkapescall",
-          "post_time": "2026-11-28T15:48:08Z",
-          "text_clean": "🚀🚀 $Troy hits 13.8x from our call | | CA: 0x597e37295e8ee74d55969def5007dd5afb3a6b2a | | Called $16.9k → $234k (x) | | Chart + trade : gmgn.ai/elysium/token/EkzrgkGr_ | | Bot signal: t.me/ElysiumPremiumSignal/1058 x.com/sharkapescall/status/2126704702679318977/photo/1",
-          "tweet_url": "https://x.com/sharkapescall/status/2126704702679318977"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-28T16:27:09Z",
-          "text_clean": "dev has no life fr higher | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a | | $TROY",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126714521507201411"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-28T17:57:36Z",
-          "text_clean": "asset selection is the whole game here | | easy filter: is anything actually running onchain before the upgrade, or is it all roadmap | | $TROY already has v4 hooks live on 9 pools, a keeper closing gaps 24/7, 29M+ burned, 45 HYPE paid to holders. and the hypercore products are built, just waiting for the switch | | t.co/bGNZ7rgiVd | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126737284498411956"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-28T20:10:34Z",
-          "text_clean": "is aging well isn't it | | $TROY | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126770746659643774"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-28T20:59:00Z",
-          "text_clean": "$TROY is the infra underneath | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126782935688745347"
-        },
-        {
-          "author": "BitmanTW",
-          "author_name": "BitmanTW",
-          "post_time": "2026-11-28T21:01:28Z",
-          "text_clean": "Aped a bag of $TROY | | What caught my eye about @troy_protocol: | | Hermes is already live on Elysium, turning price gaps between two pools into extra yield for LPs. When a swap closes the gap, 50% of the profit goes to LPs, 40% to Troy, and 10% back to the trader. | | Next up is the HyperCore upgrade. Troy plans to use it to launch a pool that automatically shorts HYPE to hedge its exposure while earning swap fees and potentially funding. | | $TROY’s 3% trading fee on Montra helps fund HYPE rewards, buybacks and burns, and protocol-owned liquidity. | | CA: 0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
-          "tweet_url": "https://x.com/BitmanTW/status/2126783556483698731"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-29T06:40:54Z",
-          "text_clean": "gm dev team is up | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a | | $TROY",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126929374838501599"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-29T07:49:11Z",
-          "text_clean": "🤖 hooks | | $troy | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2126946559581417752"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-29T14:09:56Z",
-          "text_clean": "now the part most people are still sleeping on | | @Enter_Elysium is about to get the hypercore upgrade. | | which means every contract on the chain can read hyperliquid's order book and send orders to it. | | for the first time an onchain pool can trade on the deepest book in crypto | | but a gate needs a gatekeeper. | | And who built it? @troy_protocol on @MontraXYZ | | > troy gate: any hook on elysium trades on hyperliquid inside limits written onchain. max size, daily volume, drawdown, expiry, revoke | | > troy pools: a HYPE pool that hedges itself on hyperliquid. LPs keep the fees without carrying the price | | > poseidon: already deployed, prices every swap against the hyperliquid mark | | > stock pools: tokenized stocks priced off hyperliquid 24/7, tested on NVDA. wall street closes, LPs keep the weekend gap | | every protocol that wants hypercore will need execution with limits. troy has it built, tested and waiting for hypercore opening | | to be fair still a sub $300k cap and still early | | but the upgrade is about in 8 days, and $TROY is the only infra coin on elysium already shipping before it lands | | now the question is which coin do you think elysium whales will top blast in less than 8 days? | | MY BET IS $TROY | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2127042378653454545"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-29T16:45:03Z",
-          "text_clean": "there's a future | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a | | $TROY",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2127081415733039117"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-29T17:20:14Z",
-          "text_clean": "1h chart is just delicious the troy fam is in | | this is just beautiful to see we need more coins like this | | $TROY | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a x.com/hurricane_xbt/status/2127090268189167814/photo/1",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2127090268189167814"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-29T19:27:22Z",
-          "text_clean": "update $TROY | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a | | community is amazing, tech is good | | send it ser x.com/hurricane_xbt/status/2127122265511010584/photo/1",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2127122265511010584"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-29T20:01:57Z",
-          "text_clean": "how bullish is $troy | | comment you conviction | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a x.com/hurricane_xbt/status/2127130968935039062/photo/1",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2127130968935039062"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-29T22:48:55Z",
-          "text_clean": "so this infra that doesn't pocket the revenue from any stream | | feeds an entire machine and gives back to their community | | there's hope | | at this pace before hypercore will go gazili | | $TROY | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2127172985924804777"
-        },
-        {
-          "author": "hurricane_xbt",
-          "author_name": "hurricane_xbt",
-          "post_time": "2026-11-30T09:31:35Z",
-          "text_clean": "$troy got a nice update before hypercore | | huge for propamms, lending, options | | just a matter of time &gt; | | $TROY | | 0x597e37295e8ee74d55969def5007dd5afb3a6b2a",
-          "tweet_url": "https://x.com/hurricane_xbt/status/2127334716881916326"
         }
       ]
     }
