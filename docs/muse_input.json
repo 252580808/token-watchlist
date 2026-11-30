@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 09:11:47",
+  "generated": "2026-11-30 09:16:49",
   "ca_list": [
     {
       "key": "ca:0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
@@ -34,9 +34,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
       "mcap": null,
-      "liq": 23937.4614,
+      "liq": 23017.171,
       "price": null,
-      "holders": 2391,
+      "holders": 2372,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/JITUI_Bnb/status/2127129107427467338",
@@ -242,8 +242,8 @@
       "symbol": "Pеrp",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x4ca45116bd1c26a803fbeae6101ab8aaa331375c",
-      "mcap": 335299,
-      "liq": 48286.18,
+      "mcap": 314923,
+      "liq": 46902.37,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -923,9 +923,9 @@
       "comment": "标的：没有币，没有入口；玩法：讲硅谷思想的长文，不是新玩法。"
     },
     "ca:0x4643d8eaa4adc2ce361331b831ea6335742a29a1": {
-      "score": 42,
+      "score": 44,
       "verdict": "不碰",
-      "comment": "产品、团队、庄家什么信息都查不到。"
+      "comment": "官网 hagitrade.xyz 可打开、推特 @hagitrade 已列出，但产品、团队、庄家信息仍未核实，无法确认是真项目。"
     },
     "ca:0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f": {
       "score": 63,
