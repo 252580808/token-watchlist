@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 02:52:32",
+  "generated": "2026-12-01 02:57:36",
   "ca_list": [
     {
       "key": "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
@@ -2012,6 +2012,11 @@
       "score": 69,
       "verdict": "观察",
       "comment": "币价自 2026 年 9 月以来跌近一半，只看不买。"
+    },
+    "kw:2127471523292131465": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "标的：无币可买，不碰——无代币、无发币计划、无链上功能。"
     }
   }
 }
