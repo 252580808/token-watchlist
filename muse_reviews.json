@@ -6939,6 +6939,35 @@
       "team_status": "checked_none",
       "unverified": "自研做市工具是否存在、是否可用；团队身份；流动性何时添加、交易何时开放；与同名 BNB GOAT 的关系（仅合约不同）。",
       "verdict": "不碰"
+    },
+    "kw:2127349393749905447": {
+      "analysis": "KONTRA 是 Elysium 上的发币+私募 launchpad，首币今天 18:22 上线，三天以内。\n玩法是 Elysium 链上的发币+私募，官网真实可打开；模式不新，stockium、Elysion 已是 Elysium 上的 launchpad。\n问题是官网还是空壳——无项目、无数据，推文说的首币在官网首页与私募页都看不到该 CA；团队搜不到任何实名信息。\n标的：KONTRA 已上线可买。\n\nMuse短评：不碰：太早了，什么都还没证明。",
+      "comment": "不碰：太早了，什么都还没证明。",
+      "date": "2026-11-30",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 30
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 15
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 5
+        }
+      ],
+      "score": 50,
+      "tags": [
+        "结论:不碰",
+        "关键词入口"
+      ],
+      "unverified": "团队身份、LP 锁仓、持有人集中度未核实。",
+      "verdict": "不碰"
     }
   }
 }
