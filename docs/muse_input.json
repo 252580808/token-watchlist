@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 07:47:32",
+  "generated": "2026-12-01 07:52:29",
   "ca_list": [
     {
       "key": "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
@@ -51,11 +51,11 @@
       "ca": "0x21436b58f67724025a53c396f796dcd50c6d4f44",
       "symbol": "PORTED",
       "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x21436b58f67724025a53c396f796dcd50c6d4f44",
+      "gmgn": "https://gmgn.ai/elysium/token/0x21436b58f67724025A53c396f796DCd50C6D4f44",
       "mcap": null,
-      "liq": 57715.2186,
+      "liq": 58174.4341,
       "price": null,
-      "holders": 414,
+      "holders": 412,
       "dev_count": 2,
       "source": "主力池",
       "source_url": "https://x.com/MRossticsknk/status/2127548772414550223",
@@ -1971,6 +1971,11 @@
       "score": 62,
       "verdict": "观察",
       "comment": "玩法：新东西，量子叙事 + 发射台的组合没见过；团队：完全匿名，无实名创始人；隐藏点：同名 PQC 有两个 CA，平台币是 7K52…，别买成 3 月旧币 7JAU…pump；标的：PQC 与 Warcoin 均已发，平台 2026-10-08 上线，近两个月，只看不追。"
+    },
+    "kw:2127545390991864249": {
+      "score": 33,
+      "verdict": "不碰",
+      "comment": "不碰：人都走光了，只剩一个说法。"
     }
   }
 }
