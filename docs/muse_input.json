@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-30 08:13:32",
+  "generated": "2026-11-30 08:15:32",
   "ca_list": [
+    {
+      "key": "ca:0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
+      "ca": "0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
+      "symbol": "ATH",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
+      "mcap": null,
+      "liq": 20499.0711,
+      "price": null,
+      "holders": 2463,
+      "dev_count": 1,
+      "source": "主力池",
+      "source_url": "https://x.com/JITUI_Bnb/status/2127129107427467338",
+      "time": "11-30 08:13",
+      "author": "JITUI_Bnb",
+      "author_name": "",
+      "text": "0x0bac12a9e7ff67ab697b14c546a54e2f8624272b | | 雅典娜 e链上的协议 很阴谋 dev持仓巨多",
+      "zh": ""
+    },
     {
       "key": "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
       "ca": "adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
@@ -63,6 +82,25 @@
       "author": "",
       "author_name": "KABAL",
       "text": "",
+      "zh": ""
+    },
+    {
+      "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
+      "ca": "eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
+      "symbol": "POD",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
+      "mcap": 72759.749,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-30 06:45",
+      "author": "",
+      "author_name": "",
+      "text": "阅读西方论文。这是Genny",
       "zh": ""
     },
     {
