@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 20:37:28",
+  "generated": "2026-11-30 20:42:38",
   "ca_list": [
     {
       "key": "ca:0x180a40bb471a7d238c83c829694988d40ebb212f",
@@ -34,9 +34,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x180a40bb471a7d238c83c829694988d40ebb212f",
       "mcap": 28720.055,
-      "liq": 24686.3934,
+      "liq": 25557.7362,
       "price": 0.0,
-      "holders": 261,
+      "holders": 262,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/BitmanTW/status/2127297835549045060",
@@ -185,8 +185,8 @@
       "symbol": "UNSEEN",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "mcap": 1227539,
-      "liq": 113419.6,
+      "mcap": 1276716,
+      "liq": 116053.65,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -223,8 +223,8 @@
       "symbol": "Pеrp",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x4ca45116bd1c26a803fbeae6101ab8aaa331375c",
-      "mcap": 176540,
-      "liq": 34100.97,
+      "mcap": 170930,
+      "liq": 33562.56,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -238,6 +238,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127380692917190937",
+      "ca": "",
+      "symbol": "CryptoBitxin 🔶 BNB🧲🛡️",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:平台币 · 入口：官网 stoxes.fun",
+      "source_url": "https://x.com/i/status/2127380692917190937",
+      "time": "11-30 20:34",
+      "author": "bitxinxin",
+      "author_name": "CryptoBitxin 🔶 BNB🧲🛡️",
+      "text": "兄弟们注意了！http://Stoxes.fun 不是那种光喊口号的项目，每个代币背后都有真实可赎回的储备 backing，代币化股票、RWA、分红一条龙，全在 BNB Chain 上跑。 bonding curve 启动，满了直接毕业到 Pancake，数据公开透明，想查链上随时查。现在还早期，想玩真正有资产支撑的，自己去看看，别光听别人说。🟡 MEME现在完全没有流动性，不妨看看平台应用类项目 STX CA平台币 0x95c7bd108fd67ae14705577ead2361c3abfb9999",
+      "zh": ""
+    },
     {
       "key": "kw:2127372087647969671",
       "ca": "",
@@ -807,25 +826,6 @@
       "author_name": "Potato",
       "text": "founders vest their shares. token founders never had to. now they can. vesting is live on @Arguspad: whether you're launching a startup or a memecoin on @arc, release tokens over time, on a schedule set at launch, visible to anyone. until today a lock was a cliff or a burn. now it's a schedule you can read. one step closer to portal 9. http://argus.world",
       "zh": "创始人需要自行归属其股份，而代币创始人则无需如此。\n\n现在他们可以了。@Arguspad 上的代币解锁功能已上线：无论您是在 @arc 上推出创业公司还是模因币，都可以按照上线时设定的时间表，分阶段释放代币，任何人都可以查看。\n\n直到今天，船闸还只是悬崖或溪流。现在，它变成了一份你可以阅读的时间表。\n\n离传送门9又近了一步。http://argus.world"
-    },
-    {
-      "key": "kw:2127082708119482739",
-      "ca": "",
-      "symbol": "Reuters",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:buyback · 入口：官网 reut.rs",
-      "source_url": "https://x.com/i/status/2127082708119482739",
-      "time": "11-30 00:50",
-      "author": "Reuters",
-      "author_name": "Reuters",
-      "text": "SP Group letter calls for Tata Sons buyback to allow stake sale https://reut.rs/4A9iMt3",
-      "zh": "SP集团致函塔塔集团，要求其回购股份以允许出售股份 https://reut.rs/4A9iMt3"
     },
     {
       "key": "kw:2127022451825778867",
