@@ -7576,6 +7576,41 @@
       "team_status": "real",
       "unverified": "Minds 各 Mind 的销毁计数器本次抓取未渲染；VeniceStats 作者身份未核实；推文所述销毁量未独立核对链上数据。",
       "verdict": "不碰"
+    },
+    "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2": {
+      "score": 58,
+      "verdict": "不碰",
+      "tags": [
+        "不碰",
+        "纯meme",
+        "量子叙事"
+      ],
+      "date": "2026-12-01",
+      "items": [
+        {
+          "name": "安全",
+          "score": 23,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 18,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 10,
+          "max": 30
+        },
+        {
+          "name": "叙事",
+          "score": 7,
+          "max": 15
+        }
+      ],
+      "analysis": "QCAT 是 12-01 00:18 上线的 Solana 纯 meme，蹭量子叙事，三天以内。\n合约干净：无增发、无冻结、无转账税，RugCheck 零风险；创建者持仓为 0。\n筹码尚可：池子占 30.1%，其余大户单钱包不足 4%。\n无法核实：流动性与持有人数无数据，官网与社媒均无，同名 QCAT 已有多个旧币，容易买错；净买入金额未核实，无已验证的庄家行为。\n\nMuse短评：不碰——现在下手等于盲买，等关键信息能核实了再看。",
+      "comment": "不碰——现在下手等于盲买，等关键信息能核实了再看。",
+      "unverified": "官网、团队实名、流动性、持有人数、LP 锁定/烧毁、净买入未核实。"
     }
   }
 }
