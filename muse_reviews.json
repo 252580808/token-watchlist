@@ -6534,14 +6534,14 @@
       "team_status": "real"
     },
     "kw:2127287004643897378": {
-      "analysis": "Entropy（entropy.io，@entropyIO）：Hyperliquid HIP-3 上的 Pre-IPO 永续发行方，部署者代号 io。把 OpenAI、Anthropic 等未上市公司做成链上永续合约交易，报价按公司整体估值计价（$1 = 10 亿美元），而不是按股计价；预言机每约 3 秒混合自家订单簿均价与私募市场数据（RedStone 维护）。2026-11-04 快照时 14 个市场在线，io:ANTH 单日成交约 $58M、io:OAI 约 $1M，是 Hyperliquid 上最活跃的 Pre-IPO 永续。推文是社区成员 @RXu107 写的中文新手参与指南（tinyurl.com/EntropyCN），不是官方公告。\n玩法上是真新东西：未上市公司永续是 HIP-3 出现后才有的新资产发行模式，8 月上线至今真实成交、有真实量；但没有代币、没有发币计划公布，现在没有可买可推的标的，只能参与其永续市场，时间折扣已扣。\n官网真实性：entropy.io 与 docs.entropy.io 真实存在，Hyperliquid API 可查到 io:OAI、io:ANTH 今日仍在交易、有持仓与成交量，产品是真的、已上线可用。\n团队：据 Brownstone Research 报道，创始团队来自 Citadel Securities、Optiver、Millennium，机构背景可信；但具体实名创始人姓名未核实到，官网也不写团队。\n标的：暂无代币可买；可参与的是 io:OAI、io:ANTH 等 Pre-IPO 永续，不是股票、没有 IPO 配额，若公司一直不上市则按期现金结算。\n\nMuse短评：玩法：Hyperliquid HIP-3 上首个 Pre-IPO 永续发行方，OpenAI/Anthropic 等未上市公司可链上交易，模式新且已真实成交；团队：据报道创始团队来自 Citadel Securities、Optiver、Millennium，但具体实名创始人未核实；隐藏点：io:ANTH 曾单日成交约 $58M，是 Hyperliquid 上最活跃的 Pre-IPO 永续，但报价按估值计价（$1=10 亿美元）、无 IPO 时按期现金结算，不是股票；标的：暂无代币可买，只能参与其永续市场。\n距70还差：核实团队实名，并公布代币/发币计划（或出现可参与的标的）。",
-      "comment": "玩法：Hyperliquid HIP-3 上首个 Pre-IPO 永续发行方，OpenAI/Anthropic 等未上市公司可链上交易，模式新且已真实成交；团队：据报道创始团队来自 Citadel Securities、Optiver、Millennium，但具体实名创始人未核实；隐藏点：io:ANTH 曾单日成交约 $58M，是 Hyperliquid 上最活跃的 Pre-IPO 永续，但报价按估值计价（$1=10 亿美元）、无 IPO 时按期现金结算，不是股票；标的：暂无代币可买，只能参与其永续市场。",
+      "analysis": "Entropy（entropy.io，@entropyIO）：Hyperliquid HIP-3 上的 Pre-IPO 永续发行方，部署者代号 io。把 OpenAI、Anthropic 等未上市公司做成链上永续合约交易，报价按公司整体估值计价（$1 = 10 亿美元）；预言机混合自家订单簿均价与私募市场数据（RedStone 维护）。项目本身真实、产品已上线：Hyperliquid 官方 API 可查到 io:OAI、io:ANTH 今日仍在交易（11-30 复核：io:ANTH 今日成交 $8.2M，标记价 1690.2），第三方统计日均成交约 $10M、持仓约 $30M。\n但这条信息的时效已过：项目 2026-08-19 上线，三个多月前的旧项目；14:29 的推文只是社区成员 @RXu107 写的新手参与指南（tinyurl.com/EntropyCN），不是新闻、不是官方公告，没有带来任何新消息。没有代币、没有发币计划，现在没有可买可推的标的。\n玩法：模式是真新东西，但新意已经是三个月前的，信息价值随时间衰减，早期红利已过。\n官网真实性：entropy.io 与 docs.entropy.io 真实存在，产品已上线可用。\n团队：据 Brownstone Research 报道，创始团队来自 Citadel Securities、Optiver、Millennium；但具体实名创始人姓名未核实到，官网也不写团队。\n标的：暂无代币可买；可参与的是 io:OAI、io:ANTH 等 Pre-IPO 永续，不是股票，没有 IPO 配额。\n\nMuse短评：玩法：HIP-3 Pre-IPO 永续是真新东西，但 8 月 19 日就上线了，三个多月前的旧信息，无新消息、无币、无发币计划；团队：据报来自 Citadel/Optiver/Millennium，具体实名未核实；隐藏点：io:ANTH 真实交易（今日成交 $8.2M），但价格早已反映；标的：暂无代币可买。",
+      "comment": "玩法：HIP-3 Pre-IPO 永续是真新东西，但 8 月 19 日就上线了，三个多月前的旧信息，无新消息、无币、无发币计划；团队：据报来自 Citadel/Optiver/Millennium，具体实名未核实；隐藏点：io:ANTH 真实交易（今日成交 $8.2M），但价格早已反映；标的：暂无代币可买。",
       "date": "2026-11-30",
       "items": [
         {
           "max": 50,
           "name": "玩法",
-          "score": 32
+          "score": 25
         },
         {
           "max": 25,
@@ -6551,19 +6551,18 @@
         {
           "max": 25,
           "name": "团队",
-          "score": 15
+          "score": 8
         }
       ],
-      "score": 69,
+      "score": 55,
       "tags": [
-        "观察",
-        "新玩法",
+        "不碰",
+        "老项目",
         "Pre-IPO永续"
       ],
       "team_status": "checked_none",
-      "to70": "核实团队实名，并公布代币/发币计划（或出现可参与的标的）。",
-      "unverified": "团队具体实名创始人姓名；代币/发币计划（官网与公开材料均未见）；中文指南作者 @RXu107 与官方的关系（社区成员，非官方账号）。",
-      "verdict": "观察"
+      "unverified": "团队具体实名创始人姓名；代币/发币计划（官网与公开材料均未见）；io:ANTH 单日 $58M 峰值未精确核实（仅证实日均约 $10M 量级）；推文原文链接点击后无内容（用户 2026-11-30 14:53 反馈）。",
+      "verdict": "不碰"
     },
     "ca:0x44a384655de5fd1be8794314e15ed6621c0c9d84": {
       "score": 46,
