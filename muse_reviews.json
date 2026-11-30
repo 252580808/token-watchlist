@@ -207,40 +207,35 @@
       "comment": "靠一句“持币送合约持仓”喊单，兑付证据一个没有。"
     },
     "kw:2125974103207084045": {
-      "score": 62,
-      "verdict": "观察",
+      "score": 30,
+      "verdict": "不碰",
       "tags": [
-        "关键词入口",
-        "回购销毁"
+        "不碰",
+        "OG BLOB",
+        "代币已死"
       ],
       "date": "2026-11-30",
       "items": [
         {
-          "name": "来源",
-          "score": 15,
-          "max": 25
+          "max": 50,
+          "name": "玩法",
+          "score": 8
         },
         {
-          "name": "叙事",
-          "score": 20,
-          "max": 25
+          "max": 25,
+          "name": "官网真实性",
+          "score": 15
         },
         {
-          "name": "可验证性",
-          "score": 15,
-          "max": 25
-        },
-        {
-          "name": "热度",
-          "score": 12,
-          "max": 25
+          "max": 25,
+          "name": "团队",
+          "score": 7
         }
       ],
-      "analysis": "要注意的是有个 Montra 鲸鱼想吸血 OG BLOB，就是复制一个同名币把流量和资金吸走，推文里在骂这事，链上没核实。\n团队实名：找不到人，匿名，社区驱动，只有 @ika_xbt 在发声支持 OG。\n隐藏点：持有人只有 59 人，非常集中；别和 Solana 上 2025 年 3 月的 B.O.B the Blob 混淆，是两个不同的 BLOB，那个市值约 $726K、持有人 2.81K。\n复评（2026-11-30 09:15）：所评 BLOB（montraxyz.fun，0xad57…）市值约 $30.7K、59 持有人、24h 涨约 376%、毕业进度 66%；Montra 平台币约 $21.1M、24h 涨约 61%。同名混淆升级：同一发射台上另有一个 BLOB（0x547a…）被标 likely rug，2.4 小时跌 91%、部署者卖光 100%；另有 Kinetiq 吉祥物 BLOB。鲸鱼吸血行为仍未核实。\n\nMuse短评：玩法：Montra 链上分费代币，交易费自动分给持有人，已兑付 2.238 HYPE；团队：找不到人，匿名；隐藏点：同名 BLOB 至少 3 个，别买错——同一发射台上的另一个 BLOB（0x547a…）已被标 likely rug，2.4 小时跌 91%；Montra 平台币冲到约 21M；标的：已有币。\n距70还差：核实 Montra 鲸鱼吸血行为是否属实。",
-      "comment": "玩法：Montra 链上分费代币，交易费自动分给持有人，已兑付 2.238 HYPE；团队：找不到人，匿名；隐藏点：同名 BLOB 至少 3 个，别买错——同一发射台上的另一个 BLOB（0x547a…）已被标 likely rug，2.4 小时跌 91%；Montra 平台币冲到约 21M；标的：已有币。",
-      "unverified": "Montra 鲸鱼吸血行为未核实。",
-      "team_status": "checked_none",
-      "to70": "核实 Montra 鲸鱼吸血行为是否属实。"
+      "analysis": "BLOB（OG BLOB，Elysium/Montra，CA 0xad57414dac9d5c222356af781fa9dc62cc41d209）：纯 ERC-20，无 owner/mint/pause/transfer fee，发行流动性永久锁定，1% 交易费分给持有人（持有人 0.6%，Montra 0.4%）；2.238 HYPE 已实际分给持有人（核实过）。\n2026-11-30 10:38 复核：代币已基本归零——市值 $4,838（09:15 还是 $30.7K，约 1.5 小时跌 84%），24h 成交仅 $240、9 笔交易，主池流动性 $4,560。机制是真的，但市场已经死了。\n官网真实性：montraxyz.fun 代币页真实在线。\n团队：完全匿名，社区驱动，只有 @ika_xbt 在替 OG 发声。\n标的：有币但已死，无币可买。\n不要和 Solana 的 B.O.B the Blob（Pump.fun，2025 年 3 月，CA 6qHtAvksH2cSaUjz6euVSikPU8RnDqLpFtuWH6Ropump）搞混。\n\nMuse短评：标的：币已死——市值剩 $4,838，24h 成交 $240，没市场了。",
+      "comment": "标的：币已死——市值剩 $4,838，24h 成交 $240，没市场了。",
+      "unverified": "Montra 鲸鱼吸血行为是否属实未核实（代币已死，无实际意义）。",
+      "team_status": "checked_none"
     },
     "kw:2125956902630920471": {
       "score": 30,
