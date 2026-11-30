@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 15:40:33",
+  "generated": "2026-11-30 15:51:51",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-30 15:06",
+      "time": "11-30 15:48",
       "author": "",
       "author_name": "",
-      "text": "还很早",
+      "text": "所有这些Jeets都将耗尽代币",
       "zh": ""
     },
     {
@@ -91,9 +91,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
       "mcap": null,
-      "liq": 19747.1179,
+      "liq": 20635.7654,
       "price": null,
-      "holders": 2183,
+      "holders": 2191,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/JITUI_Bnb/status/2127129107427467338",
@@ -177,25 +177,6 @@
       "author": "",
       "author_name": "",
       "text": "净买入 KOL+聪明钱 2 ≥ 2（KOL 1 · 聪明钱 1；地板 流动 $134,651 / 24h 量 $917,663）",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x2bd43bc379b8e845fc075f9383ffdd652c1fb24c",
-      "ca": "0x2bd43bc379b8e845fc075f9383ffdd652c1fb24c",
-      "symbol": "0xOmnia",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x2bd43bc379b8e845fc075f9383ffdd652c1fb24c",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": 242,
-      "dev_count": 1,
-      "source": "主力池",
-      "source_url": "https://x.com/abhao92702/status/2126913812863520896",
-      "time": "11-30 02:49",
-      "author": "abhao92702",
-      "author_name": "打枣熊sniper.",
-      "text": "0x2bd43bc379b8e845fc075f9383ffdd652c1fb24c | 组局能不能丢点证据啊你妈的",
       "zh": ""
     },
     {
@@ -983,7 +964,7 @@
     "kw:2126962105450717677": {
       "score": 55,
       "verdict": "观察",
-      "comment": "玩法：AI 审计+预售平台，不是币，新模式；团队：推特上找不到真人，全匿名；隐藏点：审计报告公开在 GitHub，已和 GMGN 打通，过去项目 $GOGO 募了 3,456 BNB。"
+      "comment": "只看不买：先看它能不能跑出一个大项目再说。"
     },
     "kw:2126960052183380179": {
       "score": 48,
@@ -1023,7 +1004,7 @@
     "kw:2126989983081009203": {
       "score": 55,
       "verdict": "不碰",
-      "comment": "玩法：全球第一个 AI 链，链+新玩法是加分项，但上线时间未知、发布 4 天仍无代币计划，短期没得跟，时间越久折扣越大；团队：OPPO、火山引擎、信通院、西安交大、Intel，机构背书是真的；隐藏点：ColorOS 17+ 的 OPPO 手机已经能用上相关服务；标的：没发币，等上线消息；上线时间未知是减分项。"
+      "comment": "不碰：链是真的，但现在没法下手。"
     },
     "kw:2126944824398139416": {
       "score": 45,
@@ -1033,12 +1014,12 @@
     "kw:2126922285579907359": {
       "score": 55,
       "verdict": "不碰",
-      "comment": "玩法：Agent ID 公平铸造的新玩法，刚启动叙事热；团队：查不到；标的：$SI 还没跑出量、没给 CA，链上查不到池子。"
+      "comment": "不碰：等它先跑出量、交出地址再说。"
     },
     "kw:2126907864308425175": {
       "score": 55,
       "verdict": "不碰",
-      "comment": "玩法：技术想法很新，数学理论跑通了主网代码，新东西；标的：没有币，没有可买的标的。"
+      "comment": "不碰：技术是真的，但现在没法下手。"
     },
     "kw:2126808913244827841": {
       "score": 45,
@@ -1778,7 +1759,7 @@
     "kw:2127089414463484268": {
       "score": 56,
       "verdict": "不碰",
-      "comment": "玩法：创始人归属排期上链，锁仓从悬崖/销毁变成可读排期，是 Argus 的新功能、不是新模式；团队：Argus 真平台，日费约 $1.2K，创始人 @rdbotato 发推；隐藏点：80% 平台收入回购 $ARGUS 已在执行，归属合约细节未公开；标的：已有币 $ARGUS（Arc 0xece5…cb3c，约 $1.96M）。"
+      "comment": "不碰：等它证明归属能带来新需求再说。"
     },
     "ca:0x7eb7765af4c83b7b76bb26ad5fa5eb3eec43ef45": {
       "score": 49,
@@ -1883,7 +1864,7 @@
     "kw:2127239194372083844": {
       "score": 55,
       "verdict": "不碰",
-      "comment": "玩法：手续费买无聊猿进奖池、Shapes 可赎 ETH 的自维持抽奖，模式确实新，但币已上线 26 天、24h 成交仅 $123，飞轮没转起来；团队：只有化名 ripe，无实名，但网站和设计长文是真实交付；隐藏点：合约可暂停转账，Unhosted 曾报卖出失败；标的：$APEBALL 已有币（ETH 0x0bba…9be2），市值约 $70K、仅 42 持有人，暂无可买的理由。"
+      "comment": "不碰：转账还能被暂停，买了可能卖不掉。"
     },
     "ca:0x6d1523348ad84210ee51d08676618ff5dd2b2819": {
       "score": 58,
