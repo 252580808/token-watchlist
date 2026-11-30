@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 08:15:32",
+  "generated": "2026-11-30 08:21:54",
   "ca_list": [
     {
       "key": "ca:0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
@@ -34,9 +34,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
       "mcap": null,
-      "liq": 20499.0711,
+      "liq": 23183.9058,
       "price": null,
-      "holders": 2463,
+      "holders": 2437,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/JITUI_Bnb/status/2127129107427467338",
@@ -1841,9 +1841,9 @@
       "comment": "标的：推文没给 CA，$USD 还没发（官网写 0xcomingsoon），没有币可买；玩法：作者自己写明部署后立刻卖掉开发钱包。"
     },
     "ca:0x8da3c25f3e09699024fc45cd1cae96d97b4b09e1": {
-      "score": 58,
+      "score": 44,
       "verdict": "不碰",
-      "comment": "税：顶部 2%/2%，审计栏却写 0%/0%，对不上；庄家：早期买家前25名21名已清仓，开发买入后持仓归零、去向未核实；团队：推特在，实名未核实；隐藏点：产品真实（Elysium 链永续交易所，免许可上币），LP 已烧 95%、非蜜罐"
+      "comment": "上线 3 小时从 $47K 跌到 $9.5K，早期大户与开发基本清仓出逃，只剩空壳价格。"
     },
     "kw:2127189544802160844": {
       "score": 47,
