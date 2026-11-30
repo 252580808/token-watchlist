@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 08:31:45",
+  "generated": "2026-11-30 08:36:35",
   "ca_list": [
     {
       "key": "ca:0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
@@ -34,9 +34,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
       "mcap": null,
-      "liq": 23183.9058,
+      "liq": 22802.4241,
       "price": null,
-      "holders": 2437,
+      "holders": 2421,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/JITUI_Bnb/status/2127129107427467338",
@@ -242,8 +242,8 @@
       "symbol": "Pеrp",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x4ca45116bd1c26a803fbeae6101ab8aaa331375c",
-      "mcap": 282839,
-      "liq": 44007.84,
+      "mcap": 290429,
+      "liq": 44555.19,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -1854,6 +1854,11 @@
       "score": 40,
       "verdict": "不碰",
       "comment": "来源称 dev 持仓巨多，1 小时已跌 19%，USDC 池 6 小时跌 81%，筹码集中风险未排除。"
+    },
+    "ca:0x4ca45116bd1c26a803fbeae6101ab8aaa331375c": {
+      "score": 39,
+      "verdict": "不碰",
+      "comment": "无官网、无产品，只剩一个推特，符号用西里尔字母仿冒 Perp，同名 PERP 已崩盘，无法确认哪个是真盘。"
     }
   }
 }
