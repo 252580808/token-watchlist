@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-30T06:29:28.178212Z",
+  "generated_at": "2026-11-30T06:33:17.597966Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
   "stats_note": "signals_total/with_ca 来自主库 signals(只存命中规则的推文)；list_posts_total/unique_cas 来自独立新库(全量带CA推文)，两者口径不同。筛选层按 CA 去重：dedup_merged_posts 是被合并的重复帖子数，原始帖子全保留在 posts 供计票。verdict_cached=本轮照抄历史结论、零接口请求的 CA 数；pending_retry=网络/接口异常、下轮会继续查的 CA 数；tags_refreshed=本轮刷新了聪明钱/KOL 活数的入选币数；dev_rechecked=本轮复查了 dev 的入选币数；dev_recheck_blocked=本轮因 dev 涨过 3 新被屏蔽的币数；dev_blocked_live=当前处于屏蔽状态(dev_blocked=true)的币数。池龄与首筛结论记一次不复查，dev 会定期复查(涨过 3 就屏蔽)，入选币会一直保留到 7 天推文窗口把它滚出去",
   "stats": {
-    "signals_total": 648,
+    "signals_total": 645,
     "with_ca": 152,
-    "list_posts_total": 3694,
-    "unique_cas": 1429,
-    "dedup_merged_posts": 2265,
-    "passed": 9,
+    "list_posts_total": 3703,
+    "unique_cas": 1432,
+    "dedup_merged_posts": 2271,
+    "passed": 10,
     "dropped_dev": 41,
     "dropped_old": 210,
     "dropped_no_time": 299,
@@ -19,20 +19,20 @@
     "pending_retry": 0,
     "verdict_cached": 714,
     "tags_refreshed": 20,
-    "dev_rechecked": 4,
+    "dev_rechecked": 0,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 0,
-    "site_rechecked": 0,
+    "site_rechecked": 1,
     "site_recheck_blocked": 0,
     "site_blocked_live": 4,
     "dead_blocked_live": 78,
     "pool_too_old_live": 9,
-    "v9_rechecked": 4,
-    "v9_ready": 0,
-    "v9_not_ready": 3,
+    "v9_rechecked": 2,
+    "v9_ready": 1,
+    "v9_not_ready": 2,
     "security_unknown": 0,
     "dropped_detail": {
-      "l2_suffix": 715,
+      "l2_suffix": 717,
       "old": 210,
       "fake_website:youtube.com": 1,
       "no_pool": 296,
@@ -46,7 +46,8 @@
       "liq_mcap_high": 1
     },
     "today_new": 7,
-    "today_pushed": 5
+    "today_pushed": 5,
+    "v9_new_protected": 1
   },
   "items": [
     {
@@ -82,6 +83,45 @@
       ]
     },
     {
+      "ca": "0x44a384655de5fd1be8794314e15ed6621c0c9d84",
+      "chain": "elysium",
+      "symbol": "PROWL",
+      "dev_count": 1,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "2026-11-30T03:49:07.649445Z",
+      "smart_degen_count": 2,
+      "renowned_count": 0,
+      "ready_to_push": true,
+      "net_buy_count": 2,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-11-30T06:32:47.149141Z",
+      "pair_created_at": "2026-11-29T14:15:20Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-11-29T15:44:46Z",
+      "post_count": 2,
+      "unique_authors": 2,
+      "posts": [
+        {
+          "author": "pupubtc",
+          "author_name": "pupubtc",
+          "post_time": "2026-11-29T15:44:46Z",
+          "text_clean": "一小时速通，值得上一手，目前80k | | 0x44a384655de5fd1be8794314e15ed6621c0c9d84 x.com/pupubtc/status/2127066243182305563/photo/1",
+          "tweet_url": "https://x.com/pupubtc/status/2127066243182305563"
+        },
+        {
+          "author": "jiami1818",
+          "author_name": "jiami1818",
+          "post_time": "2026-11-29T17:05:57Z",
+          "text_clean": "Prowl 是把“闪电贷”做成“短时多步杠杆交易工具”的 Uniswap v4 Hook 实验，核心创新在于时间窗口扩展 + 闲置流动性再利用 | $PROWL | | 0x44a384655de5fd1be8794314e15ed6621c0c9d84",
+          "tweet_url": "https://x.com/jiami1818/status/2127086674719162812"
+        }
+      ]
+    },
+    {
       "ca": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
       "chain": "solana",
       "symbol": "STEADY",
@@ -101,8 +141,8 @@
       "pair_created_at": "2026-11-28T00:04:40Z",
       "freshness": "72h",
       "first_seen_at": "2026-11-29T13:15:45Z",
-      "post_count": 2,
-      "unique_authors": 2,
+      "post_count": 3,
+      "unique_authors": 3,
       "posts": [
         {
           "author": "Motier_crypto",
@@ -117,6 +157,13 @@
           "post_time": "2026-11-30T02:24:19Z",
           "text_clean": "#北斗Radar | 新进重点Alpha项目盘点 - 029期 | 今日Meme情绪值：30 | | 《新进重点 Alpha 项目》：整理成图鉴，是想减少大家挖掘优质二段项目的时间和精力。部分项目可能已进入衰退期，请结合当前数据再做研判。 | | ✦ $Fortnite2 | 《堡垒之夜 2》要来了？一段主播聊天片段传开后，有人在 X 上追问“这怎么还没人发币”，这条帖子成了 Fortnite2 的梗源。如果这个游戏确认了发布日，将会有GTA6 一样，又会有一批Meme出来，关注方向。 | CA: Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw | | ✦ $KarenBench | 马斯克提议测测 AI 有多爱挑刺，社区把 KarenBench 画成一张不让人坐、还嚷着要找经理的公园长椅。 | CA: 6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump | | ✦ $STEADY | STEADY 是 Steadypad 的平台币。平台新币进入自由交易前，首尾买家价差最多 1%，进入自由交易后，部分交易费会用于回购并销毁 STEADY。 | CA: AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT | | ✦ $MoonBoy | MoonBoy 主打登月题材的独立艺术。DEV之前发过 $TOOKER，旧币在 2024 年的峰值市值估计为 1.34–1.50 亿美元。开发者退出旧项目运营宜谨慎研判。 | CA: GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump | | 图鉴作者：北斗 @btc2ai · DYOR",
           "tweet_url": "https://x.com/btc2ai/status/2127227192887366073"
+        },
+        {
+          "author": "cfm_sol",
+          "author_name": "cfm_sol",
+          "post_time": "2026-11-30T05:36:07Z",
+          "text_clean": "$STEADY 580k dyor | | AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT | | okx wallet:t.co/7hIm569z6N | | A Solana token launchpad built on Raydium LaunchLab. | | On traditional platforms like pumpfun, sniper bots can grab large amounts of tokens at extremely low prices right at the start, and by the time later buyers come in, the price has already been pushed up many times. Steady changes the bonding curve to be almost flat: before graduation, the last buyer pays at most only 1% more than the first buyer. | | After graduation, it trades normally on Raydium, with most of the fees used for buybacks and burns. | | This solves problems such as: sniper advantage being too large, pools being too shallow, and many platforms distributing trading fees to creators, which incentivizes rapid dumping. | | So Steady attempts to alleviate these issues with a flat curve + deeper liquidity + fee burns. | | Official STEADY token utility: | | Of the platform trading fees, 0.25% is used to buy back and burn STEADY. | | For STEADY's own trading fees: 75% used to buy back and burn itself, 25% goes to the platform. | | Trading of other tokens within the ecosystem also continuously creates buy pressure for STEADY.",
+          "tweet_url": "https://x.com/cfm_sol/status/2127275460338016721"
         }
       ]
     },
@@ -282,7 +329,7 @@
       "pair_created_at": "2026-11-28T07:01:19Z",
       "freshness": "24h",
       "first_seen_at": "2026-11-28T07:11:14Z",
-      "post_count": 7,
+      "post_count": 8,
       "unique_authors": 1,
       "posts": [
         {
@@ -333,11 +380,18 @@
           "post_time": "2026-11-30T03:31:38Z",
           "text_clean": "目前独属于 @Enter_Elysium 我认为最好的代币（低市值）： | | 0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9 | | @Enter_Elysium 官方人员点赞了 做的非常棒！ 预编译 网站数据 和lp 太屌了 | | 0x65adf7baf31087a6209eca153682c7475c15f8b4 | | 期权交易 个人觉得比 $YTR 更好 首先这个是 全链 第一个期权交易 并且 数据面版来看更好 | | 0xfe01996ac68a3edca03156c6579b972865689e6d | | 期权工作台 ➕ 空投协议 做的非常好 机制非常有效",
           "tweet_url": "https://x.com/mewudi669/status/2127244133119176710"
+        },
+        {
+          "author": "mewudi669",
+          "author_name": "mewudi669",
+          "post_time": "2026-11-30T05:39:37Z",
+          "text_clean": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9 | | $Tangent",
+          "tweet_url": "https://x.com/mewudi669/status/2127276342081372364"
         }
       ]
     },
     {
-      "ca": "0x6d1523348ad84210eE51d08676618fF5DD2B2819",
+      "ca": "0x6d1523348ad84210ee51d08676618ff5dd2b2819",
       "chain": "elysium",
       "symbol": "UNSEEN",
       "dev_count": 1,
@@ -356,8 +410,8 @@
       "pair_created_at": "2026-11-27T17:13:09Z",
       "freshness": "24h",
       "first_seen_at": "2026-11-27T17:24:25Z",
-      "post_count": 4,
-      "unique_authors": 2,
+      "post_count": 5,
+      "unique_authors": 3,
       "posts": [
         {
           "author": "EzMoneyGems",
@@ -386,6 +440,13 @@
           "post_time": "2026-11-29T15:32:53Z",
           "text_clean": "$UNSEEN 860k dyor | | 0x6d1523348ad84210ee51d08676618ff5dd2b2819 | | okx wallet:t.co/mcnbmxnCPs | | A privacy layer on the Hyperliquid ecosystem, specifically addressing the problem that on-chain perpetual futures trading is \"fully public and easily traceable,\" because every day there are \"whales\" holding enormous liquid capital who get liquidated because their trading records are completely public. | | When going long or short on Hyperliquid, a user's wallet address, position size, entry price, liquidation price, and historical trades are all public. Unseen adds a layer in between: the user's funds first enter a zero-knowledge privacy vault on Elysium, and then trade on Hyperliquid through a shared smart contract account called Eclipse. Hyperliquid can only see \"an account trading,\" not who is behind it. | | The token's main role is as a value-capture mechanism: a 1% fee charged upon withdrawal from the vault, of which 50% is used to buy UNSEEN and burn it, and the other 50% goes into the treasury. The 0.025% trading fee currently goes into Eclipse's insurance fund. | | However, the product has just launched, and real usage and revenue are still very small. But the direction is clear, making it an infrastructure-type project worth continuing to track. | | The premise is that the dev actually wants to build it properly.",
           "tweet_url": "https://x.com/cfm_sol/status/2127063254715506999"
+        },
+        {
+          "author": "sharkapescall",
+          "author_name": "sharkapescall",
+          "post_time": "2026-11-30T05:36:07Z",
+          "text_clean": "🚀🚀 solana:DKSBXMtJaJQYsi8rFegxzZJZDXvK3JDai56YZ7CRpump hits 48.8x from our call | | Privacy infrastructure for the Hyperliquid ecosystem. | | CA: 0x6d1523348ad84210ee51d08676618ff5dd2b2819 | | Called $24.4k → $1.9m (x) | | Chart + trade : gmgn.ai/elysium/token/EkzrgkGr_0x6d1523348ad84210ee51d08676618ff5dd2b2819 | | Bot signal: x.com/sharkapescall/status/2127275460375810130/photo/1",
+          "tweet_url": "https://x.com/sharkapescall/status/2127275460375810130"
         }
       ]
     },
