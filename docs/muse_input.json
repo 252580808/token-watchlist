@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 19:25:34",
+  "generated": "2026-11-30 19:32:37",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -166,8 +166,8 @@
       "symbol": "UNSEEN",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "mcap": 1376747,
-      "liq": 121501.02,
+      "mcap": 1324334,
+      "liq": 118936.39,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -204,8 +204,8 @@
       "symbol": "Pеrp",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x4ca45116bd1c26a803fbeae6101ab8aaa331375c",
-      "mcap": 180197,
-      "liq": 34611.85,
+      "mcap": 182320,
+      "liq": 34902.71,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -219,6 +219,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127361806587036010",
+      "ca": "",
+      "symbol": "sleepy0x13",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:创始人 · 入口：官网 axios.com",
+      "source_url": "https://x.com/sleepy0x13/status/2127361806587036010",
+      "time": "11-30 19:19",
+      "author": "sleepy0x13",
+      "author_name": "",
+      "text": "Claude、ChatGPT 和 Gemini 难得达成了一次共识。 | | 它们的老板以后可能不光要卖模型，还要开工厂、建实验室，甚至做保险生意。 | | Axios 联合创始人 Jim VandeHei 让三个模型互相辩论、挑错了三轮，试图找出 AI 时代最可能诞生的新行业。 | | 最后三个模型都提到了四门生意： | | 验证公司：检查 AI 写的代码、做的设计、给出的方案到底靠不靠谱，并为出错提供保险。 | | 机器人实验室：AI 提出科研假设，机器人全天候负责做实验、收集数据。 | | 无人工厂：把 AI 设计出来的东西直接变成可以销售的商品。 | | 商业化机构：帮助 AI 发现的",
+      "zh": ""
+    },
     {
       "key": "kw:2127360379902947553",
       "ca": "",
