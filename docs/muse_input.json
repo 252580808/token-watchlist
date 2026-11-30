@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 16:01:45",
+  "generated": "2026-11-30 16:06:47",
   "ca_list": [
     {
       "key": "ca:0xfe01996ac68a3edca03156c6579b972865689e6d",
@@ -110,9 +110,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
       "mcap": null,
-      "liq": 20635.7654,
+      "liq": 20344.3824,
       "price": null,
-      "holders": 2191,
+      "holders": 2184,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/JITUI_Bnb/status/2127129107427467338",
@@ -185,8 +185,8 @@
       "symbol": "UNSEEN",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "mcap": 1322465,
-      "liq": 119462.74,
+      "mcap": 1357334,
+      "liq": 120984.72,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -223,8 +223,8 @@
       "symbol": "Pеrp",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x4ca45116bd1c26a803fbeae6101ab8aaa331375c",
-      "mcap": 202344,
-      "liq": 37801.86,
+      "mcap": 209636,
+      "liq": 38476.34,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -276,6 +276,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127312756105941123",
+      "ca": "",
+      "symbol": "爱因斯坦一撇",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:回购 · 入口：官网 app.ascendlaunch.xyz",
+      "source_url": "https://x.com/i/status/2127312756105941123",
+      "time": "11-30 16:04",
+      "author": "EinsteinYipie",
+      "author_name": "爱因斯坦一撇",
+      "text": "买了，跟上998 @AscendLaunch 的 King of the Hill ，给三个名额，按照一周市值、交易量等排名，决出三名，获得初始奖金和平台手续费的百分比用来回购相应代币，其中2个名额给到 $KNTQ 池子，1个名额给到 $HYPE 池子的。 目前 $KNTQ 池子排名情况如下： 第一是 $ICE @Icebergdotcash ,应用币，dev @anapneo 第二是 $Melyon @melyonxyz ,应用币，dev @369MdV 第三名 $Perp @perponascend ，meme 需要说明的是比赛还有5天半，目前2,3名差距并不大，最终结果还有很大变数 比赛情况链接：https://app.ascendlaunch.xyz/points",
+      "zh": ""
+    },
     {
       "key": "kw:2127297795950612600",
       "ca": "",
@@ -844,25 +863,6 @@
       "author": "btc2ai",
       "author_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
       "text": "$Sidoor 是目前 Solana 发射台赛道中叙事较独特的一个： 反 KOL + 链上规则锁定 + 持有者优先 + 协作交易终端 zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor 团队执行速度较快（从 Arc 迁移过来后快速迭代），已有真实回购和收入数据。Terminal 是近期最大催化剂。 Sidoor Terminal（重大更新）： 今天（11月29日）正式上线 Beta（https://sidoor.trade 或相关链接）。 这是 Solana 上首个协作式交易终端：",
-      "zh": ""
-    },
-    {
-      "key": "kw:2126962105450717677",
-      "ca": "",
-      "symbol": "🌈狙击手-jack🔶BNB",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:首个 · 入口：官网 cheesepad.ai",
-      "source_url": "https://x.com/i/status/2126962105450717677",
-      "time": "11-29 16:50",
-      "author": "Mrjacknicee",
-      "author_name": "🌈狙击手-jack🔶BNB",
-      "text": "在曼谷见到CheesePad 非常棒 加油 CheesePad 基于 @BNBCHAIN 构建 首个经过 AI 审计的启动平台，配备安全、透明的 LP 锁定机制，用于负责任且安全的代币发行。 https://cheesepad.ai",
       "zh": ""
     }
   ],
@@ -1871,6 +1871,11 @@
       "score": 40,
       "verdict": "不碰",
       "comment": "标的：有币但不能买——匿名团队，池子仅 $21K，所谓回购烧掉的量微不足道，噱头大于实质。"
+    },
+    "ca:0xfe01996ac68a3edca03156c6579b972865689e6d": {
+      "score": 47,
+      "verdict": "不碰",
+      "comment": "不碰——返还承诺与实际不符，产品几乎没人用。"
     }
   }
 }
