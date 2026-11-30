@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-30T14:29:55.606570Z",
+  "generated_at": "2026-11-30T14:43:22.230836Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
   "stats_note": "signals_total/with_ca 来自主库 signals(只存命中规则的推文)；list_posts_total/unique_cas 来自独立新库(全量带CA推文)，两者口径不同。筛选层按 CA 去重：dedup_merged_posts 是被合并的重复帖子数，原始帖子全保留在 posts 供计票。verdict_cached=本轮照抄历史结论、零接口请求的 CA 数；pending_retry=网络/接口异常、下轮会继续查的 CA 数；tags_refreshed=本轮刷新了聪明钱/KOL 活数的入选币数；dev_rechecked=本轮复查了 dev 的入选币数；dev_recheck_blocked=本轮因 dev 涨过 3 新被屏蔽的币数；dev_blocked_live=当前处于屏蔽状态(dev_blocked=true)的币数。池龄与首筛结论记一次不复查，dev 会定期复查(涨过 3 就屏蔽)，入选币会一直保留到 7 天推文窗口把它滚出去",
   "stats": {
-    "signals_total": 563,
-    "with_ca": 135,
-    "list_posts_total": 3619,
-    "unique_cas": 1403,
-    "dedup_merged_posts": 2216,
-    "passed": 8,
+    "signals_total": 561,
+    "with_ca": 133,
+    "list_posts_total": 3609,
+    "unique_cas": 1402,
+    "dedup_merged_posts": 2207,
+    "passed": 7,
     "dropped_dev": 42,
     "dropped_old": 208,
     "dropped_no_time": 282,
@@ -25,15 +25,15 @@
     "site_rechecked": 0,
     "site_recheck_blocked": 0,
     "site_blocked_live": 4,
-    "dead_blocked_live": 80,
-    "pool_too_old_live": 8,
-    "v9_rechecked": 0,
+    "dead_blocked_live": 82,
+    "pool_too_old_live": 7,
+    "v9_rechecked": 6,
     "v9_ready": 0,
-    "v9_not_ready": 6,
+    "v9_not_ready": 7,
     "security_unknown": 0,
     "dropped_detail": {
-      "l2_suffix": 701,
       "old": 208,
+      "l2_suffix": 700,
       "holders_low": 29,
       "no_pool": 280,
       "dev_blacklist": 18,
@@ -46,8 +46,7 @@
       "fake_website:linktr.ee": 1
     },
     "today_new": 15,
-    "today_pushed": 9,
-    "v9_new_protected": 1
+    "today_pushed": 9
   },
   "items": [
     {
@@ -235,52 +234,6 @@
           "post_time": "2026-11-30T05:36:07Z",
           "text_clean": "$STEADY 580k dyor | | AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT | | okx wallet:t.co/7hIm569z6N | | A Solana token launchpad built on Raydium LaunchLab. | | On traditional platforms like pumpfun, sniper bots can grab large amounts of tokens at extremely low prices right at the start, and by the time later buyers come in, the price has already been pushed up many times. Steady changes the bonding curve to be almost flat: before graduation, the last buyer pays at most only 1% more than the first buyer. | | After graduation, it trades normally on Raydium, with most of the fees used for buybacks and burns. | | This solves problems such as: sniper advantage being too large, pools being too shallow, and many platforms distributing trading fees to creators, which incentivizes rapid dumping. | | So Steady attempts to alleviate these issues with a flat curve + deeper liquidity + fee burns. | | Official STEADY token utility: | | Of the platform trading fees, 0.25% is used to buy back and burn STEADY. | | For STEADY's own trading fees: 75% used to buy back and burn itself, 25% goes to the platform. | | Trading of other tokens within the ecosystem also continuously creates buy pressure for STEADY.",
           "tweet_url": "https://x.com/cfm_sol/status/2127275460338016721"
-        }
-      ]
-    },
-    {
-      "ca": "EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
-      "chain": "solana",
-      "symbol": "POD",
-      "dev_count": 1,
-      "dev_blocked": false,
-      "dev_blocked_at": "",
-      "dev_check_at": "2026-11-30T11:46:06.414836Z",
-      "smart_degen_count": 27,
-      "renowned_count": 2,
-      "ready_to_push": true,
-      "net_buy_count": 21,
-      "net_buy_pass": true,
-      "net_buy_source": "web_free_holding",
-      "social_ok": true,
-      "v9_reasons": [],
-      "v9_check_at": "2026-11-29T15:41:54.101315Z",
-      "pair_created_at": "2026-11-29T07:09:35Z",
-      "freshness": "24h",
-      "first_seen_at": "2026-11-29T10:48:53Z",
-      "post_count": 3,
-      "unique_authors": 1,
-      "posts": [
-        {
-          "author": "ratwizardx",
-          "author_name": "ratwizardx",
-          "post_time": "2026-11-29T10:48:53Z",
-          "text_clean": "I just sized this solana:EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod coin so I'm gonna bagwork. | | They've been working on the project for the last 2 months with active proof (website 2m old+, dev account dates back, project account dates back) | | Dev is doxxed + actively working since September and been entering hackathons with the Pod tech | (t.co/i8BHyC6E5m, tweet: t.co/XIZdDe7cOC) | | The tech is genuinely exciting, you're able to pair against multiple assets + commodities along with making your own baskets of assets to pair against + you're rewarded for it if people pair against your basket. | | The launch was also completely fair as I see it, the dev held his 14% from launch and locked 10%. I think he truly didn't mean to \"rug\" with the dev sell, if he meant to rug he had 14% at 60k he could've stacked. He also went on spaces to explain what happened and give updates. I find this incredibly bullish. | | Dev: t.co/rZreRHpyqE | Project: t.co/ysmQYxSOJW | CA: EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
-          "tweet_url": "https://x.com/ratwizardx/status/2126991782030295054"
-        },
-        {
-          "author": "ratwizardx",
-          "author_name": "ratwizardx",
-          "post_time": "2026-11-29T12:24:57Z",
-          "text_clean": "EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod | | ts so good twin im going to sleep gonna wake up and maybe shill around",
-          "tweet_url": "https://x.com/ratwizardx/status/2127015959613559092"
-        },
-        {
-          "author": "ratwizardx",
-          "author_name": "ratwizardx",
-          "post_time": "2026-11-29T13:57:37Z",
-          "text_clean": "Just spoke with the dev on tg, asked him to make the program idl's public. You can see all the onchain program instructions : | | docs.usepod.fun/addresses | | EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
-          "tweet_url": "https://x.com/ratwizardx/status/2127039281063424250"
         }
       ]
     },
