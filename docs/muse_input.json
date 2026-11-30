@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 12:11:59",
+  "generated": "2026-11-30 12:16:50",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -72,9 +72,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
       "mcap": null,
-      "liq": 22319.4024,
+      "liq": 22104.8719,
       "price": null,
-      "holders": 2279,
+      "holders": 2272,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/JITUI_Bnb/status/2127129107427467338",
@@ -147,8 +147,8 @@
       "symbol": "UNSEEN",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "mcap": 1793794,
-      "liq": 140310.05,
+      "mcap": 1768031,
+      "liq": 138974.77,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -242,8 +242,8 @@
       "symbol": "Pеrp",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x4ca45116bd1c26a803fbeae6101ab8aaa331375c",
-      "mcap": 220099,
-      "liq": 39300.01,
+      "mcap": 188513,
+      "liq": 36167.15,
       "price": null,
       "holders": null,
       "dev_count": null,
