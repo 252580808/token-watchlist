@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 01:41:59",
+  "generated": "2026-12-01 01:45:53",
   "ca_list": [
     {
       "key": "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
@@ -1988,6 +1988,11 @@
       "score": 58,
       "verdict": "不碰",
       "comment": "不碰——现在下手等于盲买，等关键信息能核实了再看。"
+    },
+    "kw:2127453512967803329": {
+      "score": 69,
+      "verdict": "观察",
+      "comment": "币价自 2026 年 9 月以来跌近一半，只看不买。"
     }
   }
 }
