@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 18:31:46",
+  "generated": "2026-11-30 18:37:28",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -110,9 +110,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
       "mcap": null,
-      "liq": 21444.2972,
+      "liq": 22292.584,
       "price": null,
-      "holders": 2167,
+      "holders": 2161,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/JITUI_Bnb/status/2127129107427467338",
@@ -219,6 +219,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127349393749905447",
+      "ca": "",
+      "symbol": "赵大雷",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:第一个 · 入口：官网 kontra.family",
+      "source_url": "https://x.com/i/status/2127349393749905447",
+      "time": "11-30 18:29",
+      "author": "zhaodalei_bsc",
+      "author_name": "赵大雷",
+      "text": "0x961e8e01d5f0966b1879b26d0978f03392f686a2 https://www.kontra.family 官网上已经有了第一个币",
+      "zh": "0x961e8e01d5f0966b1879b26d0978f03392f686a2 https://www.kontra.family 官网上已经有了第一个币"
+    },
     {
       "key": "kw:2127346150281982091",
       "ca": "",
@@ -769,25 +788,6 @@
       "author_name": "MadApes",
       "text": "$roscoe - propeller hat dog. Has been all over the internet for years and is genuinely one of the funniest dog memes out there meme. New launch on raydium. Good narrative. Low mcap play. Degen. DYOR https://raydium.io/launchpad/token/?mint=5Fif6veEGM3DKeh8WiE5FkafRHFYdchDfFJV8LHaXL7n…",
       "zh": "$roscoe——戴着螺旋桨帽的狗。多年来一直风靡网络，绝对是最搞笑的狗狗表情包之一。Raydium 新上线。剧情不错。市值低。容易沉迷。请自行研究。\n\nhttps://x.com/RoscoeOnSol/status/2127043229073788982\n\nhttps://raydium.io/launchpad/token/?mint=5Fif6veEGM3DKeh8WiE5FkafRHFYdchDfFJV8LHaXL7n\n\n5Fif6veEGM3DKeh8WiE5FkafRHFYdchDfFJV8LHaXL7n"
-    },
-    {
-      "key": "kw:2127050021636121066",
-      "ca": "",
-      "symbol": "Liam Visionary",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:buyback · 入口：官网 hivemindos.app",
-      "source_url": "https://x.com/i/status/2127050021636121066",
-      "time": "11-29 22:40",
-      "author": "0xLiamVisionary",
-      "author_name": "Liam Visionary",
-      "text": "the hivepunk district in hiveverse got rebuilt as comb hill honey cottages stacked up a hill, a honey river running under two bridges out to the sea, and a big glass pot in the square that brims over with nectar every time a HIVE buyback goes through the river has 9 fish that live nowhere else, from honey minnows up to a queen sturgeon that only shows up on sundays. 7 new bugs too, queen bee included every sunday there's a derby. best catch takes 1,500 nectar and gets mounted on a plaque for your wall. the first one is running right now http://hivemindos.app/hiveverse?island=hivepunk",
-      "zh": "在Hiveverse中，Hivepunk区被重建为梳山。\n\n蜂蜜小屋层层叠叠地建在山坡上，一条蜂蜜河从两座桥下蜿蜒流向大海，广场上摆着一个巨大的玻璃罐，每次蜂巢回购时都会盛满花蜜。\n\n这条河里生活着9种其他地方没有的鱼类，从蜜鲦到只在周日出现的鲟鱼女王。此外，还有7种新的昆虫，包括蜂后。\n\n每个星期天都有德比大赛。最佳捕获者将获得 1500 个花蜜，并被制作成牌匾挂在墙上。第一场比赛正在进行中。\n\nhttp://hivemindos.app/hiveverse?island=hivepunk"
     },
     {
       "key": "kw:2127022451825778867",
@@ -1854,6 +1854,16 @@
       "score": 56,
       "verdict": "不碰",
       "comment": "只看不买：框架是对的，但买点不在这条推文里。"
+    },
+    "kw:2127346150281982091": {
+      "score": 69,
+      "verdict": "观察",
+      "comment": "只看不买：机制是真的，但回购直接利好的是当日标的、不是 ANTB。"
+    },
+    "kw:2127345582713008217": {
+      "score": 44,
+      "verdict": "不碰",
+      "comment": "不碰：团队完全匿名，主动权全在对方手里。"
     }
   }
 }
