@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 17:11:44",
+  "generated": "2026-11-30 17:16:45",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "11-30 17:08",
+      "time": "11-30 17:10",
       "author": "",
       "author_name": "",
-      "text": "Pump.fun 2.0 + 更低费用",
+      "text": "$BOPZOP 比Pump.fun.更大",
       "zh": ""
     },
     {
@@ -257,6 +257,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127330279237026019",
+      "ca": "",
+      "symbol": "ME News",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:创始人 · 入口：官网 chat.openai.com",
+      "source_url": "https://x.com/i/status/2127330279237026019",
+      "time": "11-30 17:13",
+      "author": "MetaEraCN",
+      "author_name": "ME News",
+      "text": "4年前的今天OpenAI 推出了 ChatGPT 的免费版本 🎂 4 年前的今天 Sam Altman在 X（当时还是Twitter）上发了一条极为简短的推文： 「Today we launched ChatGPT. try talking with it here: http://chat.openai.com」 没有发布会、没有大新闻稿、没有预热营销。当时正值NeurIPS机器学习大会在新奥尔良举行，大部分AI研究者都在忙着听报告和社交，几乎没人把这个“又一个聊天机器人”当回事。OpenAI内部其实也没怎么看好它。⁠ 联合创始人兼总裁Greg Brockman后来坦言：“我们当中没有谁对它特别着迷，没人觉得‘这东西真的很有用’。”公司原本打算把这个项目搁置，专注更垂直的工具。 GPT-4当时已经训练完成，团队觉得GPT-3.5已经过时。他们在11月几乎是临时决定把基于GPT-3.5的对话版本免费放出来，看看效果。 就是这个决定让AI一路发展到现在，已经走进大家的生活中",
+      "zh": ""
+    },
     {
       "key": "kw:2127320043494981697",
       "ca": "",
@@ -826,25 +845,6 @@
       "author_name": "🔝芒种金狗👑",
       "text": "大角度!!! oppo联合火山引擎，中国信息院，西安交通大学推出全球第一款AI链!云-信-链! 还没被发射！ 行业内第一个“AI服务去中心化验证能力”——用户能自己核验AI云服务的安全性，链上数据由多方共同维护。 新闻链接: https://www.toutiao.com/article/7712409019222065698/?&source=m_redirect 官网：https://proof.trustpcc.com",
       "zh": ""
-    },
-    {
-      "key": "kw:2126985848805884114",
-      "ca": "",
-      "symbol": "Solana Daily",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 io.net",
-      "source_url": "https://x.com/i/status/2126985848805884114",
-      "time": "11-29 18:25",
-      "author": "solana_daily",
-      "author_name": "Solana Daily",
-      "text": "The jump in apps earning $100k+ a year, from 54 to 107, is the detail that stands out. The app layer seems to be carrying the fee story more than the base chain. Where those app launches stood today, from Sanctum's burn to https://io.net's Agora:",
-      "zh": "年收入超过 10 万美元的应用数量从 54 个激增至 107 个，这一细节尤为引人注目。应用层似乎比底层区块链更能推动费用增长。以下是这些应用如今的发展状况，从 Sanctum 的销毁到 https://io.net 的 Agora："
     }
   ],
   "_已有评分对照": {
