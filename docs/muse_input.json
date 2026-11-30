@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 00:42:33",
+  "generated": "2026-12-01 00:47:39",
   "ca_list": [
     {
       "key": "ca:97lownkb5chkagdq7buxqpxbmaqgvazfcqc6u8mvbckt",
@@ -1978,6 +1978,11 @@
       "score": 55,
       "verdict": "不碰",
       "comment": "不碰——黑历史操盘手的超小盘，跑路成本太低。"
+    },
+    "kw:2127438686425903307": {
+      "score": 58,
+      "verdict": "不碰",
+      "comment": "只看不买——给已涨过的老币做数据统计，等不到新东西。"
     }
   }
 }
