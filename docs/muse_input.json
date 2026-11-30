@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 01:17:29",
+  "generated": "2026-12-01 01:22:18",
   "ca_list": [
     {
       "key": "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
@@ -1983,6 +1983,11 @@
       "score": 58,
       "verdict": "不碰",
       "comment": "只看不买——给已涨过的老币做数据统计，等不到新东西。"
+    },
+    "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2": {
+      "score": 58,
+      "verdict": "不碰",
+      "comment": "不碰——现在下手等于盲买，等关键信息能核实了再看。"
     }
   }
 }
