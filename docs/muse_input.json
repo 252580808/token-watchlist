@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 03:17:39",
+  "generated": "2026-12-01 03:21:27",
   "ca_list": [
     {
       "key": "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
@@ -120,25 +120,6 @@
       "author": "52Hz_eth",
       "author_name": "",
       "text": "$HEY 引来了图一中这位AI领域大神的关注，他曾在NASA、Google、Meta、Snap、Lyft工作，拥有扎实的科技和大厂背景； | | solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX 是Sol上的社交交易终端，核心不同在于深度整合社交功能。减少在Telegram/Dexscreener/X间反复切换。DEV实名@TraderDahhan，西班牙Sol生态成员，目前已把产品做出来了； | | 图二是在FOMO上几位优质交易大神罕见同车 solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX , @iruletrenches @31337___ @leyten @BitmanTW ,所以我也跟着一起和他们合个影； | | solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX | 2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX | | $HEY | 0xb33eb16782776b4d738c0fd643577cb0284db610",
-      "zh": ""
-    },
-    {
-      "key": "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
-      "ca": "adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
-      "symbol": "Kimchi",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE",
-      "mcap": 421161.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-30 16:42",
-      "author": "",
-      "author_name": "",
-      "text": "姜葱仍然持有。以防万一这有反弹，就买一些",
       "zh": ""
     },
     {
@@ -919,9 +900,9 @@
       "comment": "空壳一个，产品、团队、官网社媒什么都查不到。"
     },
     "kw:2126967901982962048": {
-      "score": 60,
+      "score": 65,
       "verdict": "观察",
-      "comment": "只看不买：不确定性太多，关键说法落定前等不起。"
+      "comment": "只看不买：产品往前走了一步，但最关键的两处说法还没实锤。"
     },
     "kw:2126962105450717677": {
       "score": 55,
@@ -1059,9 +1040,9 @@
       "comment": "标的：没有币可买——线下展览，无代币、无发行；玩法：全国首个meme博物馆+招财猫阿福，线下出圈是真，但链上无动作。"
     },
     "ca:avvxpcvph4ptj5urfhetpkdzyh8o4uw7cawua2mk8hft": {
-      "score": 62,
-      "verdict": "观察",
-      "comment": "只看不买：买点还没出现，等资金回流再看。"
+      "score": 57,
+      "verdict": "不碰",
+      "comment": "不碰：卖压没停，等企稳再看。"
     },
     "ca:e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6": {
       "score": 44,
@@ -1894,7 +1875,7 @@
       "comment": "只看不买：框架是对的，但买点不在这条推文里。"
     },
     "kw:2127346150281982091": {
-      "score": 66,
+      "score": 64,
       "verdict": "观察",
       "comment": "只看不买：回购引擎停了，等它重新转起来再看。"
     },
@@ -1959,14 +1940,14 @@
       "comment": "只看不买：还没发币，先蹲上线日期。"
     },
     "ca:0xe3ef2f06a1cc59c027507817a0270ab6f2dd3ea2": {
-      "score": 62,
-      "verdict": "观察",
-      "comment": "只看不买：现在追是接盘，等回落和产品实锤再看。"
+      "score": 57,
+      "verdict": "不碰",
+      "comment": "不碰：接盘的窗口已过，等回落再看。"
     },
     "kw:2127413162169467008": {
-      "score": 60,
+      "score": 63,
       "verdict": "观察",
-      "comment": "观察：先占位再看，铸造细节确认前不打。"
+      "comment": "观察：先占位再看，售罄数据出来前不打。"
     },
     "kw:2127417214773104922": {
       "score": 64,
@@ -1991,7 +1972,7 @@
     "kw:2127433200792432645": {
       "score": 69,
       "verdict": "观察",
-      "comment": "只看不买：现在没有参与入口，等能玩了再看。"
+      "comment": "只看不买：现在买不到，等能参与再说。"
     },
     "kw:2127430783941931103": {
       "score": 55,
@@ -2011,7 +1992,7 @@
     "kw:2127453512967803329": {
       "score": 69,
       "verdict": "观察",
-      "comment": "币价自 2026 年 9 月以来跌近一半，只看不买。"
+      "comment": "只看不买：回购的锤还没落，等它落定再看。"
     },
     "kw:2127471523292131465": {
       "score": 18,
