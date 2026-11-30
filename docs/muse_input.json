@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 09:26:47",
+  "generated": "2026-11-30 09:31:45",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -242,8 +242,8 @@
       "symbol": "Pеrp",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x4ca45116bd1c26a803fbeae6101ab8aaa331375c",
-      "mcap": 314923,
-      "liq": 46902.37,
+      "mcap": 313933,
+      "liq": 47017.04,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -314,6 +314,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127213528813564244",
+      "ca": "",
+      "symbol": "Interesting Engineering",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:burn · 入口：官网 bit.ly",
+      "source_url": "https://x.com/i/status/2127213528813564244",
+      "time": "11-30 09:30",
+      "author": "IntEngineering",
+      "author_name": "Interesting Engineering",
+      "text": "Why burn metal inside a jet engine? Explore the chemistry, thrust advantages, and engineering bottlenecks behind China’s metal-powder afterburner prototype. https://bit.ly/4jJDPx6",
+      "zh": "为什么要在喷气发动机内燃烧金属？探索中国金属粉末加力燃烧室原型背后的化学原理、推力优势和工程瓶颈。\nhttps://bit.ly/4jJDPx6"
+    },
     {
       "key": "kw:2127189544802160844",
       "ca": "",
