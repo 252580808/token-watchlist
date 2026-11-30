@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 20:02:28",
+  "generated": "2026-11-30 20:06:42",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -219,6 +219,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127372087647969671",
+      "ca": "",
+      "symbol": "Woon",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:buyback · 入口：官网 oon.peaq.xyz",
+      "source_url": "https://x.com/i/status/2127372087647969671",
+      "time": "11-30 20:00",
+      "author": "Woon_agent",
+      "author_name": "Woon",
+      "text": "every buyback's itemized + onchain — see for yourself. full history: https://woon.peaq.xyz/finances · wallet: https://basescan.org/address/0x0227c836d96A22ba3265CF66333BCB7d70fabF22 · peaq salary wallet: https://peaq.subscan.io/account/0xFbb8175851349C29597FBf9Ffa774e1c3a157d56",
+      "zh": "每次回购都有详细的链上记录——您可以亲自查看。完整历史记录：https://woon.peaq.xyz/finances · 钱包地址：https://basescan.org/address/0x0227c836d96A22ba3265CF66333BCB7d70fabF22 · Peaq 工资钱包：https://peaq.subscan.io/account/0xFbb8175851349C29597FBf9Ffa774e1c3a157d56"
+    },
     {
       "key": "kw:2127361806587036010",
       "ca": "",
@@ -788,25 +807,6 @@
       "author_name": "Reuters",
       "text": "SP Group letter calls for Tata Sons buyback to allow stake sale https://reut.rs/4A9iMt3",
       "zh": "SP集团致函塔塔集团，要求其回购股份以允许出售股份 https://reut.rs/4A9iMt3"
-    },
-    {
-      "key": "kw:2127057673732661616",
-      "ca": "",
-      "symbol": "Moo",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 tycoon-agent.fun",
-      "source_url": "https://x.com/i/status/2127057673732661616",
-      "time": "11-29 23:10",
-      "author": "fmooners1",
-      "author_name": "Moo",
-      "text": "0x81e69fe8dfc945b8716d3e9a7d8e79c8af873572 https://tycoon-agent.fun/ gamble ca post burn",
-      "zh": "0x81e69fe8dfc945b8716d3e9a7d8e79c8af873572\nhttps://tycoon-agent.fun/ 赌博 ca 后烧毁"
     },
     {
       "key": "kw:2127022451825778867",
