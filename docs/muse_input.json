@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 00:10:21",
+  "generated": "2026-12-01 00:15:25",
   "ca_list": [
     {
       "key": "ca:97lownkb5chkagdq7buxqpxbmaqgvazfcqc6u8mvbckt",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 00:06",
+      "time": "12-01 00:08",
       "author": "",
       "author_name": "",
-      "text": "OTC开发部第二枚发行的代币，轻松投标",
+      "text": "这就是了吗？",
       "zh": ""
     },
     {
@@ -204,8 +204,8 @@
       "symbol": "UNSEEN",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "mcap": 1947705,
-      "liq": 143151.42,
+      "mcap": 2035843,
+      "liq": 146626.88,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -242,8 +242,8 @@
       "symbol": "Pеrp",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x4ca45116bd1c26a803fbeae6101ab8aaa331375c",
-      "mcap": 188542,
-      "liq": 35250.21,
+      "mcap": 186448,
+      "liq": 35116.15,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -1982,6 +1982,11 @@
       "score": 45,
       "verdict": "不碰",
       "comment": "标的：老项目，MET 已于 2025-10-23 上线；没有可买的新东西，只看不买。"
+    },
+    "ca:97lownkb5chkagdq7buxqpxbmaqgvazfcqc6u8mvbckt": {
+      "score": 49,
+      "verdict": "不碰",
+      "comment": "不碰——团队、官网、'二启'说法均未核实，纯喊单新币。"
     }
   }
 }
