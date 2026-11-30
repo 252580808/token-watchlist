@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 08:36:35",
+  "generated": "2026-11-30 08:41:47",
   "ca_list": [
     {
       "key": "ca:0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
@@ -310,44 +310,6 @@
       "author": "",
       "author_name": "LucidityFNF",
       "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:3rcsne9ma7bunqvwafz6tqofmrberevhv5o6rengdoom",
-      "ca": "3rcsne9ma7bunqvwafz6tqofmrberevhv5o6rengdoom",
-      "symbol": "DOOMER",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/3RCsNE9Ma7BunqvWAfz6tqoFMrbeREVhV5o6ReNGdoom",
-      "mcap": 35899.999,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-29 14:03",
-      "author": "",
-      "author_name": "",
-      "text": "感受到了这个 https://x.com/thedoomermeme/status/2126915863533998263?a=IX2vSHGaqNmsKJqQlPY&s=46",
-      "zh": ""
-    },
-    {
-      "key": "ca:fcmrzxopg78tjem4kq66jqj8yjfdsamwnet83fexvuqk",
-      "ca": "fcmrzxopg78tjem4kq66jqj8yjfdsamwnet83fexvuqk",
-      "symbol": "CASHR",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/FcmrZxopg78tJEm4kQ66jQJ8YjFdsamwNeT83FExVuQk",
-      "mcap": 31371.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-29 09:45",
-      "author": "",
-      "author_name": "",
-      "text": "哥们，网站看起来很正规，付出了很多努力，希望它能成为爆款",
       "zh": ""
     }
   ],
