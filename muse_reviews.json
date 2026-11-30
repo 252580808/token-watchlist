@@ -7388,6 +7388,37 @@
         "第二季 AMM 上线时间"
       ],
       "verdict": "观察"
+    },
+    "kw:2127424826612896071": {
+      "score": 35,
+      "verdict": "不碰",
+      "tags": [
+        "不碰",
+        "FRANTIQ",
+        "跨链 launchpad"
+      ],
+      "date": "2026-11-30",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 20
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 10
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 5
+        }
+      ],
+      "analysis": "FRANTIQ（$FRANTIQ，Solana CA C3ykcu…vriNG，推文 11-30 23:29，三天以内）：一次发布、三条链的 launchpad，连接 Hyperliquid 与 Solana，让创作者靠跨生态交易活动变现。\n三链同发若能跑通是个差异点，且够早。\nfrantiq.xyz 只剩 Loading 壳，宣称的功能一项都验证不了；推文给的 CA 在 Dexscreener 查无交易对；团队只有作者 handle Pips.skr，完全匿名。\n\nMuse短评：标的：无一处可验证，不碰。",
+      "comment": "标的：无一处可验证，不碰。",
+      "unverified": "官网功能、推文 CA 的真实性、团队身份均未核实。",
+      "team_status": "checked_none"
     }
   }
 }
