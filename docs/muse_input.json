@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 00:35:14",
+  "generated": "2026-12-01 00:42:33",
   "ca_list": [
     {
       "key": "ca:97lownkb5chkagdq7buxqpxbmaqgvazfcqc6u8mvbckt",
@@ -204,8 +204,8 @@
       "symbol": "UNSEEN",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "mcap": 1808943,
-      "liq": 138142.14,
+      "mcap": 2154633,
+      "liq": 151426.97,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -238,6 +238,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127438686425903307",
+      "ca": "",
+      "symbol": "VeniceStats",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:burn · 入口：官网 venicestats.com",
+      "source_url": "https://x.com/i/status/2127438686425903307",
+      "time": "12-01 00:24",
+      "author": "venicestats",
+      "author_name": "VeniceStats",
+      "text": "We like @VeniceAI Minds a lot, so we built them a page: every public Mind by category, each with its own $VVV burn counter. The burns are still residual, 54 VVV so far. The Minds are not. https://venicestats.com/minds",
+      "zh": "我们非常喜欢 @VeniceAI Minds，所以我们为他们创建了一个页面：按类别列出的每个公开 Mind，每个 Mind 都有自己的 $VVV 消耗计数器。\n\n烧伤仍有后遗症，目前已达54 VVV。但精神状态并非如此。\n\nhttps://venicestats.com/minds"
+    },
     {
       "key": "kw:2127433200792432645",
       "ca": "",
@@ -806,25 +825,6 @@
       "author": "wenxue600",
       "author_name": "链上达人",
       "text": "💥0撸这个活动，参与即送免费卡包 X Layer前几天发推暗示进军TCG赛道，跟这个台子 @openhypecom 关系很暧昧，感兴趣的速撸第一波福利，官方写的是参与就送免费卡包，不撸白不撸： ①注册OpenHype，邮箱或钱包均可：https://openhype.com/?referral_code=45e4cc076ded…",
-      "zh": ""
-    },
-    {
-      "key": "kw:2127221846882087109",
-      "ca": "",
-      "symbol": "0xToni",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:创始人 · 入口：官网 agent.creao.ai",
-      "source_url": "https://x.com/i/status/2127221846882087109",
-      "time": "11-30 10:03",
-      "author": "0xtonixie",
-      "author_name": "0xToni",
-      "text": "这个是 @shortscut 的创始人，全网累计有40亿＋的播放量，把他做短视频的方法制作成了一个agent，尝试一句话出了一个视频，质量大家可以自己看看： https://agent.creao.ai/install/9eb7acf7-2c71-4517-af43-c26cc1a4eee4?version=e28747fc-f417-4f92-8022-c46d42b2c0ae 他说了一个原则叫做5步法： 1. Stop：让人停下来（前 0.5…",
       "zh": ""
     }
   ],
