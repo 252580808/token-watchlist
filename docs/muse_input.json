@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 17:36:45",
+  "generated": "2026-11-30 17:39:33",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -238,6 +238,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127335996169589110",
+      "ca": "",
+      "symbol": "MetaHuman",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:burn · 入口：官网 zingy-capybara-7197d8.netlify.app",
+      "source_url": "https://x.com/i/status/2127335996169589110",
+      "time": "11-30 17:36",
+      "author": "xXx_XUnkown",
+      "author_name": "MetaHuman",
+      "text": "ok important thing. the wallets we send $Holders to are REAL wallets. we dont generate addresses. we dont send to empty wallets nobody owns. that would make the number big and fake, and a fake record is not a record. HOW WE PICK WALLETS the bot reads the elysium chain and collects wallets that actually did something: group 1 (went first): wallets that traded on montra on at least 2 different days in the last week. about 3,300 of them. most active first. group 2 (going now): wallets that sent or received any token on elysium recently. picked in random order. then it throws out everything that is not a person: - no contracts (pools, routers, bot contracts) - no burn addresses - not the token itself, not the pool, not the dev wallet each wallet gets 1,000 $Holders exactly once. never twice. WHERE THE TOKENS COME FROM not from the dev bag. every minute the bot: 1. claims the trading fee 2. buys $Holders on the open market with it 3. sends what it bought, 200 wallets per transaction only fees get spent. the bot never sells. SO FAR live for under 30 minutes. 6,500+ real wallets already got their 1,000. DONT TRUST US, CHECK - every send is a public transaction from the creator wallet: 0x131Cd9a9f5AabBD28812d0685f6a7640ddA469AB - click any wallet on the list and look at its history. its a real wallet with real activity - paste ur own wallet on the site to see if u got some. it only reads the chain https://zingy-capybara-7197d8.netlify.app ca: 0x257Db14CB416846629284864BAEC61F8d8000000 a real wallet is not always a real fan. some of these ppl will sell their 1,000 in 5 seconds. thats fine. thats how u find out who the holders are.",
+      "zh": "好的，重要的事情。我们把$Holders发送到的钱包是真正的钱包。\n\n我们不会生成地址。我们不会向无人拥有的空钱包发送资金。那样会使数字变得巨大且虚假，而虚假记录不能算作记录。\n\n我们如何挑选钱包\n\n该机器人读取 Elysium 链，并收集实际进行过交易的钱包：\n\n第一组（首先）：过去一周内至少在 Montra 上进行过两次交易的钱包。约 3300 个钱包。最活跃的钱包排在最前面。\n\n第二组（正在进行中）：最近在 Elysium 上发送或接收过任何代币的钱包。随机选择。\n\n然后它会剔除所有不属于人的东西：\n- 无合约（矿池、路由器、机器人合约）\n- 无烧毁地址\n——不是代币本身，不是代币池，也不是开发者钱包。\n\n每个钱包只能获得 1,000 个 $Holders，绝不会获得两次。\n\n代币的来源\n\n不是来自开发包。机器人每分钟都会运行：\n1. 索要交易费\n2. 在公开市场上用它购买 $Holders\n3. 发送所购商品，每次交易最多发送 200 个钱包。\n\n只产生手续费，机器人从不销售商品。\n\n迄今为止\n\n直播时长不到30分钟。已有超过6500个真实钱包用户获得了1000元奖励。\n\n别相信我们，去查证\n\n- 每次发送都是来自创建者钱包的公开交易：0x131Cd9a9f5AabBD28812d0685f6a7640ddA469AB\n点击列表中的任意钱包，即可查看其历史记录。这是一个真实存在的钱包，拥有真实的交易记录。\n- 将你的钱包地址粘贴到网站上，看看你是否收到了一些。它只读取链。\n\nhttps://zingy-capybara-7197d8.netlify.app\nca: 0x257Db14CB416846629284864BAEC61F8d8000000\n\n真正的钱包未必是真正的粉丝。有些人会在5秒钟内卖掉他们的1000块钱。这很正常。这样你才能知道谁是真正的持有者。"
+    },
     {
       "key": "kw:2127331525188268331",
       "ca": "",
@@ -806,25 +825,6 @@
       "author": "Jingjingzhang24",
       "author_name": "堂妹",
       "text": "meme博物馆！！！！！ 顶级meme叙事全国首个meme博物馆开展真的火到出圈，好多人专程赶来打卡拍照 馆内最出圈的主角就是这只招财大橘猫“阿-福” 这只大橘自带招财buff，寓意财运亨通，福气临门 求财、求好运的，都快来沾沾小猫的财气！ 没人玩过很好的寓意，猫界财神！！！ https://xhslink.cn/o/98WgWioIufT",
-      "zh": ""
-    },
-    {
-      "key": "kw:2127013254849577064",
-      "ca": "",
-      "symbol": "吴说区块链",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:新币 · 入口：官网 ublock123.com",
-      "source_url": "https://x.com/i/status/2127013254849577064",
-      "time": "11-29 20:14",
-      "author": "wublockchain12",
-      "author_name": "吴说区块链",
-      "text": "《永续合约十年进化史：每一套风控机制背后都有一场危机》（作者 @agintender） 文章回顾 2016 至 2026 年加密永续合约从 BitMEX XBTUSD 到全球主流衍生品市场的演进，指出标记价格、保险基金、ADL、阶梯式清算、U 本位和组合保证金等机制， largely 都是在穿仓、流动性危机与极端行情中逐步形成。随着 TRB、ALPACA 等事件出现，资金费率乃至交易所风控规则本身也开始成为博弈工具，推动行业继续调整定价与清算机制。文章进一步认为，高 FDV、低流通和筹码集中的新币结构正在把风险前移至现货指数端，使单纯强化合约风控越来越难以解决长尾资产的系统性操纵问题。 阅读全文：https://www.wublock123.com/articles/article-59921",
       "zh": ""
     }
   ],
@@ -1858,6 +1858,11 @@
       "score": 30,
       "verdict": "不碰",
       "comment": "标的：无币可买，不碰。"
+    },
+    "kw:2127331525188268331": {
+      "score": 66,
+      "verdict": "观察",
+      "comment": "只看不买：玩法够新值得盯，但关键机制还没实锤，现在不是买点。"
     }
   }
 }
