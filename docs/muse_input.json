@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 16:06:47",
+  "generated": "2026-11-30 16:08:32",
   "ca_list": [
     {
       "key": "ca:0xfe01996ac68a3edca03156c6579b972865689e6d",
@@ -253,25 +253,6 @@
       "author": "",
       "author_name": "",
       "text": "真该在最高点卖出",
-      "zh": ""
-    },
-    {
-      "key": "ca:0xea36af87df952fd4c9a05cd792d370909bbda8db",
-      "ca": "0xea36af87df952fd4c9a05cd792d370909bbda8db",
-      "symbol": "KPOP",
-      "chain": "eth",
-      "gmgn": "https://gmgn.ai/eth/token/0xea36af87df952fd4c9a05cd792d370909bbda8db",
-      "mcap": 517961.19,
-      "liq": 107459.67,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "链上监控",
-      "source_url": "https://www.officialkpop.com/",
-      "time": "2026-11-29 16:08",
-      "author": "",
-      "author_name": "",
-      "text": "新潜力币信号（Dev≤2 + 安全检查 + KOL/聪明钱实际买入 + 流动性达标） ｜ 硬标签: 社媒被抄0次 / 图片被抄0次 / dev状态未知",
       "zh": ""
     }
   ],
