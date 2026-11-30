@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 22:12:31",
+  "generated": "2026-11-30 22:17:02",
   "ca_list": [
     {
       "key": "ca:0x180a40bb471a7d238c83c829694988d40ebb212f",
@@ -238,6 +238,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127402419135156225",
+      "ca": "",
+      "symbol": "鬼臾区",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:台子 · 入口：官网 join.looplabs.meme",
+      "source_url": "https://x.com/i/status/2127402419135156225",
+      "time": "11-30 22:00",
+      "author": "guigudao",
+      "author_name": "鬼臾区",
+      "text": "一定要搞哈，白名单能买的市值很低，应该就十万美金附近。这个台子所有资源怼进来，真的500倍随便跑的。真送钱。 https://join.looplabs.meme/zh/i/LOOP-5A7J4?c=super-loop",
+      "zh": ""
+    },
     {
       "key": "kw:2127387851046404192",
       "ca": "",
@@ -807,25 +826,6 @@
       "author_name": "Prem Makeig / premm.eth",
       "text": "A launchpad for decentralized agent swarms. The agents have 721T NFT identities. The swarm launches with a network token to use for organizing the individual agents around goals or bounties. Adapter is a protocol for agent identity and reputation. Each of the swarm agents can rate and review each other. http://Adapterscan.com",
       "zh": "这是一个用于启动去中心化代理集群的平台。这些代理拥有 721T NFT 身份。集群启动时会生成一个网络代币，用于围绕目标或赏金组织各个代理。\n\n适配器是用于代理身份和信誉的协议。集群中的每个代理都可以对其他代理进行评分和评价。\n\nhttp://Adapterscan.com"
-    },
-    {
-      "key": "kw:2127112262783770748",
-      "ca": "",
-      "symbol": "Shun Tr",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad 高:buyback 高:burn · 入口：官网 quadracomputer.xyz",
-      "source_url": "https://x.com/i/status/2127112262783770748",
-      "time": "11-30 02:47",
-      "author": "madebyshun",
-      "author_name": "Shun Tr",
-      "text": "$QUADRA didn't launch on o1 - i built our own Uniswap v4 launchpad on Base so creators get 80% fees, 47 stock pairs, and anti-sniper hook $QUADRA's own 80% routes straight to QuadraFurnace for burn and buyback: https://quadracomputer.xyz/about",
-      "zh": "$QUADRA 没有在 O1 上线——我们在 Base 上搭建了自己的 Uniswap v4 启动平台，这样创建者可以获得 80% 的手续费，支持 47 个股票交易对，并且有反狙击钩。\n\n$QUADRA 80% 的收益直接流向 QuadraFurnace 进行销毁和回购：https://quadracomputer.xyz/about"
     }
   ],
   "_已有评分对照": {
