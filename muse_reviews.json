@@ -6315,6 +6315,42 @@
         "Hypebeast 报道",
         "是否有代币计划"
       ]
+    },
+    "kw:2127221846882087109": {
+      "score": 64,
+      "verdict": "观察",
+      "tags": [
+        "观察",
+        "新玩法",
+        "AI视频Agent"
+      ],
+      "date": "2026-11-30",
+      "items": [
+        {
+          "name": "来源",
+          "score": 17,
+          "max": 25
+        },
+        {
+          "name": "叙事",
+          "score": 19,
+          "max": 25
+        },
+        {
+          "name": "可验证性",
+          "score": 18,
+          "max": 25
+        },
+        {
+          "name": "热度",
+          "score": 10,
+          "max": 25
+        }
+      ],
+      "analysis": "shortscut 创始人 Tuan Le 的短视频 agent（0xToni 推文，2026-11-30 10:03）：把他做短视频的方法论（5 步法）做成一个 agent，一句话出一支短视频，入口 agent.creao.ai。\n玩法：AI 视频 agent 赛道本身很挤（StoryShort、AutoShorts 等一堆同类），差异点是方法论来自真实跑通的操盘手，而非纯包装——Tuan Le 15 岁随家人从越南移民多伦多，ShortsCut 2023 年 1 月成立，\"没播放就退款\"起家，CNBC 2026-01-17 报道年入 $100万+、2025 年净利约 $48.8万、累计 30 亿+播放（推文称 40 亿+，口径有出入）。\n官网真实性：creao.ai 2026-11-30 实测在线，通用 AI agent 平台（\"Chat it once. It runs forever.\"），52 个 agent 列表、定价公开（免费 $0/月，PRO $20/月起）、博客最新 11-25、黑五倒计时到 11-30，活跃维护中；Video Studio 提供 Veo 3.1 等 9 个视频模型。但 agent.creao.ai 本身直接跳登录页，未登录无法实测该 agent 的实际出片质量，推文附的示例视频未独立核实。\n团队：Tuan Le 实名且有 CNBC 背书；平台方运营主体 Creao AI Canada Inc.（加拿大魁北克），联合创始人 Clark Gao（Co-Founder & CPO，前数据科学家）实名，博客还列出 Sylvain Laporte、Gabriel Piché 等团队成员；未找到其他联创与 CTO 姓名。\n标的：无币可买，无 CA，等发币/上线消息。\n\nMuse短评：玩法：一句话出短视频的 agent，把实名操盘手 Tuan Le 的爆款方法论（5 步法）做成可复用 agent，AI 视频 agent 赛道很挤，但方法论来自真跑通的人是差异点；团队：Tuan Le 实名，CNBC 2026-01-17 报道其 ShortsCut 年入 $100万+、累计 30 亿+播放，平台方 CREAO 联合创始人 Clark Gao 亦实名；隐藏点：creao.ai 真实在线、52 个 agent、定价公开、博客 11-25 还在更新，但 agent.creao.ai 本身跳登录页，未登录实测不了该 agent 的出片质量，推文示例视频未独立核实，视频只是 CREAO 的一个模块 Video Studio；标的：无币可买，等发币/上线消息。\n距70还差：实测该 agent 的出片质量（或等可公开试用的演示与真实用户反馈），并等相关代币/发行消息。",
+      "unverified": "该 agent 的实际出片质量未实测（agent.creao.ai 跳登录页）；推文示例视频未独立核实；其他联创与 CTO 姓名未找到；相关代币/发行计划未知。",
+      "comment": "玩法：一句话出短视频的 agent，把实名操盘手 Tuan Le 的爆款方法论（5 步法）做成可复用 agent，AI 视频 agent 赛道很挤，但方法论来自真跑通的人是差异点；团队：Tuan Le 实名，CNBC 2026-01-17 报道其 ShortsCut 年入 $100万+、累计 30 亿+播放，平台方 CREAO 联合创始人 Clark Gao 亦实名；隐藏点：creao.ai 真实在线、52 个 agent、定价公开、博客 11-25 还在更新，但 agent.creao.ai 本身跳登录页，未登录实测不了该 agent 的出片质量，推文示例视频未独立核实，视频只是 CREAO 的一个模块 Video Studio；标的：无币可买，等发币/上线消息。",
+      "to70": "实测该 agent 的出片质量（或等可公开试用的演示与真实用户反馈），并等相关代币/发行消息。"
     }
   }
 }
