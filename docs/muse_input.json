@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 01:24:32",
+  "generated": "2026-12-01 01:26:32",
   "ca_list": [
     {
       "key": "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
@@ -223,8 +223,8 @@
       "symbol": "UNSEEN",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "mcap": 2131570,
-      "liq": 150100.45,
+      "mcap": 2275235,
+      "liq": 155648.88,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -238,6 +238,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127453512967803329",
+      "ca": "",
+      "symbol": "Reppo",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:buyback · 入口：官网 reppo.xyz",
+      "source_url": "https://x.com/i/status/2127453512967803329",
+      "time": "12-01 01:23",
+      "author": "reppo",
+      "author_name": "Reppo",
+      "text": "November was our best month ever for Eval API revenue growth, which now sits at 231k ARR. The most recent buyback of 530K REPPO was completed just minutes ago ( tx in comments) All buyback and burns are verifiable on https://reppo.xyz/token ⛽️⛽️⛽️",
+      "zh": "11 月是我们 Eval API 收入增长最好的一个月，目前 ARR 为 231k。\n\n最近一次53万股的REPPO回购已于几分钟前完成（详情见评论）。\n\n所有回购和销毁操作均可在 https://reppo.xyz/token 上进行验证。\n\n⛽️⛽️⛽️"
+    },
     {
       "key": "kw:2127438686425903307",
       "ca": "",
@@ -807,25 +826,6 @@
       "author_name": "ripe",
       "text": "the more successful apeball becomes, the more bored apes the system can put into circulation as prizes, and the more $apeball it can buy and burn everything is live now at https://apeball.fun",
       "zh": "猿球越成功，系统就能将越多无聊的猿猴作为奖品投入流通，从而购买和烧掉更多的猿球。\n\n现在所有内容都可以在 https://apeball.fun 上观看。"
-    },
-    {
-      "key": "kw:2127234092567765025",
-      "ca": "",
-      "symbol": "链上达人",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:台子 · 入口：官网 openhype.com",
-      "source_url": "https://x.com/i/status/2127234092567765025",
-      "time": "11-30 10:51",
-      "author": "wenxue600",
-      "author_name": "链上达人",
-      "text": "💥0撸这个活动，参与即送免费卡包 X Layer前几天发推暗示进军TCG赛道，跟这个台子 @openhypecom 关系很暧昧，感兴趣的速撸第一波福利，官方写的是参与就送免费卡包，不撸白不撸： ①注册OpenHype，邮箱或钱包均可：https://openhype.com/?referral_code=45e4cc076ded…",
-      "zh": ""
     }
   ],
   "_已有评分对照": {
