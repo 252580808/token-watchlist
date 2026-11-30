@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 15:11:51",
+  "generated": "2026-11-30 15:16:57",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -314,6 +314,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127297795950612600",
+      "ca": "",
+      "symbol": "Arc",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:burn · 入口：官网 elysium.kinetiq.xyz",
+      "source_url": "https://x.com/i/status/2127297795950612600",
+      "time": "11-30 15:04",
+      "author": "Arcanemeta_",
+      "author_name": "Arc",
+      "text": "The dev claim just paidout on Elypay, dev bought back and burnt supply as well Claim: https://elysium.kinetiq.xyz/tx/0x7b30321d2033c44d4a60345a8c62c512656b672ffbcc10b2004268fae4a38df5 Burn: https://elysium.kinetiq.xyz/tx/0x2c68c66143e11c7c7516d0cb34be3acf568bb0dac0ae30d9a52e522fbcab2858",
+      "zh": "开发商刚刚通过 Elypay 支付了款项，开发商也回购并销毁了部分库存。\n\n宣称：\nhttps://elysium.kinetiq.xyz/tx/0x7b30321d2033c44d4a60345a8c62c512656b672ffbcc10b2004268fae4a38df5\n\n烧伤：\nhttps://elysium.kinetiq.xyz/tx/0x2c68c66143e11c7c7516d0cb34be3acf568bb0dac0ae30d9a52e522fbcab2858"
+    },
     {
       "key": "kw:2127287004643897378",
       "ca": "",
@@ -883,25 +902,6 @@
       "author_name": "🌈狙击手-jack🔶BNB",
       "text": "在曼谷见到CheesePad 非常棒 加油 CheesePad 基于 @BNBCHAIN 构建 首个经过 AI 审计的启动平台，配备安全、透明的 LP 锁定机制，用于负责任且安全的代币发行。 https://cheesepad.ai",
       "zh": ""
-    },
-    {
-      "key": "kw:2126960052183380179",
-      "ca": "",
-      "symbol": "Financial Improv",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 launchonpump.xyz",
-      "source_url": "https://x.com/i/status/2126960052183380179",
-      "time": "11-29 16:42",
-      "author": "FinancialImprov",
-      "author_name": "Financial Improv",
-      "text": "I'm taking matters into my own hands and creating a layer on top of pumpfun. This will lead to a better flowing ecosystem in its entirety. For YEARS, we've watched Block 0 bundling, constant PvP and developers extracting fees destroy promising memecoins. Everyone complains about these problems, but very few people are actually fixing them. And I've come to realise something important. People don't want another launchpad. They want a BETTER experience on the platform they already use. Pumpfun has the traders, the liquidity and the brand recognition. So why fight against that? If you can't beat them, JOIN them. Today, I am introducing $PUMP. A new ecosystem built directly on @Pumpfun, designed to eliminate the worst launch dynamics while keeping everything inside the platform people already know. Here's how it works: 1. We're removing the developer's Block 0 advantage. Every coin launches through controlled infrastructure designed to prevent developers from bundling supply during deployment. 2. We're tackling PvP at its source. Our launch system is designed to reduce copycats and competing deployments, giving original narratives a better chance to survive. 3. EVERY coin is paired with $PUMP. Instead of hundreds of isolated launches competing for attention, every project becomes part of ONE connected ecosystem. As more coins launch and gain traction, activity across the ecosystem can strengthen the network surrounding $PUMP. 4. We're building ON Pumpfun, not competing against it. Every coin launches directly on Pumpfun, while our own website provides the additional infrastructure and launch protections. Here's the bigger picture. The biggest problem with memecoins isn't necessarily the platform. It's the behaviour the current launch mechanics allow. I want to create an environment where communities can focus on growing their coins instead of constantly fighting bundlers, copycats and fee extraction. Less bundling → Less PvP → Stronger communities → More sustainable growth. We're not trying to convince traders to move somewhere else. We're bringing a better way to launch to the platform they already love. This X account will be rebranded to PUMP, with a new identity, website and ecosystem. We're not replacing Pumpfun. We're building a better Pumpfun ON Pumpfun. Web: https://launchonpump.xyz Docs: https://launchonpump.xyz/how",
-      "zh": "我决定亲自操刀，在 pumpfun 之上创建一个新层。\n\n这将有助于整个生态系统的更好地运转。\n\n多年来，我们眼睁睁地看着 Block 0 捆绑、持续不断的 PvP 以及开发者收取费用摧毁了原本很有前途的模因币。\n\n每个人都在抱怨这些问题，但真正着手解决这些问题的人却寥寥无几。\n\n我逐渐意识到了一件重要的事情。\n\n人们不需要另一个启动平台。他们想要的是在他们已经使用的平台上获得更好的体验。\n\nPumpfun拥有交易员、流动性和品牌知名度。\n\n那为什么要反对呢？\n\n如果不能打败他们，那就加入他们。\n\n今天，我要介绍的是$PUMP。\n\n一个直接基于 @Pumpfun 构建的新生态系统，旨在消除最糟糕的产品发布动态，同时将所有内容保留在人们已经熟悉的平台内。\n\n它的运作方式如下：\n\n1. 我们要消除开发者的 Block 0 优势。\n\n每一种加密货币都是通过受控的基础设施发行的，旨在防止开发者在部署过程中捆绑供应。\n\n2. 我们正在从源头上解决 PvP 问题。\n\n我们的发布系统旨在减少模仿和竞争部署，使原创故事有更大的生存机会。\n\n3. 每种代币都与 $PUMP 配对。\n\n以往数百个孤立的项目争夺关注，而现在每个项目都成为一个相互连接的生态系统的一部分。\n\n随着更多加密货币的推出和获得关注，整个生态系统的活动可以加强围绕 $PUMP 的网络。\n\n4. 我们是在 Pumpfun 的基础上进行开发，而不是与它竞争。\n\n所有代币均直接在 Pumpfun 上发行，而我们自己的网站则提供额外的基础设施和发行保护。\n\n这是更宏观的视角。\n\n模因币最大的问题未必在于平台本身。\n\n这是当前发射机制所允许的行为。\n\n我希望创造一个环境，让社区能够专注于发展他们的代币，而不是不断地与打包者、抄袭者和手续费抽取作斗争。\n\n减少捆绑销售 → 减少玩家对战 → 更强大的社区 → 更可持续的增长。\n\n我们并不是想说服交易员转移到其他地方。\n\n我们正在为他们已经喜爱的平台带来更好的发布方式。\n\n这个 X 账户将更名为 PUMP，拥有全新的品牌形象、网站和生态系统。\n\n我们不是要取代 Pumpfun，而是要在 Pumpfun 的基础上打造一个更好的 Pumpfun。\n\n网址：https://launchonpump.xyz\n\n文档：https://launchonpump.xyz/how"
     }
   ],
   "_已有评分对照": {
