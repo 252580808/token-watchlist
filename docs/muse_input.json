@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 16:56:46",
+  "generated": "2026-11-30 17:00:38",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -1867,6 +1867,11 @@
       "score": 46,
       "verdict": "不碰",
       "comment": "标的：有币但不碰——1.2倍排队出局，靠后来者接盘兑付；团队：匿名自推。"
+    },
+    "kw:2127320043494981697": {
+      "score": 61,
+      "verdict": "观察",
+      "comment": "观察：叙事新、发起人靠谱，值得蹲发射，今天不买。"
     }
   }
 }
