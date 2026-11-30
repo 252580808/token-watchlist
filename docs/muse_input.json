@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 14:26:59",
+  "generated": "2026-11-30 14:32:31",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -169,7 +169,7 @@
       "mcap": null,
       "liq": null,
       "price": null,
-      "holders": 133,
+      "holders": 242,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/abhao92702/status/2126913812863520896",
@@ -191,11 +191,11 @@
       "holders": 2745,
       "dev_count": 1,
       "source": "主力池",
-      "source_url": "https://x.com/btc2ai/status/2127227192887366073",
+      "source_url": "https://x.com/cfm_sol/status/2127275460338016721",
       "time": "11-30 01:37",
-      "author": "btc2ai",
-      "author_name": "Crypto北斗 · ᵃˡᵖʰᵃ",
-      "text": "#北斗Radar | 新进重点Alpha项目盘点 - 029期 | 今日Meme情绪值：30 | | 《新进重点 Alpha 项目》：整理成图鉴，是想减少大家挖掘优质二段项目的时间和精力。部分项目可能已进入衰退期，请结合当前数据再做研判。 | | ✦ $Fortnite2 | 《堡垒之夜 2》要来了？一段主播聊天片段传开后，有人在 X 上追问“这怎么还没人发币”，这条帖子成了 Fortnite2 的梗源。如果这个游戏确认了发布日，将会有GTA6 一样，又会有一批Meme出来，关注方向。 | CA: Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw | | ✦ $KarenBench | 马斯克提议测测 AI 有多爱挑刺，社区把 KarenBench 画成一张不让人坐、还嚷着要找经理的公园长椅。 | CA: 6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump | | ✦ $STEADY | STEADY 是 Steadypad 的平台币。平台新币进入自由交易前，首尾买家价差最多 1%，进入自由交易后，部分交易费会用于回购并销毁 STEADY。 | CA: AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT | | ✦ $MoonBoy | MoonBoy 主打登月题材的独立艺术。DEV之前发过 $TOOKER，旧币在 2024 年的峰值市值估计为 1.34–1.50 亿美元。开发者退出旧项目运营宜谨慎研判。 | CA: GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump | | 图鉴作者：北斗 @btc2ai · DYOR",
+      "author": "cfm_sol",
+      "author_name": "",
+      "text": "$STEADY 580k dyor | | AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT | | okx wallet:t.co/7hIm569z6N | | A Solana token launchpad built on Raydium LaunchLab. | | On traditional platforms like pumpfun, sniper bots can grab large amounts of tokens at extremely low prices right at the start, and by the time later buyers come in, the price has already been pushed up many times. Steady changes the bonding curve to be almost flat: before graduation, the last buyer pays at most only 1% more than the first buyer. | | After graduation, it trades normally on Raydium, with most of the fees used for buybacks and burns. | | This solves problems such as: sniper advantage being too large, pools being too shallow, and many platforms distributing trading fees to creators, which incentivizes rapid dumping. | | So Steady attempts to alleviate these issues with a flat curve + deeper liquidity + fee burns. | | Official STEADY token utility: | | Of the platform trading fees, 0.25% is used to buy back and burn STEADY. | | For STEADY's own trading fees: 75% used to buy back and burn itself, 25% goes to the platform. | | Trading of other tokens within the ecosystem also continuously creates buy pressure for STEADY.",
       "zh": ""
     },
     {
