@@ -7042,6 +7042,35 @@
       "team_status": "checked_none",
       "unverified": "Swap 链上兑换是否真实可用；团队身份；流动性何时添加、交易何时开放；与同名 BNB GOAT 的关系。",
       "verdict": "不碰"
+    },
+    "kw:2127361806587036010": {
+      "analysis": "Axios 联合创始人 Jim VandeHei 让三家模型互辩三轮、找 AI 时代新行业，推文当日（11-30）。\n官网真实、团队实名可查：Axios 是真实媒体，VandeHei 为实名联合创始人兼 CEO。\n纯 Web2 媒体讨论，无代币、无发币计划、无链上功能，作为代币玩法为零。\n\nMuse短评：标的：无币可买，不碰。",
+      "comment": "标的：无币可买，不碰。",
+      "date": "2026-11-30",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 5
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 20
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 20
+        }
+      ],
+      "score": 45,
+      "tags": [
+        "结论:不碰",
+        "关键词入口"
+      ],
+      "unverified": "三模型辩论原文的发表时间未核实。",
+      "verdict": "不碰"
     }
   }
 }
