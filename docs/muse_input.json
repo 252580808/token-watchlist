@@ -25,27 +25,8 @@
       }
     }
   },
-  "generated": "2026-12-01 06:52:30",
+  "generated": "2026-12-01 06:57:26",
   "ca_list": [
-    {
-      "key": "ca:0x21436b58f67724025a53c396f796dcd50c6d4f44",
-      "ca": "0x21436b58f67724025a53c396f796dcd50c6d4f44",
-      "symbol": "PORTED",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x21436b58f67724025a53c396f796dcd50c6d4f44",
-      "mcap": null,
-      "liq": 52072.8637,
-      "price": null,
-      "holders": 364,
-      "dev_count": 2,
-      "source": "主力池",
-      "source_url": "https://x.com/OhMyJack/status/2127488984624546153",
-      "time": "12-01 06:26",
-      "author": "OhMyJack",
-      "author_name": "",
-      "text": "$PORTED x @fomo team tags | | 0x21436b58f67724025a53c396f796dcd50c6d4f44 x.com/OhMyJack/status/2127488984624546153/photo/1",
-      "zh": ""
-    },
     {
       "key": "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
       "ca": "6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
@@ -59,10 +40,29 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 04:41",
+      "time": "12-01 06:50",
       "author": "",
       "author_name": "",
-      "text": "看起来不错，发过去吧",
+      "text": "救救我们吧，qcat",
+      "zh": ""
+    },
+    {
+      "key": "ca:0x21436b58f67724025a53c396f796dcd50c6d4f44",
+      "ca": "0x21436b58f67724025a53c396f796dcd50c6d4f44",
+      "symbol": "PORTED",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x21436b58f67724025a53c396f796dcd50c6d4f44",
+      "mcap": null,
+      "liq": 58094.8161,
+      "price": null,
+      "holders": 366,
+      "dev_count": 2,
+      "source": "主力池",
+      "source_url": "https://x.com/OhMyJack/status/2127488984624546153",
+      "time": "12-01 06:26",
+      "author": "OhMyJack",
+      "author_name": "",
+      "text": "$PORTED x @fomo team tags | | 0x21436b58f67724025a53c396f796dcd50c6d4f44 x.com/OhMyJack/status/2127488984624546153/photo/1",
       "zh": ""
     },
     {
@@ -195,25 +195,6 @@
       "time": "",
       "author": "",
       "author_name": "JSR - Jawa Sneper Rekt",
-      "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x8da3c25f3e09699024fc45cd1cae96d97b4b09e1",
-      "ca": "0x8da3c25f3e09699024fc45cd1cae96d97b4b09e1",
-      "symbol": "PERP",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x8da3c25f3e09699024fc45cd1cae96d97b4b09e1",
-      "mcap": 17450.85199999998,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · KABAL",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "KABAL",
       "text": "",
       "zh": ""
     }
@@ -1999,6 +1980,11 @@
       "score": 64,
       "verdict": "观察",
       "comment": "产品是真的、筹码也干净，但团队匿名、涨完正在回落——只看不买，等企稳再说。"
+    },
+    "kw:2127533845465493955": {
+      "score": 63,
+      "verdict": "观察",
+      "comment": "只看不买：新模式配新 SDK 值得跟踪，但本身无币可买。"
     }
   }
 }
