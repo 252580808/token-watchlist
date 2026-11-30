@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-11-30 16:42:02",
+  "generated": "2026-11-30 16:46:47",
   "ca_list": [
+    {
+      "key": "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
+      "ca": "adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
+      "symbol": "Kimchi",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE",
+      "mcap": 421161.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "11-30 16:42",
+      "author": "",
+      "author_name": "",
+      "text": "姜葱仍然持有。以防万一这有反弹，就买一些",
+      "zh": ""
+    },
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
       "ca": "2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -120,25 +139,6 @@
       "author": "JITUI_Bnb",
       "author_name": "",
       "text": "0x0bac12a9e7ff67ab697b14c546a54e2f8624272b | | 雅典娜 e链上的协议 很阴谋 dev持仓巨多",
-      "zh": ""
-    },
-    {
-      "key": "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
-      "ca": "adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te",
-      "symbol": "Kimchi",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE",
-      "mcap": 421161.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "11-30 07:46",
-      "author": "",
-      "author_name": "",
-      "text": "我们是第一个，由kimichi部署。其他的是捆绑的，不是真的。发送这个。",
       "zh": ""
     },
     {
@@ -257,6 +257,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127320043494981697",
+      "ca": "",
+      "symbol": "cooldev",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:burn · 入口：官网 dune.com",
+      "source_url": "https://x.com/i/status/2127320043494981697",
+      "time": "11-30 16:33",
+      "author": "cooldevisback",
+      "author_name": "cooldev",
+      "text": "can someone explain to me how come we have much more active traders than we used to in 2024-2025 BUT we're about to hit the first year since pumpfun's creation without a single 1B$ market cap runner? isn't it concerning? I wanted to run a speedrun to 1B coin, but I doubt it will survive. We need something simple with an actual potential to go crazy even after hitting 1B. 2026 was a nightmare. Smallest holding times. Lots of rugs. Absolute lack of conviction from everybody. Every big trader who hit a 7-8-9 figures PNL said the secret was $conviction Being up 100,0004 and holding until 1M, 10M, 100M requires a level of conviction nobody is able to understand until you're the guy making the choice. And most of you always sell after the first green candle. Bring back $conviction. Not only this can be the 1B runner, but it can also bring back the HODL culture in the trenches. I didn't want to do it like superman with his inu coin and send 99% to alon or burn it. I want a real organic runner. Show me your conviction. I am personally convinced this can run to 1B by the end of 2026. data proof: https://dune.com/the_defi_report/pump",
+      "zh": "谁能解释一下，为什么我们在 2024-2025 年的活跃交易者数量比以前多得多，但是自 PumpFun 创建以来，我们即将迎来第一个没有一家市值超过 10 亿美元的公司成立的年份？\n\n难道不令人担忧吗？\n\n我本来想挑战一下速刷10亿金币，但我怀疑它能不能成功。我们需要一个简单易上手，但即使达到10亿金币之后也能持续火爆的玩法。\n\n2026年简直是一场噩梦。\n最短的等待时间。大量的地毯。所有人完全缺乏决心。\n\n所有实现七位数、八位数甚至九位数损益的大型交易员都说，秘诀在于信念。\n\n盈利 100,004 并坚持到 100 万、1000 万、1 亿美元，需要一种信念，这种信念除非是你亲自做出选择，否则没有人能够理解。\n\n而你们大多数人总是在第一根绿色蜡烛出现后就卖出。\n\n重拾信念。这不仅可以成为制胜法宝，还能在基层重振持股精神。\n\n我不想像超人那样对待他的inu币，把99%都转给alon或者直接销毁。我想要一个真正有机增长的币。\n\n拿出你的决心来。\n\n我个人确信，到 2026 年底，这个数字可以达到 10 亿美元。\n\n数据证明：https://dune.com/the_defi_report/pump"
+    },
     {
       "key": "kw:2127313368596058314",
       "ca": "",
@@ -826,25 +845,6 @@
       "author_name": "Solana Daily",
       "text": "The jump in apps earning $100k+ a year, from 54 to 107, is the detail that stands out. The app layer seems to be carrying the fee story more than the base chain. Where those app launches stood today, from Sanctum's burn to https://io.net's Agora:",
       "zh": "年收入超过 10 万美元的应用数量从 54 个激增至 107 个，这一细节尤为引人注目。应用层似乎比底层区块链更能推动费用增长。以下是这些应用如今的发展状况，从 Sanctum 的销毁到 https://io.net 的 Agora："
-    },
-    {
-      "key": "kw:2126972126619992142",
-      "ca": "",
-      "symbol": "clanker.world",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 clanker.world",
-      "source_url": "https://x.com/i/status/2126972126619992142",
-      "time": "11-29 17:30",
-      "author": "clanker_world",
-      "author_name": "clanker.world",
-      "text": "BURN is launching on Base with ETH as the pair, swapped in for NVDA. The burn wallet now has fees to watch. https://www.clanker.world/clanker/0xBC0478a900Aff680a24985506a7dB4E670CECcCc CA: 0xBC0478a900Aff680a24985506a7dB4E670CECcCc",
-      "zh": "BURN 功能已在 Base 上线，交易对为 ETH，兑换为 NVDA。请注意，BURN 钱包现在会收取手续费。\n\nhttps://www.clanker.world/clanker/0xBC0478a900Aff680a24985506a7dB4E670CECcCc\nCA：0xBC0478a900Aff680a24985506a7dB4E670CECcCc"
     }
   ],
   "_已有评分对照": {
