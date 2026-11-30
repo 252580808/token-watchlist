@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 11:11:34",
+  "generated": "2026-11-30 11:16:48",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -72,9 +72,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
       "mcap": null,
-      "liq": 17252.2917,
+      "liq": 17851.5336,
       "price": null,
-      "holders": 2277,
+      "holders": 2275,
       "dev_count": 1,
       "source": "主力池",
       "source_url": "https://x.com/JITUI_Bnb/status/2127129107427467338",
@@ -314,6 +314,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127239194372083844",
+      "ca": "",
+      "symbol": "ripe",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:burn · 入口：官网 apeball.fun",
+      "source_url": "https://x.com/i/status/2127239194372083844",
+      "time": "11-30 11:12",
+      "author": "ripe0x",
+      "author_name": "ripe",
+      "text": "the more successful apeball becomes, the more bored apes the system can put into circulation as prizes, and the more $apeball it can buy and burn everything is live now at https://apeball.fun",
+      "zh": "猿球越成功，系统就能将越多无聊的猿猴作为奖品投入流通，从而购买和烧掉更多的猿球。\n\n现在所有内容都可以在 https://apeball.fun 上观看。"
+    },
     {
       "key": "kw:2127234092567765025",
       "ca": "",
@@ -882,25 +901,6 @@
       "author": "0xqingqing",
       "author_name": "卿卿🔶CRYPTO",
       "text": "做交易最怕两件事：消息滞后，以及信息过载。 ✅ 实时同步：多个核心群（0xSun、镭射猫）消息零延迟聚合，不再错过关键 Alpha ✅ 板块全面：涵盖打新、空投、土狗、二级、美股等多个热门赛道 反正免费不试白不试：https://juhequn.com/ #XF38386F",
-      "zh": ""
-    },
-    {
-      "key": "kw:2126944824398139416",
-      "ca": "",
-      "symbol": "聪明大胆赚大钱",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:台子 · 入口：官网 buyai.com",
-      "source_url": "https://x.com/i/status/2126944824398139416",
-      "time": "11-29 15:42",
-      "author": "0xdalang",
-      "author_name": "聪明大胆赚大钱",
-      "text": "实测下来 发现俩个点 1: claude官方封禁pro的力度很低 十几个测试用pro号活了俩周 2: 一个pro号跑 7d窗口 大概是 200usd 额度 按照1.6的台子算 一个号 俩天回本 一个月4倍 代理一个月5u 那么投入 50u 跑一个月 收入是 200u 不说了 上号了 要买号找我 https://buyai.com",
       "zh": ""
     }
   ],
