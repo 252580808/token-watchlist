@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 06:27:39",
+  "generated": "2026-12-01 06:32:27",
   "ca_list": [
+    {
+      "key": "ca:0x21436b58f67724025a53c396f796dcd50c6d4f44",
+      "ca": "0x21436b58f67724025a53c396f796dcd50c6d4f44",
+      "symbol": "PORTED",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x21436b58f67724025a53c396f796dcd50c6d4f44",
+      "mcap": null,
+      "liq": 54198.5517,
+      "price": null,
+      "holders": 329,
+      "dev_count": 2,
+      "source": "主力池",
+      "source_url": "https://x.com/OhMyJack/status/2127488984624546153",
+      "time": "12-01 06:26",
+      "author": "OhMyJack",
+      "author_name": "",
+      "text": "$PORTED x @fomo team tags | | 0x21436b58f67724025a53c396f796dcd50c6d4f44 x.com/OhMyJack/status/2127488984624546153/photo/1",
+      "zh": ""
+    },
     {
       "key": "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
       "ca": "6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
@@ -159,25 +178,6 @@
       "author_name": "底部筹码 | Golden.S",
       "text": "0xfe01996ac68a3edca03156c6579b972865689e6d | | Once people realize what this is, it’s going to be huge.",
       "zh": "0xfe01996ac68a3edca03156c6579b972865689e6d | | 当人们意识到这是什么时，它将会变得巨大。"
-    },
-    {
-      "key": "ca:0x44a384655de5fd1be8794314e15ed6621c0c9d84",
-      "ca": "0x44a384655de5fd1be8794314e15ed6621c0c9d84",
-      "symbol": "PROWL",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x44a384655de5fd1be8794314e15ed6621c0c9d84",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": 220,
-      "dev_count": 1,
-      "source": "主力池",
-      "source_url": "https://x.com/jiami1818/status/2127086674719162812",
-      "time": "11-30 14:33",
-      "author": "jiami1818",
-      "author_name": "加米🌾",
-      "text": "Prowl 是把“闪电贷”做成“短时多步杠杆交易工具”的 Uniswap v4 Hook 实验，核心创新在于时间窗口扩展 + 闲置流动性再利用 | $PROWL | | 0x44a384655de5fd1be8794314e15ed6621c0c9d84",
-      "zh": ""
     },
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
