@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 03:42:34",
+  "generated": "2026-12-01 03:47:41",
   "ca_list": [
     {
       "key": "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
@@ -215,25 +215,6 @@
       "author": "",
       "author_name": "KABAL",
       "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "ca": "0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "symbol": "UNSEEN",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "mcap": 1966378,
-      "liq": 143723.91,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "新潜力推群",
-      "source_url": "https://dexscreener.com/elysium/0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "time": "2026-11-30 03:45",
-      "author": "",
-      "author_name": "",
-      "text": "净买入 KOL+聪明钱 2 ≥ 2（KOL 1 · 聪明钱 1；地板 流动 $134,651 / 24h 量 $917,663）",
       "zh": ""
     }
   ],
