@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 11:56:46",
+  "generated": "2026-11-30 12:01:50",
   "ca_list": [
     {
       "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
@@ -72,7 +72,7 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
       "mcap": null,
-      "liq": 23007.7966,
+      "liq": 22319.4024,
       "price": null,
       "holders": 2279,
       "dev_count": 1,
@@ -147,8 +147,8 @@
       "symbol": "UNSEEN",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "mcap": 1675501,
-      "liq": 134651.36,
+      "mcap": 1793794,
+      "liq": 140310.05,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -242,8 +242,8 @@
       "symbol": "Pеrp",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x4ca45116bd1c26a803fbeae6101ab8aaa331375c",
-      "mcap": 222444,
-      "liq": 39487.96,
+      "mcap": 220099,
+      "liq": 39300.01,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -1884,6 +1884,11 @@
       "score": 55,
       "verdict": "不碰",
       "comment": "玩法：手续费买无聊猿进奖池、Shapes 可赎 ETH 的自维持抽奖，模式确实新，但币已上线 26 天、24h 成交仅 $123，飞轮没转起来；团队：只有化名 ripe，无实名，但网站和设计长文是真实交付；隐藏点：合约可暂停转账，Unhosted 曾报卖出失败；标的：$APEBALL 已有币（ETH 0x0bba…9be2），市值约 $70K、仅 42 持有人，暂无可买的理由。"
+    },
+    "ca:0x6d1523348ad84210ee51d08676618ff5dd2b2819": {
+      "score": 60,
+      "verdict": "观察",
+      "comment": "税：顶部栏 1%/1%，审计栏却写 0%/0%，对不上。庄家：24h 净买入 +$38K（买 $494K/卖 $456K），6h +$31K，流入真实；但承诺的退出费回购销毁在最近窗口内未见任何 Burn 交易，无法确认是否执行；开发持 1.96%。团队：推特在，完全匿名，找不到真人。隐藏点：钓鱼钱包占持有人 40.5%；官网 24h 成交量与持仓量两栏仍是空白，金库存款与真实交易量无公开数据。"
     }
   }
 }
