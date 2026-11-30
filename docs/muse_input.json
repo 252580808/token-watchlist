@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 02:42:42",
+  "generated": "2026-12-01 02:52:32",
   "ca_list": [
     {
       "key": "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
@@ -112,7 +112,7 @@
       "mcap": null,
       "liq": 40613.0638,
       "price": null,
-      "holders": 655,
+      "holders": 782,
       "dev_count": 0,
       "source": "主力池",
       "source_url": "https://x.com/52Hz_eth/status/2127275741838713036",
@@ -242,8 +242,8 @@
       "symbol": "UNSEEN",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6d1523348ad84210ee51d08676618ff5dd2b2819",
-      "mcap": 2177778,
-      "liq": 152050.15,
+      "mcap": 2115321,
+      "liq": 148929.11,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -257,6 +257,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127471523292131465",
+      "ca": "",
+      "symbol": "#TuckFrump",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:burn · 入口：官网 twp.ai",
+      "source_url": "https://x.com/i/status/2127471523292131465",
+      "time": "12-01 02:35",
+      "author": "realTuckFrumper",
+      "author_name": "#TuckFrump",
+      "text": "Trump’s side grifts crash and burn https://twp.ai/9OcjDj",
+      "zh": "特朗普的秘密骗局彻底失败 https://twp.ai/9OcjDj"
+    },
     {
       "key": "kw:2127453512967803329",
       "ca": "",
@@ -826,25 +845,6 @@
       "author_name": "CNBC-TV18",
       "text": "🔴🏛️ Tata Sons Board Meeting Live Updates: Board to discuss listing, SP Group stake buyback and Chairman's tenure https://www.cnbctv18.com/business/companies/tata-sons-board-meeting-live-updates-noel-tata-tata-trusts-n-chandrasekaran-bombay-high-court-liveblog-20044098.htm?utm_medium=social&utm_source=x&utm_campaign=regular-editorial #TataSons #TataGroup #NoelTata #CorporateGovernance #CNBCTV18",
       "zh": "🔴🏛️ 塔塔集团董事会会议实时更新：董事会将讨论上市、SP集团股份回购和董事长任期等事宜\n\nhttps://www.cnbctv18.com/business/companies/tata-sons-board-meeting-live-updates-noel-tata-tata-trusts-n-chandrasekaran-bombay-high-court-liveblog-20044098.htm?utm_medium=social&utm_source=x&utm_campaign=regular-editorial\n\n#塔塔集团 #塔塔父子公司 #诺埃尔·塔塔 #公司治理 #CNBCTV18"
-    },
-    {
-      "key": "kw:2127239194372083844",
-      "ca": "",
-      "symbol": "ripe",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 apeball.fun",
-      "source_url": "https://x.com/i/status/2127239194372083844",
-      "time": "11-30 11:12",
-      "author": "ripe0x",
-      "author_name": "ripe",
-      "text": "the more successful apeball becomes, the more bored apes the system can put into circulation as prizes, and the more $apeball it can buy and burn everything is live now at https://apeball.fun",
-      "zh": "猿球越成功，系统就能将越多无聊的猿猴作为奖品投入流通，从而购买和烧掉更多的猿球。\n\n现在所有内容都可以在 https://apeball.fun 上观看。"
     }
   ],
   "_已有评分对照": {
