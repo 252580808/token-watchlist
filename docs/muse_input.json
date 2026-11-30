@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-11-30 09:02:01",
+  "generated": "2026-11-30 09:06:41",
   "ca_list": [
     {
       "key": "ca:0x0bac12a9e7ff67ab697b14c546a54e2f8624272b",
@@ -242,8 +242,8 @@
       "symbol": "Pеrp",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x4ca45116bd1c26a803fbeae6101ab8aaa331375c",
-      "mcap": 347317,
-      "liq": 49080.04,
+      "mcap": 335299,
+      "liq": 48286.18,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -1815,7 +1815,7 @@
     "ca:0x0bac12a9e7ff67ab697b14c546a54e2f8624272b": {
       "score": 40,
       "verdict": "不碰",
-      "comment": "来源称 dev 持仓巨多，1 小时已跌 19%，USDC 池 6 小时跌 81%，筹码集中风险未排除。"
+      "comment": "来源称 dev 持仓巨多，税、LP 锁定、前十持仓均未核实，筹码集中风险未排除。"
     },
     "ca:0x4ca45116bd1c26a803fbeae6101ab8aaa331375c": {
       "score": 39,
