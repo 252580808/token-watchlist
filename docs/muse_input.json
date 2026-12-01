@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 23:35:36",
+  "generated": "2026-12-01 23:41:08",
   "ca_list": [
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -33,17 +33,17 @@
       "symbol": "pDoge",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/2CGa3cPY8JJMPNUoHdZcmKuNfGq99HisdAP3JktcMkdj",
-      "mcap": 42261.124,
+      "mcap": 57691.17,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 23:33",
+      "time": "12-01 23:39",
       "author": "",
       "author_name": "",
-      "text": "Zcash的感觉",
+      "text": "我真的非常看好我们这次的几率",
       "zh": ""
     },
     {
@@ -148,9 +148,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
       "mcap": null,
-      "liq": 87467.4782,
+      "liq": 86465.1101,
       "price": null,
-      "holders": 2065,
+      "holders": 2069,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/cfm_sol/status/2127748793806503977",
