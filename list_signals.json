@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:37:24.445948Z",
+  "generated_at": "2026-12-01T13:44:22.247178Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
@@ -7,19 +7,19 @@
   "stats": {
     "signals_total": 411,
     "with_ca": 95,
-    "list_posts_total": 3682,
-    "unique_cas": 1390,
-    "dedup_merged_posts": 2292,
-    "passed": 12,
+    "list_posts_total": 3686,
+    "unique_cas": 1392,
+    "dedup_merged_posts": 2294,
+    "passed": 13,
     "dropped_dev": 41,
-    "dropped_old": 212,
-    "dropped_no_time": 276,
+    "dropped_old": 211,
+    "dropped_no_time": 277,
     "dropped_dev_unknown": 65,
     "dropped_fake_site": 3,
     "pending_retry": 0,
     "verdict_cached": 713,
     "tags_refreshed": 20,
-    "dev_rechecked": 2,
+    "dev_rechecked": 0,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 0,
     "site_rechecked": 0,
@@ -27,14 +27,14 @@
     "site_blocked_live": 5,
     "dead_blocked_live": 80,
     "pool_too_old_live": 13,
-    "v9_rechecked": 6,
-    "v9_ready": 0,
-    "v9_not_ready": 6,
+    "v9_rechecked": 3,
+    "v9_ready": 1,
+    "v9_not_ready": 5,
     "security_unknown": 0,
     "dropped_detail": {
-      "old": 212,
-      "l2_suffix": 676,
-      "no_pool": 274,
+      "l2_suffix": 678,
+      "old": 211,
+      "no_pool": 275,
       "mcap_liq_high": 12,
       "dev_over": 41,
       "fake_website:solana.com": 1,
@@ -369,6 +369,318 @@
           "post_time": "2026-12-01T02:54:31Z",
           "text_clean": "0xe3ef2f06a1cc59c027507817a0270ab6f2dd3ea2 | | Basalt (@basaltexchange) — a privacy L3 for blind perps and options on Elysium | | Basalt is a purpose-built Layer 3 on Elysium for \"blind\" perpetuals and options. Hyperliquid solved the speed problem for perps but left positions fully public; Basalt's thesis is that trading can be fast and private at the same time. | | The growth is the first thing worth noting. An hour before this was written the rounds page read 134 private transactions; it now reads 15,512, alongside 624 settled rounds, 43,747 encrypted notes and a chain more than 10,000 blocks tall. Every block publishes its state root and price hash, all five validator addresses are public, and the site ships a watcher anyone can run. That combination makes the numbers hard to fake in the way counters usually are — this is not a venue that looks like it is running, it is running. | | The mechanism rests on three pieces. Orders are fully sealed: size, side and strike stay encrypted until the fill, invisible to everyone including the validators. The unlock key is sharded across the validator set and only reassembled at quorum, at the instant the order fills. Perps on HYPE, BTC, ETH and SOL run to roughly 10x, and the liquidation price is hidden as well, which removes the most common way a public book gets hunted. Options carry the same privacy — calls and puts are written and matched blind too. | | Liquidity routing closes the loop. When the internal book cannot fill an order, the flow is netted and the remainder routed to Hyperliquid, which sees only the aggregate pool rather than any individual position. Each round then settles on Elysium with a reserve check: a round that would owe more than the vault holds is refused rather than executed. | | The design lands somewhere specific. A trader gets Hyperliquid's execution and pricing without publishing their book to it, the validator set never sees a single order before the fill, and solvency is re-proven every round rather than promised once.",
           "tweet_url": "https://x.com/mewudi669/status/2127597181637120035"
+        }
+      ]
+    },
+    {
+      "ca": "0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+      "chain": "elysium",
+      "symbol": "AITEKS",
+      "dev_count": 1,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "2026-12-01T12:31:15.075243Z",
+      "smart_degen_count": 2,
+      "renowned_count": 2,
+      "ready_to_push": true,
+      "net_buy_count": 4,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-12-01T13:44:09.176060Z",
+      "pair_created_at": "2026-11-30T11:58:13Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-11-30T12:06:05Z",
+      "post_count": 41,
+      "unique_authors": 6,
+      "posts": [
+        {
+          "author": "zhongzhish58733",
+          "author_name": "zhongzhish58733",
+          "post_time": "2026-11-30T12:06:05Z",
+          "text_clean": "CA：0x9275fb896b67f30c9467d7c76ec5f080253f481a | | Aiteks 把 Hyperliquid 真实交易者的公开 PnL 变成可持有、可兑换的交易者卡片。 | | 每 8 小时一场幻想联赛，用交易者真实盈亏计分。买入卡片即持有交易者份额，选入阵容即可参与排名瓜分奖池。卡片采用绑定曲线定价，非 NFT，无二级市场，只有买卖曲线两端操作。平台 3% 手续费全部注入当期奖池，前十名按比例分配。 | | 免费参赛，一张钱包一轮只能组一套五人阵容。数据全部来自 Hyperliquid 公共 API，实时公开透明。 | | 现在正式启动代币，用于赛季通行证、私人联赛、提案权和高级工具。 | | 跟单难、镜像有风险、手动永远慢一步——Aiteks 直接让你持有交易者本身。 | | 目前 13k！！",
+          "tweet_url": "https://x.com/zhongzhish58733/status/2127373599757771212"
+        },
+        {
+          "author": "ILuvStellaCox",
+          "author_name": "ILuvStellaCox",
+          "post_time": "2026-11-30T12:21:46Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | cool stuff,if tek works",
+          "tweet_url": "https://x.com/ILuvStellaCox/status/2127377546346115456"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-11-30T12:25:59Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 玩了一天新链，看起来最舒服的一个币 | | 我研究了一下，大概意思是他从海妖Hyperliquid（二级市场，不是一级市场）选了十几个特别牛逼的公开地址，然后你可以把其中五个地址选出来组队，如果这五个地址在8小时一个赛季的比赛中胜出的话，你就可以得到奖励。 | | 作为HYPE的L2，这个结合了L1的交易，我感觉能火。 | | 刚16K,网站有CA，官推有蓝V，强烈关注，先买为敬。",
+          "tweet_url": "https://x.com/ha_li60704/status/2127378606070603859"
+        },
+        {
+          "author": "jujujuju_baby",
+          "author_name": "jujujuju_baby",
+          "post_time": "2026-11-30T12:33:46Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | $AITEKS | @AITEKSDOTAI | t.co/pGb9JM9Nbt | | Hyperliquid 上那些真实交易员，直接被做成卡片了，用 HYPE 就能买。 | | 组个 5 人阵容，每 8 小时打一场幻想联赛，按他们真实盈亏计分，免费参加，前十直接分奖池。 | | 感觉就像拿真人交易员在玩幻想体育，有点上头。 | | 目前14k | | @HyperliquidX #Elysium #hype",
+          "tweet_url": "https://x.com/jujujuju_baby/status/2127380564714156269"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-11-30T12:34:57Z",
+          "text_clean": "项目方买DEX了，大家可以试试网站https://aiteks.ai/ | | 挺有意思的，卡片买了可以立马卖，不过有点损耗 | | 然后买了还会涨，有点像SOL那个CC。目前都是地板价 | | 另外，AI域名最低价是180刀，这项目直接上AI域名，直接买DEX，不穷 | | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+          "tweet_url": "https://x.com/ha_li60704/status/2127380862094528796"
+        },
+        {
+          "author": "zhongzhish58733",
+          "author_name": "zhongzhish58733",
+          "post_time": "2026-11-30T12:35:51Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | | Dex 已更新！ 看来 dev 不穷，不错。",
+          "tweet_url": "https://x.com/zhongzhish58733/status/2127381089652281714"
+        },
+        {
+          "author": "ILuvStellaCox",
+          "author_name": "ILuvStellaCox",
+          "post_time": "2026-11-30T12:42:09Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+          "tweet_url": "https://x.com/ILuvStellaCox/status/2127382678198763999"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-11-30T12:51:30Z",
+          "text_clean": "@blockchainbao 查了网页源码，是用了HL的实时数据。卡片没测试，但是我查了卡片购买赎回的明文代码，应该是有效的。代币赋能应该还没开放，看他推文应该很快会开放。 | | 我认为这是个真东西。 | | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+          "tweet_url": "https://x.com/ha_li60704/status/2127385030867734578"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-11-30T13:18:04Z",
+          "text_clean": "@cfm_sol 0x9275fb896b67f30c9467d7c76ec5f080253f481a | | check this bro",
+          "tweet_url": "https://x.com/ha_li60704/status/2127391716084965740"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-11-30T14:31:23Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | 0x90efb03947b8c502f1bf363d5936218391133aad | 主网读写升级前，我就盯着新链这俩了 | 两个都是新东西 | 大家可以仔细琢磨 | 别的都没啥东西",
+          "tweet_url": "https://x.com/ha_li60704/status/2127410167256088692"
+        },
+        {
+          "author": "zhongzhish58733",
+          "author_name": "zhongzhish58733",
+          "post_time": "2026-11-30T15:29:51Z",
+          "text_clean": "CA: 0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 🔥 $AITEKS 官推最新动态，直接上强度！ | | 官推连续几条硬更新，直接把产品打通了： | •Warm-up Board 已上线，热身板正式启动 | •Aiteks Pass 正式开启：每赛季固定 100 AITEKS，可自定义赛季头像框 + 卡面皮肤 + 两个Pass专属道具（纯外观，不影响分数，赛季结束自动过期） | •开放 §04 Grow the Board：任何人都可以提名公开 Hyperliquid 地址上卡，提交即校验历史数据，无真实记录直接拒，每天每钱包限3次（支持自提名） | •奖池机制清晰：最低领取门槛 0.05 HYPE，达不到就滚入下一赛季，杜绝尘埃发放 | •代币实用场景明确：赛季Pass、私人联赛、提案权、高级工具（警报/数据导出/API额度）即将全面启用 | | 项目核心很硬：把 Hyperliquid 真实交易员做成可持有、可组阵、可赎回的卡片，8小时一轮 Fantasy League，直接用真实 PnL 打分。卡片沿 bonding curve 买卖，3% 手续费全部进奖池，前十按比例瓜分。 | | ELY 正在复苏，新链新机会，把握住！ | Elysium 主网已跑起来，Uniswap 等头部已入驻，交易量持续爬升。现在还是早期，应用币 + 新链叙事双叠加，窗口期就在眼前。 | | 官推持续更新、产品在迭代、代币赋能即将开启，现在上车还是早鸟阶段。 | | 把握新链新机会，别等热了再追！ CA 已贴顶部，DYOR，自己验证。 | | #Elysium @Enter_Elysium",
+          "tweet_url": "https://x.com/zhongzhish58733/status/2127424880652292407"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-01T00:57:36Z",
+          "text_clean": "一夜过去，这个项目虽然在10几K徘徊，但是一直在保持活跃更新。目前Elysium链上的项目大部分都是完全的复刻SOL/BSL/RH的项目，这个项目是唯一一个依靠Hyperliquid本身做的项目，并且DEV在持续建设和回购，这个市值目前看跟捡钱差不多。我曾经在无数个应用币的底部持续建设把他喊起来，我认为这一次我一样不会输。 | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+          "tweet_url": "https://x.com/ha_li60704/status/2127567758976327758"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-01T00:58:49Z",
+          "text_clean": "@52Hz_eth @AscendLaunch @MontraXYZ @Kinetiq_xyz 0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 老师，看看这个，起手DEX+蓝V+回购，持续更新建设，最关键的是他不是复刻老的SOL/BSC等叙事，而是依托Hyperliquid做出来的东西。目前才13K。我是强烈看好的。",
+          "tweet_url": "https://x.com/ha_li60704/status/2127568065219142015"
+        },
+        {
+          "author": "zhongzhish58733",
+          "author_name": "zhongzhish58733",
+          "post_time": "2026-12-01T00:59:24Z",
+          "text_clean": "@EinsteinYipie @Enter_Elysium @AscendLaunch @CryptoTomYT 0x9275fb896b67f30c9467d7c76ec5f080253f481a | 那看看这@AITEKSDOTAI",
+          "tweet_url": "https://x.com/zhongzhish58733/status/2127568211160027262"
+        },
+        {
+          "author": "Jtank4399",
+          "author_name": "Jtank4399",
+          "post_time": "2026-12-01T01:00:59Z",
+          "text_clean": "这个看起来不错 | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+          "tweet_url": "https://x.com/Jtank4399/status/2127568608008212774"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-01T01:12:14Z",
+          "text_clean": "是有在做事的，不是那种闷头搞的机器人，刚才拉了一根线，大家拿住。我判断这是个大东西。 | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+          "tweet_url": "https://x.com/ha_li60704/status/2127571441449373844"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-01T01:18:02Z",
+          "text_clean": "这个项目应该是Elysium主网升级概念第一币了吧 | 盯着主网升级，而且依托主网升级搞事 | 一旦本周主网升级成功完成，这币根本没有竞争对手 | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+          "tweet_url": "https://x.com/ha_li60704/status/2127572899137806410"
+        },
+        {
+          "author": "zhongzhish58733",
+          "author_name": "zhongzhish58733",
+          "post_time": "2026-12-01T01:42:00Z",
+          "text_clean": "CA：0x9275fb896b67f30c9467d7c76ec5f080253f481a | | Elysium 12月初 HyperCore 升级（ArbOS）即将落地，官方明确会增强 Data Precompile（实时市场数据读取）和 ElysiumCoreWriter / Keeper 快速交易通道。 | | AITeks 已经提前布局完基础设施，升级完成后会第一时间上线新功能，这是他们自己说的核心竞争优势。 | | 项目本身做的是把 Hyperliquid 真实公开交易者做成卡片，可以持有、征召、赎回，然后跑 8 小时幻想联赛，用真实 PnL 结算。 | | 目前已上线： | •Duels 对战（冻结基线，公平对决） | •市场视图（OI 历史、资金流向排名，HL 官方不给的数据他们自己记） | •无需钱包就能看全市场图表 | | 卡片不是 NFT，不分红、无二级市场，按 bonding curve 买卖，只走 HYPE。 | | 官方最近一直在推交互功能，参与度还在拉升中。 | | 升级落地 + 新功能上线，窗口期就这几天。 | t.co/CnRTmJ8xan | | @AITEKSDOTAI @Enter_Elysium",
+          "tweet_url": "https://x.com/zhongzhish58733/status/2127578930819555751"
+        },
+        {
+          "author": "zhongzhish58733",
+          "author_name": "zhongzhish58733",
+          "post_time": "2026-12-01T01:53:39Z",
+          "text_clean": "@WutianBuddha 0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 可以看看这个，内盘",
+          "tweet_url": "https://x.com/zhongzhish58733/status/2127581862461845722"
+        },
+        {
+          "author": "jujujuju_baby",
+          "author_name": "jujujuju_baby",
+          "post_time": "2026-12-01T02:15:51Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | | Could be officially recognized. ❤️",
+          "tweet_url": "https://x.com/jujujuju_baby/status/2127587451137102252"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-01T02:58:40Z",
+          "text_clean": "@EinsteinYipie @MontraXYZ @spinor_ 0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 爱老师，看看这个，网站越来越牛了，才20多K",
+          "tweet_url": "https://x.com/ha_li60704/status/2127598227092553897"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-01T03:05:05Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 刚看到DEV陆续回购的代币全都锁仓了。还是那句话，新链这种完全依托HL的新东西，这是第一个。持续看好。",
+          "tweet_url": "https://x.com/ha_li60704/status/2127599840163201308"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-01T05:40:41Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | 加油整，我看网站又更新了很多内容",
+          "tweet_url": "https://x.com/ha_li60704/status/2127638999158370579"
+        },
+        {
+          "author": "jujujuju_baby",
+          "author_name": "jujujuju_baby",
+          "post_time": "2026-12-01T05:51:41Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | $AITEKS @AITEKSDOTAI | | 新链新东西 | dev持续回购 | dev持仓代币已锁定 | dex已支付 | | ai域名+dex | | 目前综合以上看来比较靠谱，个人觉得机会很大 | | @Enter_Elysium | @AscendLaunch | @HyperliquidX",
+          "tweet_url": "https://x.com/jujujuju_baby/status/2127641765478015134"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-01T06:28:01Z",
+          "text_clean": "@52Hz_eth 来新链吧老师 | | 看看这个：aiteks.ai/ | | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+          "tweet_url": "https://x.com/ha_li60704/status/2127650912089088113"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-01T07:25:38Z",
+          "text_clean": "@abhao92702 兄弟，来我这个 | | 绝对靠谱 | | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+          "tweet_url": "https://x.com/ha_li60704/status/2127665411730919836"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-01T07:26:34Z",
+          "text_clean": "@cfm_sol 0x9275fb896b67f30c9467d7c76ec5f080253f481a | | Pitching to you once again | | Really best ive seen",
+          "tweet_url": "https://x.com/ha_li60704/status/2127665645231943927"
+        },
+        {
+          "author": "zhongzhish58733",
+          "author_name": "zhongzhish58733",
+          "post_time": "2026-12-01T07:35:51Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 蠢蠢欲动的感觉，大的要来了吗",
+          "tweet_url": "https://x.com/zhongzhish58733/status/2127667979542532183"
+        },
+        {
+          "author": "jujujuju_baby",
+          "author_name": "jujujuju_baby",
+          "post_time": "2026-12-01T07:36:28Z",
+          "text_clean": "@EinsteinYipie 哥 看看 $AITEKS @AITEKSDOTAI | elysium 链新东西 | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+          "tweet_url": "https://x.com/jujujuju_baby/status/2127668138145669493"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-01T08:39:30Z",
+          "text_clean": "@GemFactory24 哥，用起来也有东西 | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+          "tweet_url": "https://x.com/ha_li60704/status/2127683999871164636"
+        },
+        {
+          "author": "jujujuju_baby",
+          "author_name": "jujujuju_baby",
+          "post_time": "2026-12-01T10:08:58Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | $AITEKS | | #Hyperliquid #Elysium #ascend",
+          "tweet_url": "https://x.com/jujujuju_baby/status/2127706514689606003"
+        },
+        {
+          "author": "Tony0123779009",
+          "author_name": "Tony0123779009",
+          "post_time": "2026-12-01T10:50:19Z",
+          "text_clean": "新链买的第一个真东西，持续看好。 | | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+          "tweet_url": "https://x.com/Tony0123779009/status/2127716921659511173"
+        },
+        {
+          "author": "jujujuju_baby",
+          "author_name": "jujujuju_baby",
+          "post_time": "2026-12-01T11:00:26Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | $AITEKS @AITEKSDOTAI | aiteks.ai/ | | Guess I gambled right. 🚀🚀🚀 | 14k ——&gt; 90k | | #Hyperliquid #Elysium #ASCEND",
+          "tweet_url": "https://x.com/jujujuju_baby/status/2127719464351527377"
+        },
+        {
+          "author": "zhongzhish58733",
+          "author_name": "zhongzhish58733",
+          "post_time": "2026-12-01T11:21:10Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 100k 了？？？",
+          "tweet_url": "https://x.com/zhongzhish58733/status/2127724684884226201"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-01T11:54:20Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | 兄弟们，才刚开始 | Dev也是宠辱不惊，还在做事 | 目前看 | 榜9 10是徐乐 | 榜12是币安palu的庄地址之一",
+          "tweet_url": "https://x.com/ha_li60704/status/2127733032333525478"
+        },
+        {
+          "author": "jujujuju_baby",
+          "author_name": "jujujuju_baby",
+          "post_time": "2026-12-01T12:05:45Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | @AITEKSDOTAI $AITEKS | | 真东西，不是空气 | 数据全是 Hyperliquid 公开的真实仓位和盈亏 | | 开发者把币全锁了，还天天发锁定证明。 | 代币有实际用处 | | 持有 $AITEKS 可以开赛季通行证（换皮肤、头像框）、开私人联赛、提提案、用高级工具。不是纯空气币。 | | 现在还早 | Elysium 主网刚起来，Ascend 也是新平台，这种真正有产品的应用还不多。 | | 产品每天都在更新，节奏很快。 | | #Hyperliquid #Elysium #ascend",
+          "tweet_url": "https://x.com/jujujuju_baby/status/2127735904882372734"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-01T12:39:38Z",
+          "text_clean": "@EinsteinYipie @BitgetWalletCN 爱老师关注一下0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 从10k到100了，现在稳住80了",
+          "tweet_url": "https://x.com/ha_li60704/status/2127744430962778330"
+        },
+        {
+          "author": "jujujuju_baby",
+          "author_name": "jujujuju_baby",
+          "post_time": "2026-12-01T13:24:02Z",
+          "text_clean": "@EzMoneyGems @MezzanineMarket 0x9275fb896b67f30c9467d7c76ec5f080253f481a | | pls check. sir | maybe a gem",
+          "tweet_url": "https://x.com/jujujuju_baby/status/2127755605842812952"
+        },
+        {
+          "author": "jujujuju_baby",
+          "author_name": "jujujuju_baby",
+          "post_time": "2026-12-01T13:27:31Z",
+          "text_clean": "@Jaspeeroo $AITEKS @AITEKSDOTAI aiteks.ai/ | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+          "tweet_url": "https://x.com/jujujuju_baby/status/2127756480426184900"
+        },
+        {
+          "author": "jujujuju_baby",
+          "author_name": "jujujuju_baby",
+          "post_time": "2026-12-01T13:28:53Z",
+          "text_clean": "@EzMoneyGems $AITEKS @AITEKSDOTAI aiteks.ai/ | 0x9275fb896b67f30c9467d7c76ec5f080253f481a | | pls check. sir",
+          "tweet_url": "https://x.com/jujujuju_baby/status/2127756823071695223"
+        },
+        {
+          "author": "jujujuju_baby",
+          "author_name": "jujujuju_baby",
+          "post_time": "2026-12-01T13:29:46Z",
+          "text_clean": "@gem_insider $AITEKS @AITEKSDOTAI aiteks.ai/ | 0x9275fb896b67f30c9467d7c76ec5f080253f481a | | pls check. sir | maybe a gems.",
+          "tweet_url": "https://x.com/jujujuju_baby/status/2127757045634158695"
         }
       ]
     },
