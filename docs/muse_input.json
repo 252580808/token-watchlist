@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 20:25:28",
+  "generated": "2026-12-01 20:30:34",
   "ca_list": [
     {
       "key": "ca:fclgkciazjf9zjxwysgap28h3pxtcngty4itpkvpstra",
@@ -33,17 +33,36 @@
       "symbol": "PUMPTRA",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/FcLgkciaZJf9zJXWySgap28H3PXTcNGtY4itPkVpSTRA",
-      "mcap": 30703.0,
+      "mcap": 33072.0,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 20:18",
+      "time": "12-01 20:28",
       "author": "",
       "author_name": "",
-      "text": "这些家伙有500 SOL的开发资金，所以是的，我在内",
+      "text": "Pumpppppppp!",
+      "zh": ""
+    },
+    {
+      "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
+      "ca": "lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
+      "symbol": "LB01",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj",
+      "mcap": 75707.67,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-01 20:25",
+      "author": "",
+      "author_name": "",
+      "text": "没有什么改变，一切仍然正常运作，开发者正在更新 https://www.twitch.tv/lifebuild01",
       "zh": ""
     },
     {
@@ -63,25 +82,6 @@
       "author": "",
       "author_name": "",
       "text": "目前稳定在4万，一旦有人开始关注它，就有可能变得巨大。持有你的代币，我们将飞向木星。",
-      "zh": ""
-    },
-    {
-      "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
-      "ca": "lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
-      "symbol": "LB01",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj",
-      "mcap": 75707.67,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-01 20:06",
-      "author": "",
-      "author_name": "",
-      "text": "168小时以上的AI信用费已经产生了代币，https://www.twitch.tv/lifebuild01",
       "zh": ""
     },
     {
