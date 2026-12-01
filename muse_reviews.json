@@ -9816,10 +9816,10 @@
       "key": "ca:0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1"
     },
     "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte": {
-      "score": 57,
-      "verdict": "不碰",
+      "score": 66,
+      "verdict": "观察",
       "tags": [
-        "结论:不碰",
+        "结论:观察",
         "纯Meme",
         "DEV已清仓"
       ],
@@ -9827,29 +9827,30 @@
       "items": [
         {
           "name": "安全",
-          "max": 30,
-          "score": 22
+          "score": 22,
+          "max": 30
         },
         {
           "name": "筹码",
-          "max": 25,
-          "score": 15
+          "score": 15,
+          "max": 25
         },
         {
           "name": "庄家",
-          "max": 30,
-          "score": 12
+          "score": 14,
+          "max": 30
         },
         {
           "name": "叙事",
-          "max": 15,
-          "score": 8
+          "score": 15,
+          "max": 15
         }
       ],
-      "analysis": "VBY，纯Meme喊单盘，三天以内（2026-12-02 03:21 上线，约半小时）。\n好处是 RugCheck 全绿、LP 已烧 100%、无黑名单，合约本身能卖。\n问题：DEV 已全部卖出，早期买家八成清仓，捆绑占比 20.3%；5m 由涨转跌，持有人与流动性同步下滑。\n庄家行为：未发现——无回购执行、无标签钱包买入，1h 净买入 +$12K 仅占成交约 4%。\n\nMuse短评：DEV 清仓的出货盘，不碰。",
-      "comment": "DEV 清仓的出货盘，不碰。",
+      "analysis": "VBY，纯Meme喊单盘，三天以内（2026-12-02 上线，约1小时）；主池 PumpSwap 流动性 $20.4K，1h 涨 +29.7%、成交 $395K，异动确认。\n好处是 RugCheck 全绿、LP 已烧 100%、无黑名单，合约本身能卖。\n问题：DEV 已全部卖出，早期买家八成清仓，捆绑占比 20.3%。\n庄家行为：未发现——无回购执行、无标签钱包买入。\n\nMuse短评：异动拉升进观察——只看不追，等回踩或庄家证据。\n距70还差：需核实一项硬事实（团队实名、税对上、回购执行或官网公示 CA），或庄家持续进场证据。",
+      "comment": "异动拉升进观察——只看不追，等回踩或庄家证据。",
       "unverified": "官网未核实（Dexscreener 无官网/社交链接）；税第二来源未核实（仅 GMGN 页眉 1.05%）；早期买家留存（页面 Remaining 列多处自相矛盾，不可直接采信）；聪明钱/KOL 标签（页面无标签）；持有人数口径不一致（RugCheck 1340，GMGN 742）；同名 VBY Viby（$3.7K，358 天）归属未核实",
-      "key": "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte"
+      "key": "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
+      "to70": "核实一项硬事实（团队实名/税对上/回购执行/官网公示 CA）。"
     },
     "ca:gv4mksgnqxphwe7vtyqxrjysb29vzgjqbjavqj5uzgc8": {
       "analysis": "纯Meme，三天以内（2026-12-02 01:35 上线，约 3 小时）：圣诞“naughty list”梗，无产品宣称。\n合约干净：增发/冻结权限均无，0 税，RugCheck 未报风险；官网已公示本 CA；创建者仅持 0.75%。\n问题：拉升后量死了——1h 与 5m 均零成交，市值 $44K→$29K。\n庄家行为：未发现——无回购执行，信号称 KOL/聪明钱买入未核实。\n\nMuse短评：拉完就没人了——不碰。",
