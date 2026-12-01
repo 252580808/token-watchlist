@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 05:15:25",
+  "generated": "2026-12-02 05:17:11",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 05:14",
+      "time": "12-02 05:15",
       "author": "",
       "author_name": "",
-      "text": "亚马逊全力投入AI领域。他们想要与NVDA竞争生产AI芯片，并发布了一个新的开源模型，使他们成为美国首家这样做的大型公司——所有信息来自",
+      "text": "这是一个价值数百万的故事。不要让@team和@paperhands搞砸了。",
       "zh": ""
     },
     {
@@ -332,25 +332,6 @@
       "zh": ""
     },
     {
-      "key": "ca:2fiu8pea2oxfcsylyvxarualtbspee5uskd8yr23uhat",
-      "ca": "2fiu8pea2oxfcsylyvxarualtbspee5uskd8yr23uhat",
-      "symbol": "HAT",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/2fiU8PEa2oxfCSYLYVxaRUALTBsPeE5uSkd8Yr23uhat",
-      "mcap": 55712.0,
-      "liq": 18334.57,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "链上监控",
-      "source_url": "https://hatdex.sh/",
-      "time": "2026-12-01 20:55",
-      "author": "",
-      "author_name": "",
-      "text": "新潜力币信号（Dev≤2 + 安全检查 + KOL/聪明钱实际买入 + 流动性达标） ｜ 硬标签: 社媒被抄0次 / 图片被抄0次 / dev状态未知",
-      "zh": ""
-    },
-    {
       "key": "ca:0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f",
       "ca": "0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f",
       "symbol": "CLOCKD",
@@ -376,7 +357,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 20967.04,
+      "liq": 21032.96,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2609,9 +2590,9 @@
       "comment": "标的：不碰——官网是空壳、同名币多个分不清，买无可买。"
     },
     "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj": {
-      "score": 53,
-      "verdict": "不碰",
-      "comment": "不碰——池子捏在一个人手里，碰就是赌命。"
+      "score": 69,
+      "verdict": "观察",
+      "comment": "观察——流动性极度集中，只看不碰。"
     },
     "kw:2127867168104775698": {
       "score": 54,
