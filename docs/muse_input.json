@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 01:30:25",
+  "generated": "2026-12-02 01:35:27",
   "ca_list": [
     {
       "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
@@ -33,17 +33,17 @@
       "symbol": "MOLT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/EjBxRGmRSn4oaBKsswzDbSfARt8wRZkP5Ay6LP9SkUa6",
-      "mcap": 124159.24,
+      "mcap": 134274.03,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 01:25",
+      "time": "12-02 01:32",
       "author": "",
       "author_name": "",
-      "text": "要变成百万富翁了 !!",
+      "text": "PUSHHH，我们今天将达到100万MC + 男孩们",
       "zh": ""
     },
     {
@@ -362,11 +362,11 @@
       "holders": 511,
       "dev_count": 2,
       "source": "V9推送",
-      "source_url": "https://x.com/MRossticsknk/status/2127711603877458412",
+      "source_url": "https://x.com/MRossticsknk/status/2127817618174128526",
       "time": "12-01 06:26",
       "author": "MRossticsknk",
       "author_name": "",
-      "text": "$PORTED is turning Hyperliquid into usable infra. | pTokens = perp markets any dApp can plug in. No oracle, no CEX. | Built on Elysium. | | ported.finance | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44",
+      "text": "Builders need markets. Markets need speed. | $PORTED on Elysium gives you both with pTokens. | Hyperliquid, finally composable. | | ported.finance | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44",
       "zh": ""
     },
     {
