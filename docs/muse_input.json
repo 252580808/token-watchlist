@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-02 03:15:27",
+  "generated": "2026-12-02 03:20:30",
   "ca_list": [
+    {
+      "key": "ca:0x40fb0b9c9cbbaca302c7a21506257a0ff7be8748",
+      "ca": "0x40fb0b9c9cbbaca302c7a21506257a0ff7be8748",
+      "symbol": "CEDENT",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x40fb0b9c9cbbaca302c7a21506257a0ff7be8748",
+      "mcap": 50536.75599999995,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · JSR - Jawa Sneper Rekt",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "JSR - Jawa Sneper Rekt",
+      "text": "",
+      "zh": ""
+    },
     {
       "key": "ca:fn6et74d557ik6fsdxe4lwccmurrb5sbwqwegfmlhvst",
       "ca": "fn6et74d557ik6fsdxe4lwccmurrb5sbwqwegfmlhvst",
@@ -40,10 +59,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 03:11",
+      "time": "12-02 03:14",
       "author": "",
       "author_name": "",
-      "text": "kintara 开发者，上一个代币做到了 2200 万",
+      "text": "真实Kintara开发者",
       "zh": ""
     },
     {
