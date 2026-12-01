@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 14:16:34",
+  "generated": "2026-12-01 14:18:54",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -2169,6 +2169,16 @@
       "score": 48,
       "verdict": "不碰",
       "comment": "标的：没有币可买——不碰，亏钱才挖矿，价值存疑。"
+    },
+    "kw:2127643867214184781": {
+      "score": 54,
+      "verdict": "不碰",
+      "comment": "玩法：无新东西；团队：化名但有六年记录；隐藏点：官网已改名Pancake并迁到pancake.xyz；标的：有币可买。不碰。"
+    },
+    "kw:2127643866853785759": {
+      "score": 54,
+      "verdict": "不碰",
+      "comment": "玩法：无新东西；团队：化名但有六年记录；隐藏点：官网已改名Pancake并迁到pancake.xyz；标的：有币可买。不碰。"
     }
   }
 }
