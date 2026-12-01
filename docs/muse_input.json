@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 11:43:43",
+  "generated": "2026-12-01 11:46:50",
   "ca_list": [
+    {
+      "key": "ca:aiovvdvunmfxdmxxsncl3c8xeybcdnctb9xy9kyo1wb",
+      "ca": "aiovvdvunmfxdmxxsncl3c8xeybcdnctb9xy9kyo1wb",
+      "symbol": "AIO",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/aioVVDVuNmfxDMxxSnCL3C8XEyBcDnctB9xy9kyo1wB",
+      "mcap": 84391.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-01 11:43",
+      "author": "",
+      "author_name": "",
+      "text": "他们刚刚发布了CA，顺便说一句，这可是个巨大的技术突破",
+      "zh": ""
+    },
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
       "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
