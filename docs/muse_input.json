@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 13:46:05",
+  "generated": "2026-12-01 13:49:53",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -2146,9 +2146,9 @@
       "comment": "不碰：成交枯了，等量回来再说。"
     },
     "ca:aiovvdvunmfxdmxxsncl3c8xeybcdnctb9xy9kyo1wb": {
-      "score": 67,
-      "verdict": "观察",
-      "comment": "只看不买：承诺不少，兑现为零。"
+      "score": 51,
+      "verdict": "不碰",
+      "comment": "不碰：量枯了，等量回来再说。"
     },
     "ca:0x50406a751c7daf490b38e4ca118243c2e3b6fafc": {
       "score": 57,
