@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 01:45:29",
+  "generated": "2026-12-02 01:48:19",
   "ca_list": [
     {
       "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
@@ -33,17 +33,17 @@
       "symbol": "MOLT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/EjBxRGmRSn4oaBKsswzDbSfARt8wRZkP5Ay6LP9SkUa6",
-      "mcap": 154851.0,
+      "mcap": 156836.5,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 01:44",
+      "time": "12-02 01:46",
       "author": "",
       "author_name": "",
-      "text": "这里有很大的潜力",
+      "text": "不要为了几分钱而卖掉，我们将把它带给数百万的人！！",
       "zh": ""
     },
     {
@@ -2362,6 +2362,11 @@
       "score": 50,
       "verdict": "不碰",
       "comment": "不碰：只看不买，现在追就是接最后一棒。"
+    },
+    "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6": {
+      "score": 69,
+      "verdict": "观察",
+      "comment": "只看不买——涨得快但没东西托底。"
     }
   }
 }
