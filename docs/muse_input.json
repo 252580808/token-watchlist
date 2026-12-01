@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 12:52:09",
+  "generated": "2026-12-01 12:56:12",
   "ca_list": [
+    {
+      "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
+      "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
+      "symbol": "2011",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D",
+      "mcap": 73113.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-01 12:51",
+      "author": "",
+      "author_name": "",
+      "text": "这将是下一个浮点跑者",
+      "zh": ""
+    },
     {
       "key": "ca:0x5c390de2b2d3a2b47da636d84c699f2a53999209",
       "ca": "0x5c390de2b2d3a2b47da636d84c699f2a53999209",
@@ -44,25 +63,6 @@
       "author": "bajieChina",
       "author_name": "",
       "text": "看起来不错 $seed | | ca：0x5c390de2b2d3a2b47da636d84c699f2a53999209",
-      "zh": ""
-    },
-    {
-      "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
-      "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
-      "symbol": "2011",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D",
-      "mcap": 73113.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-01 12:05",
-      "author": "",
-      "author_name": "",
-      "text": "卖出的人会错过机会",
       "zh": ""
     },
     {
