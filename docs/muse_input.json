@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 00:05:28",
+  "generated": "2026-12-02 00:07:43",
   "ca_list": [
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 00:04",
+      "time": "12-02 00:06",
       "author": "",
       "author_name": "",
-      "text": "我们有私人（的）。猫在私人狗跑步的时间之前就跑了。",
+      "text": "加油",
       "zh": ""
     },
     {
@@ -167,9 +167,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
       "mcap": null,
-      "liq": 87837.9311,
+      "liq": 82456.9387,
       "price": null,
-      "holders": 2073,
+      "holders": 2075,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/cfm_sol/status/2127748793806503977",
@@ -2294,6 +2294,11 @@
       "score": 54,
       "verdict": "不碰",
       "comment": "不碰：等农场跑出第一笔真实收益再看。"
+    },
+    "kw:2127793092682002635": {
+      "score": 50,
+      "verdict": "不碰",
+      "comment": "标的：无币可买，不碰——无代币、无发币计划。"
     }
   }
 }
