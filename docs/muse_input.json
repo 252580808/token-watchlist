@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 01:20:30",
+  "generated": "2026-12-02 01:23:11",
   "ca_list": [
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -2338,6 +2338,11 @@
       "score": 39,
       "verdict": "不碰",
       "comment": "标的：官币量死、持币人不分钱，不碰；隐藏点：激活一件要 10 万币（半烧半入国库），币是耗材不是资产。"
+    },
+    "kw:2127810000991227920": {
+      "score": 50,
+      "verdict": "不碰",
+      "comment": "不碰：只看不买，现在追就是接最后一棒。"
     }
   }
 }
