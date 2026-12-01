@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 20:20:27",
+  "generated": "2026-12-01 20:23:32",
   "ca_list": [
     {
       "key": "ca:fclgkciazjf9zjxwysgap28h3pxtcngty4itpkvpstra",
@@ -2220,6 +2220,11 @@
       "score": 62,
       "verdict": "观察",
       "comment": "玩法：付费资料+回购反哺的新筛选器；团队：查不到任何实名信息；隐藏点：回购规模还小，撑不起币价——观察，等团队露面或收入放量再说。"
+    },
+    "ca:fclgkciazjf9zjxwysgap28h3pxtcngty4itpkvpstra": {
+      "score": 54,
+      "verdict": "不碰",
+      "comment": "不碰：底部没人托，全是散户在接力。"
     }
   }
 }
