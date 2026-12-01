@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 17:21:05",
+  "generated": "2026-12-01 17:26:04",
   "ca_list": [
+    {
+      "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
+      "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
+      "symbol": "2011",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D",
+      "mcap": 73113.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-01 17:19",
+      "author": "",
+      "author_name": "",
+      "text": "持有Float的人发誓并恳求人们购买主币，甚至不投资生态代币。这就是为什么如果他们永远得不到超过7+位的代币，Float永远不会成功。你得到",
+      "zh": ""
+    },
     {
       "key": "ca:0xb3e8037e3e06db7f9366094584c91ce97fd39e22",
       "ca": "0xb3e8037e3e06db7f9366094584c91ce97fd39e22",
@@ -44,25 +63,6 @@
       "author": "",
       "author_name": "磁铁帮🧲",
       "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
-      "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
-      "symbol": "2011",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D",
-      "mcap": 73113.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-01 16:51",
-      "author": "",
-      "author_name": "",
-      "text": "2011年11月你在哪里？！",
       "zh": ""
     },
     {
@@ -2190,6 +2190,11 @@
       "score": 61,
       "verdict": "观察",
       "comment": "玩法：Agent 自主发币是新方向，背书是真的；标的：无官方币可买，只看不买；团队：CEO 化名无实名。"
+    },
+    "ca:0xb3e8037e3e06db7f9366094584c91ce97fd39e22": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "不碰：税、LP 锁仓、持仓分布全未核实，官网也没公示这个地址，没法买。"
     }
   }
 }
