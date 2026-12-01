@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 10:02:27",
+  "generated": "2026-12-01 10:06:15",
   "ca_list": [
     {
       "key": "ca:grxyjs9dzkapjkturnutqjqd2pg3gjjcjuvgfts5eonp",
@@ -2024,6 +2024,16 @@
       "score": 33,
       "verdict": "不碰",
       "comment": "LP 100% 未锁，池主可随时撤走流动性——不能买。"
+    },
+    "kw:2127578788943020281": {
+      "score": 53,
+      "verdict": "不碰",
+      "comment": "玩法：无新玩法，只是政策表态；标的：无币可买，锚定 1 美元，不碰；团队：BitGo CEO 实名。"
+    },
+    "kw:2127579277847621952": {
+      "score": 60,
+      "verdict": "观察",
+      "comment": "玩法：零手续费发射台是真新意，但首币池子薄、毕业前 LP 未锁；标的：有币可买，SORRY 今晨已评 33 分，只看不买；团队：metadev 化名，无实名、无过往记录。"
     }
   }
 }
