@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 23:59:12",
+  "generated": "2026-12-01 23:59:59",
   "ca_list": [
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -256,25 +256,6 @@
       "zh": ""
     },
     {
-      "key": "ca:0x5c390de2b2d3a2b47da636d84c699f2a53999209",
-      "ca": "0x5c390de2b2d3a2b47da636d84c699f2a53999209",
-      "symbol": "SEED",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x5c390de2b2d3a2b47da636d84c699f2a53999209",
-      "mcap": null,
-      "liq": 12104.1292,
-      "price": null,
-      "holders": 119,
-      "dev_count": 1,
-      "source": "V9推送",
-      "source_url": "https://x.com/bajieChina/status/2127550742462660854",
-      "time": "12-01 12:12",
-      "author": "bajieChina",
-      "author_name": "",
-      "text": "看起来不错 $seed | | ca：0x5c390de2b2d3a2b47da636d84c699f2a53999209",
-      "zh": ""
-    },
-    {
       "key": "ca:0x50406a751c7daf490b38e4ca118243c2e3b6fafc",
       "ca": "0x50406a751c7daf490b38e4ca118243c2e3b6fafc",
       "symbol": "IMG",
@@ -397,7 +378,7 @@
       "mcap": null,
       "liq": 8765.8438,
       "price": null,
-      "holders": 117,
+      "holders": 335,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/mewudi669/status/2127597181637120035",
@@ -409,6 +390,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127793092682002635",
+      "ca": "",
+      "symbol": "rwayne",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:platform token · 入口：官网 openrouter.ai",
+      "source_url": "https://x.com/rwayne/status/2127793092682002635",
+      "time": "12-01 23:53",
+      "author": "rwayne",
+      "author_name": "",
+      "text": "在 OpenRouter 上面，昨天开发者花在 Google 模型上的钱，第一次超过了 Anthropic，这是 2026 年第一次出现这个顺序。而且 Google 还是那天平台上总花费最高的模型厂商。 | | OpenRouter 呢，就是开发者按 token 数量去付费调用 API 的地方，所以说钱流向哪家，那家就拿到了更多的生产流量。 | | Gemini 4 Neon 的价格表是这样的：Google AI Studio 那边，一级是输入每百万 token 1.50 美元，输出 7.50 美元；Vertex 那边是 3 美元和 15 美元。同一个模型还有另外两档，分别是 3.30 美元和",
+      "zh": ""
+    },
     {
       "key": "kw:2127792215191634267",
       "ca": "",
