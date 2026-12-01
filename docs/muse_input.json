@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 22:00:29",
+  "generated": "2026-12-01 22:05:30",
   "ca_list": [
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
@@ -91,9 +91,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
       "mcap": null,
-      "liq": 90785.3656,
+      "liq": 88614.4678,
       "price": null,
-      "holders": 2101,
+      "holders": 2080,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/cfm_sol/status/2127748793806503977",
@@ -901,25 +901,6 @@
       "author": "luyuban69",
       "author_name": "鲁与班|Bird🕊️",
       "text": "今晚 23:00，UNSEEN 开铸 比特币第一个真正私密的 NFT 系列，9 个艺术家，4 个月准备，每件手工画 铸造：https://satsea.xyz 白名单：https://unseen.am 价格和总量原推没写，先报个信，打不打自己定 DYOR",
-      "zh": ""
-    },
-    {
-      "key": "kw:2127402419135156225",
-      "ca": "",
-      "symbol": "鬼臾区",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:台子 · 入口：官网 join.looplabs.meme",
-      "source_url": "https://x.com/i/status/2127402419135156225",
-      "time": "11-30 22:00",
-      "author": "guigudao",
-      "author_name": "鬼臾区",
-      "text": "一定要搞哈，白名单能买的市值很低，应该就十万美金附近。这个台子所有资源怼进来，真的500倍随便跑的。真送钱。 https://join.looplabs.meme/zh/i/LOOP-5A7J4?c=super-loop",
       "zh": ""
     }
   ],
