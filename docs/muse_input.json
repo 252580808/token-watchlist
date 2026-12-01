@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 05:00:28",
+  "generated": "2026-12-02 05:01:14",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -1281,7 +1281,7 @@
     "kw:2126719979018158217": {
       "score": 66,
       "verdict": "观察",
-      "comment": "只看不买：底子没变，只纠正了一个误读。"
+      "comment": "只看不买：核心信任锚点（实名/链上数据）缺失。"
     },
     "kw:2126706446834311457": {
       "score": 58,
@@ -2354,9 +2354,9 @@
       "comment": "玩法：无新玩法，只是政策表态；标的：无币可买，锚定 1 美元，不碰；团队：BitGo CEO 实名。"
     },
     "kw:2127579277847621952": {
-      "score": 60,
-      "verdict": "观察",
-      "comment": "玩法：零费是真的，势头仍冷；标的：只看不买；团队：化名，有可验证工作记录，仍无实名。"
+      "score": 57,
+      "verdict": "不碰",
+      "comment": "玩法：零费是真的，势头已冷；标的：不碰；团队：化名，仍无实名。"
     },
     "kw:2127581914202837241": {
       "score": 40,
@@ -2539,9 +2539,9 @@
       "comment": "不碰：底没看到，等企稳再说。"
     },
     "kw:2127802074582945848": {
-      "score": 72,
+      "score": 70,
       "verdict": "重点跟踪",
-      "comment": "玩法：Canton 首个发射台+创作者月奖励是新模式；团队：CEO 实名，Coinbase Ventures、YZi Labs 背书；隐藏点：JOSE 1% 成本涨约 16 倍（推文说法）——重点跟踪，不追高。"
+      "comment": "发射台是真的、团队有背书，但毕业速度跟不上——重点跟踪，不追高。"
     },
     "kw:2127804219256410502": {
       "score": 39,
@@ -2594,9 +2594,9 @@
       "comment": "池子空转、合约安全全未核实——不碰。"
     },
     "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte": {
-      "score": 66,
-      "verdict": "观察",
-      "comment": "异动拉升进观察——只看不追，等回踩或庄家证据。"
+      "score": 53,
+      "verdict": "不碰",
+      "comment": "不碰：托底的人全走了。"
     },
     "ca:gv4mksgnqxphwe7vtyqxrjysb29vzgjqbjavqj5uzgc8": {
       "score": 47,
