@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 09:37:28",
+  "generated": "2026-12-01 09:42:07",
   "ca_list": [
     {
       "key": "ca:grxyjs9dzkapjkturnutqjqd2pg3gjjcjuvgfts5eonp",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 09:21",
+      "time": "12-01 09:38",
       "author": "",
       "author_name": "",
-      "text": "https://sorryless.fun/t/GRXyJs9dzkApjktURNutQJQD2Pg3GjjCjUVGfTs5eoNP 新的启动平台可能是个宝石",
+      "text": "看起来是toly要求的东西",
       "zh": ""
     },
     {
@@ -2019,6 +2019,11 @@
       "score": 52,
       "verdict": "不碰",
       "comment": "不碰——高点已过、底还没见到，只看不动。"
+    },
+    "ca:grxyjs9dzkapjkturnutqjqd2pg3gjjcjuvgfts5eonp": {
+      "score": 33,
+      "verdict": "不碰",
+      "comment": "LP 100% 未锁，池主可随时撤走流动性——不能买。"
     }
   }
 }
