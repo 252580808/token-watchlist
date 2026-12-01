@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 18:26:06",
+  "generated": "2026-12-01 18:29:54",
   "ca_list": [
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
@@ -33,17 +33,17 @@
       "symbol": "LB01",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj",
-      "mcap": 58804.86,
+      "mcap": 75707.67,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 18:21",
+      "time": "12-01 18:27",
       "author": "",
       "author_name": "",
-      "text": "非常有趣的技术",
+      "text": "https://x.com/usenoisy 的早期访问即将到来，关注以获取最新信息！",
       "zh": ""
     },
     {
@@ -2066,7 +2066,7 @@
       "comment": "不碰——现在下手等于盲买，等关键信息能核实了再看。"
     },
     "kw:2127453512967803329": {
-      "score": 62,
+      "score": 60,
       "verdict": "观察",
       "comment": "只看不买：等它拿出一样实锤再说。"
     },
@@ -2091,7 +2091,7 @@
       "comment": "标的：无币可买——纯 Web2 影视资讯，不上板。"
     },
     "ca:0x21436b58f67724025a53c396f796dcd50c6d4f44": {
-      "score": 61,
+      "score": 60,
       "verdict": "观察",
       "comment": "只看不买：等它稳住再说。"
     },
@@ -2186,9 +2186,9 @@
       "comment": "标的：无币可买，不碰——无代币、无发币计划、无链上功能。"
     },
     "kw:2127657116672675953": {
-      "score": 65,
+      "score": 64,
       "verdict": "观察",
-      "comment": "只看不买：销毁刚恢复一次，等持续执行再说。"
+      "comment": "只看不买：销毁只响了一声就没下文，等持续执行再说。"
     },
     "kw:2127659325636444186": {
       "score": 36,
@@ -2224,6 +2224,11 @@
       "score": 36,
       "verdict": "不碰",
       "comment": "标的：无币可买、无新玩法，只是一组行业数据，不碰。"
+    },
+    "kw:2127710037095444884": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "标的：无币可买——只是交易所的折扣认购活动，不碰。"
     }
   }
 }
