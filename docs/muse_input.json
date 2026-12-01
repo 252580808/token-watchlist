@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 17:01:09",
+  "generated": "2026-12-01 17:06:18",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -276,6 +276,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127689904322982288",
+      "ca": "",
+      "symbol": "Moss AI",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 beta.moss.site",
+      "source_url": "https://x.com/i/status/2127689904322982288",
+      "time": "12-01 17:02",
+      "author": "MossAI_Official",
+      "author_name": "Moss AI",
+      "text": "Apply here: https://beta.moss.site/launchpad Stay tuned for more details. Follow our CEO @zeroxmin as she talks more about what we are building with Moss.",
+      "zh": "请点击此处申请：https://beta.moss.site/launchpad\n\n敬请关注后续详情。\n\n请关注我们的首席执行官 @zeroxmin，了解她将如何详细介绍我们与 Moss 共同打造的产品。"
+    },
     {
       "key": "kw:2127671306581843972",
       "ca": "",
@@ -825,25 +844,6 @@
       "author": "zhuilong888",
       "author_name": "蛙丑丑",
       "text": "$MONTRA 看板已经出炉，包含销毁数据，前10排名代币的叙事，前10热度代币。 看板链接： https://montra-24-vpdv.pages.grok.bot/ 0x063f7cc5339f92a5fd7baf3d22233044fda1f327",
-      "zh": ""
-    },
-    {
-      "key": "kw:2127382134608495002",
-      "ca": "",
-      "symbol": "Leo｜LeoLabs.me",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 testnet.tzer0.fun",
-      "source_url": "https://x.com/i/status/2127382134608495002",
-      "time": "11-30 20:40",
-      "author": "runes_leo",
-      "author_name": "Leo｜LeoLabs.me",
-      "text": "Zero 计划今天上线，我刚查了它生态里的 Launchpad @T0dotfun。 Base Sepolia 上的 Launchpad、T0 测试代币和质押合约都能读到实际链上代码。但测试网积分页面已经显示 Season 0 sealed，榜单封存；主网页仍显示积分活动尚未开放。 这意味着现在能打开测试网页，不等于还能获得第一季权益。 我会关注新链真正开通之后，第一批应用的交易量、费用分配和下一轮参与规则。比起追着过期任务刷积分，先把这三个状态分清楚：合约存在、产品可用、奖励仍有效。 https://testnet.tzer0.fun/points",
       "zh": ""
     },
     {
