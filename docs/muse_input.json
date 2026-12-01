@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 00:15:56",
+  "generated": "2026-12-02 00:20:28",
   "ca_list": [
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 00:11",
+      "time": "12-02 00:17",
       "author": "",
       "author_name": "",
-      "text": "为隐私犬投入数十亿美元",
+      "text": "这是一个很棒的入门！隐私 + 环 + Doge",
       "zh": ""
     },
     {
@@ -310,25 +310,6 @@
       "author": "Loong998",
       "author_name": "",
       "text": "$Leyora | 0x067d37c945f53af8f6e17a64f9f6ac110220486d | | Elysium 上的隐私链，可以把一切tx都私有化 | 隐私是需要的 | | 链产生的费用一部分将用于回购销毁代币 | | 目前市值仅为40k | Dyor x.com/Loong998/status/2127534437189705891/photo/1",
-      "zh": ""
-    },
-    {
-      "key": "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
-      "ca": "6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
-      "symbol": "QCAT",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/6Xnya6sCjUoGe8NpmkJRURbX5YckaFLCD69X2eyK6yy2",
-      "mcap": 35340.90738261712,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-01 06:50",
-      "author": "",
-      "author_name": "",
-      "text": "救救我们吧，qcat",
       "zh": ""
     },
     {
