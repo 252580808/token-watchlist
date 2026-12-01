@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 13:36:11",
+  "generated": "2026-12-01 13:41:29",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -210,11 +210,11 @@
       "holders": 439,
       "dev_count": 2,
       "source": "主力池",
-      "source_url": "https://x.com/MRossticsknk/status/2127548772414550223",
+      "source_url": "https://x.com/MRossticsknk/status/2127626110074601767",
       "time": "12-01 06:26",
       "author": "MRossticsknk",
       "author_name": "",
-      "text": "$PORTED basis vaults are built to capture perp funding fees on-chain and turn it into yield. | Ethena did it off-chain. PORTED is doing it natively on Hyperliquid via Elysium. | ported.finance | | C.a | | 0x21436b58f67724025A53c396f796DCd50C6D4f44",
+      "text": "@EinsteinYipie @Enter_Elysium @AscendLaunch @CryptoTomYT $PORTED turns Hyperliquid perps into pTokens any dApp can use. | No oracle, no CEX, just pure on-chain exposure via Elysium. | ported.finance | | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44",
       "zh": ""
     },
     {
