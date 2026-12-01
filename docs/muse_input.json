@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-02 07:45:24",
+  "generated": "2026-12-02 07:49:15",
   "ca_list": [
+    {
+      "key": "ca:cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
+      "ca": "cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
+      "symbol": "BUFFETT",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp",
+      "mcap": 105048.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 07:47",
+      "author": "",
+      "author_name": "",
+      "text": "will run",
+      "zh": ""
+    },
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
       "ca": "ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +59,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 07:43",
+      "time": "12-02 07:46",
       "author": "",
       "author_name": "",
-      "text": "在我看来，这并没有达到200这个高度",
+      "text": "Go birds",
       "zh": ""
     },
     {
@@ -473,7 +492,7 @@
       "mcap": null,
       "liq": null,
       "price": null,
-      "holders": 1258,
+      "holders": 1295,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/sharkapescall/status/2127596272903430386",
@@ -2599,6 +2618,11 @@
       "score": 54,
       "verdict": "不碰",
       "comment": "只看不买——新玩法值得盯，但现在买没有安全边际。"
+    },
+    "ca:0x736406736acfb7fc68ecc3cdc2595f9403f66d51": {
+      "score": 59,
+      "verdict": "不碰",
+      "comment": "里面没人了，只剩散户接力，不碰。"
     }
   }
 }
