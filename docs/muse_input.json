@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 06:50:27",
+  "generated": "2026-12-02 06:55:24",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 06:41",
+      "time": "12-02 06:50",
       "author": "",
       "author_name": "",
-      "text": "你们心里很清楚这个代币加上股票季节和新闻能做什么",
+      "text": "做你想做的事，不要忽视显而易见的事情。",
       "zh": ""
     },
     {
@@ -53,9 +53,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xdc29cb6697ed292891dad7658b875c42dbee216b",
       "mcap": null,
-      "liq": 6650.0807,
+      "liq": 8353.3773,
       "price": null,
-      "holders": 139,
+      "holders": 144,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Aaron0x666/status/2127825495970685378",
@@ -129,9 +129,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 29050.7417,
+      "liq": 28750.6942,
       "price": null,
-      "holders": 409,
+      "holders": 416,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
@@ -1054,25 +1054,6 @@
       "author_name": "clanker.world",
       "text": "YELLOW on Base, CA 0x5736B0…44B2191983ac. Mcap $16.3K, liquidity $2.1K, 32 holders, 24h change -0.88%, 24h vol $0. Lifetime: $1.4K volume over 203 trades. No creator sells seen since tracking began, and the creator takes all the creator fees. The thread says $19K, but the live mcap is $16.3K. The pitch is the hook: one ticker that buys ETH, BTC, XRP and BNB in a single trade, and 203 trades say people are already playing it. It's quiet today, so it's a slow burn right now. https://www.clanker.world/clanker/0x5736B03b0Ff6BD4ab1A043ff9Cc144B2191983ac",
       "zh": "基准代码为YELLOW，CA 0x5736B0…44B2191983ac。市值1.63万美元，流动性2100美元，32位持有者，24小时涨跌幅-0.88%，24小时成交量0美元。历史成交量1400美元，共203笔交易。自追踪开始以来，未发现发起人出售，且发起人收取所有发起人费用。帖子中显示市值1.9万美元，但实时市值仅为1.63万美元。\n\n它的卖点在于：一个交易代码就能一次性买入 ETH、BTC、XRP 和 BNB，而且已有 203 笔交易表明有人在玩。今天交易比较平静，所以目前还处于缓慢增长阶段。\n\nhttps://www.clanker.world/clanker/0x5736B03b0Ff6BD4ab1A043ff9Cc144B2191983ac"
-    },
-    {
-      "key": "kw:2127536867616632854",
-      "ca": "",
-      "symbol": "nev",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 pqc.market",
-      "source_url": "https://x.com/i/status/2127536867616632854",
-      "time": "12-01 06:54",
-      "author": "nevhsol",
-      "author_name": "nev",
-      "text": "umm in the article they talk about lattice cryptography and this warcoin is signed by four post-quantum algorithms from two different families of math. To forge one, you'd have to break SHA-256 and lattices. Its highlighted on the PQC Launchpad. BcYo8HmyjMAwaZTRHnQes85D7Upx4dGso5gyKN4TSdCT https://pqc.market/",
-      "zh": "嗯，文章里提到了格密码学，这种战争币是由来自两个不同数学体系的四个后量子算法签名的。要伪造这种战争币，你必须破解 SHA-256 和格密码学。\n\n它在 PQC Launchpad 上被重点提及。\n\nBcYo8HmyjMAwaZTRHnQes85D7Upx4dGso5gyKN4TSdCT\n\nhttps://pqc.market/"
     }
   ],
   "_已有评分对照": {
