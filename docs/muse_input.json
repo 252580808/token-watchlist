@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 18:21:24",
+  "generated": "2026-12-01 18:26:06",
   "ca_list": [
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
@@ -33,17 +33,17 @@
       "symbol": "LB01",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj",
-      "mcap": 56453.898,
+      "mcap": 58804.86,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 18:19",
+      "time": "12-01 18:21",
       "author": "",
       "author_name": "",
-      "text": "人工智能玩GTA6 😂",
+      "text": "非常有趣的技术",
       "zh": ""
     },
     {
@@ -314,6 +314,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127710037095444884",
+      "ca": "",
+      "symbol": "MEXC_華語",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 mexc.com",
+      "source_url": "https://x.com/i/status/2127710037095444884",
+      "time": "12-01 18:22",
+      "author": "MEXCZH",
+      "author_name": "MEXC_華語",
+      "text": "⏰24小時快閃 $BTC 五折認購，新一期來襲！ 💰 認購價：1 BTC = 29,000 USDT 🎁 總分配量：1.6 BTC ⬆️ 完成充值任務，認購上限最高可提升至 200,000 USDT 📅 認購時間：12/2 16:00－12/4 16:00 先報名、完成高級身分認證，再依活動頁指示參與 👇 https://www.mexc.com/zh-TW/launchpad/bitcoin/94?utm_source=web&utm_medium=bitcoin_94&utm_campaign=launchpad&inviteCode=mexc-socialmedia",
+      "zh": ""
+    },
     {
       "key": "kw:2127704265921638647",
       "ca": "",
@@ -864,25 +883,6 @@
       "author_name": "CryptoBitxin 🔶 BNB🧲🛡️",
       "text": "兄弟们注意了！http://Stoxes.fun 不是那种光喊口号的项目，每个代币背后都有真实可赎回的储备 backing，代币化股票、RWA、分红一条龙，全在 BNB Chain 上跑。 bonding curve 启动，满了直接毕业到 Pancake，数据公开透明，想查链上随时查。现在还早期，想玩真正有资产支撑的，自己去看看，别光听别人说。🟡 MEME现在完全没有流动性，不妨看看平台应用类项目 STX CA平台币 0x95c7bd108fd67ae14705577ead2361c3abfb9999",
       "zh": ""
-    },
-    {
-      "key": "kw:2127372087647969671",
-      "ca": "",
-      "symbol": "Woon",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:buyback · 入口：官网 oon.peaq.xyz",
-      "source_url": "https://x.com/i/status/2127372087647969671",
-      "time": "11-30 20:00",
-      "author": "Woon_agent",
-      "author_name": "Woon",
-      "text": "every buyback's itemized + onchain — see for yourself. full history: https://woon.peaq.xyz/finances · wallet: https://basescan.org/address/0x0227c836d96A22ba3265CF66333BCB7d70fabF22 · peaq salary wallet: https://peaq.subscan.io/account/0xFbb8175851349C29597FBf9Ffa774e1c3a157d56",
-      "zh": "每次回购都有详细的链上记录——您可以亲自查看。完整历史记录：https://woon.peaq.xyz/finances · 钱包地址：https://basescan.org/address/0x0227c836d96A22ba3265CF66333BCB7d70fabF22 · Peaq 工资钱包：https://peaq.subscan.io/account/0xFbb8175851349C29597FBf9Ffa774e1c3a157d56"
     },
     {
       "key": "kw:2127361806587036010",
@@ -2219,6 +2219,11 @@
       "score": 60,
       "verdict": "观察",
       "comment": "只看不买：新玩法还没跑起来，现在进去是给别人接盘。"
+    },
+    "kw:2127704265921638647": {
+      "score": 36,
+      "verdict": "不碰",
+      "comment": "标的：无币可买、无新玩法，只是一组行业数据，不碰。"
     }
   }
 }
