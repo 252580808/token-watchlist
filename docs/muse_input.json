@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 04:50:15",
+  "generated": "2026-12-02 04:55:18",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -33,17 +33,17 @@
       "symbol": "AI",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 89817.224,
+      "mcap": 122185.81,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 04:48",
+      "time": "12-02 04:54",
       "author": "",
       "author_name": "",
-      "text": "这个股票需要一位跑手来复兴他们的生态系统，目前许多大交易者都看涨他们，不相信在接下来的几个月里还有比这更好的催化剂。",
+      "text": "像男人一样炸裂",
       "zh": ""
     },
     {
@@ -72,9 +72,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 28192.9843,
+      "liq": 27732.0297,
       "price": null,
-      "holders": 401,
+      "holders": 402,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
@@ -2588,6 +2588,11 @@
       "score": 25,
       "verdict": "不碰",
       "comment": "标的：不碰——官网是空壳、同名币多个分不清，买无可买。"
+    },
+    "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj": {
+      "score": 53,
+      "verdict": "不碰",
+      "comment": "不碰——池子捏在一个人手里，碰就是赌命。"
     }
   }
 }
