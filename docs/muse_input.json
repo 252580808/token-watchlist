@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 21:43:28",
+  "generated": "2026-12-01 21:45:34",
   "ca_list": [
+    {
+      "key": "ca:0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+      "ca": "0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+      "symbol": "AITEKS",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+      "mcap": null,
+      "liq": 6111.8528,
+      "price": null,
+      "holders": 250,
+      "dev_count": 1,
+      "source": "V9推送",
+      "source_url": "https://x.com/jujujuju_baby/status/2127757045634158695",
+      "time": "12-01 21:44",
+      "author": "jujujuju_baby",
+      "author_name": "",
+      "text": "@gem_insider $AITEKS @AITEKSDOTAI aiteks.ai/ | 0x9275fb896b67f30c9467d7c76ec5f080253f481a | | pls check. sir | maybe a gems.",
+      "zh": ""
+    },
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
       "ca": "lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
@@ -352,6 +371,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127759308184228149",
+      "ca": "",
+      "symbol": "Moonlight🌙月光",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:第一个 · 入口：官网 coinw.com",
+      "source_url": "https://x.com/i/status/2127759308184228149",
+      "time": "12-01 21:38",
+      "author": "Moon1ightSt",
+      "author_name": "Moonlight🌙月光",
+      "text": "亲爱的，这个行情，谁还没几笔想删掉的单子？ 我自己就有😭 杠杆加在山顶、止损设在谷底，回头看好几次都想问当时的自己在想什么 所以这次 CoinW 办《赢家请闭嘴：比惨大会》，我第一个支持 12/1到12/7，点击活动链接报名，在你自己的推特发布真实交易故事，留下 UID 并 @coinwzh 就能参加 不用文采有多好，真实就行 被割的经历、错误的判断、拿不住的遗憾，都算 奖励是实打实的 3,500U 等值 CWC，🥇 1,000U×1 / 🥈 500U×3 / 🥉 200U×5 12/9 AMA，月光 @Moon1ightSt 会和王短鸟 @Wangduanniao 老司机 @Bqlsj2023 亲自翻牌，共同评选出三个奖项的获得者！ 现场读大家的故事、共同评出三个奖项的获得者，12/10公布 把你的故事写出来，我们 AMA 上见 活动详情： https://www.coinw.com/zh_CN/help-center/announcement-center/event/latest-event/2026-11-24/cwl-mining-season/8243?r=26812593&utm_source=MKT #比惨大会 #CoinW",
+      "zh": ""
+    },
     {
       "key": "kw:2127729260140101647",
       "ca": "",
