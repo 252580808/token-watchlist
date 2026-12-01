@@ -9841,6 +9841,42 @@
       "comment": "DEV 清仓的出货盘，不碰。",
       "unverified": "官网未核实（Dexscreener 无官网/社交链接）；税第二来源未核实（仅 GMGN 页眉 1.05%）；早期买家留存（页面 Remaining 列多处自相矛盾，不可直接采信）；聪明钱/KOL 标签（页面无标签）；持有人数口径不一致（RugCheck 1340，GMGN 742）；同名 VBY Viby（$3.7K，358 天）归属未核实",
       "key": "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte"
+    },
+    "ca:gv4mksgnqxphwe7vtyqxrjysb29vzgjqbjavqj5uzgc8": {
+      "analysis": "纯Meme，三天以内（2026-12-02 01:35 上线，约 3 小时）：圣诞“naughty list”梗，无产品宣称。\n合约干净：增发/冻结权限均无，0 税，RugCheck 未报风险；官网已公示本 CA；创建者仅持 0.75%。\n问题：拉升后量死了——1h 与 5m 均零成交，市值 $44K→$29K。\n庄家行为：未发现——无回购执行，信号称 KOL/聪明钱买入未核实。\n\nMuse短评：拉完就没人了——不碰。",
+      "comment": "拉完就没人了——不碰。",
+      "date": "2026-12-02",
+      "items": [
+        {
+          "max": 30,
+          "name": "安全",
+          "score": 22
+        },
+        {
+          "max": 25,
+          "name": "筹码",
+          "score": 15
+        },
+        {
+          "max": 30,
+          "name": "庄家",
+          "score": 5
+        },
+        {
+          "max": 15,
+          "name": "叙事",
+          "score": 5
+        }
+      ],
+      "key": "ca:gv4mksgnqxphwe7vtyqxrjysb29vzgjqbjavqj5uzgc8",
+      "score": 47,
+      "tags": [
+        "结论:不碰",
+        "纯Meme",
+        "团队匿名"
+      ],
+      "unverified": "团队实名；LP 锁定状态；KOL/聪明钱实际买入；早期买家留存",
+      "verdict": "不碰"
     }
   }
 }
