@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 01:25:51",
+  "generated": "2026-12-02 01:30:25",
   "ca_list": [
     {
       "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
@@ -33,17 +33,17 @@
       "symbol": "MOLT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/EjBxRGmRSn4oaBKsswzDbSfARt8wRZkP5Ay6LP9SkUa6",
-      "mcap": 121644.0,
+      "mcap": 124159.24,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 01:24",
+      "time": "12-02 01:25",
       "author": "",
       "author_name": "",
-      "text": "OkOk",
+      "text": "要变成百万富翁了 !!",
       "zh": ""
     },
     {
@@ -390,6 +390,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127816584437883306",
+      "ca": "",
+      "symbol": "solazy",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:buyback · 入口：官网 elysium.kinetiq.xyz",
+      "source_url": "https://x.com/i/status/2127816584437883306",
+      "time": "12-02 01:26",
+      "author": "0xsolazy",
+      "author_name": "solazy",
+      "text": "First buyback : https://elysium.kinetiq.xyz/tx/0xd5676423a0948a7a2d1b2348ea0669adab73ba80577fc09a4e16a468ef650a39",
+      "zh": "首次回购：\n\nhttps://elysium.kinetiq.xyz/tx/0xd5676423a0948a7a2d1b2348ea0669adab73ba80577fc09a4e16a468ef650a39"
+    },
     {
       "key": "kw:2127810000991227920",
       "ca": "",
