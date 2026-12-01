@@ -25,27 +25,8 @@
       }
     }
   },
-  "generated": "2026-12-02 04:35:37",
+  "generated": "2026-12-02 04:37:16",
   "ca_list": [
-    {
-      "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
-      "ca": "ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
-      "symbol": "AI",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 56401.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-02 04:33",
-      "author": "",
-      "author_name": "",
-      "text": "这是一个相当大的新闻，可以成为一家巨头的亚马逊，通过制造 AI 芯片与 NVDA 竞争，亚马逊 INU = AI",
-      "zh": ""
-    },
     {
       "key": "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
       "ca": "6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
@@ -59,10 +40,29 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 04:31",
+      "time": "12-02 04:36",
       "author": "",
       "author_name": "",
-      "text": "1M tonight.",
+      "text": "看起来是 GTA 开发者 dyor https://github.com/RockstarGames/llvm-project/pull/8/changes/338395cded3bbd558a17e63ee13dccaeeabfd8b6",
+      "zh": ""
+    },
+    {
+      "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
+      "ca": "ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
+      "symbol": "AI",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
+      "mcap": 56401.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 04:36",
+      "author": "",
+      "author_name": "",
+      "text": "$SI 在 15 分钟内上涨，亚马逊推出了它的 AI，关于它的帖子很多。所以我们有 $SI 15m。$AI 也应该会上涨",
       "zh": ""
     },
     {
@@ -2280,7 +2280,7 @@
     "kw:2127579277847621952": {
       "score": 60,
       "verdict": "观察",
-      "comment": "玩法：零费是真的，势头更冷了；标的：只看不买；团队：化名，有可验证工作记录，仍无实名。"
+      "comment": "玩法：零费是真的，势头仍冷；标的：只看不买；团队：化名，有可验证工作记录，仍无实名。"
     },
     "kw:2127581914202837241": {
       "score": 40,
@@ -2398,9 +2398,9 @@
       "comment": "不碰：现在进去就是接盘，别碰。"
     },
     "ca:0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215": {
-      "score": 65,
-      "verdict": "观察",
-      "comment": "只看不买：反弹有了、底没回来，等税对上或聪明钱进场。"
+      "score": 59,
+      "verdict": "不碰",
+      "comment": "不碰：先离场，等税对上或聪明钱回场再说。"
     },
     "kw:2127759308184228149": {
       "score": 41,
@@ -2478,9 +2478,9 @@
       "comment": "不碰：只看不买，现在追就是接最后一棒。"
     },
     "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6": {
-      "score": 65,
-      "verdict": "观察",
-      "comment": "只看不买：买盘停了，先等企稳再说。"
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "不碰：喊单还在、币已崩盘，没法碰。"
     },
     "kw:2127816584437883306": {
       "score": 54,
@@ -2518,9 +2518,9 @@
       "comment": "池子空转、合约安全全未核实——不碰。"
     },
     "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte": {
-      "score": 57,
-      "verdict": "不碰",
-      "comment": "DEV 清仓的出货盘，不碰。"
+      "score": 66,
+      "verdict": "观察",
+      "comment": "异动拉升进观察——只看不追，等回踩或庄家证据。"
     },
     "ca:gv4mksgnqxphwe7vtyqxrjysb29vzgjqbjavqj5uzgc8": {
       "score": 47,
