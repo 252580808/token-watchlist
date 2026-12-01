@@ -9414,6 +9414,38 @@
         "DEV 买入 30M、0 笔卖出但剩余 0%，去向未核实（页面显示不一致）",
         "早期买家资金来源是否聚类（两户资金来源地址不同，未核实是否同一伙人）"
       ]
+    },
+    "kw:2127802074582945848": {
+      "analysis": "OnePump：Canton 首个 meme 发射台（OneSwap 团队），11-12 上线，半个月。\n好的：产品真实可用——代币页有实时行情；160+ 币已发、成交超 2000 万 CC（约 $180 万），JOSE 首个毕业。\n问题：推文“官方认证的代币”有误导——获批的是发射台，JOSE 只是用户发的 meme 币，平台不审核代币。\n标的：平台无币；JOSE 无 CA，本条不评币。\n\nMuse短评：玩法：Canton 首个发射台+创作者月奖励是新模式；团队：CEO 实名，Coinbase Ventures、YZi Labs 背书；隐藏点：JOSE 1% 成本涨约 16 倍（推文说法）——重点跟踪，不追高。\n距70还差：已过 70；下一步看毕业币增多、成交持续放大。",
+      "comment": "玩法：Canton 首个发射台+创作者月奖励是新模式；团队：CEO 实名，Coinbase Ventures、YZi Labs 背书；隐藏点：JOSE 1% 成本涨约 16 倍（推文说法）——重点跟踪，不追高。",
+      "date": "2026-12-02",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 30
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 22
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 20
+        }
+      ],
+      "score": 72,
+      "tags": [
+        "结论:重点跟踪",
+        "Canton发射台",
+        "产品型"
+      ],
+      "team_status": "checked_none",
+      "to70": "台上毕业币增多、成交持续放大。",
+      "unverified": "JOSE 市值/供应量（页面未显示；推文 1%=$11k 推算约 $110 万未核实）；“官方认证的代币”说法无官方来源（仅发射台获 Canton Foundation 批准）；OnePump 直接获 YZi Labs 投资无公告（仅母公司 Sats Terminal 背书名单含 YZi Labs）；JOSE 创作者身份；OneSwap 审计报告。",
+      "verdict": "重点跟踪"
     }
   }
 }
