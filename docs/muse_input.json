@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 05:05:26",
+  "generated": "2026-12-02 05:10:23",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 05:04",
+      "time": "12-02 05:09",
       "author": "",
       "author_name": "",
-      "text": "赚钱容易，现在还处于早期阶段",
+      "text": "谁能在这帮Pointfarmcap",
       "zh": ""
     },
     {
@@ -72,9 +72,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 27732.0297,
+      "liq": 27500.6156,
       "price": null,
-      "holders": 402,
+      "holders": 401,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
