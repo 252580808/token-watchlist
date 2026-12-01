@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-01T01:53:22.556385Z",
+  "generated_at": "2026-12-01T02:04:44.646780Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
   "stats_note": "signals_total/with_ca 来自主库 signals(只存命中规则的推文)；list_posts_total/unique_cas 来自独立新库(全量带CA推文)，两者口径不同。筛选层按 CA 去重：dedup_merged_posts 是被合并的重复帖子数，原始帖子全保留在 posts 供计票。verdict_cached=本轮照抄历史结论、零接口请求的 CA 数；pending_retry=网络/接口异常、下轮会继续查的 CA 数；tags_refreshed=本轮刷新了聪明钱/KOL 活数的入选币数；dev_rechecked=本轮复查了 dev 的入选币数；dev_recheck_blocked=本轮因 dev 涨过 3 新被屏蔽的币数；dev_blocked_live=当前处于屏蔽状态(dev_blocked=true)的币数。池龄与首筛结论记一次不复查，dev 会定期复查(涨过 3 就屏蔽)，入选币会一直保留到 7 天推文窗口把它滚出去",
   "stats": {
-    "signals_total": 516,
-    "with_ca": 123,
-    "list_posts_total": 3623,
-    "unique_cas": 1383,
-    "dedup_merged_posts": 2240,
+    "signals_total": 512,
+    "with_ca": 122,
+    "list_posts_total": 3631,
+    "unique_cas": 1387,
+    "dedup_merged_posts": 2244,
     "passed": 8,
     "dropped_dev": 46,
-    "dropped_old": 201,
+    "dropped_old": 203,
     "dropped_no_time": 278,
     "dropped_dev_unknown": 62,
     "dropped_fake_site": 3,
     "pending_retry": 0,
-    "verdict_cached": 701,
+    "verdict_cached": 702,
     "tags_refreshed": 20,
-    "dev_rechecked": 0,
+    "dev_rechecked": 2,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 0,
     "site_rechecked": 0,
@@ -27,14 +27,14 @@
     "site_blocked_live": 4,
     "dead_blocked_live": 81,
     "pool_too_old_live": 13,
-    "v9_rechecked": 0,
+    "v9_rechecked": 5,
     "v9_ready": 0,
-    "v9_not_ready": 5,
+    "v9_not_ready": 6,
     "security_unknown": 0,
     "dropped_detail": {
-      "l2_suffix": 681,
+      "l2_suffix": 683,
       "dev_over": 46,
-      "old": 201,
+      "old": 203,
       "no_pool": 276,
       "fake_website:solana.com": 1,
       "dev_blacklist": 19,
@@ -46,8 +46,7 @@
       "fake_website:linktr.ee": 1
     },
     "today_new": 7,
-    "today_pushed": 3,
-    "v9_new_protected": 1
+    "today_pushed": 3
   },
   "items": [
     {
@@ -155,7 +154,7 @@
       "pair_created_at": "2026-11-30T14:14:56Z",
       "freshness": "24h",
       "first_seen_at": "2026-11-30T14:59:07Z",
-      "post_count": 3,
+      "post_count": 4,
       "unique_authors": 1,
       "posts": [
         {
@@ -178,6 +177,13 @@
           "post_time": "2026-12-01T00:14:03Z",
           "text_clean": "0xe3ef2f06a1cc59c027507817a0270ab6f2dd3ea2 | | 想洗我 操nmd | | 这是个宝贝 我说了 我们会迁移的 | | 很牛逼这东西 到目前为止 elysium最屌的隐私 没有之一",
           "tweet_url": "https://x.com/mewudi669/status/2127556796713967967"
+        },
+        {
+          "author": "mewudi669",
+          "author_name": "mewudi669",
+          "post_time": "2026-12-01T01:10:05Z",
+          "text_clean": "0xe3ef2f06a1cc59c027507817a0270ab6f2dd3ea2 | | 绝对是巨大的 | | dev后面还要再自己做的隐私区块链上更新超级多的东西 | | 它会是一个庞然大物",
+          "tweet_url": "https://x.com/mewudi669/status/2127570901185257965"
         }
       ]
     },
