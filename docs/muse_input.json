@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 22:50:29",
+  "generated": "2026-12-01 22:55:33",
   "ca_list": [
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
@@ -110,9 +110,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
       "mcap": null,
-      "liq": 84995.7081,
+      "liq": 83308.5373,
       "price": null,
-      "holders": 2086,
+      "holders": 2071,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/cfm_sol/status/2127748793806503977",
