@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 07:25:25",
+  "generated": "2026-12-02 07:30:21",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -53,9 +53,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xdc29cb6697ed292891dad7658b875c42dbee216b",
       "mcap": null,
-      "liq": 8490.263,
+      "liq": 8152.358,
       "price": null,
-      "holders": 146,
+      "holders": 144,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Aaron0x666/status/2127825495970685378",
@@ -129,9 +129,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 26703.7407,
+      "liq": 22031.2139,
       "price": null,
-      "holders": 414,
+      "holders": 408,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
@@ -500,6 +500,25 @@
       "author": "Loong998",
       "author_name": "",
       "text": "$Leyora | 0x067d37c945f53af8f6e17a64f9f6ac110220486d | | Elysium 上的隐私链，可以把一切tx都私有化 | 隐私是需要的 | | 链产生的费用一部分将用于回购销毁代币 | | 目前市值仅为40k | Dyor x.com/Loong998/status/2127534437189705891/photo/1",
+      "zh": ""
+    },
+    {
+      "key": "ca:0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9",
+      "ca": "0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9",
+      "symbol": "LTNS",
+      "chain": "robinhood",
+      "gmgn": "https://gmgn.ai/robinhood/token/0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": 321,
+      "dev_count": 1,
+      "source": "V9推送",
+      "source_url": "https://x.com/LatensCompute/status/2127489017981911421",
+      "time": "12-01 08:51",
+      "author": "LatensCompute",
+      "author_name": "",
+      "text": "WE ARE LIVE. | | Latens is open: live GPU rates across 8 providers, a private desk where your budget stays hidden from suppliers, and an AI broker grounded in real offers. | | $LTNS CA: 0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9 | Power without exposure. | | latens.trade x.com/LatensCompute/status/2127489017981911421/video/1",
       "zh": ""
     }
   ],
@@ -1035,25 +1054,6 @@
       "author_name": "Mike Belshe",
       "text": "I agree with Chair Hill. Fully reserved stablecoin issuers don’t need FDIC insurance because they don’t take the credit and liquidity risks that fractional-reserve banks take. There are two very different models here: * Traditional depository banks operate on fractional reserves. They take deposits and lend most of the money out, which creates the credit and liquidity risks that deposit insurance is designed to protect against. The FDIC is the insurance pool funded by those banks for exactly that purpose. * National trust banks like @BitGo Bank & Trust are structured differently. We are an uninsured national trust bank that does not take deposits or lend against them. USD1 is issued against segregated, 1:1 reserves (cash and government money-market funds) that remain fully reserved at all times. Our reserves are verified in two ways that few, if any, fractional-reserve banks can match: monthly independent attestations under AICPA standards (available at https://www.bitgo.com/usd1/attestations/) and a live, on-chain proof-of-reserves feed powered by @chainlink that updates continuously with BitGo custody data on every mint and burn. Because the structure doesn’t create the risks FDIC insurance was built to cover, keeping the Deposit Insurance Fund off-limits is the right outcome. Counterintuitively, when given the choice between an “uninsured bank” and an “insured bank,” most people assume the insured bank is safer. In reality, it carries insurance precisely because it takes a set of real and existential risks. Uninsured trust banks like BitGo simply don’t take those risks and don’t need the insurance to begin with. Asking BitGo to carry FDIC insurance is like asking someone who doesn’t drive to have car insurance. We just don’t need it.",
       "zh": "我同意希尔主席的观点。完全准备金稳定币发行机构不需要联邦存款保险公司（FDIC）的保险，因为它们不承担部分准备金银行所承担的信用风险和流动性风险。\n\n这里有两种截然不同的模式：\n传统存款银行实行部分准备金制度。它们吸收存款，并将大部分资金贷出，这就产生了信用风险和流动性风险，而存款保险正是为了防范这些风险而设计的。联邦存款保险公司（FDIC）正是由这些银行出资设立的保险基金，其目的正是为了应对这些风险。\n\n* 像@BitGo Bank & Trust 这样的国家信托银行的结构有所不同。我们是一家不提供保险的国家信托银行，不吸收存款，也不以存款为抵押发放贷款。1 美元纸币的发行以隔离的、1:1 的准备金（现金和政府货币市场基金）为抵押，这些准备金始终保持全额储备。\n\n我们的储备金通过两种方式进行验证，这在部分准备金银行中几乎无人能及：一是每月根据美国注册会计师协会 (AICPA) 标准进行的独立认证（可在 https://www.bitgo.com/usd1/attestations/ 查看）；二是与 @chainlink 合作提供的实时链上储备金证明，该证明会持续更新，包含每次增发和销毁时 BitGo 的托管数据。由于这种结构不会产生联邦存款保险公司 (FDIC) 保险旨在规避的风险，因此将存款保险基金排除在外是正确的选择。\n\n与直觉相反，当需要在“无保险银行”和“有保险银行”之间做出选择时，大多数人会认为有保险银行更安全。但实际上，有保险银行之所以购买保险，恰恰是因为它们承担着一系列真实存在的、关乎生存的风险。像BitGo这样的无保险信托银行根本不承担这些风险，因此也根本不需要保险。要求BitGo购买联邦存款保险公司（FDIC）的保险，就好比要求一个不开车的人购买汽车保险一样。我们根本不需要它。"
-    },
-    {
-      "key": "kw:2127545390991864249",
-      "ca": "",
-      "symbol": "clanker.world",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 clanker.world",
-      "source_url": "https://x.com/i/status/2127545390991864249",
-      "time": "12-01 07:28",
-      "author": "clanker_world",
-      "author_name": "clanker.world",
-      "text": "YELLOW on Base, CA 0x5736B0…44B2191983ac. Mcap $16.3K, liquidity $2.1K, 32 holders, 24h change -0.88%, 24h vol $0. Lifetime: $1.4K volume over 203 trades. No creator sells seen since tracking began, and the creator takes all the creator fees. The thread says $19K, but the live mcap is $16.3K. The pitch is the hook: one ticker that buys ETH, BTC, XRP and BNB in a single trade, and 203 trades say people are already playing it. It's quiet today, so it's a slow burn right now. https://www.clanker.world/clanker/0x5736B03b0Ff6BD4ab1A043ff9Cc144B2191983ac",
-      "zh": "基准代码为YELLOW，CA 0x5736B0…44B2191983ac。市值1.63万美元，流动性2100美元，32位持有者，24小时涨跌幅-0.88%，24小时成交量0美元。历史成交量1400美元，共203笔交易。自追踪开始以来，未发现发起人出售，且发起人收取所有发起人费用。帖子中显示市值1.9万美元，但实时市值仅为1.63万美元。\n\n它的卖点在于：一个交易代码就能一次性买入 ETH、BTC、XRP 和 BNB，而且已有 203 笔交易表明有人在玩。今天交易比较平静，所以目前还处于缓慢增长阶段。\n\nhttps://www.clanker.world/clanker/0x5736B03b0Ff6BD4ab1A043ff9Cc144B2191983ac"
     }
   ],
   "_已有评分对照": {
