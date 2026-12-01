@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-01T14:28:22.300665Z",
+  "generated_at": "2026-12-01T14:41:02.494999Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
   "stats_note": "signals_total/with_ca 来自主库 signals(只存命中规则的推文)；list_posts_total/unique_cas 来自独立新库(全量带CA推文)，两者口径不同。筛选层按 CA 去重：dedup_merged_posts 是被合并的重复帖子数，原始帖子全保留在 posts 供计票。verdict_cached=本轮照抄历史结论、零接口请求的 CA 数；pending_retry=网络/接口异常、下轮会继续查的 CA 数；tags_refreshed=本轮刷新了聪明钱/KOL 活数的入选币数；dev_rechecked=本轮复查了 dev 的入选币数；dev_recheck_blocked=本轮因 dev 涨过 3 新被屏蔽的币数；dev_blocked_live=当前处于屏蔽状态(dev_blocked=true)的币数。池龄与首筛结论记一次不复查，dev 会定期复查(涨过 3 就屏蔽)，入选币会一直保留到 7 天推文窗口把它滚出去",
   "stats": {
-    "signals_total": 420,
-    "with_ca": 95,
-    "list_posts_total": 3694,
-    "unique_cas": 1401,
-    "dedup_merged_posts": 2293,
-    "passed": 13,
+    "signals_total": 422,
+    "with_ca": 96,
+    "list_posts_total": 3702,
+    "unique_cas": 1405,
+    "dedup_merged_posts": 2297,
+    "passed": 14,
     "dropped_dev": 42,
-    "dropped_old": 211,
+    "dropped_old": 212,
     "dropped_no_time": 278,
     "dropped_dev_unknown": 65,
     "dropped_fake_site": 3,
     "pending_retry": 0,
     "verdict_cached": 717,
-    "tags_refreshed": 0,
+    "tags_refreshed": 20,
     "dev_rechecked": 0,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 0,
@@ -27,13 +27,13 @@
     "site_blocked_live": 5,
     "dead_blocked_live": 80,
     "pool_too_old_live": 13,
-    "v9_rechecked": 0,
-    "v9_ready": 0,
-    "v9_not_ready": 6,
+    "v9_rechecked": 6,
+    "v9_ready": 1,
+    "v9_not_ready": 5,
     "security_unknown": 0,
     "dropped_detail": {
-      "old": 211,
-      "l2_suffix": 684,
+      "l2_suffix": 687,
+      "old": 212,
       "no_pool": 276,
       "mcap_liq_high": 12,
       "dev_over": 42,
@@ -50,6 +50,38 @@
     "v9_new_protected": 1
   },
   "items": [
+    {
+      "ca": "0x0e0daf3ad9810d5b9de09086768dab6abfb119f4",
+      "chain": "elysium",
+      "symbol": "LETHE",
+      "dev_count": 1,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "",
+      "smart_degen_count": 1,
+      "renowned_count": 1,
+      "ready_to_push": true,
+      "net_buy_count": 2,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-12-01T14:39:37.291183Z",
+      "pair_created_at": "2026-11-30T22:44:32Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-12-01T09:55:13Z",
+      "post_count": 1,
+      "unique_authors": 1,
+      "posts": [
+        {
+          "author": "panzonhl",
+          "author_name": "panzonhl",
+          "post_time": "2026-12-01T09:55:13Z",
+          "text_clean": "With Lethe you trade exactly like on Hyperliquid (same liquidity, same markets, hedging on HyperCore) but with sealed orders and private matching. | No one sees your size or intention, so no more front-running or liquidation hunting from the public order book. | Like for example: Aster was created to hide trade etc, now, Aster becomes way less interesting: you can now have hidden orders directly inside the Hyperliquid ecosystem. | | 0x0e0daf3ad9810d5b9de09086768dab6abfb119f4",
+          "tweet_url": "https://x.com/panzonhl/status/2127703053587423269"
+        }
+      ]
+    },
     {
       "ca": "0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
       "chain": "elysium",
@@ -392,7 +424,7 @@
       "pair_created_at": "2026-11-30T11:58:13Z",
       "freshness": "24h",
       "first_seen_at": "2026-11-30T12:06:05Z",
-      "post_count": 41,
+      "post_count": 42,
       "unique_authors": 6,
       "posts": [
         {
@@ -681,6 +713,13 @@
           "post_time": "2026-12-01T13:29:46Z",
           "text_clean": "@gem_insider $AITEKS @AITEKSDOTAI aiteks.ai/ | 0x9275fb896b67f30c9467d7c76ec5f080253f481a | | pls check. sir | maybe a gems.",
           "tweet_url": "https://x.com/jujujuju_baby/status/2127757045634158695"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-01T14:29:53Z",
+          "text_clean": "一群傻屌，人家锁个仓，显示转移，就砸盘。这里是Elysium，不是你们的BSC | | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+          "tweet_url": "https://x.com/ha_li60704/status/2127772174975140176"
         }
       ]
     },
