@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 03:05:25",
+  "generated": "2026-12-02 03:10:39",
   "ca_list": [
     {
       "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
@@ -40,10 +40,29 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 02:56",
+      "time": "12-02 03:10",
       "author": "",
       "author_name": "",
-      "text": "让它飞吧，伙计们 🚀",
+      "text": "伙计们，让我们继续前进！",
+      "zh": ""
+    },
+    {
+      "key": "ca:fn6et74d557ik6fsdxe4lwccmurrb5sbwqwegfmlhvst",
+      "ca": "fn6et74d557ik6fsdxe4lwccmurrb5sbwqwegfmlhvst",
+      "symbol": "Harvestia",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/FN6eT74D557ik6fsdXE4LWCcmurrb5SbWqwEgFMLhvst",
+      "mcap": 48132.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 03:09",
+      "author": "",
+      "author_name": "",
+      "text": "Kintara开发者",
       "zh": ""
     },
     {
