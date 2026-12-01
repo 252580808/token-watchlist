@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 06:00:23",
+  "generated": "2026-12-02 06:05:33",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +40,29 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 05:59",
+      "time": "12-02 06:04",
       "author": "",
       "author_name": "",
-      "text": "AMZN",
+      "text": "持有并赚取亚马逊股票，这是不言而喻的。",
+      "zh": ""
+    },
+    {
+      "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
+      "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
+      "symbol": "2011",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D",
+      "mcap": 73113.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 06:03",
+      "author": "",
+      "author_name": "",
+      "text": "目标是10万，然后我们就毕业飞往木星！或者我应该说是漂浮",
       "zh": ""
     },
     {
@@ -139,25 +158,6 @@
       "author": "",
       "author_name": "",
       "text": "Welcome 😂",
-      "zh": ""
-    },
-    {
-      "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
-      "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
-      "symbol": "2011",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D",
-      "mcap": 73113.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-02 03:20",
-      "author": "",
-      "author_name": "",
-      "text": "目标是10万，然后我们就毕业飞往木星！或者我应该说是漂浮",
       "zh": ""
     },
     {
@@ -514,11 +514,11 @@
       "holders": 676,
       "dev_count": 2,
       "source": "V9推送",
-      "source_url": "https://x.com/MRossticsknk/status/2127817618174128526",
+      "source_url": "https://x.com/MRossticsknk/status/2127885285140627506",
       "time": "12-01 06:26",
       "author": "MRossticsknk",
       "author_name": "",
-      "text": "Builders need markets. Markets need speed. | $PORTED on Elysium gives you both with pTokens. | Hyperliquid, finally composable. | | ported.finance | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44",
+      "text": "@ChillTRD $PORTED = composable pTokens for Hyperliquid | $VOLTA = launchpad fees -&gt; buyback + burn | | Two plays, one chain. Early on both. | | $PORTED: ported.finance | | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44 | | $VOLTA CA: 0x0f79931689af199e7cf868ed1107bba2c83c68f7",
       "zh": ""
     }
   ],
