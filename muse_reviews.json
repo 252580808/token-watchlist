@@ -10229,6 +10229,42 @@
         "method": "综合分",
         "date": "2026-12-02"
       }
+    },
+    "ca:cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp": {
+      "key": "ca:cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
+      "score": 70,
+      "verdict": "小仓试",
+      "tags": [
+        "小仓试",
+        "纯Meme"
+      ],
+      "date": "2026-12-02",
+      "items": [
+        {
+          "name": "安全",
+          "score": 27,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 19,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 14,
+          "max": 30
+        },
+        {
+          "name": "叙事",
+          "score": 10,
+          "max": 15
+        }
+      ],
+      "analysis": "BUFFETT / Warren Buffett，纯 Meme：巴菲特 12-01 去世（96 岁，Berkshire 公告）新闻驱动，上线 35 分钟、三天以内；是唯一配对 BRK.Bx 的 BUFFETT。\n好的：合约极干净，RugCheck 1 分零风险，mint/冻结权限已放弃，LP 已销毁 100%，税 1.25%/1.25%；前十仅 10.82%。\n问题：最近交易只有 Bot/新钱包/FOMO，无聪明钱/KOL；5m 涨幅两分钟内从 +32.69% 回落到 +1.03%，已低于 ATH；同名 BUFFETT 另有市值 $810K 的一个，谨防买错。\n庄家行为：未发现——早期买家 21 人里 19 人已清仓、早期资金多来自同一钱包，无回购执行、无集中买入，DEV 持仓 0% 且无动作。\n\nMuse短评：可以小仓试：合约干净、新闻够大，但里面没人托底，追高就是接盘。\n距70还差：已到买入线，聪明钱进场才站稳。",
+      "comment": "可以小仓试：合约干净、新闻够大，但里面没人托底，追高就是接盘。",
+      "to70": "聪明钱/KOL 大额进场，或官网公示 CA。",
+      "unverified": "官网未找到（只有推特按钮）；税率仅 GMGN 一处显示；早期买家资金来源聚类未链上复核；DEV 是否曾持仓未核实。"
     }
   }
 }
