@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 17:12:54",
+  "generated": "2026-12-01 17:15:53",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -2166,6 +2166,11 @@
       "score": 37,
       "verdict": "不碰",
       "comment": "标的：无币可买——不碰，工具再好也轮不到买。"
+    },
+    "kw:2127689904322982288": {
+      "score": 61,
+      "verdict": "观察",
+      "comment": "玩法：Agent 自主发币是新方向，背书是真的；标的：无官方币可买，只看不买；团队：CEO 化名无实名。"
     }
   }
 }
