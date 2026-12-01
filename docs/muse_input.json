@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 04:05:35",
+  "generated": "2026-12-02 04:10:24",
   "ca_list": [
     {
       "key": "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 04:03",
+      "time": "12-02 04:09",
       "author": "",
       "author_name": "",
-      "text": "上涨捆绑包发布",
+      "text": "在GTA内使用memecoin的潜在交易应用！这太疯狂了。🤯",
       "zh": ""
     },
     {
@@ -310,6 +310,25 @@
       "author": "",
       "author_name": "LucidityFNF",
       "text": "",
+      "zh": ""
+    },
+    {
+      "key": "ca:gv4mksgnqxphwe7vtyqxrjysb29vzgjqbjavqj5uzgc8",
+      "ca": "gv4mksgnqxphwe7vtyqxrjysb29vzgjqbjavqj5uzgc8",
+      "symbol": "SPANKMAS",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
+      "mcap": 44228.53,
+      "liq": 18622.69,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "链上监控",
+      "source_url": "https://spankmas.com",
+      "time": "2026-12-01 20:04",
+      "author": "",
+      "author_name": "",
+      "text": "新潜力币信号（Dev≤2 + 安全检查 + KOL/聪明钱实际买入 + 流动性达标） ｜ 硬标签: 社媒被抄0次 / 图片被抄0次 / dev状态未知",
       "zh": ""
     },
     {
