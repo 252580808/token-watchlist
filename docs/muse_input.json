@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 09:55:42",
+  "generated": "2026-12-01 09:57:29",
   "ca_list": [
     {
       "key": "ca:grxyjs9dzkapjkturnutqjqd2pg3gjjcjuvgfts5eonp",
@@ -219,6 +219,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127581914202837241",
+      "ca": "",
+      "symbol": "小欧小O",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:第一个 · 入口：官网 t.doruo.cn",
+      "source_url": "https://x.com/i/status/2127581914202837241",
+      "time": "12-01 09:53",
+      "author": "UnderDogXmm",
+      "author_name": "小欧小O",
+      "text": "最近这个烤牛馍文化梗meme爆火在抖音上 可以简单的理解为日本版本的乖乖叙事 还是用中国产品玩日本的梗 很抽象 非常搭 这是真有审美文化的meme 一姐肯定喜欢 符合她说的需要点审美的meme 讲的是 一款中国零食上面竟然印着日本的金阁寺 然后网友就疯狂开始玩梗三岛由纪夫的文学巨作《金阁寺》 三岛由纪夫是严肃、阴郁、带有悲剧美学的文学大师，讨论美、毁灭、生死；对象meme换成几块钱的童年廉价膨化零食，高雅文学和土味零食碰撞，变得非常荒诞抽象 算是第一个国内产品玩梗日本叙事meme了 可以去抖音搜下 非常多的人玩梗 非常抽象 抖音：https://t.doruo.cn/2HQ9L0CWc",
+      "zh": ""
+    },
     {
       "key": "kw:2127579277847621952",
       "ca": "",
@@ -788,25 +807,6 @@
       "author_name": "MetaHuman",
       "text": "ok important thing. the wallets we send $Holders to are REAL wallets. we dont generate addresses. we dont send to empty wallets nobody owns. that would make the number big and fake, and a fake record is not a record. HOW WE PICK WALLETS the bot reads the elysium chain and collects wallets that actually did something: group 1 (went first): wallets that traded on montra on at least 2 different days in the last week. about 3,300 of them. most active first. group 2 (going now): wallets that sent or received any token on elysium recently. picked in random order. then it throws out everything that is not a person: - no contracts (pools, routers, bot contracts) - no burn addresses - not the token itself, not the pool, not the dev wallet each wallet gets 1,000 $Holders exactly once. never twice. WHERE THE TOKENS COME FROM not from the dev bag. every minute the bot: 1. claims the trading fee 2. buys $Holders on the open market with it 3. sends what it bought, 200 wallets per transaction only fees get spent. the bot never sells. SO FAR live for under 30 minutes. 6,500+ real wallets already got their 1,000. DONT TRUST US, CHECK - every send is a public transaction from the creator wallet: 0x131Cd9a9f5AabBD28812d0685f6a7640ddA469AB - click any wallet on the list and look at its history. its a real wallet with real activity - paste ur own wallet on the site to see if u got some. it only reads the chain https://zingy-capybara-7197d8.netlify.app ca: 0x257Db14CB416846629284864BAEC61F8d8000000 a real wallet is not always a real fan. some of these ppl will sell their 1,000 in 5 seconds. thats fine. thats how u find out who the holders are.",
       "zh": "好的，重要的事情。我们把$Holders发送到的钱包是真正的钱包。\n\n我们不会生成地址。我们不会向无人拥有的空钱包发送资金。那样会使数字变得巨大且虚假，而虚假记录不能算作记录。\n\n我们如何挑选钱包\n\n该机器人读取 Elysium 链，并收集实际进行过交易的钱包：\n\n第一组（首先）：过去一周内至少在 Montra 上进行过两次交易的钱包。约 3300 个钱包。最活跃的钱包排在最前面。\n\n第二组（正在进行中）：最近在 Elysium 上发送或接收过任何代币的钱包。随机选择。\n\n然后它会剔除所有不属于人的东西：\n- 无合约（矿池、路由器、机器人合约）\n- 无烧毁地址\n——不是代币本身，不是代币池，也不是开发者钱包。\n\n每个钱包只能获得 1,000 个 $Holders，绝不会获得两次。\n\n代币的来源\n\n不是来自开发包。机器人每分钟都会运行：\n1. 索要交易费\n2. 在公开市场上用它购买 $Holders\n3. 发送所购商品，每次交易最多发送 200 个钱包。\n\n只产生手续费，机器人从不销售商品。\n\n迄今为止\n\n直播时长不到30分钟。已有超过6500个真实钱包用户获得了1000元奖励。\n\n别相信我们，去查证\n\n- 每次发送都是来自创建者钱包的公开交易：0x131Cd9a9f5AabBD28812d0685f6a7640ddA469AB\n点击列表中的任意钱包，即可查看其历史记录。这是一个真实存在的钱包，拥有真实的交易记录。\n- 将你的钱包地址粘贴到网站上，看看你是否收到了一些。它只读取链。\n\nhttps://zingy-capybara-7197d8.netlify.app\nca: 0x257Db14CB416846629284864BAEC61F8d8000000\n\n真正的钱包未必是真正的粉丝。有些人会在5秒钟内卖掉他们的1000块钱。这很正常。这样你才能知道谁是真正的持有者。"
-    },
-    {
-      "key": "kw:2127331525188268331",
-      "ca": "",
-      "symbol": "MetaHuman",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 zingy-capybara-7197d8.netlify.app",
-      "source_url": "https://x.com/i/status/2127331525188268331",
-      "time": "11-30 17:18",
-      "author": "xXx_XUnkown",
-      "author_name": "MetaHuman",
-      "text": "ok so ppl keep asking how $Holders works and why we made it. long post. sorry. WHY every chain has a token that brags about market cap. nobody brags about the dumbest, most honest number there is: how many wallets actually hold the thing. elysium is new. the holder record on it is basically up for grabs. so we made a token with exactly one job: have more holders than any other token on elysium. no roadmap. no utility. no \"ecosystem\". one number, and it goes up. HOW IT WORKS 1. $Holders trades on montra with a 2% fee. 2. most of that fee goes to the creator wallet. normally a dev just keeps it. we dont. a bot claims it every 60 seconds. 3. the bot takes that fee and buys $Holders on the open market. same pool as everyone else, same price as everyone else. 4. the bot sends what it bought to wallets that have been active on elysium. 1,000 $Holders each. hundreds of wallets per transaction. 5. those wallets are now holders. counter goes up. repeat. so every trade, buy or sell, turns into more holders. volume is the fuel. WHAT THE BOT DOES NOT DO - it does not spend anything except the fees it claimed - it does not touch the dev's own tokens - it never sends to the same wallet twice - it does not sell. ever. it only buys and gives away WHO GETS TOKENS wallets that actually traded on elysium recently, on more than one day. real wallets, not contracts. we scan the chain for them and work down the list, most active first. the list gets rescanned so new people get added. if u got 1,000 $Holders out of nowhere, thats why. u dont owe anything and u dont have to do anything. WHY ELYSIUM sending tokens to 200 wallets costs a fraction of a cent here. on most chains this idea would burn more in gas than it gives away. here almost all of the fee turns into tokens in people's wallets. CAN I CHECK ALL THIS yes, thats the point. everything is on chain: - every claim, every buy, every send is a public transaction from the creator wallet - the website shows the live holder count and the list of who got tokens, with a link to each transaction - paste ur wallet on the site to see if u got some. it only reads the chain. it never asks u to connect anything website: https://zingy-capybara-7197d8.netlify.app ca: 0x257Db14CB416846629284864BAEC61F8d8000000 (the real one ends in six zeros) THE HONEST PART this is a meme token and an experiment. the code is not audited. the giveaway only runs while there are fees, so if nobody trades, nobody gets sent anything. we are not promising a price, a listing, or that u will be next on the list. we are promising one thing: every fee this token earns gets turned into holders. thats it. thats the whole plan.",
-      "zh": "好的，很多人问$Holders是怎么运作的，以及我们为什么要开发它。帖子有点长，抱歉。\n\n为什么\n\n每条区块链都有一个代币，用来吹嘘市值。但没有人会吹嘘最愚蠢、最诚实的数字：实际持有该代币的钱包数量。\n\nElysium 是一个全新的平台，其持有者数量基本上处于待定状态。因此，我们创建了一种代币，其目标只有一个：拥有比 Elysium 上任何其他代币都多的持有者。\n\n没有路线图，没有实用功能，没有“生态系统”，只有一个数字，而且还在不断上涨。\n\n工作原理\n\n1. $Holders 在 Montra 上交易，手续费为 2%。\n\n2. 这笔费用大部分会进入创作者的钱包。通常开发者会自己保留，但我们不会。我们会让机器人每 60 秒领取一次。\n\n3. 机器人收取手续费后，在公开市场上购买 $Holders。和其他所有人一样，使用同一个资金池，价格也一样。\n\n4. 机器人会将购买的物品发送到在 Elysium 上活跃的钱包。每个钱包 1000 个 $Holders。每次交易涉及数百个钱包。\n\n5. 这些钱包现在变成了持有者。计数器增加。重复。\n\n所以每一笔交易，无论是买入还是卖出，都会增加持有者的数量。交易量就是燃料。\n\n机器人不会做什么\n\n除了所申报的费用外，它没有花费任何其他费用。\n- 它不会触及开发者自己的令牌\n它绝不会向同一个钱包发送两次\n它从不出售任何东西。它只买入，然后赠送出去。\n\n谁能获得代币\n\n我们筛选近期在 Elysium 上进行过交易（超过一天）的钱包。注意，是真实的钱包，而非合约。我们会扫描区块链，并按活跃度从高到低依次筛选。列表会定期更新，以便添加新用户。\n\n如果你凭空获得了1000个$Holders，那就是原因了。你不欠任何东西，也不用做任何事。\n\n为什么选择极乐世界\n\n在这里，向 200 个钱包发送代币只需不到一美分。在大多数区块链上，这种做法消耗的 gas 费用会比收益还多。而在这里，几乎所有费用都会转化为用户钱包中的代币。\n\n我可以检查所有这些吗？\n\n没错，这就是重点。一切都在链式关系中：\n每一次认购、每一次购买、每一次发送，都是创建者钱包中的公开交易。\n该网站显示实时持有者数量和代币获得者列表，并提供每笔交易的链接。\n- 把你的钱包地址粘贴到网站上看看有没有收到。它只会读取区块链，不会要求你连接任何东西。\n\n网站：https://zingy-capybara-7197d8.netlify.app\nca: 0x257Db14CB416846629284864BAEC61F8d8000000\n（实际的那个以六个零结尾）\n\n诚实的部分\n\n这是一个梗图代币，也是一个实验项目。代码未经审计。赠送活动仅在有手续费时进行，因此如果没有人交易，就不会有人收到任何东西。我们不承诺价格、上架，也不保证您会是下一个获得者。\n\n我们承诺一件事：该代币所赚取的每一笔费用都将转化为持有者的收益。\n\n就是这样。这就是全部计划。"
     }
   ],
   "_已有评分对照": {
