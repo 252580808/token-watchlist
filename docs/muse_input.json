@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 02:40:35",
+  "generated": "2026-12-02 02:43:10",
   "ca_list": [
     {
       "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
@@ -2396,6 +2396,11 @@
       "score": 55,
       "verdict": "不碰",
       "comment": "产品是真的，但团队查不到、又没有币——不碰。"
+    },
+    "kw:2127829596380991508": {
+      "score": 47,
+      "verdict": "不碰",
+      "comment": "标的：无币可买；玩法：界面有了，生态还没跑起来。"
     }
   }
 }
