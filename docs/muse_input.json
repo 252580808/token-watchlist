@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 15:03:07",
+  "generated": "2026-12-01 15:04:46",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -314,6 +314,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127659325636444186",
+      "ca": "",
+      "symbol": "小捕手 Chaos",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:创始人 · 入口：官网 colossus.com",
+      "source_url": "https://x.com/i/status/2127659325636444186",
+      "time": "12-01 15:01",
+      "author": "iamyourchaos",
+      "author_name": "小捕手 Chaos",
+      "text": "冷知识：Paradigm 联合创始人 @matthuang 是字节早期投资人，这笔投资的回报估算已达万倍级别。 2012 年，Matt 还在 Twitter 工作。他专门请假来到北京，在一间公寓里见到了当时正在做个性化资讯应用的张一鸣。见面之后，他按照大约 2000 万到 3000 万美元的估值签下了支票。 如果以此前流传的 6000 亿美元估值计算，这笔投资的回报约为 2 万倍。 更多细节可以看这篇文章：https://colossus.com/article/paradigm-shifts-matt-huang/",
+      "zh": ""
+    },
     {
       "key": "kw:2127657116672675953",
       "ca": "",
@@ -882,25 +901,6 @@
       "author": "sleepy0x13",
       "author_name": "",
       "text": "Claude、ChatGPT 和 Gemini 难得达成了一次共识。 | | 它们的老板以后可能不光要卖模型，还要开工厂、建实验室，甚至做保险生意。 | | Axios 联合创始人 Jim VandeHei 让三个模型互相辩论、挑错了三轮，试图找出 AI 时代最可能诞生的新行业。 | | 最后三个模型都提到了四门生意： | | 验证公司：检查 AI 写的代码、做的设计、给出的方案到底靠不靠谱，并为出错提供保险。 | | 机器人实验室：AI 提出科研假设，机器人全天候负责做实验、收集数据。 | | 无人工厂：把 AI 设计出来的东西直接变成可以销售的商品。 | | 商业化机构：帮助 AI 发现的",
-      "zh": ""
-    },
-    {
-      "key": "kw:2127360379902947553",
-      "ca": "",
-      "symbol": "机长（不回撤版）",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:平台币 · 入口：官网 bgoat.xyz",
-      "source_url": "https://x.com/i/status/2127360379902947553",
-      "time": "11-30 19:13",
-      "author": "Jizhang00",
-      "author_name": "机长（不回撤版）",
-      "text": "@BGOATverse 的平台币 BGOAT 今天开放 mint。我看神羊的方案，比较留意 LP 挖矿这块。项目方在发射前就能决定要不要开挖矿，以及拿多少交易税给 LP 提供者做奖励。以后挑池子，我会先看这部分怎么分。 单独锁 BGOAT 则是为了换做市工具的激活码，这块还在规划中。这次 mint 每份是 54,687 枚 BGOAT，普通价 0.01 BNB，币安 Agent ID 验证价 0.009 BNB。 我的邀请链接 → https://bgoat.xyz/presale/invite/0xa62FD3FC1404608e9Bc5dE1EF08E9F0a34846788 官网：https://bgoat.xyz 官推：https://x.com/BGOATverse TG 社区：https://t.me/SHEN_YANG_8 QQ 群：1044755791",
       "zh": ""
     }
   ],
