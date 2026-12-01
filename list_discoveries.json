@@ -1,20 +1,55 @@
 {
-  "generated_at": "2026-12-01T15:51:11.473786Z",
+  "generated_at": "2026-12-01T15:59:28.707169Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 335,
+    "posts_total": 338,
     "blocked": 45,
-    "no_entry": 276,
-    "events": 12,
+    "no_entry": 278,
+    "events": 13,
     "merged_posts": 2,
     "terms_failed": 0,
-    "today_events": 1,
+    "today_events": 2,
     "today_pushed": 3
   },
   "events": [
+    {
+      "event_id": "domain:openrouter.ai",
+      "identity": "domain:openrouter.ai",
+      "identity_type": "domain_bare",
+      "first_seen_at": "2026-12-01T15:53:00Z",
+      "last_seen_at": "2026-12-01T15:53:00Z",
+      "window_bucket": 83154,
+      "post_count": 1,
+      "representative_text": "在 OpenRouter 上面，昨天开发者花在 Google 模型上的钱，第一次超过了 Anthropic，这是 2026 年第一次出现这个顺序。而且 Google 还是那天平台上总花费最高的模型厂商。 | | OpenRouter 呢，就是开发者按 token 数量去付费调用 API 的地方，所以说钱流向哪家，那家就拿到了更多的生产流量。 | | Gemini 4 Neon 的价格表是这样的：Google AI Studio 那边，一级是输入每百万 token 1.50 美元，输出 7.50 美元；Vertex 那边是 3 美元和 15 美元。同一个模型还有另外两档，分别是 3.30 美元和",
+      "keywords": "[\"高:platform token\"]",
+      "tweet_url": "https://x.com/rwayne/status/2127793092682002635",
+      "author": "rwayne",
+      "author_name": "Roland.W",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "3",
+      "ent_level": "none",
+      "reason": "命中关键词或条件词，无入口",
+      "kw_strong": "[]",
+      "kw_weak": "[]",
+      "kw_entry": "[]",
+      "followers": 63237,
+      "blue_verified": true,
+      "listed_count": 340,
+      "reg_at": "Fri Jun 02 21:13:29 +0000 2023",
+      "views": "60",
+      "samples": [
+        {
+          "text": "在 OpenRouter 上面，昨天开发者花在 Google 模型上的钱，第一次超过了 Anthropic，这是 2026 年第一次出现这个顺序。而且 Google 还是那天平台上总花费最高的模型厂商。 | | OpenRouter 呢，就是开发者按 token 数量去付费调用 API 的地方，所以说钱流向哪家，那家就拿到了更多的生产流量。 | | Gemini 4 Neon 的价格表是这样的：G",
+          "url": "https://x.com/rwayne/status/2127793092682002635",
+          "post_time": "2026-12-01T15:53:00+00:00"
+        }
+      ]
+    },
     {
       "event_id": "github:realstealthninja/stealthos",
       "identity": "github:realstealthninja/stealthos",
