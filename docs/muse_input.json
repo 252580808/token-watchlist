@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 23:20:31",
+  "generated": "2026-12-01 23:22:17",
   "ca_list": [
     {
       "key": "ca:8if22botncd4cfoz4ugtixfdtkqpgmdspqwnz1qgcrow",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 23:12",
+      "time": "12-01 23:20",
       "author": "",
       "author_name": "",
-      "text": "持有钻石手的人会得到报酬，我告诉你",
+      "text": "停止投资那种会涨到成百上千美元的代币，现在就加入，别被边缘化",
       "zh": ""
     },
     {
@@ -2317,6 +2317,11 @@
       "score": 40,
       "verdict": "不碰",
       "comment": "不碰：验不了底的盘，跌着接就是赌运气。"
+    },
+    "ca:8if22botncd4cfoz4ugtixfdtkqpgmdspqwnz1qgcrow": {
+      "score": 52,
+      "verdict": "不碰",
+      "comment": "三天以内、市值跌掉约 2.3 万、只剩 1.2 万，不碰——上线即崩，没人托底。"
     }
   }
 }
