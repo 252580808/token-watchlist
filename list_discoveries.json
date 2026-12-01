@@ -1,20 +1,55 @@
 {
-  "generated_at": "2026-12-01T16:26:10.716590Z",
+  "generated_at": "2026-12-01T16:35:04.760880Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 341,
+    "posts_total": 343,
     "blocked": 47,
-    "no_entry": 279,
-    "events": 13,
+    "no_entry": 280,
+    "events": 14,
     "merged_posts": 2,
     "terms_failed": 0,
-    "today_events": 0,
+    "today_events": 1,
     "today_pushed": 0
   },
   "events": [
+    {
+      "event_id": "domain:oneswap.cc",
+      "identity": "domain:oneswap.cc",
+      "identity_type": "domain",
+      "first_seen_at": "2026-12-01T16:28:41Z",
+      "last_seen_at": "2026-12-01T16:28:41Z",
+      "window_bucket": 83154,
+      "post_count": 1,
+      "representative_text": "半个月前，买个1%只需要六七百刀。 | 半个月后，买个1%得11000刀了 | 再来半个月，买个1%不知道要多少 | #CantonNetwork x.com/SkyAAmen/status/2127802074582945848/photo/1 onepump作为canton上的官方发射台，这是唯一一个得到官方认证的代币，这个台子得到了bn实验室的投资。 | | 基本上名牌了这个代币--目前63k | www.oneswap.cc/launchpad/token/42f8bd78-b674-535d-96fb-4a2c004c264a x.com/SkyAAmen/status/212106",
+      "keywords": "[\"高:launchpad\", \"高:台子\"]",
+      "tweet_url": "https://x.com/SkyAAmen/status/2127802074582945848",
+      "author": "SkyAAmen",
+      "author_name": "QFi I Sky",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "3",
+      "ent_level": "none",
+      "reason": "命中关键词或条件词，无入口",
+      "kw_strong": "[]",
+      "kw_weak": "[]",
+      "kw_entry": "[]",
+      "followers": 12064,
+      "blue_verified": true,
+      "listed_count": 213,
+      "reg_at": "Tue Feb 15 10:19:16 +0000 2022",
+      "views": "78",
+      "samples": [
+        {
+          "text": "半个月前，买个1%只需要六七百刀。 | 半个月后，买个1%得11000刀了 | 再来半个月，买个1%不知道要多少 | #CantonNetwork x.com/SkyAAmen/status/2127802074582945848/photo/1 onepump作为canton上的官方发射台，这是唯一一个得到官方认证的代币，这个台子得到了bn实验室的投资。 | | 基本上名牌了这个代币--目前63",
+          "url": "https://x.com/SkyAAmen/status/2127802074582945848",
+          "post_time": "2026-12-01T16:28:41+00:00"
+        }
+      ]
+    },
     {
       "event_id": "domain:openrouter.ai",
       "identity": "domain:openrouter.ai",
