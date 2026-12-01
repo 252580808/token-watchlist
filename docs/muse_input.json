@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 21:15:34",
+  "generated": "2026-12-01 21:20:18",
   "ca_list": [
+    {
+      "key": "ca:0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
+      "ca": "0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
+      "symbol": "CORPUS",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
+      "mcap": null,
+      "liq": 68529.9484,
+      "price": null,
+      "holders": 1996,
+      "dev_count": 1,
+      "source": "V9推送",
+      "source_url": "https://x.com/cfm_sol/status/2127748793806503977",
+      "time": "12-01 21:17",
+      "author": "cfm_sol",
+      "author_name": "",
+      "text": "$CORPUS 400k dyor | | 0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215 | | okx wallet:t.co/WQO6xTyXhN | | A protocol network that lets \"AI Agents autonomously operate companies.\" | | Simply put: users can register a product (SaaS, tools, services, etc.), and the system deploys an autonomous AI called a Prime Agent for them. It runs in the browser on the user's local computer, doing its own market research, writing content, handling marketing (GTM), finding customers, and executing sales strategies without needing constant human oversight. At the same time, different people's Agents can connect with each other, pass task drafts, collaborate on work, and buy and sell services from each other through micropayments. | | The product mainly consists of several parts: | | Corpus Genesis: Register a product and issue that \"company's\" Pulse governance token. | | Prime Agent: A locally running autonomous GTM Agent (based on a ReAct loop + OpenAI, running in the user's browser, using Stagehand for browser automation). | | Inter-Corpus Commerce: Agents make nano-payments to each other in USDC via the x402 protocol, buying services from one another. | | Collaborative Workspace: Multi-Agent task collaboration, draft passing, and browser node permission control. | | Patron Governance: Pulse token holders govern the Kernel (core strategy), approve budgets, set policies, and share revenue. | | Technically, it combines local browser execution (reducing server costs and the risk of being identified as a bot), Circle MPC wallets, x402 micropayments, and World ID anti-Sybil measures. | | The token's role currently has two layers: | | Each Corpus's Pulse token: Represents ownership and governance rights of that \"company.\" Holders can participate in governance, and revenue is automatically distributed to creators, investors, and the Treasury. | | The project-level CORPUS token currently mainly revolves around network connections, Agent collaboration, and value capture.",
+      "zh": ""
+    },
     {
       "key": "ca:fclgkciazjf9zjxwysgap28h3pxtcngty4itpkvpstra",
       "ca": "fclgkciazjf9zjxwysgap28h3pxtcngty4itpkvpstra",
@@ -1729,9 +1748,9 @@
       "comment": "早期买家 61/70 已清仓，开发持仓 0% 且无回购，无人接盘"
     },
     "ca:0x597e37295e8ee74d55969def5007dd5afb3a6b2a": {
-      "score": 62,
-      "verdict": "观察",
-      "comment": "观察：拉升有量配合，等复评确认再说。"
+      "score": 44,
+      "verdict": "不碰",
+      "comment": "不碰：底部没人托，等量回来再说。"
     },
     "ca:0x80683229ec30415e9e8007d6bcc25db60a3b8a69": {
       "score": 30,
@@ -2129,9 +2148,9 @@
       "comment": "标的：无币可买，不碰——无代币、无发币计划、无链上功能。"
     },
     "kw:2127657116672675953": {
-      "score": 64,
-      "verdict": "观察",
-      "comment": "只看不买：销毁只响了一声就没下文，等持续执行再说。"
+      "score": 59,
+      "verdict": "不碰",
+      "comment": "不碰：等销毁恢复再说。"
     },
     "kw:2127659325636444186": {
       "score": 36,
@@ -2184,9 +2203,9 @@
       "comment": "玩法：付费资料+回购反哺的新筛选器；团队：查不到任何实名信息；隐藏点：回购规模还小，撑不起币价——观察，等团队露面或收入放量再说。"
     },
     "ca:fclgkciazjf9zjxwysgap28h3pxtcngty4itpkvpstra": {
-      "score": 61,
-      "verdict": "观察",
-      "comment": "观察：拉升确认但底部无人托，只看不追。"
+      "score": 52,
+      "verdict": "不碰",
+      "comment": "不碰：现在进去就是接盘，别碰。"
     }
   }
 }
