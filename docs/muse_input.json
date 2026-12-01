@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 02:10:29",
+  "generated": "2026-12-02 02:15:29",
   "ca_list": [
     {
       "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
@@ -33,17 +33,17 @@
       "symbol": "MOLT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/EjBxRGmRSn4oaBKsswzDbSfARt8wRZkP5Ay6LP9SkUa6",
-      "mcap": 175446.07,
+      "mcap": 181630.0,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 02:09",
+      "time": "12-02 02:13",
       "author": "",
       "author_name": "",
-      "text": "LFGGGGG 男孩们 🚀",
+      "text": "让我们继续撕毁",
       "zh": ""
     },
     {
@@ -390,6 +390,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127828402799579239",
+      "ca": "",
+      "symbol": "Mateo",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 pegger.fun",
+      "source_url": "https://x.com/i/status/2127828402799579239",
+      "time": "12-02 02:13",
+      "author": "0xteo",
+      "author_name": "Mateo",
+      "text": "if you’re in the market for a launchpad I’m building @Peggerdotfun Pair your token to a stablecoin and receive your fees in a local currency on https://pegger.fun with stable fees builders can stay focused on doing what they do best, shipping… and not trading their…",
+      "zh": "如果你正在寻找一款我正在开发的启动板，@Peggerdotfun\n\n将您的代币与稳定币配对，即可在 http://pegger.fun 上以当地货币收取手续费\n\n有了稳定的费用，开发者可以专注于他们最擅长的事情——交付产品……而不是忙于交易图表。\n\n没想到事情会发展到今天这种程度，所以我们目前正在推出一个全新的5000倍货币交易终端，该终端目前处于测试阶段（仍在开发中）。\n\n我们始终支持开发者，并帮助他们在 @base 上发布产品。"
+    },
     {
       "key": "kw:2127816584437883306",
       "ca": "",
