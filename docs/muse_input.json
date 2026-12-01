@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 02:15:29",
+  "generated": "2026-12-02 02:20:20",
   "ca_list": [
     {
       "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 02:13",
+      "time": "12-02 02:16",
       "author": "",
       "author_name": "",
-      "text": "让我们继续撕毁",
+      "text": "CRAZYYY TECH 🚀",
       "zh": ""
     },
     {
@@ -2386,6 +2386,11 @@
       "score": 69,
       "verdict": "观察",
       "comment": "只看不买——涨得快但没东西托底。"
+    },
+    "kw:2127816584437883306": {
+      "score": 54,
+      "verdict": "不碰",
+      "comment": "买盘只是象征动作——现在追就是接盘，不碰。"
     }
   }
 }
