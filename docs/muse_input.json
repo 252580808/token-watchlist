@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 11:55:01",
+  "generated": "2026-12-01 11:56:50",
   "ca_list": [
+    {
+      "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
+      "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
+      "symbol": "2011",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D",
+      "mcap": 73113.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-01 11:54",
+      "author": "",
+      "author_name": "",
+      "text": "我是gtb mfs，我觉得这有潜力变得很棒，我们甚至还没有绑定，就先持有那些袋子，看着它们增长吧。",
+      "zh": ""
+    },
     {
       "key": "ca:0x50406a751c7daf490b38e4ca118243c2e3b6fafc",
       "ca": "0x50406a751c7daf490b38e4ca118243c2e3b6fafc",
@@ -44,25 +63,6 @@
       "author": "sharkapescall",
       "author_name": "",
       "text": "🚀🚀 $IMG hits 70x from our call | | Ez win | | CA: 0x50406a751c7daf490b38e4ca118243c2e3b6fafc | | Called $8.1k → $568k (x) | | Chart + trade : gmgn.ai/elysium/token/EkzrgkGr_0x50406a751c7daf490b38e4ca118243c2e3b6fafc | | Bot signal: t.me/ElysiumPremiumSignal/3064 x.com/sharkapescall/status/2127596272903430386/photo/1",
-      "zh": ""
-    },
-    {
-      "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
-      "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
-      "symbol": "2011",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D",
-      "mcap": 73113.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-01 11:51",
-      "author": "",
-      "author_name": "",
-      "text": "他们漂浮在2011年，外太空，事件发生了。你在太空中漂浮",
       "zh": ""
     },
     {
