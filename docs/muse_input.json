@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 23:57:14",
+  "generated": "2026-12-01 23:58:13",
   "ca_list": [
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -2308,6 +2308,11 @@
       "score": 56,
       "verdict": "不碰",
       "comment": "早期资金已出清、只剩散户接力，不碰。"
+    },
+    "kw:2127792215191634267": {
+      "score": 54,
+      "verdict": "不碰",
+      "comment": "不碰：等农场跑出第一笔真实收益再看。"
     }
   }
 }
