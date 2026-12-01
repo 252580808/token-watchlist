@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 23:05:54",
+  "generated": "2026-12-01 23:10:31",
   "ca_list": [
     {
       "key": "ca:8if22botncd4cfoz4ugtixfdtkqpgmdspqwnz1qgcrow",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 23:02",
+      "time": "12-01 23:09",
       "author": "",
       "author_name": "",
-      "text": "用代币给无家可归者/孩子捐款",
+      "text": "只要人们坚守阵地，开发者继续在平台上推动，代币就会起飞",
       "zh": ""
     },
     {
@@ -129,9 +129,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
       "mcap": null,
-      "liq": 83308.5373,
+      "liq": 84603.1967,
       "price": null,
-      "holders": 2071,
+      "holders": 2067,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/cfm_sol/status/2127748793806503977",
