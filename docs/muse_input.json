@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 10:09:54",
+  "generated": "2026-12-01 10:12:29",
   "ca_list": [
     {
       "key": "ca:grxyjs9dzkapjkturnutqjqd2pg3gjjcjuvgfts5eonp",
@@ -2034,6 +2034,11 @@
       "score": 60,
       "verdict": "观察",
       "comment": "玩法：零手续费发射台是真新意，但首币池子薄、毕业前 LP 未锁；标的：有币可买，SORRY 今晨已评 33 分，只看不买；团队：metadev 化名，无实名、无过往记录。"
+    },
+    "kw:2127581914202837241": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "标的：无币可买——没有官方 CA，仿盘之间没法选，不碰。"
     }
   }
 }
