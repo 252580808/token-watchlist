@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 04:20:24",
+  "generated": "2026-12-02 04:21:10",
   "ca_list": [
     {
       "key": "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 04:18",
+      "time": "12-02 04:20",
       "author": "",
       "author_name": "",
-      "text": "PAID noooowwww",
+      "text": "Idk",
       "zh": ""
     },
     {
@@ -2502,6 +2502,11 @@
       "score": 57,
       "verdict": "不碰",
       "comment": "DEV 清仓的出货盘，不碰。"
+    },
+    "ca:gv4mksgnqxphwe7vtyqxrjysb29vzgjqbjavqj5uzgc8": {
+      "score": 47,
+      "verdict": "不碰",
+      "comment": "拉完就没人了——不碰。"
     }
   }
 }
