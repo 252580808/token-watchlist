@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-02 02:50:28",
+  "generated": "2026-12-02 02:55:26",
   "ca_list": [
+    {
+      "key": "ca:0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1",
+      "ca": "0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1",
+      "symbol": "AARU",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1",
+      "mcap": 10738.489,
+      "liq": 15159.0671,
+      "price": 0.0,
+      "holders": 123,
+      "dev_count": 1,
+      "source": "V9推送",
+      "source_url": "https://x.com/mewudi669/status/2127758547949912416",
+      "time": "12-02 02:51",
+      "author": "mewudi669",
+      "author_name": "",
+      "text": "0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1 | | 半天时间 网站数据增长了 28倍 | | 期权和借贷的产品 项目非常的出色",
+      "zh": ""
+    },
     {
       "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
       "ca": "ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
@@ -390,6 +409,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127837669929488586",
+      "ca": "",
+      "symbol": "saltorious",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 docs.bankr.bot",
+      "source_url": "https://x.com/i/status/2127837669929488586",
+      "time": "12-02 02:50",
+      "author": "saltorious1",
+      "author_name": "saltorious",
+      "text": "Run your own token launchpad on Uniswap v4 with @bankrbot's Launch SDK. One tx from the user's wallet deploys an ERC-20 + its pool. You set fees and payees. Bankr indexes every launch. No contracts. No indexer. https://docs.bankr.bot/token-launching/launch-sdk/overview",
+      "zh": "使用 @bankrbot 的 Launch SDK 在 Uniswap v4 上运行您自己的代币发布平台。\n\n用户钱包中的一笔交易即可部署一个 ERC-20 代币及其资金池。您可以设置手续费和收款人。Bankr 会对每次部署进行索引。\n\n没有合同。没有指数编制者。\n\nhttps://docs.bankr.bot/token-launching/launch-sdk/overview"
+    },
     {
       "key": "kw:2127829596380991508",
       "ca": "",
@@ -2303,9 +2341,9 @@
       "comment": "不碰：现在进去就是接盘，别碰。"
     },
     "ca:0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215": {
-      "score": 67,
+      "score": 60,
       "verdict": "观察",
-      "comment": "只看不买——托底的钱还是没进来。"
+      "comment": "只看不买：买盘全线转负，先等企稳。"
     },
     "kw:2127759308184228149": {
       "score": 41,
@@ -2363,9 +2401,9 @@
       "comment": "不碰——未到观察线。"
     },
     "ca:0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf": {
-      "score": 61,
+      "score": 60,
       "verdict": "观察",
-      "comment": "只看不买：庄还没进场，等有人托底、税落定再说。"
+      "comment": "只看不买：现在进去就是接最后一棒。"
     },
     "kw:2127802074582945848": {
       "score": 72,
@@ -2383,9 +2421,9 @@
       "comment": "不碰：只看不买，现在追就是接最后一棒。"
     },
     "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6": {
-      "score": 69,
+      "score": 66,
       "verdict": "观察",
-      "comment": "只看不买——涨得快但没东西托底。"
+      "comment": "只看不买：喊单来了、真金白银没跟上。"
     },
     "kw:2127816584437883306": {
       "score": 54,
