@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 13:26:07",
+  "generated": "2026-12-01 13:31:02",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 13:09",
+      "time": "12-01 13:27",
       "author": "",
       "author_name": "",
-      "text": "浮点优势",
+      "text": "所以我们得到了2011年的浮点数，并与木星配对了。所有浮点鲸鱼都去哪了？",
       "zh": ""
     },
     {
@@ -2103,7 +2103,7 @@
     "kw:2127536867616632854": {
       "score": 60,
       "verdict": "观察",
-      "comment": "只看不追：反弹没站住，追进去就是接回落。"
+      "comment": "只看不追：回落仍深、反弹没站稳，追进去就是接回落。"
     },
     "kw:2127545390991864249": {
       "score": 33,
@@ -2141,9 +2141,9 @@
       "comment": "池子已死、筹码被单钱包控盘，买了卖不掉——不碰。"
     },
     "ca:0x57073bd51a4e260cd076bb64cf7a9ce3bbebc0d4": {
-      "score": 60,
-      "verdict": "观察",
-      "comment": "只看不买：买点还没到，等赋能落地、量回来再说。"
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "不碰：成交枯了，等量回来再说。"
     },
     "ca:aiovvdvunmfxdmxxsncl3c8xeybcdnctb9xy9kyo1wb": {
       "score": 67,
