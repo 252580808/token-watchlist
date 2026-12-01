@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 01:48:19",
+  "generated": "2026-12-02 01:50:27",
   "ca_list": [
     {
       "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
@@ -33,17 +33,36 @@
       "symbol": "MOLT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/EjBxRGmRSn4oaBKsswzDbSfARt8wRZkP5Ay6LP9SkUa6",
-      "mcap": 156836.5,
+      "mcap": 171151.02,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 01:46",
+      "time": "12-02 01:49",
       "author": "",
       "author_name": "",
-      "text": "不要为了几分钱而卖掉，我们将把它带给数百万的人！！",
+      "text": "100x 加持在 200K MC",
+      "zh": ""
+    },
+    {
+      "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
+      "ca": "2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
+      "symbol": "pDoge",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/2CGa3cPY8JJMPNUoHdZcmKuNfGq99HisdAP3JktcMkdj",
+      "mcap": 57691.17,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 01:48",
+      "author": "",
+      "author_name": "",
+      "text": "私人狗狗是私人的",
       "zh": ""
     },
     {
@@ -63,25 +82,6 @@
       "author": "",
       "author_name": "",
       "text": "Scooooot",
-      "zh": ""
-    },
-    {
-      "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
-      "ca": "2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
-      "symbol": "pDoge",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/2CGa3cPY8JJMPNUoHdZcmKuNfGq99HisdAP3JktcMkdj",
-      "mcap": 57691.17,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-02 00:45",
-      "author": "",
-      "author_name": "",
-      "text": "不要过度思考这个投资。看看交易量和持有者数量。放大图表并没有跌破某个低点。时间会证明一切。",
       "zh": ""
     },
     {
