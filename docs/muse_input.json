@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 23:55:28",
+  "generated": "2026-12-01 23:57:14",
   "ca_list": [
+    {
+      "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
+      "ca": "2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
+      "symbol": "pDoge",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/2CGa3cPY8JJMPNUoHdZcmKuNfGq99HisdAP3JktcMkdj",
+      "mcap": 57691.17,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-01 23:54",
+      "author": "",
+      "author_name": "",
+      "text": "那是在测试中。",
+      "zh": ""
+    },
     {
       "key": "ca:8if22botncd4cfoz4ugtixfdtkqpgmdspqwnz1qgcrow",
       "ca": "8if22botncd4cfoz4ugtixfdtkqpgmdspqwnz1qgcrow",
@@ -63,25 +82,6 @@
       "author": "",
       "author_name": "",
       "text": "你们就等着人们看到这个吧哈哈，享受被甩在后面的乐趣吧。",
-      "zh": ""
-    },
-    {
-      "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
-      "ca": "2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
-      "symbol": "pDoge",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/2CGa3cPY8JJMPNUoHdZcmKuNfGq99HisdAP3JktcMkdj",
-      "mcap": 57691.17,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-01 23:45",
-      "author": "",
-      "author_name": "",
-      "text": "必须是比利支持的。",
       "zh": ""
     },
     {
@@ -1070,9 +1070,9 @@
       "comment": "不碰：没有可买的依据，现在下注等于闭眼买。"
     },
     "kw:2126719979018158217": {
-      "score": 66,
+      "score": 65,
       "verdict": "观察",
-      "comment": "只看不买：锁仓与实名都没落定。"
+      "comment": "只看不买：锁仓证据转负，实名仍无着落。"
     },
     "kw:2126706446834311457": {
       "score": 58,
@@ -2280,9 +2280,9 @@
       "comment": "不碰：现在进场，买的只是热度。"
     },
     "kw:2127761843347202404": {
-      "score": 60,
-      "verdict": "观察",
-      "comment": "观察：项目真、币太弱，等官币放量再说。"
+      "score": 54,
+      "verdict": "不碰",
+      "comment": "项目真、币量死，不碰。"
     },
     "kw:2127765483768406230": {
       "score": 52,
