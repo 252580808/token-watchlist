@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 07:00:33",
+  "generated": "2026-12-02 07:05:26",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 06:50",
+      "time": "12-02 07:04",
       "author": "",
       "author_name": "",
-      "text": "做你想做的事，不要忽视显而易见的事情。",
+      "text": "哇，我的第一次100倍涨幅",
       "zh": ""
     },
     {
@@ -53,9 +53,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xdc29cb6697ed292891dad7658b875c42dbee216b",
       "mcap": null,
-      "liq": 8353.3773,
+      "liq": 8490.263,
       "price": null,
-      "holders": 144,
+      "holders": 146,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Aaron0x666/status/2127825495970685378",
@@ -129,9 +129,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 28750.6942,
+      "liq": 26703.7407,
       "price": null,
-      "holders": 416,
+      "holders": 414,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
@@ -395,7 +395,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 20293.95,
+      "liq": 20248.14,
       "price": null,
       "holders": null,
       "dev_count": null,
