@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 00:35:36",
+  "generated": "2026-12-02 00:37:11",
   "ca_list": [
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 00:32",
+      "time": "12-02 00:36",
       "author": "",
       "author_name": "",
-      "text": "看看这些人都在高位买入低位卖出😭😭",
+      "text": "隐私、戒指，还有隐私。我不能再更看涨了。",
       "zh": ""
     },
     {
@@ -2304,6 +2304,11 @@
       "score": 52,
       "verdict": "不碰",
       "comment": "不碰——未到观察线。"
+    },
+    "ca:0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf": {
+      "score": 60,
+      "verdict": "观察",
+      "comment": "只看不买：庄还没进场，等有人托底、税落定再说。"
     }
   }
 }
