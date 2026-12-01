@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 05:01:14",
+  "generated": "2026-12-02 05:03:14",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 04:59",
+      "time": "12-02 05:01",
       "author": "",
       "author_name": "",
-      "text": "亚马逊是一家强大的公司。它应得到一个好的Inu",
+      "text": "石头父亲一整天都在等待一个石头跑者，他将会模仿",
       "zh": ""
     },
     {
@@ -2617,6 +2617,11 @@
       "score": 54,
       "verdict": "不碰",
       "comment": "看盘工具不等于可买的标的，不碰。"
+    },
+    "ca:0x5ded55d1b995088658fd9cd7c4df7d7005a8d877": {
+      "score": 46,
+      "verdict": "不碰",
+      "comment": "不碰——底子没验明，碰就是接盘。"
     }
   }
 }
