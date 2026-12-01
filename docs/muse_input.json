@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 14:51:04",
+  "generated": "2026-12-01 14:56:10",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 14:43",
+      "time": "12-01 14:52",
       "author": "",
       "author_name": "",
-      "text": "https://x.com/complex/status/2127125459561287940?a=xZYF90jWME_ida6Tehg&s=46",
+      "text": "但我确实认为CEO仍然有可能达到数百万的规模",
       "zh": ""
     },
     {
@@ -314,6 +314,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127657116672675953",
+      "ca": "",
+      "symbol": "Shun Tr",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:buyback 高:burn · 入口：官网 basescan.org",
+      "source_url": "https://x.com/i/status/2127657116672675953",
+      "time": "12-01 14:52",
+      "author": "madebyshun",
+      "author_name": "Shun Tr",
+      "text": "all contracts live on base buyback and burn tx https://basescan.org/tx/0xbfcaab53b6f12ca662b07cfe7537a9194126187c97aef3b67ab638a36fedbfeb launchhook https://basescan.org/address/0x0d9ddcc907658e3c61318d0f979f978e600aa880 feerouter https://basescan.org/address/0xfad19ece5eb90cc4442589541fa3be9d0853169c quadrafurnace https://basescan.org/address/0x519498577958fc2f3d0212a7bf3c8743d67d5102 backstop https://basescan.org/address/0xc5b6ca155e17a4ff45ffc056ff39468d48940409",
+      "zh": "所有合同均在基地有效\n\n回购和销毁 TX\nhttps://basescan.org/tx/0xbfcaab53b6f12ca662b07cfe7537a9194126187c97aef3b67ab638a36fedbfeb\n\n发射钩\nhttps://basescan.org/address/0x0d9ddcc907658e3c61318d0f979f978e600aa880\n\n仙女路由器\nhttps://basescan.org/address/0xfad19ece5eb90cc4442589541fa3be9d0853169c\n\n四重炉\nhttps://basescan.org/address/0x519498577958fc2f3d0212a7bf3c8743d67d5102\n\n挡板\nhttps://basescan.org/address/0xc5b6ca155e17a4ff45ffc056ff39468d48940409"
+    },
     {
       "key": "kw:2127651948472189237",
       "ca": "",
@@ -882,25 +901,6 @@
       "author": "Jizhang00",
       "author_name": "机长（不回撤版）",
       "text": "@BGOATverse 的平台币 BGOAT 今天开放 mint。我看神羊的方案，比较留意 LP 挖矿这块。项目方在发射前就能决定要不要开挖矿，以及拿多少交易税给 LP 提供者做奖励。以后挑池子，我会先看这部分怎么分。 单独锁 BGOAT 则是为了换做市工具的激活码，这块还在规划中。这次 mint 每份是 54,687 枚 BGOAT，普通价 0.01 BNB，币安 Agent ID 验证价 0.009 BNB。 我的邀请链接 → https://bgoat.xyz/presale/invite/0xa62FD3FC1404608e9Bc5dE1EF08E9F0a34846788 官网：https://bgoat.xyz 官推：https://x.com/BGOATverse TG 社区：https://t.me/SHEN_YANG_8 QQ 群：1044755791",
-      "zh": ""
-    },
-    {
-      "key": "kw:2127359359319765325",
-      "ca": "",
-      "symbol": "BNBBuilder",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:第一个 · 入口：官网 finance.sina.com.cn",
-      "source_url": "https://x.com/i/status/2127359359319765325",
-      "time": "11-30 19:09",
-      "author": "BNBBuilder_dev",
-      "author_name": "BNBBuilder",
-      "text": "拉萨官方媒体报道的 2027年拉萨藏晚吉祥物-噜吖啵 这是第一个央视官方公布的吉祥物 由藏语“ལུག་ཡག་པོ།”音译而来，意为“好绵羊”。 抖音链接https://www.douyin.com/video/7709492738329319515 新浪财经链接https://finance.sina.com.cn/jjxw/2026-11-18/doc-inizcrpi1670237.shtml?push_animated=1&show_loading=0&webview_progress_bar=1&theme=light&cref=cj",
       "zh": ""
     }
   ],
