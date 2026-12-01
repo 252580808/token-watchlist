@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 05:55:28",
+  "generated": "2026-12-02 05:59:25",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -91,9 +91,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 23767.6399,
+      "liq": 21833.0674,
       "price": null,
-      "holders": 401,
+      "holders": 397,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
@@ -2608,6 +2608,11 @@
       "score": 46,
       "verdict": "不碰",
       "comment": "上线十几分钟即崩盘，发射失败，不碰。"
+    },
+    "ca:fj1ynt5nqhktfohumwpezuthvmfvtuqcndybrcc4ncpm": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "三天以内新币，里面已经没人了，不碰。"
     }
   }
 }
