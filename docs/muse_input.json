@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 14:36:31",
+  "generated": "2026-12-01 14:40:23",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -2179,6 +2179,11 @@
       "score": 54,
       "verdict": "不碰",
       "comment": "玩法：无新东西；团队：化名但有六年记录；隐藏点：官网已改名Pancake并迁到pancake.xyz；标的：有币可买。不碰。"
+    },
+    "kw:2127651948472189237": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "标的：无币可买，不碰——无代币、无发币计划、无链上功能。"
     }
   }
 }
