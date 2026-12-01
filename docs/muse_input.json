@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 00:30:32",
+  "generated": "2026-12-02 00:35:36",
   "ca_list": [
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 00:17",
+      "time": "12-02 00:32",
       "author": "",
       "author_name": "",
-      "text": "这是一个很棒的入门！隐私 + 环 + Doge",
+      "text": "看看这些人都在高位买入低位卖出😭😭",
       "zh": ""
     },
     {
@@ -186,9 +186,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
       "mcap": null,
-      "liq": 86992.688,
+      "liq": 82416.6231,
       "price": null,
-      "holders": 2091,
+      "holders": 2096,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/cfm_sol/status/2127748793806503977",
@@ -371,6 +371,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127802074582945848",
+      "ca": "",
+      "symbol": "SkyAAmen",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad 高:台子 · 入口：官网 oneswap.cc",
+      "source_url": "https://x.com/SkyAAmen/status/2127802074582945848",
+      "time": "12-02 00:28",
+      "author": "SkyAAmen",
+      "author_name": "",
+      "text": "半个月前，买个1%只需要六七百刀。 | 半个月后，买个1%得11000刀了 | 再来半个月，买个1%不知道要多少 | #CantonNetwork x.com/SkyAAmen/status/2127802074582945848/photo/1 onepump作为canton上的官方发射台，这是唯一一个得到官方认证的代币，这个台子得到了bn实验室的投资。 | | 基本上名牌了这个代币--目前63k | www.oneswap.cc/launchpad/token/42f8bd78-b674-535d-96fb-4a2c004c264a x.com/SkyAAmen/status/212106",
+      "zh": ""
+    },
     {
       "key": "kw:2127795153826119701",
       "ca": "",
