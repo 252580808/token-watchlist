@@ -9097,6 +9097,40 @@
       "analysis": "Frontier Traders 是 Solana 基金会 6 月 17 日推出的链上交易者奖励计划，第一季 9 月 22 日–11 月 11 日、伦敦总决赛 11 月 15 日已办完；老项目（三个月以上）。\n玩法是交易量换奖励（排行榜+开箱+周赛），第一季奖金 $1M+、总冠军保时捷或 $25 万；本次只是 Bitget Wallet 成为指定移动端钱包的渠道合作，不是新玩法。\n官网真实在线，赛季页、排行榜、报名功能完整；Solana 基金会发起、Torque 运营，团队实名有背书。\n标的：无币可买，无积分、无空投；推文“更多内容即将解锁”未提发币计划。\n\nMuse短评：不碰——等它放出新赛季或发币消息再说。",
       "comment": "不碰——等它放出新赛季或发币消息再说。",
       "unverified": "新赛季时间、Bitget Wallet 合作的具体权益未核实。"
+    },
+    "kw:2127770497563701655": {
+      "analysis": "StealthOS（DogeOS 上的 ZK 隐私层，钱包加私人余额，发送/兑换全程隐身；DogeOS 测试网 9 月 30 日上线，距今约两个月）。\n玩法：给 DOGE 做隐私是新东西，屏蔽 UTXO+Groth16 证明、非托管，DogeOS/Base/Solana 三条链测试网上线，官网称审计报告已公示，主网称 Q4 2026。\n团队：StealthOS 团队全程匿名、无实名信息；背靠的 DogeOS 一侧是实名的（MyDoge 团队、Jordan Jefferson，Polychain 领投 690 万美元）。\n隐藏点：推文附的 GitHub 链接是同名业余操作系统仓库（2024 年创建，0 星），并非本项目代码，项目代码未见公开链接；DogeOS 主网至今无日期。\n标的：无币可买，StealthOS 与 DogeOS 均未宣布代币。\n\nMuse短评：不碰——产品是真的，但无币可买，只能等。",
+      "comment": "不碰——产品是真的，但无币可买，只能等。",
+      "date": "2026-12-01",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 27
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 20
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 8
+        }
+      ],
+      "score": 55,
+      "tags": [
+        "产品型",
+        "不碰"
+      ],
+      "unverified": [
+        "StealthOS 团队身份未核实，全程匿名",
+        "项目代码未见公开链接，推文附的 GitHub 链接是同名无关仓库",
+        "DogeOS 主网日期未宣布"
+      ],
+      "verdict": "不碰",
+      "team_status": "checked_none"
     }
   }
 }
