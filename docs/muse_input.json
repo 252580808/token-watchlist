@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 23:00:26",
+  "generated": "2026-12-01 23:05:17",
   "ca_list": [
+    {
+      "key": "ca:8if22botncd4cfoz4ugtixfdtkqpgmdspqwnz1qgcrow",
+      "ca": "8if22botncd4cfoz4ugtixfdtkqpgmdspqwnz1qgcrow",
+      "symbol": "PR",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/8if22BoTncd4Cfoz4UgTixfDtKQPGmdSPQwNZ1qGcrow",
+      "mcap": 35074.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-01 23:02",
+      "author": "",
+      "author_name": "",
+      "text": "用代币给无家可归者/孩子捐款",
+      "zh": ""
+    },
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
       "ca": "lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
