@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 14:06:18",
+  "generated": "2026-12-01 14:11:08",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -314,6 +314,44 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127643867214184781",
+      "ca": "",
+      "symbol": "Pancake (formerly PancakeSwap)",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:burn · 入口：官网 pancakeswap.finance",
+      "source_url": "https://x.com/i/status/2127643867214184781",
+      "time": "12-01 14:00",
+      "author": "PancakeFi",
+      "author_name": "Pancake (formerly PancakeSwap)",
+      "text": "🥞 Weekly $CAKE Stats Net CAKE Mint: -202k CAKE (-$310k) Total Product Burns: 354k CAKE ($542k) +15% 🔥 Burn Breakdown: ➤ AMM v2: 145k CAKE ($221k) +34% ➤ AMM v3: 170k CAKE ($261k) +7% ➤ AMM Infinity: 9.4k CAKE ($14k) -33% ➤ Other Sources (Prediction, Perpetual, etc.): 30k CAKE ($45k) +6% Proof of burn 🔍 https://bscscan.com/tx/0x1982ba9207c059b2ab5f77dd40df7a7a377ea4f87e2fa879e2f5b588a979b9b7 Burn Dashboard 📊 http://pancakeswap.finance/burn-dashboard",
+      "zh": "🥞 每周 $CAKE 统计数据\n净 CAKE 薄荷糖：-202k CAKE（-310k 美元）\n总产品烧毁量：35.4万块蛋糕（54.2万美元）+15%\n\n🔥 烧伤分解：\n➤ AMM v2：14.5万 CAKE（22.1万美元）+34%\n➤ AMM v3：170k 蛋糕（261k 美元）+7%\n➤ AMM Infinity：9.4k CAKE（14k 美元）-33%\n➤ 其他来源（预测、永续年金等）：30k CAKE（45k）+6%\n\n烧伤证明🔍 https://bscscan.com/tx/0x1982ba9207c059b2ab5f77dd40df7a7a377ea4f87e2fa879e2f5b588a979b9b7\nBurn Dashboard 📊 http://pancakeswap.finance/burn-dashboard"
+    },
+    {
+      "key": "kw:2127643866853785759",
+      "ca": "",
+      "symbol": "Pancake华语(formerly PancakeSwap华语)",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:销毁 高:burn · 入口：官网 pancakeswap.finance",
+      "source_url": "https://x.com/i/status/2127643866853785759",
+      "time": "12-01 14:00",
+      "author": "Pancakezh",
+      "author_name": "Pancake华语(formerly PancakeSwap华语)",
+      "text": "🥞 每周 CAKE 数据 净 CAKE 铸造量：-202k CAKE (-$310k) 产品累计销毁：354k CAKE ($542k) +15% 🔥 销毁明细： ➤ AMM v2：145k CAKE ($221k) +34% ➤ AMM v3：170k CAKE ($261k) +7% ➤ AMM Infinity：9.4k CAKE ($14k) -33% ➤ 其他来源（预测市场、合约交易等）：30k CAKE ($45k) +6% 销毁证明 🔍 https://bscscan.com/tx/0x50d314dada194367432bba759098045cda3547d81763252b23ba8c5f0e1aeefd 销毁面板 📊 http://pancakeswap.finance/burn-dashboard",
+      "zh": "🥞 每周 CAKE 数据\n净 CAKE 铸造量：-202k CAKE (-$310k)\n产品累计销毁：354k CAKE ($542k) +15%\n\n🔥 销毁明细：\n➤ AMM v2：14.5万 CAKE（22.1万美元）+34%\n➤ AMM v3：170k 蛋糕（261k 美元）+7%\n➤ AMM Infinity：9.4k CAKE（$14k）-33%\n➤ 其他来源（预测市场、合约交易等）：30k CAKE ($45k) +6%\n\n销毁证明 🔍 https://bscscan.com/tx/0x50d314dada194367432bba759098045cda3547d81763252b23ba8c5f0e1aeefd\n销毁面板 📊 http://pancakeswap.finance/burn-dashboard"
+    },
     {
       "key": "kw:2127631361863504302",
       "ca": "",
@@ -864,44 +902,6 @@
       "author_name": "赵大雷",
       "text": "0x961e8e01d5f0966b1879b26d0978f03392f686a2 https://www.kontra.family 官网上已经有了第一个币",
       "zh": "0x961e8e01d5f0966b1879b26d0978f03392f686a2 https://www.kontra.family 官网上已经有了第一个币"
-    },
-    {
-      "key": "kw:2127346150281982091",
-      "ca": "",
-      "symbol": "Four.Meme Fora",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:回购 · 入口：官网 four.meme",
-      "source_url": "https://x.com/i/status/2127346150281982091",
-      "time": "11-30 18:17",
-      "author": "four_meme_Fora",
-      "author_name": "Four.Meme Fora",
-      "text": "📢 $ANTB 生态激励每日进展｜11 月 30 日 🔥 1️⃣ 每日回购 11 月 27 日回购已完成！ 🏆 Top 1：#蚂蚁 https://Four.Meme 将当日所有以 $ANTB 为底池的代币内盘手续费收入的 60%，共计回购 933,767.64 枚 #蚂蚁 代币。 🔗 回购交易哈希：https://bscscan.com/tx/0x2b7023243cedaa1ec3b6e2b16dc301c697e9c3d4a84cccb60bd2e09f0d484b68 🎁 2️⃣空投 11 月 26…",
-      "zh": ""
-    },
-    {
-      "key": "kw:2127345582713008217",
-      "ca": "",
-      "symbol": "零一",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:平台币 · 入口：官网 bgoat.xyz",
-      "source_url": "https://x.com/i/status/2127345582713008217",
-      "time": "11-30 18:14",
-      "author": "Ox011111",
-      "author_name": "零一",
-      "text": "@BGOATverse 的平台币 BGOAT 今天可以 mint 了，用 BGOAT 在发射台参与认购，好像自主研发的做市工具不错。有兴趣可以走我链接 https://bgoat.xyz/presale/invite/0x54c6358d3B86F77aC4cD1e4DB7967514FB8DeCB5",
-      "zh": ""
     }
   ],
   "_已有评分对照": {
