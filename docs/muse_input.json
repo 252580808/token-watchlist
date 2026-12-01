@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 12:17:19",
+  "generated": "2026-12-01 12:21:48",
   "ca_list": [
     {
       "key": "ca:0x5c390de2b2d3a2b47da636d84c699f2a53999209",
@@ -314,6 +314,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127618230982439113",
+      "ca": "",
+      "symbol": "Shun Tr",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 quadracomputer.xyz",
+      "source_url": "https://x.com/i/status/2127618230982439113",
+      "time": "12-01 12:18",
+      "author": "madebyshun",
+      "author_name": "Shun Tr",
+      "text": "quick morning ship on @quadracomputer just enabled the last 17 stock pairs onchain from terminal. all 65 liquid tokenized us stocks on base are now live on quadra launchpad, including gme, rddt, uber, and rblx. https://quadracomputer.xyz/launchpad/stocks",
+      "zh": "@quadracomputer 早上快速发货\n\n刚刚通过终端启用了链上最后 17 个股票交易对。所有 65 只流动性强的美国代币化股票（包括 GME、RDDT、Uber 和 RBLX）现在都已在 Quadra Launchpad 上线。\n\nhttps://quadracomputer.xyz/launchpad/stocks"
+    },
     {
       "key": "kw:2127581914202837241",
       "ca": "",
@@ -883,25 +902,6 @@
       "author_name": "52Hz.eth（Summer）",
       "text": "@AscendLaunch和@MontraXYZ 这两个Elysium链的台子，我认@AscendLaunch更有前途也更符合 $HYPE 的生态需求，理由如下： 首先是从L2的角度：主网二层比如罗宾汉和base就从没有在乎过 $ETH 的生死，它们是主网上的寄生虫； @Kinetiq_xyz 本身就是 $HYPE 生态里最重要的流动性质押提供商和基石支柱，而Elysium是@Kinetiq_xyz推出的 $HYPE 上的L2； 这条L2和以往许多L2的区别是它将部分收入用于回购并销毁 $KNTQ ，而大多数L2不这样做。L2要脱颖而出就需要拥有一个能惠及原生代币和生态的生态闭环； Kinetiq做L2本身不是为了另起炉灶，而是因为作为Hyperliquid最大的流动性质押协议，他们发现HyperEVM的性能天花板限制了生态进一步增长； 所以Elysium是他们补上的快速通道，在更快更高吞吐的同时Gas用 $HYPE、结算回HyperEVM、与HyperCore互联，并把部分收入直接反馈给 $KNTQ； 其次是Kinetiq的核心设计和理念就是让生态里各种产品的收入、staking、Markets等都往 $KNTQ 回购和销毁上汇聚，从而让 $KNTQ 成为整个生态的价值中心； 第三就是根据以上逻辑，判断哪个发射台最有潜力的标准就是谁更靠近 $HYPE 和 $KNTQ ； @AscendLaunch 发射台： 它的机制是硬编码偏向 $KNTQ 的，没有自己的代币去抢价值，协议收入大部分直接转成 $KNTQ，另外一部分销毁和用于支持自己发射台的生态； 它选择不发自己的代币+把协议费用大比例路由给 $KNTQ，本质上是在放大这个飞轮而不是再做一个和 $KNTQ 竞争代币； @MontraXYZ 发射台： 更接近传统发射台模式，自己发代币，然后把协议收入主要回流给自己的代币。这本身没问题，但和把 $KNTQ 作为唯一价值中心的设计方向是有差异的； 它虽使用 $KNTQ 作为配对资产，产生不少 $KNTQ 交易量和买入量。但协议收入的主要去向是 $MONTRA 回购销毁，而不是系统性地给 $KNTQ 做回购； 总的来说：如果看谁给 $KNTQ 生态带来更多竞争力，那么在生态、回购力等维度来说@AscendLaunch更贴合 $KNTQ 生态理念。Montra的优势在于自己的代币和流动性设计，但不系统性喂养 $KNTQ ； 目前Montra在发射数量和交易量上都明显领先，它的发射量大概是Ascend的20倍以上，规模优势确实明显。Ascend虽然在 $KNTQ 回购和生态绑定上更强，但在纯数量和交易活跃度上目前确实落后，但我个人依然看好它的发展前景； 最后 @aveai_info 五周年最后一天了，今晚23:59收官，AI钱包申购理财≥1000U完成理财航段，明天起按年化15%计； 差一段阳光奖的可以用理财补齐，理财奖池2000U，目前申购仅11万U左右，所以参与少分得多。这个活动只认AI钱包，请先登录 AI钱包再操作：http://ave.ai/anniversary",
       "zh": ""
-    },
-    {
-      "key": "kw:2127335996169589110",
-      "ca": "",
-      "symbol": "MetaHuman",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 zingy-capybara-7197d8.netlify.app",
-      "source_url": "https://x.com/i/status/2127335996169589110",
-      "time": "11-30 17:36",
-      "author": "xXx_XUnkown",
-      "author_name": "MetaHuman",
-      "text": "ok important thing. the wallets we send $Holders to are REAL wallets. we dont generate addresses. we dont send to empty wallets nobody owns. that would make the number big and fake, and a fake record is not a record. HOW WE PICK WALLETS the bot reads the elysium chain and collects wallets that actually did something: group 1 (went first): wallets that traded on montra on at least 2 different days in the last week. about 3,300 of them. most active first. group 2 (going now): wallets that sent or received any token on elysium recently. picked in random order. then it throws out everything that is not a person: - no contracts (pools, routers, bot contracts) - no burn addresses - not the token itself, not the pool, not the dev wallet each wallet gets 1,000 $Holders exactly once. never twice. WHERE THE TOKENS COME FROM not from the dev bag. every minute the bot: 1. claims the trading fee 2. buys $Holders on the open market with it 3. sends what it bought, 200 wallets per transaction only fees get spent. the bot never sells. SO FAR live for under 30 minutes. 6,500+ real wallets already got their 1,000. DONT TRUST US, CHECK - every send is a public transaction from the creator wallet: 0x131Cd9a9f5AabBD28812d0685f6a7640ddA469AB - click any wallet on the list and look at its history. its a real wallet with real activity - paste ur own wallet on the site to see if u got some. it only reads the chain https://zingy-capybara-7197d8.netlify.app ca: 0x257Db14CB416846629284864BAEC61F8d8000000 a real wallet is not always a real fan. some of these ppl will sell their 1,000 in 5 seconds. thats fine. thats how u find out who the holders are.",
-      "zh": "好的，重要的事情。我们把$Holders发送到的钱包是真正的钱包。\n\n我们不会生成地址。我们不会向无人拥有的空钱包发送资金。那样会使数字变得巨大且虚假，而虚假记录不能算作记录。\n\n我们如何挑选钱包\n\n该机器人读取 Elysium 链，并收集实际进行过交易的钱包：\n\n第一组（首先）：过去一周内至少在 Montra 上进行过两次交易的钱包。约 3300 个钱包。最活跃的钱包排在最前面。\n\n第二组（正在进行中）：最近在 Elysium 上发送或接收过任何代币的钱包。随机选择。\n\n然后它会剔除所有不属于人的东西：\n- 无合约（矿池、路由器、机器人合约）\n- 无烧毁地址\n——不是代币本身，不是代币池，也不是开发者钱包。\n\n每个钱包只能获得 1,000 个 $Holders，绝不会获得两次。\n\n代币的来源\n\n不是来自开发包。机器人每分钟都会运行：\n1. 索要交易费\n2. 在公开市场上用它购买 $Holders\n3. 发送所购商品，每次交易最多发送 200 个钱包。\n\n只产生手续费，机器人从不销售商品。\n\n迄今为止\n\n直播时长不到30分钟。已有超过6500个真实钱包用户获得了1000元奖励。\n\n别相信我们，去查证\n\n- 每次发送都是来自创建者钱包的公开交易：0x131Cd9a9f5AabBD28812d0685f6a7640ddA469AB\n点击列表中的任意钱包，即可查看其历史记录。这是一个真实存在的钱包，拥有真实的交易记录。\n- 将你的钱包地址粘贴到网站上，看看你是否收到了一些。它只读取链。\n\nhttps://zingy-capybara-7197d8.netlify.app\nca: 0x257Db14CB416846629284864BAEC61F8d8000000\n\n真正的钱包未必是真正的粉丝。有些人会在5秒钟内卖掉他们的1000块钱。这很正常。这样你才能知道谁是真正的持有者。"
     }
   ],
   "_已有评分对照": {
