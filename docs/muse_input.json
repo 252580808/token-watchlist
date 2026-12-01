@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 20:45:28",
+  "generated": "2026-12-01 20:48:13",
   "ca_list": [
+    {
+      "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
+      "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
+      "symbol": "2011",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D",
+      "mcap": 73113.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-01 20:46",
+      "author": "",
+      "author_name": "",
+      "text": "今天要发债，我们一起行动吧 🕺",
+      "zh": ""
+    },
     {
       "key": "ca:fclgkciazjf9zjxwysgap28h3pxtcngty4itpkvpstra",
       "ca": "fclgkciazjf9zjxwysgap28h3pxtcngty4itpkvpstra",
@@ -40,10 +59,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 20:43",
+      "time": "12-01 20:45",
       "author": "",
       "author_name": "",
-      "text": "yoooooo",
+      "text": "网站建设很好",
       "zh": ""
     },
     {
@@ -63,25 +82,6 @@
       "author": "",
       "author_name": "",
       "text": "没有什么改变，一切仍然正常运作，开发者正在更新 https://www.twitch.tv/lifebuild01",
-      "zh": ""
-    },
-    {
-      "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
-      "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
-      "symbol": "2011",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D",
-      "mcap": 73113.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-01 20:06",
-      "author": "",
-      "author_name": "",
-      "text": "目前稳定在4万，一旦有人开始关注它，就有可能变得巨大。持有你的代币，我们将飞向木星。",
       "zh": ""
     },
     {
@@ -2069,7 +2069,7 @@
       "comment": "玩法：无新玩法，只是政策表态；标的：无币可买，锚定 1 美元，不碰；团队：BitGo CEO 实名。"
     },
     "kw:2127579277847621952": {
-      "score": 65,
+      "score": 62,
       "verdict": "观察",
       "comment": "玩法：零费发射是真东西，但还没形成势头；标的：有币可买，只看不买；团队：化名，有可验证工作记录，仍无实名。"
     },
