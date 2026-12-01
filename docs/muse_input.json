@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 18:06:25",
+  "generated": "2026-12-01 18:09:33",
   "ca_list": [
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
@@ -2214,6 +2214,11 @@
       "score": 40,
       "verdict": "不碰",
       "comment": "不碰：税、LP 锁仓、持仓分布全未核实，官网也没公示这个地址，没法买。"
+    },
+    "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej": {
+      "score": 60,
+      "verdict": "观察",
+      "comment": "只看不买：新玩法还没跑起来，现在进去是给别人接盘。"
     }
   }
 }
