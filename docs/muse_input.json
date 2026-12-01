@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-02 03:45:26",
+  "generated": "2026-12-02 03:50:26",
   "ca_list": [
+    {
+      "key": "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
+      "ca": "6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
+      "symbol": "VBY",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/6wo72vbxFyBzWkcVE7JBBEqXLjKsNmF8riWexwT3BYTE",
+      "mcap": 95142.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 03:48",
+      "author": "",
+      "author_name": "",
+      "text": "$VBY，GTA VI Online × Pump.fun集成的首个测试代币",
+      "zh": ""
+    },
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
       "ca": "2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -44,25 +63,6 @@
       "author": "",
       "author_name": "",
       "text": "Welcome 😂",
-      "zh": ""
-    },
-    {
-      "key": "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
-      "ca": "6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
-      "symbol": "VBY",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/6wo72vbxFyBzWkcVE7JBBEqXLjKsNmF8riWexwT3BYTE",
-      "mcap": 95142.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-02 03:44",
-      "author": "",
-      "author_name": "",
-      "text": "我闻到了犯罪的气息",
       "zh": ""
     },
     {
@@ -2482,6 +2482,21 @@
       "score": 69,
       "verdict": "观察",
       "comment": "SDK 是真家伙，但有没有发射台真的接进来还没影，观察。"
+    },
+    "ca:0x40fb0b9c9cbbaca302c7a21506257a0ff7be8748": {
+      "score": 59,
+      "verdict": "不碰",
+      "comment": "买它等于闭眼——不碰。"
+    },
+    "ca:fn6et74d557ik6fsdxe4lwccmurrb5sbwqwegfmlhvst": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "较 ATH 跌 97% 的崩盘盘，不碰。"
+    },
+    "ca:0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1": {
+      "score": 34,
+      "verdict": "不碰",
+      "comment": "池子空转、合约安全全未核实——不碰。"
     }
   }
 }
