@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 08:52:26",
+  "generated": "2026-12-01 08:57:34",
   "ca_list": [
+    {
+      "key": "ca:0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9",
+      "ca": "0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9",
+      "symbol": "LTNS",
+      "chain": "robinhood",
+      "gmgn": "https://gmgn.ai/robinhood/token/0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": 177,
+      "dev_count": 1,
+      "source": "主力池",
+      "source_url": "https://x.com/LatensCompute/status/2127489017981911421",
+      "time": "12-01 08:51",
+      "author": "LatensCompute",
+      "author_name": "",
+      "text": "WE ARE LIVE. | | Latens is open: live GPU rates across 8 providers, a private desk where your budget stays hidden from suppliers, and an AI broker grounded in real offers. | | $LTNS CA: 0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9 | Power without exposure. | | latens.trade x.com/LatensCompute/status/2127489017981911421/video/1",
+      "zh": ""
+    },
     {
       "key": "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
       "ca": "6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
@@ -53,9 +72,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x21436b58f67724025A53c396f796DCd50C6D4f44",
       "mcap": null,
-      "liq": 54708.83,
+      "liq": 57939.936,
       "price": null,
-      "holders": 421,
+      "holders": 428,
       "dev_count": 2,
       "source": "主力池",
       "source_url": "https://x.com/MRossticsknk/status/2127548772414550223",
@@ -140,25 +159,6 @@
       "author_name": "",
       "text": "$HEY 引来了图一中这位AI领域大神的关注，他曾在NASA、Google、Meta、Snap、Lyft工作，拥有扎实的科技和大厂背景； | | solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX 是Sol上的社交交易终端，核心不同在于深度整合社交功能。减少在Telegram/Dexscreener/X间反复切换。DEV实名@TraderDahhan，西班牙Sol生态成员，目前已把产品做出来了； | | 图二是在FOMO上几位优质交易大神罕见同车 solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX , @iruletrenches @31337___ @leyten @BitmanTW ,所以我也跟着一起和他们合个影； | | solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX | 2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX | | $HEY | 0xb33eb16782776b4d738c0fd643577cb0284db610",
       "zh": ""
-    },
-    {
-      "key": "ca:0xfe01996ac68a3edca03156c6579b972865689e6d",
-      "ca": "0xfe01996ac68a3edca03156c6579b972865689e6d",
-      "symbol": "RBTQ",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0xfe01996ac68a3edca03156c6579b972865689e6d",
-      "mcap": 18069.924,
-      "liq": 7700.535,
-      "price": 0.0,
-      "holders": 92,
-      "dev_count": 1,
-      "source": "主力池",
-      "source_url": "https://x.com/mewudi669/status/2127261840795369779",
-      "time": "11-30 15:53",
-      "author": "mewudi669",
-      "author_name": "底部筹码 | Golden.S",
-      "text": "0xfe01996ac68a3edca03156c6579b972865689e6d | | Once people realize what this is, it’s going to be huge.",
-      "zh": "0xfe01996ac68a3edca03156c6579b972865689e6d | | 当人们意识到这是什么时，它将会变得巨大。"
     },
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
