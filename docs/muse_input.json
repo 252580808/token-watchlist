@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 08:17:24",
+  "generated": "2026-12-01 08:22:43",
   "ca_list": [
     {
       "key": "ca:6xnya6scjuoge8npmkjrurbx5yckaflcd69x2eyk6yy2",
@@ -53,9 +53,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x21436b58f67724025A53c396f796DCd50C6D4f44",
       "mcap": null,
-      "liq": 60189.8885,
+      "liq": 58582.6099,
       "price": null,
-      "holders": 420,
+      "holders": 424,
       "dev_count": 2,
       "source": "主力池",
       "source_url": "https://x.com/MRossticsknk/status/2127548772414550223",
