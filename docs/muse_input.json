@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 18:37:24",
+  "generated": "2026-12-01 18:40:23",
   "ca_list": [
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 18:34",
+      "time": "12-01 18:38",
       "author": "",
       "author_name": "",
-      "text": "嗯，让我们看看这会走向何方",
+      "text": "Genny的故事",
       "zh": ""
     },
     {
@@ -291,25 +291,6 @@
       "author": "BitmanTW",
       "author_name": "",
       "text": "Aped a bag of $BASIS | | HYPE funding is something I watch anyway. @usebasisxyz just launched a vault on Elysium that automates the trade. | | Deposit USDC and Basis buys spot HYPE on Elysium, then opens a matching HYPE short on Hyperliquid. The two positions offset most of the price exposure, and the short collects hourly funding when the rate is positive. A keeper handles margin and rebalances when the hedge drifts by more than 1%. | | The part I like is that you can check the vault’s NAV, hedge size, and funding collected on-chain every hour. The app still shows 0.0% for its 30-day APR, so those reports are what I’ll be watching as the vault gets going. | | Basis takes 10% of the funding it collects. Half of that fee goes toward buying back $BASIS for stakers, who also get lower performance fees and priority access when the vault is full. | | It’s day one, the team is anonymous, and funding can flip negative. DYOR | | CA: 0x180a40bb471a7d238c83c829694988d40ebb212f",
-      "zh": ""
-    },
-    {
-      "key": "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
-      "ca": "2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox",
-      "symbol": "BOPZOP",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX",
-      "mcap": null,
-      "liq": 40613.0638,
-      "price": null,
-      "holders": 790,
-      "dev_count": 0,
-      "source": "V9推送",
-      "source_url": "https://x.com/52Hz_eth/status/2127275741838713036",
-      "time": "11-30 18:40",
-      "author": "52Hz_eth",
-      "author_name": "",
-      "text": "$HEY 引来了图一中这位AI领域大神的关注，他曾在NASA、Google、Meta、Snap、Lyft工作，拥有扎实的科技和大厂背景； | | solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX 是Sol上的社交交易终端，核心不同在于深度整合社交功能。减少在Telegram/Dexscreener/X间反复切换。DEV实名@TraderDahhan，西班牙Sol生态成员，目前已把产品做出来了； | | 图二是在FOMO上几位优质交易大神罕见同车 solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX , @iruletrenches @31337___ @leyten @BitmanTW ,所以我也跟着一起和他们合个影； | | solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX | 2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX | | $HEY | 0xb33eb16782776b4d738c0fd643577cb0284db610",
       "zh": ""
     }
   ],
