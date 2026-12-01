@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 22:55:33",
+  "generated": "2026-12-01 22:58:13",
   "ca_list": [
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 22:49",
+      "time": "12-01 22:56",
       "author": "",
       "author_name": "",
-      "text": "我不会离开的！",
+      "text": "https://www.twitch.tv/lifebuild01",
       "zh": ""
     },
     {
@@ -943,15 +943,75 @@
     }
   ],
   "_已有评分对照": {
+    "ca:0xe7f2fd9c17ec5488358d41b44e5526f748e0063a": {
+      "score": 31,
+      "verdict": "不碰",
+      "comment": "没有项目只有名字：官网、推特、团队全都查不到，池子只有 $20K，同名 WATT 至少三个——不能买。"
+    },
     "kw:1234567890123456789": {
       "score": 60,
       "verdict": "观察",
       "comment": "示例：观察为主"
     },
+    "ca:0x342e41d710b7e03a18cbe0feadb356884a673a0f": {
+      "score": 38,
+      "verdict": "不碰",
+      "comment": "1 小时暴跌 73%，市值只剩约 $5K，池子不到 $5K——基本归零，不能买。"
+    },
+    "ca:0xadc00e1fa7f44d8cba1a6916bd779a72f2a724e5": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "空壳一个，产品、团队、官网社媒什么都查不到。"
+    },
+    "ca:vicewireowxwmrrfgmwmpp1ffdb8jm8pzzchvj9dvg6": {
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "游戏根本不存在，只是借 GTA VI 的名字讲故事，没有 Rockstar 任何背书。"
+    },
+    "ca:0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "靠一句“持币送合约持仓”喊单，兑付证据一个没有。"
+    },
+    "kw:2125974103207084045": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "标的：币已死——市值剩 $4,838，24h 成交 $240，没市场了。"
+    },
+    "kw:2125956902630920471": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "标的：没有币；玩法：券商开户广告，不是新玩法。"
+    },
+    "kw:2125931599879684424": {
+      "score": 35,
+      "verdict": "不碰",
+      "comment": "标的：没有币可以买；玩法：网友骂人的梗，不是新玩法。"
+    },
     "kw:2125923775828971779": {
       "score": 58,
       "verdict": "不碰",
       "comment": "只看不买：疑点都没说清，现在不是买点。"
+    },
+    "kw:2125786247855780139": {
+      "score": 25,
+      "verdict": "不碰",
+      "comment": "标的：没有币，没有入口；玩法：讲硅谷思想的长文，不是新玩法。"
+    },
+    "ca:0x4643d8eaa4adc2ce361331b831ea6335742a29a1": {
+      "score": 44,
+      "verdict": "不碰",
+      "comment": "官网 hagitrade.xyz 可打开、推特 @hagitrade 已列出，但产品、团队、庄家信息仍未核实，无法确认是真项目。"
+    },
+    "ca:0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f": {
+      "score": 42,
+      "verdict": "不碰",
+      "comment": "税：顶部 2%/2%，安全栏却写 0%，对不上。庄家：开发手里没留仓，也没看到回购；第 1 名现仅 0.64%，前 10 合计 24.28%，筹码比之前更分散。团队：推特上找不到人，没有实名。隐藏点：官网能打开，产品具体功能未核实；钓鱼钱包占 41.7%；开发 10M 枚持仓如何归零未核实；开发的资金来源钱包与 POLE 开发为同一地址，两个开发背后是同一出资方。"
+    },
+    "ca:0x5576916a6a2cc04793ea82dbc4c526ac72e819de": {
+      "score": 25,
+      "verdict": "不碰",
+      "comment": "空壳一个，产品、团队、官网社媒什么都查不到。"
     },
     "kw:2126967901982962048": {
       "score": 59,
@@ -963,15 +1023,50 @@
       "verdict": "不碰",
       "comment": "只看不买：先看它能不能跑出一个大项目再说。"
     },
+    "kw:2126960052183380179": {
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "标的：没币；玩法：只是说想建一层，没产品、没动手，不是新玩法。"
+    },
+    "kw:2126952678366584906": {
+      "score": 44,
+      "verdict": "不碰",
+      "comment": "玩法：还是 Sidoor，反 KOL 发射台，已上线，产品是真的；团队：找不到真人，全匿名；隐藏点：Terminal 已向公众开放；社区在庆祝约 1.4 万美元回购；作者自称 15-30 万建仓到 137 万，无法核实，别当成实锤；标的：已有币。"
+    },
+    "kw:2126945597341192541": {
+      "score": 38,
+      "verdict": "不碰",
+      "comment": "标的：没有币；玩法：信号群聚合推广，不是新玩法。"
+    },
     "ca:0x49c08c6bb912f512a467a2973fb93cb2c91436de": {
       "score": 52,
       "verdict": "不碰",
       "comment": "不碰：核心的人已经走了，剩下的筹码没人兜底，现在买等于给别人接盘。"
     },
+    "kw:2126985848805884114": {
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "标的：没有新币；玩法：行业数据推文，提到的都是老项目和产品更新，不是新玩法。"
+    },
+    "kw:2126972126619992142": {
+      "score": 35,
+      "verdict": "不碰",
+      "comment": "标的：池子都查不到，没法买；玩法：承诺的 burn 收费一分钱没兑现，开发自己 0 买入。"
+    },
+    "ca:0xfd2af9a725c049d304701f4f5e7a84d9b9f79b42": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "池子快干了，卖都卖不出去，接盘就是接最后一棒。"
+    },
     "kw:2126989983081009203": {
       "score": 55,
       "verdict": "不碰",
       "comment": "不碰：链是真的，但现在没法下手。"
+    },
+    "kw:2126944824398139416": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "标的：没有币可买；玩法：倒卖 Claude 账号的套利，不是新玩法，封号就归零。"
     },
     "kw:2126922285579907359": {
       "score": 55,
@@ -982,6 +1077,11 @@
       "score": 55,
       "verdict": "不碰",
       "comment": "不碰：技术是真的，但现在没法下手。"
+    },
+    "kw:2126808913244827841": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "币已上线但市值只剩约 $2K，金库至今 0 动作，上线即哑火。"
     },
     "kw:2126762393309233457": {
       "score": 50,
@@ -1003,35 +1103,690 @@
       "verdict": "不碰",
       "comment": "不碰：连官方渠道都没有，没法信。"
     },
+    "kw:2126701794235752566": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "标的：没有币；玩法：Finch 的 Agent 合集推广，不是新玩法。"
+    },
     "kw:2126696685862871113": {
       "score": 54,
       "verdict": "不碰",
       "comment": "不碰：税这么重，这种币拿不住。"
+    },
+    "kw:2126667458669146215": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "标的：只说 $O 新高、要出个 $99M 的币，没给 CA，没法核实；玩法：发射台不是新模式，没新东西。"
     },
     "kw:2126661060728168510": {
       "score": 52,
       "verdict": "不碰",
       "comment": "不碰：真币已经冷了，假币又能直接吞钱，现在进去分不清真假、也等不到热度回来。"
     },
+    "kw:2126657965327327555": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "标的：没有币、没有可买的标的；玩法：只是在聊想法和在做的替代品，不是新玩法。"
+    },
+    "kw:2126644815555383364": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "标的：没有币；玩法：Vitalik 的长文观点，不是新玩法。"
+    },
+    "ca:0x9f673757a92727ff8cb0bec1e698ad17d71c65af": {
+      "score": 49,
+      "verdict": "不碰",
+      "comment": "近 1 小时净流出约 -$1.9K（买入 $123、卖出 $2K）。"
+    },
+    "ca:fkr3yzrnvfxvyrjadlotjkhpdrx6jtptvp8k347y2nab": {
+      "score": 35,
+      "verdict": "不碰",
+      "comment": "开发与早期买家已全部清仓，反弹后又从 $246K 跌到约 $29K，近 1 小时零成交，池子基本归零，仍不碰。"
+    },
+    "kw:2127013254849577064": {
+      "score": 46,
+      "verdict": "不碰",
+      "comment": "标的：没有币可买；玩法：十年永续合约史回顾文章，老话题，不是新玩法。"
+    },
+    "kw:2127016741012484403": {
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "标的：没有币可买——线下展览，无代币、无发行；玩法：全国首个meme博物馆+招财猫阿福，线下出圈是真，但链上无动作。"
+    },
     "ca:avvxpcvph4ptj5urfhetpkdzyh8o4uw7cawua2mk8hft": {
       "score": 57,
       "verdict": "不碰",
       "comment": "不碰：卖压没停，等企稳再看。"
+    },
+    "ca:e2evwnggkt6uhueqpyexkhbkauvttvesemohnrzngsc6": {
+      "score": 44,
+      "verdict": "不碰",
+      "comment": "市值仅 $26K 且 1 小时暴涨 73%，纯跟风盘无独立产品"
+    },
+    "ca:3rcsne9ma7bunqvwafz6tqofmrberevhv5o6rengdoom": {
+      "score": 28,
+      "verdict": "不碰",
+      "comment": "24h 已跌 80%，纯喊单 meme 无产品"
+    },
+    "ca:2pkrlvnkzmpf2oyw2mt9faqlrdvn7vmj9c8ihip9fkoh": {
+      "score": 24,
+      "verdict": "不碰",
+      "comment": "24h 跌 92% 接近归零，纯喊单 meme 无产品"
+    },
+    "ca:5eahmbnxhqg9apsfhzxsbtbshwmfcwxx68e7sfm3jupx": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "24h 仅 7 笔成交、基本没有流动性，无法交易"
+    },
+    "ca:gzj1gmy3yttevn1dxoyvyw3jtdrl7ddbnud99kam9nyk": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "单一地址持仓 95.4%，筹码高度集中，随时可砸盘"
+    },
+    "ca:pvaumusdgcaflwuzt3cxgyxu6duexdtp6yu6wd5gnvs": {
+      "score": 17,
+      "verdict": "不碰",
+      "comment": "24h 仅 30 笔成交，基本没有流动性"
+    },
+    "ca:4mm3x5ps3pg2hwwxz4zksx31upgfoxbamsunzia7jtqd": {
+      "score": 24,
+      "verdict": "不碰",
+      "comment": "市值仅 $2K 的纯喊单 meme，无产品无团队信息"
+    },
+    "ca:es5mzwsgez5hkqg8ge1e8j1zbb5zbiehncxat96qv5dj": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "市值仅 $2K、纯喊单 meme，无产品"
+    },
+    "ca:3qcsnnkbnbxtmnlp9wwwleghpfps4zkko7fvtgdkblue": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "市值仅 $2K 的纯喊单 meme"
+    },
+    "ca:5zf6xu9xdb7qfg37zjrj7s7udwvjjhgliodrcjvvawdv": {
+      "score": 21,
+      "verdict": "不碰",
+      "comment": "市值仅 $2K 的纯喊单 meme"
+    },
+    "ca:hmqeojggetcj3bvxmyruleocmj4lgynhjzvmrjywxugo": {
+      "score": 16,
+      "verdict": "不碰",
+      "comment": "24h 仅 47 笔成交，基本没有流动性"
+    },
+    "ca:93bcfvcxgczymmh8ninzi8cjlv1h5hsq1czx7uxfpawl": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "同名 PAWL 已有多个币，市值仅 $2K 的纯喊单 meme"
+    },
+    "ca:266edyjadt8zrnlkzvmmk2krpc3anbvmyjthv5yqzfg3": {
+      "score": 16,
+      "verdict": "不碰",
+      "comment": "无产品无官网无社交账号的 meme"
+    },
+    "ca:9phbllre556rxkdueqewvgtfrffqhqhkpg4xqzxnpcv9": {
+      "score": 19,
+      "verdict": "不碰",
+      "comment": "24h 跌 51%，纯喊单 meme 无产品"
+    },
+    "ca:bdu7ocnbb9kldvkabw9ajpqss44r7q2novltdecaart": {
+      "score": 21,
+      "verdict": "不碰",
+      "comment": "市值仅 $2K 的纯喊单 meme，所谓网站未核实"
+    },
+    "ca:edeospywx9q68zugjrvatk7p85czfmnulv8dngwk1z9r": {
+      "score": 16,
+      "verdict": "不碰",
+      "comment": "24h 仅 45 笔成交，基本没有流动性"
+    },
+    "ca:cityca4aqspmrzccnodpy9khrc3fzdwhzwt5smx7h2zq": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "市值仅 $2K 的纯喊单 meme，无产品"
+    },
+    "ca:stufwpaw8yhep4ccpbyjqpc7jjxnaa9vydy6blgqkqh": {
+      "score": 15,
+      "verdict": "不碰",
+      "comment": "24h 仅 29 笔成交，基本没有流动性"
+    },
+    "ca:5bpxmml6xiqv7uxrb5zprmra7x3v2d6kmfxmmmgbbz3e": {
+      "score": 22,
+      "verdict": "不碰",
+      "comment": "市值仅 $2K 的纯喊单 meme，无产品"
+    },
+    "ca:mono8rz95ysht4fauhhpzgu2dy2zmrq7xoog7ghgu3t": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "24h 跌 95% 接近归零，纯喊单 meme"
+    },
+    "ca:gqzsep7ff2j4mmsnfgrql8ugksdbzvng3w7du8vvlh4w": {
+      "score": 19,
+      "verdict": "不碰",
+      "comment": "24h 跌 96% 接近归零，且与另一同名 Cashr 撞名"
+    },
+    "ca:neardswawshb7tpbjsscfx5kt9qlpuc9kgoadspakzz": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "无市值与成交额数据，无法核实池子真实规模"
+    },
+    "ca:6lngszrftsho7lnd522vpfkjtzswczz6x3s46qupmkid": {
+      "score": 17,
+      "verdict": "不碰",
+      "comment": "无市值与成交额数据，24h 仅 79 笔成交"
+    },
+    "ca:8fgtyf6yt1m9dtppwdmgsgaazn39dfn382dvmedv7glr": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "Dexscreener 上查不到交易池，无法交易"
+    },
+    "ca:4m9fkcety6st9kk9teacvxnb1bcz3qy3rzeeaqzngmew": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "Dexscreener 上查不到交易池，无法交易"
+    },
+    "ca:2xzeohzmf8ca4eaasd5kti2gzei3a652vq9bn8fifqpg": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "Dexscreener 上查不到交易池，无法交易"
+    },
+    "ca:8jjwmdjfwirfgzqozfymgbrackxskvp6zhbj266floor": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "Dexscreener 上查不到交易池，无法交易"
+    },
+    "ca:9tmlpawcjzzigccqk8f4iavxi9rmro8evflv3yt3msxp": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "Dexscreener 上查不到交易池，无法交易"
     },
     "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod": {
       "score": 56,
       "verdict": "不碰",
       "comment": "不碰：开发已经清仓离场，剩下的只是散户互割。"
     },
+    "ca:57rlrpyjfjqtqsmpujpmlcoh3xffysx5dklnrjouiahm": {
+      "score": 35,
+      "verdict": "不碰",
+      "comment": "无官网、无社媒、无产品，纯喊单meme。"
+    },
+    "ca:47p6y81cvucqfyguhhrjmyvphufkmtttyukxapb5ec1e": {
+      "score": 37,
+      "verdict": "不碰",
+      "comment": "只有官网推特壳子、无产品，所谓20%锁定未核实。"
+    },
+    "ca:dvavurcsl9h82jwpqfern5xuitgcvmtft56vhclkanza": {
+      "score": 31,
+      "verdict": "不碰",
+      "comment": "连喊单者自己都在质疑CA真假，无官网无社媒，纯meme。"
+    },
+    "ca:bwqtsfqvxhtqqzs9fospk85txlv11gsrk2zigsld8spl": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "无官网无社媒无产品，纯喊单meme。"
+    },
+    "ca:4yhyztjkqwwqt8qgky39vj5pebutauxpxawytp85cduc": {
+      "score": 27,
+      "verdict": "不碰",
+      "comment": "市值仅两千美元的纯喊单猫meme，无产品无官网。"
+    },
+    "ca:72anxpbh3ar9d7sawc91gcxtp38enu5yhugbzaa12w8x": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "所谓交易费奖励无从核实，无官网无社媒，纯meme。"
+    },
+    "ca:73z1hyritmx4xikpggmvocjjdnpntymvgzhrokwxsale": {
+      "score": 28,
+      "verdict": "不碰",
+      "comment": "只有一句“赌一把”的喊单，无产品无官网。"
+    },
+    "ca:dceskk5d59grgz2ajhtgf7ls5jrxjjzjhqmvutiuouj5": {
+      "score": 31,
+      "verdict": "不碰",
+      "comment": "所谓链上收益承诺只是喊单文案，无官网无产品可核实。"
+    },
+    "ca:688884udemaxnfdadmfswgh2a9hef7k1smn8tcbe6ygk": {
+      "score": 25,
+      "verdict": "不碰",
+      "comment": "无任何信息，只有一句“me fr”的喊单，纯空气meme。"
+    },
+    "ca:ec9u9wsuy9ckrkmx2krhjmpwpvfh9roovcou9tqm4mfg": {
+      "score": 24,
+      "verdict": "不碰",
+      "comment": "付费推广的Elon蹭热meme，无产品无官网。"
+    },
+    "ca:laerybg9mknc2jb1bupk1y6rlk5hxlmpptmp16mhprk": {
+      "score": 23,
+      "verdict": "不碰",
+      "comment": "只有“哈哈”一句喊单，无产品无官网，成交极少。"
+    },
+    "ca:hridnswhf96jpxoskacyb61zd417abscudgkwsq3z5tf": {
+      "score": 24,
+      "verdict": "不碰",
+      "comment": "只有“感觉不一样”一句喊单，无产品无官网。"
+    },
+    "ca:zitrdzembs2gd3scwmuuhstxwhksxw6usapgfqo1wza": {
+      "score": 22,
+      "verdict": "不碰",
+      "comment": "只有名字一个词的喊单，无产品无官网。"
+    },
+    "ca:fmerimq4ysfmdkkx2a5mnmmgbllrn98t6mhvhirqa1k6": {
+      "score": 22,
+      "verdict": "不碰",
+      "comment": "只有“可能行得通”一句喊单，基本没有成交。"
+    },
+    "ca:8fcgzdfpvcyhzem6pbnz8pk2sdrd2v9j1sp5jzxiztcg": {
+      "score": 26,
+      "verdict": "不碰",
+      "comment": "喊单者自己都说已经凉了，无产品无官网。"
+    },
+    "ca:anon6lk588wynnnvpr7ygbwfoxy4lryaqe1wmsm6jjgx": {
+      "score": 28,
+      "verdict": "不碰",
+      "comment": "匿名梗meme，无产品无官网，叙事就是匿名本身。"
+    },
+    "ca:cityqbf3ddererygrrpvdsuzk1ccyq7cr3h45kvwrxy": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "刚上线十几分钟的新盘，RugCheck显示单一持有人占99.9%，无官网无产品。"
+    },
+    "ca:6xjxfpmuxxjhfahwrtzkjpad73vfy4ebfnnd6nnlfbzx": {
+      "score": 25,
+      "verdict": "不碰",
+      "comment": "只有“艺术币”三个字的喊单，无产品无官网。"
+    },
+    "ca:hapvbtcrjpuroqex8atdmbsoe5avla3qfpk1f9xqotzg": {
+      "score": 21,
+      "verdict": "不碰",
+      "comment": "只有“Huge”一个词的喊单，基本没有成交。"
+    },
+    "ca:54gjvsrmqxpbcqeis8xqhexzk7gspj37h25neyhvvmtz": {
+      "score": 28,
+      "verdict": "不碰",
+      "comment": "RugCheck显示最大持有人占37%且LP未锁定，所谓奖励翻倍只是喊单文案。"
+    },
+    "ca:3pgzftexhksa8qqmxacjx7w2satyubmog1wwnx7kff5f": {
+      "score": 24,
+      "verdict": "不碰",
+      "comment": "只有一个推特帖子链接、无官网无产品，纯怀旧meme。"
+    },
+    "ca:anonscscqofr81zp6uc3ffbfabwstxxxrkpdd9gekmmg": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "Dexscreener上查不到市值与成交，所谓网站与X均无链接可核实。"
+    },
+    "ca:bidfcti6nbzfvfzq6ez9mukqpfujchsbxg5wqmjusync": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "Dexscreener上查不到市值与成交，只有一句“克劳迪亚开发者？”的猜测。"
+    },
+    "ca:8a9pqdjcljxym1l8pp4qpgk2v37uvfknwagv3nadu2mp": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "Dexscreener上查不到交易池，无法买卖。"
+    },
+    "ca:3bug2wz3spmurxl5wsevic9x4ag9lkzn8n5vkkijtlny": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "Dexscreener上查不到交易池，所谓官方CA无从核实。"
+    },
+    "ca:aqh3btvhip98ha8kvwh9an211dlgdbocxffcpcpcashr": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "Dexscreener上查不到交易池，无法买卖。"
+    },
+    "ca:apxdrnv3igpr3bkrhqxtg6ituhwydcvrnunkwbrqelmt": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "Dexscreener上查不到交易池，所谓启动平台无从核实。"
+    },
+    "ca:3lfdkgdng4qpennvcw1nk63xetwn8btb5rvug8ght3qi": {
+      "score": 15,
+      "verdict": "不碰",
+      "comment": "Dexscreener上查不到交易池，无法买卖。"
+    },
+    "ca:gpqw7afgghj7x3etz4p6mwdkg7eed4pjeqyvb5nshidd": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "池子只剩0.02美元，基本无法卖出"
+    },
+    "ca:diaxhgydtdupwkwn2dgnskwzg2nnhdwhhbyngsshf1wq": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "纯喊单meme，无官网无社媒，产品未核实"
+    },
+    "ca:jj3h3zz7mvqru5eztdzk67yzt78agj3vylonpcksokb": {
+      "score": 26,
+      "verdict": "不碰",
+      "comment": "蹭马斯克推文的纯meme，无官网无社媒"
+    },
+    "ca:h8ly9ihcwemc4dnq4fyymkgo8x9y1mks9macb4123hdc": {
+      "score": 24,
+      "verdict": "不碰",
+      "comment": "24小时跌91%，只剩2千多美元市值，基本归零"
+    },
+    "ca:1ykdr9qcv6mrq8wgrwdx8qdfqfth2sragyqxxz9qcd": {
+      "score": 28,
+      "verdict": "不碰",
+      "comment": "市值仅2千美元，所谓“上次亿级”开发者说法未核实"
+    },
+    "ca:5et9t7engvnisvonkeery4cqdpynqokemwfr3jxi3woy": {
+      "score": 25,
+      "verdict": "不碰",
+      "comment": "无官网无社媒的纯喊单meme，24小时跌35%"
+    },
+    "ca:flkejst1xesrgsylhzuwysikztmslgeykhbebpwm4lzu": {
+      "score": 22,
+      "verdict": "不碰",
+      "comment": "市值仅2千美元、无官网无社媒的纯喊单meme"
+    },
+    "ca:5mffrrqbacapgdwvvjfm3h1wnqhoaltrehktxs3feagb": {
+      "score": 24,
+      "verdict": "不碰",
+      "comment": "市值仅2千美元的纯喊单meme，产品未核实"
+    },
+    "ca:kqpa5xcjcau5zbzjvqvy5nybzynbqgxk3y333eckfun": {
+      "score": 22,
+      "verdict": "不碰",
+      "comment": "无官网无社媒、市值仅2千美元的纯喊单meme"
+    },
+    "ca:7oibt8gdxwkyxgmgtqtqwc77dcto4r9jw5bexkkzh76t": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "市值仅2千美元、无任何官网社媒的纯喊单meme"
+    },
+    "ca:mln5e1ndthujgku5t5jghtbme5qleey3qhyg9pyzxef": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "24小时成交仅4千美元，基本没有交易"
+    },
+    "ca:bradtxbr5wgstqrnlu54zvezfkdsz54sxnghq1ezsgx": {
+      "score": 22,
+      "verdict": "不碰",
+      "comment": "24小时跌49%、市值仅2千美元的纯喊单meme"
+    },
+    "ca:sen9djumfqwepxpun4c9jesngyulrl4ehrsgsmatxyl": {
+      "score": 16,
+      "verdict": "不碰",
+      "comment": "24小时成交仅2千6百美元，基本没有交易"
+    },
+    "ca:uzyerwax5dkirqudli6grmcukfw9g6nimond6t4mpyc": {
+      "score": 16,
+      "verdict": "不碰",
+      "comment": "24小时成交仅2千2百美元，基本没有交易"
+    },
+    "ca:oseehunar6drdczcawvmjzszkoi4kebcseh5h6x6kud": {
+      "score": 15,
+      "verdict": "不碰",
+      "comment": "一条青蛙表情就是全部内容，24小时成交仅2千6百美元"
+    },
+    "ca:5sqqpktfwhbtfez6p1wkhbeshmqxqqr1eb868bdrnqej": {
+      "score": 17,
+      "verdict": "不碰",
+      "comment": "24小时成交仅4千美元、市值仅2千美元的纯喊单meme"
+    },
+    "ca:xlsxixescmatfxik6zfr4nbouxyav1zuuyj4uxjfcdq": {
+      "score": 23,
+      "verdict": "不碰",
+      "comment": "无官网无社媒、市值仅2千美元的纯喊单meme"
+    },
+    "ca:3bocapaysqqwwpa9a2xtweeetuu9rdasnxenjtmuq3dl": {
+      "score": 24,
+      "verdict": "不碰",
+      "comment": "所谓交易终端无官网无社媒可核实，市值仅2千美元"
+    },
+    "ca:5ak7a3lnqgxva7rlrwg3sepdjvlhorddwjgpxk5fppxn": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "24小时跌94%，只剩不到2千美元市值，基本归零"
+    },
+    "ca:duqf15ttmz2wvdpg2pqqfrgkrg9ymcc84mjhphtno2a2": {
+      "score": 22,
+      "verdict": "不碰",
+      "comment": "24小时跌95%、市值仅1千5百美元，基本归零"
+    },
+    "ca:9ttpwerxuwomwf9by2a7ftm4b5pgbzcokyjl85vhdoor": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "RugCheck报流动性为0美元，池子已空"
+    },
+    "ca:4blscjqcmzgprg3gkhxurqq8dglqsnkbzy5s7lym8gej": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "无真实官网、无市值无成交数据可核实，纯蹭名meme"
+    },
+    "ca:2a68crvkhafhtzk3ov1rcfbhysfbhdlcm1rlysvvbhcj": {
+      "score": 21,
+      "verdict": "不碰",
+      "comment": "无市值无成交数据可核实，所谓名人赠送说法未核实"
+    },
+    "ca:2hz15rudktwceurwzzktrerck4qqziq2qbrkejkdfab1": {
+      "score": 22,
+      "verdict": "不碰",
+      "comment": "Dexscreener上找不到可交易池子，买不到"
+    },
+    "ca:cbzqm16ydzadshq4apq9rfxkjcb7zybgvc8irjearmlz": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "Dexscreener上找不到可交易池子，买不到"
+    },
+    "ca:crakes4jae9t8wwk6luogg5zkf2bnczdju5dmryfosm2": {
+      "score": 17,
+      "verdict": "不碰",
+      "comment": "Dexscreener上找不到可交易池子，买不到"
+    },
+    "ca:gp3ea73e27rhwnatt7me6mvcuabqkgkwowcscsgwjepa": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "Dexscreener上找不到可交易池子，买不到"
+    },
+    "ca:ikzec5dzkrcxx8j626aqwhqcrrtz4rfnsmvfd2spxmr": {
+      "score": 27,
+      "verdict": "不碰",
+      "comment": "池子已干、1 小时零成交，市值只剩约 $3.5K，隐私叙事无任何可验证产品。"
+    },
+    "ca:9kojwfzevfyjzr5ezctosyjbyh1hwcg5udtuyndfg8q3": {
+      "score": 36,
+      "verdict": "不碰",
+      "comment": "纯政治meme无产品无官网，市值仅4千美元"
+    },
+    "ca:3hztx1f8ixgszrv9a1e3fxj1gabyotw4zjiubsuudcty": {
+      "score": 28,
+      "verdict": "不碰",
+      "comment": "市值仅3千美元、成交萎缩的无产品meme"
+    },
+    "ca:8jussrzwr1f373spmbspkpzgb7lgbhbqnnerhxq7bthb": {
+      "score": 31,
+      "verdict": "不碰",
+      "comment": "市值仅2千美元、无官网无社媒的纯喊单meme"
+    },
+    "ca:6m2r2sirr8wsyjgywbvcbsazissqyhvcphyqkg5q9yuz": {
+      "score": 35,
+      "verdict": "不碰",
+      "comment": "市值仅2千美元，KOL竞猜玩法无任何可验证落地"
+    },
+    "ca:aydwxabdqahf1vw1cxfgpabl4mgzyeruycun3bjgy14e": {
+      "score": 33,
+      "verdict": "不碰",
+      "comment": "市值仅2千美元，除“Dex paid”外无任何产品信息"
+    },
+    "ca:flke14xjkagcknhvz9kizgoevaxycmnjirvjndwjtqad": {
+      "score": 31,
+      "verdict": "不碰",
+      "comment": "市值仅2千美元的纯喊单meme，无产品无官网"
+    },
+    "ca:62wklglegdx1bmdgvv6ljihefuuguheypw7c9u6flvmk": {
+      "score": 21,
+      "verdict": "不碰",
+      "comment": "第一持有人占99.21%，筹码完全集中，随时可砸盘"
+    },
+    "ca:9hrto9qsmpaxw4be9mpmgrqvnd6uts59hxcvlx8rblox": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "刚上线1小时的无信息meme，24h成交全在1小时内"
+    },
+    "ca:7xpneqmpwwkw5w8wmsxcn51s9442t9mphfcdbn4p7u9e": {
+      "score": 25,
+      "verdict": "不碰",
+      "comment": "市值2千美元、24h成交仅5千美元，基本没人交易"
+    },
+    "ca:stou3bkhelsxfcqj7lw15x7njkurvujdrrokywn9eut": {
+      "score": 24,
+      "verdict": "不碰",
+      "comment": "市值2千美元、24h仅88笔交易，基本无人问津"
+    },
+    "ca:fp9dh4rkl7t2vsxpn3xz7q5vp7mqqjdbg2kp1h3etzp2": {
+      "score": 25,
+      "verdict": "不碰",
+      "comment": "市值2千美元、卖多买少的无产品meme"
+    },
+    "ca:truhk2zqnvwr4yi2iqv6jwonvag7sj4wkkti2pjwrt5": {
+      "score": 24,
+      "verdict": "不碰",
+      "comment": "市值2千美元、24h仅112笔交易且跌17%，无人接盘"
+    },
+    "ca:bwspcycbhnk1svykcre33fnnkxr4jezgve38vmnvoooo": {
+      "score": 28,
+      "verdict": "不碰",
+      "comment": "市值仅 $2K、无产品无官网无社媒的 meme"
+    },
+    "ca:fuggz1sx8sqpcncdceuepzkbywgflodpjsnxqhvwwhfj": {
+      "score": 29,
+      "verdict": "不碰",
+      "comment": "市值2千美元的纯梗meme，无产品无官网"
+    },
+    "ca:cmbzie3f7x1ucmmaunpyfvysnwpa4sk75pahf4pw3n4f": {
+      "score": 32,
+      "verdict": "不碰",
+      "comment": "24h跌38%的青蛙meme，无产品无官网"
+    },
+    "ca:fs88bnnrppefnnr4gv6d4wr6lz5wh3u3vsnfbbghrift": {
+      "score": 14,
+      "verdict": "不碰",
+      "comment": "仅3个持有人、第一持有人占100%，池子几乎为零"
+    },
+    "ca:7ffqhyf5gecctfojdv5pe5m6wmdnzkeqdtrv8qampack": {
+      "score": 29,
+      "verdict": "不碰",
+      "comment": "市值2千美元的纯喊单meme，无产品无官网"
+    },
+    "ca:xtmeyjjrszannvmigyu8t5zzhcrf7wzctekyefpsolo": {
+      "score": 27,
+      "verdict": "不碰",
+      "comment": "24h暴跌94%的归零边缘币，池子仅1.6千美元"
+    },
+    "ca:fcmrzxopg78tjem4kq66jqj8yjfdsamwnet83fexvuqk": {
+      "score": 26,
+      "verdict": "不碰",
+      "comment": "24h暴跌95%的归零边缘币，池子仅2.6千美元"
+    },
+    "ca:8gtgdshohayfsuazgevas2i7zgm3w537drgtovabvm6u": {
+      "score": 36,
+      "verdict": "不碰",
+      "comment": "第一持有人占31.4%、24h跌43%，产品真实性未核实"
+    },
+    "ca:4wmhvjbevngsiwnfmuu353bsekdkfhcthfkmzzjxed3f": {
+      "score": 25,
+      "verdict": "不碰",
+      "comment": "无市值无成交数据的纯喊单meme，什么信息都没有"
+    },
+    "ca:dh9wujpmgldvahq6d3nagrark98afcbozhns8nncnlbv": {
+      "score": 20,
+      "verdict": "不碰",
+      "comment": "Dexscreener上查不到交易池，无法交易"
+    },
+    "ca:httzm1kkvs9tq1i1th9crnjwzy7bvgxgarrn4ku9rray": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "Dexscreener上查不到交易池，无法交易"
+    },
+    "ca:aadx77rhvcimkzh26pfzznwv37sm3skbt8yyoauheg4r": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "Dexscreener上查不到交易池，无法交易"
+    },
+    "ca:9sierdwh8gikfuhummntwxnk6zzehckmpeqohq57oskb": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "Dexscreener上查不到交易池，无法交易"
+    },
+    "ca:giupeeh93e5j5gqvgjb8v6rkx1guapr7zu2easpptx9q": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "Dexscreener上查不到交易池，无法交易"
+    },
     "kw:2127023466243363319": {
       "score": 54,
       "verdict": "不碰",
       "comment": "不碰：没有代币、没有发币计划，根本没东西可买。"
     },
+    "ca:godscqtvgxk42bk5obvzbqhyurbzv6rthrxuaem3x61o": {
+      "score": 24,
+      "verdict": "不碰",
+      "comment": "池子已干、1 小时零成交，市值只剩约 $2K，开发团队早已清仓走人。"
+    },
+    "ca:gghddwzhtjx41qk546vyy3tawyd7yx8vzlaqexasnear": {
+      "score": 29,
+      "verdict": "不碰",
+      "comment": "创建者已清仓走人，池子流动性只剩 $66，近 5 分钟卖单是买单两倍——没人接盘的空壳。"
+    },
+    "ca:bwduqpz3psxszh4j6gyzv13maefvvcxrvysuxfhuv5sm": {
+      "score": 27,
+      "verdict": "不碰",
+      "comment": "无产品、无描述、无社交，115 个持有人、流动性仅 $2K，Dexscreener 都搜不到这个池子——纯喊单空气币。"
+    },
+    "kw:2127022451825778867": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "标的：无币可买，仅为带邀请码的链上雷达工具推广；玩法：新币/NFT 雷达聚合，老玩法，同类工具已很多。"
+    },
+    "ca:ayog8kfbcebpdcfvbe8jcjlnuh4xa4mv9gbbrm6rgvp": {
+      "score": 22,
+      "verdict": "不碰",
+      "comment": "创建者已清仓、5 分钟跌 77% 的纯口号 meme，无产品、无团队可找。"
+    },
+    "ca:zoodqbdxwjqqkp8j7wnunih1afxklvszh6d2jzmhdvy": {
+      "score": 28,
+      "verdict": "不碰",
+      "comment": "纯 meme，无产品无团队，上线几分钟市值腰斩过半。"
+    },
+    "ca:2qj8elty7xnpyav3oomktstyhvsjepqphjofx6tjufcg": {
+      "score": 28,
+      "verdict": "不碰",
+      "comment": "池子只剩 15 美元流动性，Dexscreener 查不到交易对，基本卖不出去。"
+    },
+    "kw:2127035909086360042": {
+      "score": 46,
+      "verdict": "不碰",
+      "comment": "标的：没有币可买——这是 Google 封号风险提醒，不是代币；玩法：Antigravity 接第三方工具触发封号是真风险，但不是新玩法、新资产发行。"
+    },
+    "ca:5qk3s8tfwyvsekzqmksdlp9hnf38yt85vy7zbdscwnbn": {
+      "score": 31,
+      "verdict": "不碰",
+      "comment": "解谜概念只有一条推文，无产品、无官网、无团队，刚上线即遭抛售。"
+    },
+    "ca:5fif6veegm3dkeh8wie5fkafrhfydchdffjv8lhaxl7n": {
+      "score": 28,
+      "verdict": "不碰",
+      "comment": "只有一句喊单，查不到交易对和任何产品信息，刚上线几分钟的空壳。"
+    },
+    "ca:nv1dsuhvyht3whuhntdf6xstjolmbn2liznduyyxygs": {
+      "score": 24,
+      "verdict": "不碰",
+      "comment": "上线几分钟就从约 $9,121 跌到约 $2,000，纯喊单壳子，无产品、无团队可查。"
+    },
     "kw:2127050021636121066": {
       "score": 56,
       "verdict": "不碰",
       "comment": "不碰：只是一次日常活动更新，带不来新买盘，交易也太冷了。"
+    },
+    "kw:2127053591810834677": {
+      "score": 47,
+      "verdict": "不碰",
+      "comment": "标的：Roscoe 已有币，1 小时内暴跌 91.7%，市值只剩约 $1.8K，纯 meme 空壳；玩法：老梗翻新，不是新玩法。"
+    },
+    "ca:2woxqtq8gwzwrvhetkypujghffufxnm4spdsg6uwyfox": {
+      "score": 31,
+      "verdict": "不碰",
+      "comment": "上线14分钟拉1961%后5分钟跌40%，纯拉盘出货，无产品无团队。"
     },
     "kw:2127057020645998772": {
       "score": 57,
@@ -1043,6 +1798,16 @@
       "verdict": "不碰",
       "comment": "不碰：产品还没兑现，币的真假都没法确认，现在买等于赌一个没影的东西。"
     },
+    "ca:0xea36af87df952fd4c9a05cd792d370909bbda8db": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "24h 成交仅 $179、近 1 小时零交易，基本无人交易；2025 年 7 月的老币，无产品、无新动向。"
+    },
+    "kw:2127082708119482739": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "标的：无币可买，只是印度传统公司塔塔回购旧闻，与加密无关；玩法：传统股权回购，不是新玩法。"
+    },
     "kw:2127089952684958061": {
       "score": 55,
       "verdict": "不碰",
@@ -1053,10 +1818,50 @@
       "verdict": "不碰",
       "comment": "不碰：等它证明归属能带来新需求再说。"
     },
+    "ca:0x7eb7765af4c83b7b76bb26ad5fa5eb3eec43ef45": {
+      "score": 49,
+      "verdict": "不碰",
+      "comment": "早期买家 61/70 已清仓，开发持仓 0% 且无回购，无人接盘"
+    },
+    "ca:0x597e37295e8ee74d55969def5007dd5afb3a6b2a": {
+      "score": 44,
+      "verdict": "不碰",
+      "comment": "不碰：底部没人托，等量回来再说。"
+    },
+    "ca:0x80683229ec30415e9e8007d6bcc25db60a3b8a69": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "上线约 2 小时即跌 98%、市值只剩约 $4.8K，池子基本归零。"
+    },
+    "ca:0x2bd43bc379b8e845fc075f9383ffdd652c1fb24c": {
+      "score": 34,
+      "verdict": "不碰",
+      "comment": "无产品、无团队可查的纯 meme，推文除了一句脏话外没有任何项目信息。"
+    },
+    "kw:2127111671575351686": {
+      "score": 24,
+      "verdict": "不碰",
+      "comment": "标的：无币可买，只是洛杉矶山火疏散新闻，关键词 burn 误触，与加密无关。"
+    },
     "kw:2127112262783770748": {
       "score": 50,
       "verdict": "不碰",
       "comment": "不碰：兑现的东西太少，撑不起现在这个买点。"
+    },
+    "ca:5ku8vp7kxxafcdiucgganqetuaqccadedd5cqfbaud4i": {
+      "score": 24,
+      "verdict": "不碰",
+      "comment": "上线15分钟后1小时内腰斩80%+，市值从$49K跌到约$6K、流动性只剩$4.3K，无官网、无推特、无产品，纯喊单盘崩了"
+    },
+    "ca:adymcuxf6webiz4gifuko2b5nleh1qnk6qgfg91xx4te": {
+      "score": 34,
+      "verdict": "不碰",
+      "comment": "上线半小时内从 $421K 一路跌到约 $47K、又腰斩一次，捆绑盘约 48%、开发 50M 持仓去向不明，纯喊单盘崩到底。"
+    },
+    "ca:0x48e3620e58300cfa34db5fa7132e875aa26549f9": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "税：顶部 2%/2%，审计栏却写 0%/0%，对不上。庄家：开发曾买入 210.2M 枚（占供应 21%）、0 卖出，持仓已归零、全部转出、去向未核实；前 9 名持有人剩余全部为 $0，早期大户基本清仓；宣称的 PoleBurner 回购销毁仍未见任何活动。团队：推特 @usepolemev 在，实名未核实。隐藏点：钓鱼钱包占 51.8%；协议收入 200K 的说法未核实；产品真实（MEV 密封拍卖+RPC 回扣）；开发的资金来源钱包与 CLOCKD 开发为同一地址，两个开发背后是同一出资方。"
     },
     "kw:2127144859219681584": {
       "score": 58,
@@ -1067,6 +1872,46 @@
       "score": 58,
       "verdict": "不碰",
       "comment": "不碰：机制未经审计、又没有买入路径，现在买等于盲买。"
+    },
+    "kw:2127163599965544905": {
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "标的：推文没给 CA，$USD 还没发（官网写 0xcomingsoon），没有币可买；玩法：作者自己写明部署后立刻卖掉开发钱包。"
+    },
+    "ca:0x8da3c25f3e09699024fc45cd1cae96d97b4b09e1": {
+      "score": 44,
+      "verdict": "不碰",
+      "comment": "开发与早期大户基本清仓出逃、无回购，只剩空壳价格。"
+    },
+    "kw:2127189544802160844": {
+      "score": 47,
+      "verdict": "不碰",
+      "comment": "标的：没有新币可买，只是 pump.fun 的费用与回购数据；隐藏点：移动端量涨 27.7%，回购反降 6% 至 $366 万，新增费用没进回购。"
+    },
+    "ca:0x0bac12a9e7ff67ab697b14c546a54e2f8624272b": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "dev持仓巨多，疑似阴谋盘——不能买。"
+    },
+    "ca:0x4ca45116bd1c26a803fbeae6101ab8aaa331375c": {
+      "score": 39,
+      "verdict": "不碰",
+      "comment": "与已评 PERP 同名混淆（西里尔字母 е），无产品、无团队信息——不能买。"
+    },
+    "kw:2127213528813564244": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "标的：无币可买，纯航空科技新闻，跟币圈不挂钩——没法等它到 70。"
+    },
+    "kw:2127217556775907377": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "标的：无币可买、无发币信号，纯潮玩 IP 品牌，跟币圈不挂钩——没法等它到 70。"
+    },
+    "kw:2127221846882087109": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "标的：无币可买、无发币信号，shortscut 本身已核实为纯 Web2 产品——没法等它到 70。"
     },
     "kw:2127234092567765025": {
       "score": 63,
@@ -1083,20 +1928,60 @@
       "verdict": "不碰",
       "comment": "不碰：回购承诺没有链上执行、团队匿名，动量降温时不接。"
     },
+    "kw:2127271491712774232": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "标的：无币可买——塔塔集团董事会上市与股权回购新闻，纯传统金融，与发币零关联；官网真实性：CNBC-TV18 报道属实，路透社等多家媒体同日证实。"
+    },
     "kw:2127287004643897378": {
       "score": 55,
       "verdict": "不碰",
       "comment": "不碰：没有代币、没有发币计划，等也等不出买点。"
+    },
+    "ca:0x44a384655de5fd1be8794314e15ed6621c0c9d84": {
+      "score": 46,
+      "verdict": "不碰",
+      "comment": "Hook 未审计且站点显示暂无真实放贷，团队匿名——概念是新的，产品还没落地。"
+    },
+    "kw:2127297795950612600": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "标的：有币但不能买——匿名团队，池子仅 $21K，所谓回购烧掉的量微不足道，噱头大于实质。"
+    },
+    "ca:0xfe01996ac68a3edca03156c6579b972865689e6d": {
+      "score": 47,
+      "verdict": "不碰",
+      "comment": "不碰——返还承诺与实际不符，产品几乎没人用。"
     },
     "kw:2127312756105941123": {
       "score": 68,
       "verdict": "观察",
       "comment": "只看不买：等 S2 回购落袋再说。"
     },
+    "kw:2127313368596058314": {
+      "score": 46,
+      "verdict": "不碰",
+      "comment": "标的：有币但不碰——1.2倍排队出局，靠后来者接盘兑付；团队：匿名自推。"
+    },
     "kw:2127320043494981697": {
       "score": 58,
       "verdict": "不碰",
       "comment": "币没发、叙事也在冷，等不到的预告不值得继续蹲。"
+    },
+    "kw:2127330279237026019": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "标的：无币可买，不碰。"
+    },
+    "kw:2127331525188268331": {
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "不碰：信息来源全缺失，无法判断发行方可信度。"
+    },
+    "kw:2127335996169589110": {
+      "score": 49,
+      "verdict": "不碰",
+      "comment": "不碰：缺乏可验证信息，无法确认发行方。"
     },
     "kw:2127340762492961096": {
       "score": 56,
@@ -1108,10 +1993,30 @@
       "verdict": "不碰",
       "comment": "不碰：回购引擎已停，等它重新转起来再看。"
     },
+    "kw:2127345582713008217": {
+      "score": 44,
+      "verdict": "不碰",
+      "comment": "不碰：团队完全匿名，主动权全在对方手里。"
+    },
     "kw:2127349393749905447": {
       "score": 50,
       "verdict": "不碰",
       "comment": "不碰：太早了，什么都还没证明。"
+    },
+    "kw:2127359359319765325": {
+      "score": 28,
+      "verdict": "不碰",
+      "comment": "标的：无币可买，纯新闻吉祥物，无代币计划，不碰；玩法是吉祥物 meme 老套路。"
+    },
+    "kw:2127360379902947553": {
+      "score": 44,
+      "verdict": "不碰",
+      "comment": "不碰：团队完全匿名，主动权全在对方手里。"
+    },
+    "kw:2127361806587036010": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "标的：无币可买，不碰。"
     },
     "kw:2127372087647969671": {
       "score": 55,
@@ -1138,6 +2043,11 @@
       "verdict": "不碰",
       "comment": "只看不买：看板是真的，但推文把榜单说大了，买点不在这里。"
     },
+    "kw:2127387851046404192": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "标的：买不到，所谓“官方人员相关”只有一句话、无法核实——不碰。"
+    },
     "kw:2127402419135156225": {
       "score": 56,
       "verdict": "不碰",
@@ -1157,6 +2067,21 @@
       "score": 58,
       "verdict": "不碰",
       "comment": "不碰：垫上跑不出赢家，先撤。"
+    },
+    "kw:2127424826612896071": {
+      "score": 35,
+      "verdict": "不碰",
+      "comment": "标的：无一处可验证，不碰。"
+    },
+    "kw:2127430070713377221": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "标的：老项目，MET 已于 2025-10-23 上线；没有可买的新东西，只看不买。"
+    },
+    "ca:97lownkb5chkagdq7buxqpxbmaqgvazfcqc6u8mvbckt": {
+      "score": 49,
+      "verdict": "不碰",
+      "comment": "不碰——团队、官网、'二启'说法均未核实，纯喊单新币。"
     },
     "kw:2127433200792432645": {
       "score": 67,
@@ -1183,6 +2108,11 @@
       "verdict": "不碰",
       "comment": "不碰：等它拿出一样实锤再说。"
     },
+    "kw:2127471523292131465": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "标的：无币可买，不碰——无代币、无发币计划、无链上功能。"
+    },
     "kw:2127484048440467663": {
       "score": 59,
       "verdict": "不碰",
@@ -1193,10 +2123,15 @@
       "verdict": "不碰",
       "comment": "不碰：量缩价跌还没见底，税与团队的雷一个没排，等它证明再说。"
     },
+    "kw:2127519323086270818": {
+      "score": 35,
+      "verdict": "不碰",
+      "comment": "标的：无币可买——纯 Web2 影视资讯，不上板。"
+    },
     "ca:0x21436b58f67724025a53c396f796dcd50c6d4f44": {
-      "score": 62,
-      "verdict": "观察",
-      "comment": "只看：冲高回落、庄未现身，不追。"
+      "score": 54,
+      "verdict": "不碰",
+      "comment": "不碰：量缩过半、早期买家跑光了。"
     },
     "kw:2127533845465493955": {
       "score": 64,
@@ -1208,10 +2143,20 @@
       "verdict": "不碰",
       "comment": "只看不追：现在进去就是接回落。"
     },
+    "kw:2127545390991864249": {
+      "score": 33,
+      "verdict": "不碰",
+      "comment": "不碰：人都走光了，只剩一个说法。"
+    },
     "ca:0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9": {
       "score": 52,
       "verdict": "不碰",
       "comment": "不碰——高点已过、底还没见到，只看不动。"
+    },
+    "ca:grxyjs9dzkapjkturnutqjqd2pg3gjjcjuvgfts5eonp": {
+      "score": 33,
+      "verdict": "不碰",
+      "comment": "LP 100% 未锁，池主可随时撤走流动性——不能买。"
     },
     "kw:2127578788943020281": {
       "score": 53,
@@ -1223,6 +2168,21 @@
       "verdict": "观察",
       "comment": "玩法：零费是真的，势头是冷的；标的：只看不买；团队：化名，有可验证工作记录，仍无实名。"
     },
+    "kw:2127581914202837241": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "标的：无币可买——没有官方 CA，仿盘之间没法选，不碰。"
+    },
+    "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d": {
+      "score": 37,
+      "verdict": "不碰",
+      "comment": "池子已死、筹码被单钱包控盘，买了卖不掉——不碰。"
+    },
+    "ca:0x57073bd51a4e260cd076bb64cf7a9ce3bbebc0d4": {
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "不碰：成交枯了，等量回来再说。"
+    },
     "ca:aiovvdvunmfxdmxxsncl3c8xeybcdnctb9xy9kyo1wb": {
       "score": 51,
       "verdict": "不碰",
@@ -1233,10 +2193,20 @@
       "verdict": "不碰",
       "comment": "税：顶栏 5%、审计栏 0%，对不上；庄家无已执行的回购或分红；团队实名未核实；只看不买。"
     },
+    "ca:0x5c390de2b2d3a2b47da636d84c699f2a53999209": {
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "不碰：成交已死，等量回来再说。"
+    },
     "kw:2127618230982439113": {
       "score": 59,
       "verdict": "不碰",
       "comment": "不碰：执行连续停摆，等它拿出实锤再说。"
+    },
+    "kw:2127631361863504302": {
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "标的：没有币可买——不碰，亏钱才挖矿，价值存疑。"
     },
     "kw:2127643867214184781": {
       "score": 54,
@@ -1248,20 +2218,60 @@
       "verdict": "不碰",
       "comment": "玩法：无新东西；团队：化名但有六年记录；隐藏点：官网已改名Pancake并迁到pancake.xyz；标的：有币可买。不碰。"
     },
+    "kw:2127651948472189237": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "标的：无币可买，不碰——无代币、无发币计划、无链上功能。"
+    },
     "kw:2127657116672675953": {
       "score": 59,
       "verdict": "不碰",
       "comment": "不碰：等销毁恢复再说。"
+    },
+    "kw:2127659325636444186": {
+      "score": 36,
+      "verdict": "不碰",
+      "comment": "标的：无币可买——不碰，没什么可等的。"
     },
     "kw:2127666411049005469": {
       "score": 54,
       "verdict": "不碰",
       "comment": "玩法：模式是真东西，但除头部几只外其余代币多为零成交；团队：完全匿名；隐藏点：持有人奖励累计仅 102.62 枚，分红池几乎没攒起来；标的：有币可买。只看不买。"
     },
+    "kw:2127671306581843972": {
+      "score": 37,
+      "verdict": "不碰",
+      "comment": "标的：无币可买——不碰，工具再好也轮不到买。"
+    },
     "kw:2127689904322982288": {
       "score": 63,
       "verdict": "观察",
       "comment": "玩法：Agent 自主发币是新方向，背书是真的；标的：无官方币可买，只看不买；团队：CEO 化名无实名。"
+    },
+    "ca:0xb3e8037e3e06db7f9366094584c91ce97fd39e22": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "不碰：早期钱跑光了，新钱也没进来，接不住。"
+    },
+    "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "不碰：等开播拿出实锤再说。"
+    },
+    "kw:2127704265921638647": {
+      "score": 36,
+      "verdict": "不碰",
+      "comment": "标的：无币可买、无新玩法，只是一组行业数据，不碰。"
+    },
+    "kw:2127710037095444884": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "标的：无币可买——只是交易所的折扣认购活动，不碰。"
+    },
+    "ca:0x5fefaff1b2a120097628dc26d54aaece750d0581": {
+      "score": 47,
+      "verdict": "不碰",
+      "comment": "不碰——早期买家前 23 名几乎全部清仓、DEV 已清仓，最早进场的人全走了。"
     },
     "kw:2127729260140101647": {
       "score": 61,
@@ -1277,6 +2287,11 @@
       "score": 69,
       "verdict": "观察",
       "comment": "只看不买——涨是涨了，托底的钱没跟上来。"
+    },
+    "kw:2127759308184228149": {
+      "score": 41,
+      "verdict": "不碰",
+      "comment": "标的：无新币可买——只是交易所的亏损挖矿营销活动，不碰。"
     },
     "ca:0x9275fb896b67f30c9467d7c76ec5f080253f481a": {
       "score": 58,
@@ -1297,6 +2312,11 @@
       "score": 55,
       "verdict": "不碰",
       "comment": "不碰——产品是真的，但无币可买，只能等。"
+    },
+    "ca:0x0e0daf3ad9810d5b9de09086768dab6abfb119f4": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "不碰：验不了底的盘，跌着接就是赌运气。"
     }
   }
 }
