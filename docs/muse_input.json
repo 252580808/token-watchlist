@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 21:25:32",
+  "generated": "2026-12-01 21:30:15",
   "ca_list": [
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
@@ -2206,6 +2206,11 @@
       "score": 52,
       "verdict": "不碰",
       "comment": "不碰：现在进去就是接盘，别碰。"
+    },
+    "ca:0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215": {
+      "score": 62,
+      "verdict": "观察",
+      "comment": "只看不买——24h 净买入只占成交 2.6%，是倒手不是建仓。"
     }
   }
 }
