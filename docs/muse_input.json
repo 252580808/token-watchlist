@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 01:50:27",
+  "generated": "2026-12-02 01:55:31",
   "ca_list": [
     {
       "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
@@ -40,10 +40,29 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 01:49",
+      "time": "12-02 01:55",
       "author": "",
       "author_name": "",
-      "text": "100x 加持在 200K MC",
+      "text": "伙计们，继续上涨吧！🚀",
+      "zh": ""
+    },
+    {
+      "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
+      "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
+      "symbol": "2011",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D",
+      "mcap": 73113.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 01:52",
+      "author": "",
+      "author_name": "",
+      "text": "2011 x CEO x Float",
       "zh": ""
     },
     {
@@ -63,25 +82,6 @@
       "author": "",
       "author_name": "",
       "text": "私人狗狗是私人的",
-      "zh": ""
-    },
-    {
-      "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
-      "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
-      "symbol": "2011",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D",
-      "mcap": 73113.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-02 01:36",
-      "author": "",
-      "author_name": "",
-      "text": "Scooooot",
       "zh": ""
     },
     {
