@@ -10087,6 +10087,40 @@
       ],
       "unverified": "团队实名；官网公示 CA；手续费归属（HatDex 手续费是否归属 HAT 持有者未核实，故不加「平台币」标签）",
       "verdict": "不碰"
+    },
+    "ca:fj1ynt5nqhktfohumwpezuthvmfvtuqcndybrcc4ncpm": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "纯Meme",
+        "结论:不碰"
+      ],
+      "date": "2026-12-02",
+      "items": [
+        {
+          "name": "安全",
+          "score": 20,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 10,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 5,
+          "max": 30
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 15
+        }
+      ],
+      "analysis": "stonker，纯 Meme（蹭 STONK），上线约 35 分钟，主池 Raydium stonker/STONK，报价币是 STONK 不是 SOL。\n合约干净：增发已弃、LP 100% 销毁、无黑名单，RugCheck 零风险；税两处对不上：GMGN 显示 2.25%，链上转账费 1%。\n庄家行为：未发现——前 26 名早期买家全部清仓（现持仓 $0），DEV 自己卖光赚走 98%，5 分钟净卖出，无聪明钱/KOL 在买。\n持有人四分钟内 234→215 持续减少，喊单账号全部被套。\n\nMuse短评：三天以内新币，里面已经没人了，不碰。",
+      "unverified": "官网未核实：只有 X 账号 @stonkeronstonk，无独立官网，X 打不开，未核实该账号是否公示本 CA；税率未核实；转账费更改权限持有者未核实。",
+      "comment": "三天以内新币，里面已经没人了，不碰。"
     }
   }
 }
