@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 09:24:15",
+  "generated": "2026-12-01 09:27:27",
   "ca_list": [
+    {
+      "key": "ca:grxyjs9dzkapjkturnutqjqd2pg3gjjcjuvgfts5eonp",
+      "ca": "grxyjs9dzkapjkturnutqjqd2pg3gjjcjuvgfts5eonp",
+      "symbol": "SORRY",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/GRXyJs9dzkApjktURNutQJQD2Pg3GjjCjUVGfTs5eoNP",
+      "mcap": 62706.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-01 09:21",
+      "author": "",
+      "author_name": "",
+      "text": "https://sorryless.fun/t/GRXyJs9dzkApjktURNutQJQD2Pg3GjjCjUVGfTs5eoNP 新的启动平台可能是个宝石",
+      "zh": ""
+    },
     {
       "key": "ca:0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9",
       "ca": "0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9",
