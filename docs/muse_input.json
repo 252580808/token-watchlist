@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 23:58:13",
+  "generated": "2026-12-01 23:59:12",
   "ca_list": [
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -2170,9 +2170,9 @@
       "comment": "不碰：量枯了，等量回来再说。"
     },
     "ca:0x50406a751c7daf490b38e4ca118243c2e3b6fafc": {
-      "score": 57,
-      "verdict": "不碰",
-      "comment": "税：顶栏 5%、审计栏 0%，对不上；庄家无已执行的回购或分红；团队实名未核实；只看不买。"
+      "score": 64,
+      "verdict": "观察",
+      "comment": "观察不追高——硬伤未改，涨得再快也只是看。"
     },
     "ca:0x5c390de2b2d3a2b47da636d84c699f2a53999209": {
       "score": 48,
