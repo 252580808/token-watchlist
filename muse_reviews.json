@@ -8840,6 +8840,48 @@
       "unverified": "团队实名；回购逐笔链上核验（官网自述，未逐笔核对）；审计报告。",
       "team_status": "checked_none",
       "to70": "团队实名可验证，且回购订单持续放量。"
+    },
+    "ca:fclgkciazjf9zjxwysgap28h3pxtcngty4itpkvpstra": {
+      "key": "ca:fclgkciazjf9zjxwysgap28h3pxtcngty4itpkvpstra",
+      "score": 54,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "产品型",
+        "团队匿名"
+      ],
+      "date": "2026-12-01",
+      "items": [
+        {
+          "max": 30,
+          "name": "安全",
+          "score": 25
+        },
+        {
+          "max": 25,
+          "name": "筹码",
+          "score": 12
+        },
+        {
+          "max": 25,
+          "name": "庄家",
+          "score": 7
+        },
+        {
+          "max": 20,
+          "name": "叙事",
+          "score": 10
+        }
+      ],
+      "analysis": "PUMPTRA，Solana发射台同名代币，12-01 20:10上线（约10分钟，三天以内）；官网称做发射台，带Swap/回购/空投栏目，但站内24h交易为0，平台未见跑起来。\n合约干净：RugCheck评分1、零风险项，无增发、无冻结、无黑名单，LP已100%销毁，买卖税同为1.25%。\n庄家行为：未发现——早期买家24名里22名已清仓，剩下两名只剩零头；1h净买入仅约+$6K，页面无聪明钱/KOL标签。\n问题：捆绑钱包占43.2%，近半筹码开盘即被捆绑；DEV只剩0.04%，官网未公示CA。\n\nMuse短评：不碰：底部没人托，全是散户在接力。",
+      "comment": "不碰：底部没人托，全是散户在接力。",
+      "unverified": [
+        "官网未公示本合约地址（GMGN链接该站，但站内文本无CA）",
+        "团队是否实名未核实；X账号@pumptraFun已建，团队背景未核实",
+        "PUMPTRA是否享有平台手续费分成未核实（未加平台币标签）",
+        "Telegram未核实",
+        "老鼠仓比例未核实（页面未单独列出）"
+      ]
     }
   }
 }
