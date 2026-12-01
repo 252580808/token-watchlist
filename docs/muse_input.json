@@ -25,8 +25,46 @@
       }
     }
   },
-  "generated": "2026-12-02 04:37:16",
+  "generated": "2026-12-02 04:40:24",
   "ca_list": [
+    {
+      "key": "ca:0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
+      "ca": "0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
+      "symbol": "CLOAK",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
+      "mcap": null,
+      "liq": 28192.9843,
+      "price": null,
+      "holders": 401,
+      "dev_count": 1,
+      "source": "V9推送",
+      "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
+      "time": "12-02 04:39",
+      "author": "Jtank4399",
+      "author_name": "",
+      "text": "这也拿太太太多了吧 | 0x5ded55d1b995088658fd9cd7c4df7d7005a8d877 x.com/Jtank4399/status/2127737300390138017/photo/1",
+      "zh": ""
+    },
+    {
+      "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
+      "ca": "ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
+      "symbol": "AI",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
+      "mcap": 64281.087,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 04:38",
+      "author": "",
+      "author_name": "",
+      "text": "Huge",
+      "zh": ""
+    },
     {
       "key": "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
       "ca": "6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
@@ -44,25 +82,6 @@
       "author": "",
       "author_name": "",
       "text": "看起来是 GTA 开发者 dyor https://github.com/RockstarGames/llvm-project/pull/8/changes/338395cded3bbd558a17e63ee13dccaeeabfd8b6",
-      "zh": ""
-    },
-    {
-      "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
-      "ca": "ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
-      "symbol": "AI",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 56401.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-02 04:36",
-      "author": "",
-      "author_name": "",
-      "text": "$SI 在 15 分钟内上涨，亚马逊推出了它的 AI，关于它的帖子很多。所以我们有 $SI 15m。$AI 也应该会上涨",
       "zh": ""
     },
     {
@@ -485,6 +504,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127864620987949176",
+      "ca": "",
+      "symbol": "asdfghdev",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 inucoin.si",
+      "source_url": "https://x.com/i/status/2127864620987949176",
+      "time": "12-02 04:37",
+      "author": "asdfhgdev_pf",
+      "author_name": "asdfghdev",
+      "text": "If Stonk is the Inu launchpad, Inucoin ($INU) has to be its main runner. All Inu narratives united under one coin. We can even pair every new Inu coin with $INU. $SI is trending again, so I bought https://inucoin.si to make it official. $INU / $FRONTIER.",
+      "zh": "如果 Stonk 是 Inu 的启动平台，那么 Inucoin ($INU) 就是它的主要运行器。\n\n所有因纽特人的故事都汇聚于一枚硬币之下。我们甚至可以将每一种新的因纽特人硬币与 $INU 配对。\n\n$SI 又开始流行了，所以我买入了 https://inucoin.si 以正式入场。\n\n$INU / $FRONTIER。"
+    },
     {
       "key": "kw:2127837669929488586",
       "ca": "",
