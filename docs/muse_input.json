@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 17:41:10",
+  "generated": "2026-12-01 17:46:10",
   "ca_list": [
+    {
+      "key": "ca:0xb3e8037e3e06db7f9366094584c91ce97fd39e22",
+      "ca": "0xb3e8037e3e06db7f9366094584c91ce97fd39e22",
+      "symbol": "VANTRA",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0xb3e8037e3e06db7f9366094584c91ce97fd39e22",
+      "mcap": 10456.97899999999,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · 磁铁帮🧲",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "磁铁帮🧲",
+      "text": "",
+      "zh": ""
+    },
     {
       "key": "ca:grxyjs9dzkapjkturnutqjqd2pg3gjjcjuvgfts5eonp",
       "ca": "grxyjs9dzkapjkturnutqjqd2pg3gjjcjuvgfts5eonp",
@@ -63,25 +82,6 @@
       "author": "",
       "author_name": "",
       "text": "持有Float的人发誓并恳求人们购买主币，甚至不投资生态代币。这就是为什么如果他们永远得不到超过7+位的代币，Float永远不会成功。你得到",
-      "zh": ""
-    },
-    {
-      "key": "ca:0xb3e8037e3e06db7f9366094584c91ce97fd39e22",
-      "ca": "0xb3e8037e3e06db7f9366094584c91ce97fd39e22",
-      "symbol": "VANTRA",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0xb3e8037e3e06db7f9366094584c91ce97fd39e22",
-      "mcap": 19119.52799999998,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · 磁铁帮🧲",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "磁铁帮🧲",
-      "text": "",
       "zh": ""
     },
     {
