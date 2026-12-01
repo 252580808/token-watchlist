@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T03:42:43.388821Z",
+  "generated_at": "2026-12-01T03:53:11.936360Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
   "stats_note": "signals_total/with_ca 来自主库 signals(只存命中规则的推文)；list_posts_total/unique_cas 来自独立新库(全量带CA推文)，两者口径不同。筛选层按 CA 去重：dedup_merged_posts 是被合并的重复帖子数，原始帖子全保留在 posts 供计票。verdict_cached=本轮照抄历史结论、零接口请求的 CA 数；pending_retry=网络/接口异常、下轮会继续查的 CA 数；tags_refreshed=本轮刷新了聪明钱/KOL 活数的入选币数；dev_rechecked=本轮复查了 dev 的入选币数；dev_recheck_blocked=本轮因 dev 涨过 3 新被屏蔽的币数；dev_blocked_live=当前处于屏蔽状态(dev_blocked=true)的币数。池龄与首筛结论记一次不复查，dev 会定期复查(涨过 3 就屏蔽)，入选币会一直保留到 7 天推文窗口把它滚出去",
   "stats": {
-    "signals_total": 497,
+    "signals_total": 496,
     "with_ca": 120,
-    "list_posts_total": 3650,
+    "list_posts_total": 3652,
     "unique_cas": 1401,
-    "dedup_merged_posts": 2249,
+    "dedup_merged_posts": 2251,
     "passed": 11,
     "dropped_dev": 44,
     "dropped_old": 203,
@@ -19,7 +19,7 @@
     "pending_retry": 0,
     "verdict_cached": 728,
     "tags_refreshed": 20,
-    "dev_rechecked": 5,
+    "dev_rechecked": 2,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 0,
     "site_rechecked": 0,
@@ -27,8 +27,8 @@
     "site_blocked_live": 4,
     "dead_blocked_live": 82,
     "pool_too_old_live": 12,
-    "v9_rechecked": 0,
-    "v9_ready": 0,
+    "v9_rechecked": 5,
+    "v9_ready": 1,
     "v9_not_ready": 3,
     "security_unknown": 0,
     "dropped_detail": {
@@ -50,6 +50,45 @@
     "v9_new_protected": 1
   },
   "items": [
+    {
+      "ca": "0x50406a751c7daf490b38e4ca118243c2e3b6fafc",
+      "chain": "elysium",
+      "symbol": "IMG",
+      "dev_count": 1,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "",
+      "smart_degen_count": 1,
+      "renowned_count": 2,
+      "ready_to_push": true,
+      "net_buy_count": 3,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-12-01T03:51:44.945159Z",
+      "pair_created_at": "2026-11-30T19:57:37Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-11-30T23:24:03Z",
+      "post_count": 2,
+      "unique_authors": 1,
+      "posts": [
+        {
+          "author": "sharkapescall",
+          "author_name": "sharkapescall",
+          "post_time": "2026-11-30T23:24:03Z",
+          "text_clean": "🚀🚀 $IMG hits 48.9x from our call | | CA: 0x50406a751c7daf490b38e4ca118243c2e3b6fafc | | Called $8.1k → $396k (x) | | Chart + trade : gmgn.ai/elysium/token/EkzrgkGr_0x50406a751c7daf490b38e4ca118243c2e3b6fafc | | Bot signal:t.me/ElysiumPremiumSignal/2766 x.com/sharkapescall/status/2127544215290958075/photo/1",
+          "tweet_url": "https://x.com/sharkapescall/status/2127544215290958075"
+        },
+        {
+          "author": "sharkapescall",
+          "author_name": "sharkapescall",
+          "post_time": "2026-12-01T02:50:54Z",
+          "text_clean": "🚀🚀 $IMG hits 70x from our call | | Ez win | | CA: 0x50406a751c7daf490b38e4ca118243c2e3b6fafc | | Called $8.1k → $568k (x) | | Chart + trade : gmgn.ai/elysium/token/EkzrgkGr_0x50406a751c7daf490b38e4ca118243c2e3b6fafc | | Bot signal: t.me/ElysiumPremiumSignal/3064 x.com/sharkapescall/status/2127596272903430386/photo/1",
+          "tweet_url": "https://x.com/sharkapescall/status/2127596272903430386"
+        }
+      ]
+    },
     {
       "ca": "0x067d37c945f53af8f6e17a64f9f6ac110220486d",
       "chain": "elysium",
@@ -206,7 +245,7 @@
       "dev_count": 1,
       "dev_blocked": false,
       "dev_blocked_at": "",
-      "dev_check_at": "",
+      "dev_check_at": "2026-12-01T03:49:13.504123Z",
       "smart_degen_count": 1,
       "renowned_count": 1,
       "ready_to_push": true,
@@ -330,7 +369,7 @@
       "dev_count": 1,
       "dev_blocked": false,
       "dev_blocked_at": "",
-      "dev_check_at": "2026-11-30T15:49:07.443261Z",
+      "dev_check_at": "2026-12-01T03:49:13.504123Z",
       "smart_degen_count": 2,
       "renowned_count": 0,
       "ready_to_push": true,
@@ -402,45 +441,6 @@
       ]
     },
     {
-      "ca": "0x44a384655de5fd1be8794314e15ed6621c0c9d84",
-      "chain": "elysium",
-      "symbol": "PROWL",
-      "dev_count": 1,
-      "dev_blocked": false,
-      "dev_blocked_at": "",
-      "dev_check_at": "2026-11-30T15:58:01.296216Z",
-      "smart_degen_count": 2,
-      "renowned_count": 0,
-      "ready_to_push": true,
-      "net_buy_count": 2,
-      "net_buy_pass": true,
-      "net_buy_source": "web_free_holding",
-      "social_ok": true,
-      "v9_reasons": [],
-      "v9_check_at": "2026-11-30T06:32:47.149141Z",
-      "pair_created_at": "2026-11-29T14:15:20Z",
-      "freshness": "24h",
-      "first_seen_at": "2026-11-29T15:44:46Z",
-      "post_count": 2,
-      "unique_authors": 2,
-      "posts": [
-        {
-          "author": "pupubtc",
-          "author_name": "pupubtc",
-          "post_time": "2026-11-29T15:44:46Z",
-          "text_clean": "一小时速通，值得上一手，目前80k | | 0x44a384655de5fd1be8794314e15ed6621c0c9d84 x.com/pupubtc/status/2127066243182305563/photo/1",
-          "tweet_url": "https://x.com/pupubtc/status/2127066243182305563"
-        },
-        {
-          "author": "jiami1818",
-          "author_name": "jiami1818",
-          "post_time": "2026-11-29T17:05:57Z",
-          "text_clean": "Prowl 是把“闪电贷”做成“短时多步杠杆交易工具”的 Uniswap v4 Hook 实验，核心创新在于时间窗口扩展 + 闲置流动性再利用 | $PROWL | | 0x44a384655de5fd1be8794314e15ed6621c0c9d84",
-          "tweet_url": "https://x.com/jiami1818/status/2127086674719162812"
-        }
-      ]
-    },
-    {
       "ca": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9",
       "chain": "elysium",
       "symbol": "TANGENT",
@@ -460,7 +460,7 @@
       "pair_created_at": "2026-11-28T07:01:19Z",
       "freshness": "24h",
       "first_seen_at": "2026-11-28T07:11:14Z",
-      "post_count": 12,
+      "post_count": 13,
       "unique_authors": 2,
       "posts": [
         {
@@ -546,6 +546,13 @@
           "post_time": "2026-12-01T02:37:52Z",
           "text_clean": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9 | | 五个市场、真库存、二十一秒一次的真对冲 项目方一直在更新 | | 预编译 是 @Enter_Elysium 最大的叙事 | | 非常看好这个项目 它是最有潜力 冲破1M的黄金项目",
           "tweet_url": "https://x.com/mewudi669/status/2127592989463851326"
+        },
+        {
+          "author": "mewudi669",
+          "author_name": "mewudi669",
+          "post_time": "2026-12-01T02:48:33Z",
+          "text_clean": "0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9 | | This is the largest pre-compiled pump in the entire market. | | Tangent is a PropAMM deployed on Elysium that imports Hyperliquid's depth. It quotes spot on Elysium, marks against the Hyperliquid price, and hedges every fill on Hyperliquid immediately, which keeps the pool close to delta-neutral at all times. | | Pricing runs off the Hyperliquid mark plus a transparent spread made of a base spread and an inventory skew. Execution goes through a Uniswap v4 hook or a direct call and settles on Elysium. Every unit bought on Elysium is immediately shorted on Hyperliquid, so net delta stays near zero. The hedge account, inventory, NAV and spread are all readable on-chain, meaning the \"we are hedged\" claim is checkable rather than asserted. | | The product line covers five surfaces. Spot covers WHYPE, UBTC, UETH, USOL and PURR, all priced off Hyperliquid. RFQ returns firm quotes on block size derived from Hyperliquid depth. Options are pool-written HYPE calls and puts, cash-settled and European, delta-hedged by the same engine. Tranches wrap the liquidity into senior and junior structures with different risk-return profiles. And because the book is a Uniswap v4 hook, other protocols and aggregators can route directly into the Tangent pool for liquidity instead of building their own. | | The point of the design is that Elysium gets Hyperliquid's book depth without shipping its order flow off-chain. Execution settles on Elysium, the hedge lives on Hyperliquid, and the book stays flat.",
+          "tweet_url": "https://x.com/mewudi669/status/2127595681422729560"
         }
       ]
     }
