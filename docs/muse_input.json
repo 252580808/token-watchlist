@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 00:40:41",
+  "generated": "2026-12-02 00:45:14",
   "ca_list": [
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -2328,6 +2328,11 @@
       "score": 60,
       "verdict": "观察",
       "comment": "只看不买：庄还没进场，等有人托底、税落定再说。"
+    },
+    "kw:2127802074582945848": {
+      "score": 72,
+      "verdict": "重点跟踪",
+      "comment": "玩法：Canton 首个发射台+创作者月奖励是新模式；团队：CEO 实名，Coinbase Ventures、YZi Labs 背书；隐藏点：JOSE 1% 成本涨约 16 倍（推文说法）——重点跟踪，不追高。"
     }
   }
 }
