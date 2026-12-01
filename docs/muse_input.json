@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 19:30:26",
+  "generated": "2026-12-01 19:35:56",
   "ca_list": [
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
@@ -40,10 +40,29 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 19:11",
+      "time": "12-01 19:30",
       "author": "",
       "author_name": "",
-      "text": "Wtffffff #MooN",
+      "text": "在35k时调用这个看起来真的很棒，AI在玩GTA VI",
+      "zh": ""
+    },
+    {
+      "key": "ca:0x5fefaff1b2a120097628dc26d54aaece750d0581",
+      "ca": "0x5fefaff1b2a120097628dc26d54aaece750d0581",
+      "symbol": "LOUPR",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x5fefaff1b2a120097628dc26d54aaece750d0581",
+      "mcap": 16407.841999999982,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · LucidityFNF",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "LucidityFNF",
+      "text": "",
       "zh": ""
     },
     {
