@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 05:30:24",
+  "generated": "2026-12-02 05:35:46",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 05:29",
+      "time": "12-02 05:32",
       "author": "",
       "author_name": "",
-      "text": "亚马逊将与英伟达竞争 👀",
+      "text": "人们是不是忘记了亚马逊实际上通过AWS控制着整个互联网？2027年将是开源的年份，没有比他们现在所拥有的更好的设置，亚马逊的股票",
       "zh": ""
     },
     {
@@ -52,17 +52,17 @@
       "symbol": "stonker",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Fj1Ynt5nqHKtFoHumWPezuthvmfVtuqcNDybrCC4nCpm",
-      "mcap": 41214.0,
+      "mcap": 66042.767,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 05:26",
+      "time": "12-02 05:31",
       "author": "",
       "author_name": "",
-      "text": "拿出你的大牛股",
+      "text": "上次这样下跌时，还留有回忆",
       "zh": ""
     },
     {
@@ -376,7 +376,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 21032.96,
+      "liq": 21410.01,
       "price": null,
       "holders": null,
       "dev_count": null,
