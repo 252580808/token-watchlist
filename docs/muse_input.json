@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 04:45:38",
+  "generated": "2026-12-02 04:50:15",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -33,17 +33,17 @@
       "symbol": "AI",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 64281.087,
+      "mcap": 89817.224,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 04:42",
+      "time": "12-02 04:48",
       "author": "",
       "author_name": "",
-      "text": "AI 2.0，但针对 SOL。完美。",
+      "text": "这个股票需要一位跑手来复兴他们的生态系统，目前许多大交易者都看涨他们，不相信在接下来的几个月里还有比这更好的催化剂。",
       "zh": ""
     },
     {
@@ -504,6 +504,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127867168104775698",
+      "ca": "",
+      "symbol": "rayblanco.eth",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 eb-production-5b7f4f7d.up.railway.app",
+      "source_url": "https://x.com/i/status/2127867168104775698",
+      "time": "12-02 04:47",
+      "author": "Rayblancoeth",
+      "author_name": "rayblanco.eth",
+      "text": "if anyone is interested. ive open sourced this for yall wallet watching demons. https://github.com/anondevv69/bankr-launchpad-monitor Live app: https://web-production-5b7f4f7d.up.railway.app you can see all the launchpads that are using the sdk , there launches etc.",
+      "zh": "如果有人感兴趣的话。\n\n我已经把这个开源了，献给你们这些钱包杀手。\n\nhttps://github.com/anondevv69/bankr-launchpad-monitor\n\n在线应用：https://web-production-5b7f4f7d.up.railway.app\n您可以查看所有使用该 SDK 的 Launchpad 项目、它们的发布情况等等。"
+    },
     {
       "key": "kw:2127864620987949176",
       "ca": "",
@@ -2564,6 +2583,11 @@
       "score": 47,
       "verdict": "不碰",
       "comment": "拉完就没人了——不碰。"
+    },
+    "kw:2127864620987949176": {
+      "score": 25,
+      "verdict": "不碰",
+      "comment": "标的：不碰——官网是空壳、同名币多个分不清，买无可买。"
     }
   }
 }
