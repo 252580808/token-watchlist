@@ -9805,6 +9805,42 @@
       "comment": "池子空转、合约安全全未核实——不碰。",
       "unverified": "税（买/卖两处）、增发权限、LP 锁定/销毁、净买入金额、早期买家留存、前十持仓集中度、团队实名、回购执行、V9 所称“28 倍增长”的来源",
       "key": "ca:0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1"
+    },
+    "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte": {
+      "score": 57,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "纯Meme",
+        "DEV已清仓"
+      ],
+      "date": "2026-12-02",
+      "items": [
+        {
+          "name": "安全",
+          "max": 30,
+          "score": 22
+        },
+        {
+          "name": "筹码",
+          "max": 25,
+          "score": 15
+        },
+        {
+          "name": "庄家",
+          "max": 30,
+          "score": 12
+        },
+        {
+          "name": "叙事",
+          "max": 15,
+          "score": 8
+        }
+      ],
+      "analysis": "VBY，纯Meme喊单盘，三天以内（2026-12-02 03:21 上线，约半小时）。\n好处是 RugCheck 全绿、LP 已烧 100%、无黑名单，合约本身能卖。\n问题：DEV 已全部卖出，早期买家八成清仓，捆绑占比 20.3%；5m 由涨转跌，持有人与流动性同步下滑。\n庄家行为：未发现——无回购执行、无标签钱包买入，1h 净买入 +$12K 仅占成交约 4%。\n\nMuse短评：DEV 清仓的出货盘，不碰。",
+      "comment": "DEV 清仓的出货盘，不碰。",
+      "unverified": "官网未核实（Dexscreener 无官网/社交链接）；税第二来源未核实（仅 GMGN 页眉 1.05%）；早期买家留存（页面 Remaining 列多处自相矛盾，不可直接采信）；聪明钱/KOL 标签（页面无标签）；持有人数口径不一致（RugCheck 1340，GMGN 742）；同名 VBY Viby（$3.7K，358 天）归属未核实",
+      "key": "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte"
     }
   }
 }
