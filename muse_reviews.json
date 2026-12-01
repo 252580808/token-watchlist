@@ -9220,6 +9220,46 @@
         "聪明钱/KOL 标签是否在买"
       ],
       "verdict": "不碰"
+    },
+    "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj": {
+      "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
+      "score": 56,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "纯Meme"
+      ],
+      "date": "2026-12-01",
+      "items": [
+        {
+          "name": "安全",
+          "score": 24,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 13,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 10,
+          "max": 30
+        },
+        {
+          "name": "叙事",
+          "score": 9,
+          "max": 15
+        }
+      ],
+      "analysis": "pDoge / Private Doge，Solana 链，代币创建 44 分钟（三天以内），喊单来源，官网未核实。\n税：GMGN 买/卖各 1%，增发与冻结权限已放弃，LP 已销毁 100%。\n庄家行为：未发现——早期买家 24 位中 23 位已清仓，仅剩 1 位持有 0.06% 供应量；DEV 持仓 0%，DEV 筛选的另一钱包买入的 10.3% 供应量已全部卖出；1h 净买入 +$8K，仅占成交约 7%。\n团队：无实名信息，无 KOL/聪明钱标签；Top Traders 首位 Kaoox（@xKaaox）仍持有 2.56%。\n隐藏点：捆绑钱包 20.2%、钓鱼钱包 6.3%。\n\nMuse短评：早期资金已出清、只剩散户接力，不碰。",
+      "comment": "早期资金已出清、只剩散户接力，不碰。",
+      "unverified": [
+        "官网未核实（Dexscreener 与链上元数据均无官网/社媒链接）",
+        "团队是否实名未核实",
+        "Rat Trader 占比页面未显示",
+        "DEV 清仓方式：GMGN 卖出栏与已实现盈亏栏数据不一致，未核实"
+      ]
     }
   }
 }
