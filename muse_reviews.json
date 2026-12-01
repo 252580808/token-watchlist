@@ -10037,6 +10037,40 @@
       "analysis": "Elysium 隐私层产品（密封竞价发行+隐私交易），测试网已上线、主网未上，2026-12-01 晚间上线，三天以内。\n团队化名，GitHub 11 月建库、11 月 30 日仍有提交，代码真实但无审计。\n税、增发权限、LP 锁定均未核实，Elysium 链 GoPlus 不支持；同名 CLOAK 另有 Solana 与 Vaulta 版本，需认准官网 oncloak.xyz。\n庄家行为：未发现——无回购执行、净买入金额未核实、DEV 持仓未核实，推文所指“拿太多”不知是谁。\n\nMuse短评：不碰——底子没验明，碰就是接盘。",
       "comment": "不碰——底子没验明，碰就是接盘。",
       "unverified": "税、增发权限、LP 锁定/销毁、黑名单；前十持仓与 DEV 持仓（推文所指持仓集中不知是谁）；净买入金额（各窗口）；官网是否公示本 CA（官网被 Vercel 验证页拦截，未打开）；产品主网上线时间；聪明钱/KOL 标签"
+    },
+    "ca:2fiu8pea2oxfcsylyvxarualtbspee5uskd8yr23uhat": {
+      "analysis": "HatDex 链上发射/交易平台代币，三天以内（2026-12-02 04:53 CST 上线，市值从 ATH $76.55K 跌至 $1.32K）。\n庄家行为：未发现——早期买家 21 人全部清仓、DEV 持仓 0%，无 KOL/聪明钱买入，无回购执行；5m 成交仅 $0.175。\n增发与冻结权限已放弃，LP 已销毁 100%，代币无转账税（池子收 2% Meteora 费用）；团队未核实，官方 X 为 @usehatdex，无实名创始人可查。\n隐藏点：X 称其为 stealth 发行，捆绑 1.4%，DEV 据称曾做 Bordrless，未核实。\n\nMuse短评：上线十几分钟即崩盘，发射失败，不碰。",
+      "comment": "上线十几分钟即崩盘，发射失败，不碰。",
+      "date": "2026-12-02",
+      "items": [
+        {
+          "max": 30,
+          "name": "安全",
+          "score": 20
+        },
+        {
+          "max": 25,
+          "name": "筹码",
+          "score": 15
+        },
+        {
+          "max": 25,
+          "name": "庄家",
+          "score": 6
+        },
+        {
+          "max": 20,
+          "name": "叙事",
+          "score": 5
+        }
+      ],
+      "key": "ca:2fiu8pea2oxfcsylyvxarualtbspee5uskd8yr23uhat",
+      "score": 46,
+      "tags": [
+        "产品型"
+      ],
+      "unverified": "团队实名；官网公示 CA；手续费归属（HatDex 手续费是否归属 HAT 持有者未核实，故不加「平台币」标签）",
+      "verdict": "不碰"
     }
   }
 }
