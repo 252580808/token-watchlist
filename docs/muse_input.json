@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 16:47:38",
+  "generated": "2026-12-01 16:50:55",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -150,7 +150,7 @@
       "mcap": null,
       "liq": null,
       "price": null,
-      "holders": 177,
+      "holders": 311,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/LatensCompute/status/2127489017981911421",
