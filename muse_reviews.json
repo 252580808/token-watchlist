@@ -9259,6 +9259,47 @@
         "Rat Trader 占比页面未显示",
         "DEV 清仓方式：GMGN 卖出栏与已实现盈亏栏数据不一致，未核实"
       ]
+    },
+    "kw:2127792215191634267": {
+      "analysis": "Shroomshype（Robinhood Chain 无排放收益农场，官币刚上线，三天以内）。综合分54：项目62×40%+官币49×60%（4:6）。\n玩法新：质押 Uniswap LP 赚 SPORES，奖励只用真实手续费铸造、不增发，赎回底价只升不降；合约代码公开可查。\n农场还没跑起来：质押量、赎回底价、下期发放全是—；Pons 创建者 LuckyEmberComet，未实名。\n官币 0x8681…9f1c：市值$13.1K，曲线45%，191笔交易；合约安全未核实。\n注：与 9 月同名项目 SHROOM（shroomnetwork.com，0xab09…）无关。\n\nMuse短评：不碰：等农场跑出第一笔真实收益再看。",
+      "comment": "不碰：等农场跑出第一笔真实收益再看。",
+      "date": "2026-12-01",
+      "items": [
+        {
+          "name": "项目",
+          "score": 25,
+          "max": 40
+        },
+        {
+          "name": "官币",
+          "score": 29,
+          "max": 60
+        }
+      ],
+      "score": 54,
+      "tags": [
+        "不碰",
+        "新玩法",
+        "产品型",
+        "综合分"
+      ],
+      "team_status": "checked_pseudonymous",
+      "unverified": [
+        "合约安全未核实（税、增发权限、LP 锁定：Robinhood Chain 未被 Dexscreener/RugCheck 收录）",
+        "持有人数与分布未核实（Pons 页持有人数显示—）",
+        "全量锁池、无团队份额为官网自述，未链上核实",
+        "团队实名未核实（仅 Pons 创建者化名 LuckyEmberComet）",
+        "农场实际运行未核实（质押量、赎回底价、发放均为—，暂无用户）"
+      ],
+      "verdict": "不碰",
+      "combined": {
+        "project_score": 62,
+        "ca_score": 49,
+        "ca": "0x86810c4e2dabc24a45fb0c41402f14330c029f1c",
+        "weights": "40:60",
+        "method": "0.4*62 + 0.6*49 = 54.2 -> 54",
+        "date": "2026-12-01"
+      }
     }
   }
 }
