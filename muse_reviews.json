@@ -9446,6 +9446,48 @@
       "to70": "台上毕业币增多、成交持续放大。",
       "unverified": "JOSE 市值/供应量（页面未显示；推文 1%=$11k 推算约 $110 万未核实）；“官方认证的代币”说法无官方来源（仅发射台获 Canton Foundation 批准）；OnePump 直接获 YZi Labs 投资无公告（仅母公司 Sats Terminal 背书名单含 YZi Labs）；JOSE 创作者身份；OneSwap 审计报告。",
       "verdict": "重点跟踪"
+    },
+    "kw:2127804219256410502": {
+      "analysis": "AGNT（agnt.social）：Agent 发币平台，9 月上线，约 70 天。\n好的：模式是新的——NFT 激活后分发射台手续费的 70%，USDG 按 30 天赛季发，S0 奖励恢复发放；mint 站与文档可打开。\n问题：官币 $AGNTs 24h 成交 $126、市值 $8.7 万；团队化名。\n标的：官币已上线（Robinhood 链）。\n项目 53×40% + 官币 29×60% 合成 39。\n\nMuse短评：标的：官币量死、持币人不分钱，不碰；隐藏点：激活一件要 10 万币（半烧半入国库），币是耗材不是资产。",
+      "combined": {
+        "ca": "0x2c7a596448f329e3ad35181be4be19d941a682b9",
+        "ca_score": 29,
+        "date": "2026-12-02",
+        "method": "0.4*53 + 0.6*29 = 38.6 -> 39（官币项 17.4 进位）",
+        "project_score": 53,
+        "weights": "40:60"
+      },
+      "comment": "标的：官币量死、持币人不分钱，不碰；隐藏点：激活一件要 10 万币（半烧半入国库），币是耗材不是资产。",
+      "date": "2026-12-02",
+      "items": [
+        {
+          "max": 40,
+          "name": "项目",
+          "score": 21
+        },
+        {
+          "max": 60,
+          "name": "官币",
+          "score": 18
+        }
+      ],
+      "score": 39,
+      "tags": [
+        "不碰",
+        "Agent 发币",
+        "产品型",
+        "综合分"
+      ],
+      "team_status": "checked_none",
+      "unverified": [
+        "NFT 合约 0x57ef…f2d5 未在官网页面直接核对（仅推文给出）",
+        "$AGNTs 税/mint 权限/LP 锁定未核实（GoPlus 不支持 Robinhood 链）",
+        "$AGNTs 持有人分布未核实",
+        "NFT 地板 0.007 ETH 只来自推文，未核实",
+        "团队 tut 实名未核实",
+        "S1 奖励细节未核实"
+      ],
+      "verdict": "不碰"
     }
   }
 }
