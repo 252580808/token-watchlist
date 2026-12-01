@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 06:15:39",
+  "generated": "2026-12-02 06:20:21",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 06:14",
+      "time": "12-02 06:15",
       "author": "",
       "author_name": "",
-      "text": "关注新闻团",
+      "text": "因此我赌AI",
       "zh": ""
     },
     {
@@ -1260,9 +1260,9 @@
       "comment": "不碰：没有可买的依据，现在下注等于闭眼买。"
     },
     "kw:2126719979018158217": {
-      "score": 65,
+      "score": 63,
       "verdict": "观察",
-      "comment": "只看不买：LP未锁，核心信任锚点缺失。"
+      "comment": "只看不买：锁仓与筹码两头都没托底。"
     },
     "kw:2126706446834311457": {
       "score": 58,
@@ -2590,9 +2590,9 @@
       "comment": "标的：不碰——官网是空壳、同名币多个分不清，买无可买。"
     },
     "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj": {
-      "score": 69,
-      "verdict": "观察",
-      "comment": "观察——流动性极度集中，只看不碰。"
+      "score": 54,
+      "verdict": "不碰",
+      "comment": "不碰：涨完就跌回来，没人接盘了。"
     },
     "kw:2127867168104775698": {
       "score": 54,
