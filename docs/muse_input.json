@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 20:05:37",
+  "generated": "2026-12-01 20:10:36",
   "ca_list": [
+    {
+      "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
+      "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
+      "symbol": "2011",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D",
+      "mcap": 73113.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-01 20:06",
+      "author": "",
+      "author_name": "",
+      "text": "目前稳定在4万，一旦有人开始关注它，就有可能变得巨大。持有你的代币，我们将飞向木星。",
+      "zh": ""
+    },
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
       "ca": "lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
@@ -40,10 +59,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 19:55",
+      "time": "12-01 20:06",
       "author": "",
       "author_name": "",
-      "text": "开发者刚刚发布了 https://x.com/lifebuild01/status/2127732785943343138?s=20",
+      "text": "168小时以上的AI信用费已经产生了代币，https://www.twitch.tv/lifebuild01",
       "zh": ""
     },
     {
@@ -101,25 +120,6 @@
       "author": "",
       "author_name": "",
       "text": "对不起是SorryLess上的主要代币，这是一个建立在Lean amm之上的0%费率启动平台，它本身是一个0%费率的去中心化交易所。你在其他启动平台上进行的每一笔交易都会让你损失大约2.5%。想想看吧。这是",
-      "zh": ""
-    },
-    {
-      "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
-      "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
-      "symbol": "2011",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D",
-      "mcap": 73113.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-01 17:19",
-      "author": "",
-      "author_name": "",
-      "text": "持有Float的人发誓并恳求人们购买主币，甚至不投资生态代币。这就是为什么如果他们永远得不到超过7+位的代币，Float永远不会成功。你得到",
       "zh": ""
     },
     {
