@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 14:41:05",
+  "generated": "2026-12-01 14:46:06",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 14:26",
+      "time": "12-01 14:43",
       "author": "",
       "author_name": "",
-      "text": "万纳比，你为什么要把你的整个包在CEO上卖掉呢😭",
+      "text": "https://x.com/complex/status/2127125459561287940?a=xZYF90jWME_ida6Tehg&s=46",
       "zh": ""
     },
     {
@@ -283,7 +283,7 @@
       "mcap": null,
       "liq": 40613.0638,
       "price": null,
-      "holders": 782,
+      "holders": 790,
       "dev_count": 0,
       "source": "主力池",
       "source_url": "https://x.com/52Hz_eth/status/2127275741838713036",
