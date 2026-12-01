@@ -8089,6 +8089,40 @@
       ],
       "unverified": "官方 CA 未核实（推文未给 CA）；抖音传播量未独立核实；同名仿盘的部署者与安全性未核实。",
       "verdict": "不碰"
+    },
+    "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d": {
+      "score": 37,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "纯meme"
+      ],
+      "date": "2026-12-01",
+      "items": [
+        {
+          "name": "安全",
+          "score": 20,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 6,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 6,
+          "max": 30
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 15
+        }
+      ],
+      "analysis": "2011（Jupiter 2011 incident），Solana 纯 meme，2026-12-01 10:36 建池，三天以内。\n合约干净：mint/freeze 权限已弃，无转账税、无冻结，元数据不可改。\n问题：单钱包持仓 53.5%、前十约 68%，池子流动性仅 $76、24h 成交 $18，基本没有交易。\n团队与官网：Dexscreener 无官网社媒，官网未核实；仅一条喊单推文，无产品无团队。\n\nMuse短评：池子已死、筹码被单钱包控盘，买了卖不掉——不碰。",
+      "comment": "池子已死、筹码被单钱包控盘，买了卖不掉——不碰。",
+      "unverified": "LP 锁仓；持有人总数；部署者历史；团队实名；官网。"
     }
   }
 }
