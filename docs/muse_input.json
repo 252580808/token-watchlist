@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 00:10:34",
+  "generated": "2026-12-02 00:15:56",
   "ca_list": [
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 00:09",
+      "time": "12-02 00:11",
       "author": "",
       "author_name": "",
-      "text": "狗队出品的戒指Zcat？",
+      "text": "为隐私犬投入数十亿美元",
       "zh": ""
     },
     {
@@ -371,6 +371,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127795153826119701",
+      "ca": "",
+      "symbol": "Genius",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 genius.fun",
+      "source_url": "https://x.com/i/status/2127795153826119701",
+      "time": "12-02 00:01",
+      "author": "GeniusTerminal",
+      "author_name": "Genius",
+      "text": "$wXIAOx and $wBANKCx are now available on https://Genius.fun. 🧠 Creators can now launch tokens paired with wrapped Xiaomi and wrapped Bank of China tokenized equities on Genius launchpad.",
+      "zh": "$wXIAOx 和 $wBANKCx 现已在 https://Genius.fun 上线。🧠\n\n现在，开发者可以在 Genius 启动平台上发行与小米和中国银行代币化股票配对的代币。"
+    },
     {
       "key": "kw:2127793092682002635",
       "ca": "",
