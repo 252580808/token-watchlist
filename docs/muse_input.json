@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 04:55:18",
+  "generated": "2026-12-02 05:00:28",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -33,17 +33,17 @@
       "symbol": "AI",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 122185.81,
+      "mcap": 191311.0,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 04:54",
+      "time": "12-02 04:59",
       "author": "",
       "author_name": "",
-      "text": "像男人一样炸裂",
+      "text": "亚马逊是一家强大的公司。它应得到一个好的Inu",
       "zh": ""
     },
     {
@@ -332,6 +332,25 @@
       "zh": ""
     },
     {
+      "key": "ca:2fiu8pea2oxfcsylyvxarualtbspee5uskd8yr23uhat",
+      "ca": "2fiu8pea2oxfcsylyvxarualtbspee5uskd8yr23uhat",
+      "symbol": "HAT",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/2fiU8PEa2oxfCSYLYVxaRUALTBsPeE5uSkd8Yr23uhat",
+      "mcap": 55712.0,
+      "liq": 18334.57,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "链上监控",
+      "source_url": "https://hatdex.sh/",
+      "time": "2026-12-01 20:55",
+      "author": "",
+      "author_name": "",
+      "text": "新潜力币信号（Dev≤2 + 安全检查 + KOL/聪明钱实际买入 + 流动性达标） ｜ 硬标签: 社媒被抄0次 / 图片被抄0次 / dev状态未知",
+      "zh": ""
+    },
+    {
       "key": "ca:0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f",
       "ca": "0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f",
       "symbol": "CLOCKD",
@@ -357,7 +376,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 20968.38,
+      "liq": 20967.04,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2593,6 +2612,11 @@
       "score": 53,
       "verdict": "不碰",
       "comment": "不碰——池子捏在一个人手里，碰就是赌命。"
+    },
+    "kw:2127867168104775698": {
+      "score": 54,
+      "verdict": "不碰",
+      "comment": "看盘工具不等于可买的标的，不碰。"
     }
   }
 }
