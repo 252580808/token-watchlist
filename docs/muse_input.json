@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 20:50:23",
+  "generated": "2026-12-01 20:55:54",
   "ca_list": [
     {
       "key": "ca:fclgkciazjf9zjxwysgap28h3pxtcngty4itpkvpstra",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 20:48",
+      "time": "12-01 20:53",
       "author": "",
       "author_name": "",
-      "text": "200k见",
+      "text": "向天空",
       "zh": ""
     },
     {
@@ -63,6 +63,25 @@
       "author": "",
       "author_name": "",
       "text": "今天要发债，我们一起行动吧 🕺",
+      "zh": ""
+    },
+    {
+      "key": "ca:0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f",
+      "ca": "0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f",
+      "symbol": "CLOCKD",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f",
+      "mcap": 15494.768999999984,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · LucidityFNF",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "LucidityFNF",
+      "text": "",
       "zh": ""
     },
     {
