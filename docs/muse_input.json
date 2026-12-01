@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 07:10:23",
+  "generated": "2026-12-02 07:15:34",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 07:04",
+      "time": "12-02 07:12",
       "author": "",
       "author_name": "",
-      "text": "哇，我的第一次100倍涨幅",
+      "text": "你们这些笨蛋连湿玉米饼都拿不稳。",
       "zh": ""
     },
     {
@@ -492,7 +492,7 @@
       "mcap": null,
       "liq": 10728.1138,
       "price": null,
-      "holders": 249,
+      "holders": 220,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Loong998/status/2127534437189705891",
