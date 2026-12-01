@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 05:10:23",
+  "generated": "2026-12-02 05:15:25",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 05:09",
+      "time": "12-02 05:14",
       "author": "",
       "author_name": "",
-      "text": "谁能在这帮Pointfarmcap",
+      "text": "亚马逊全力投入AI领域。他们想要与NVDA竞争生产AI芯片，并发布了一个新的开源模型，使他们成为美国首家这样做的大型公司——所有信息来自",
       "zh": ""
     },
     {
@@ -321,7 +321,7 @@
       "mcap": null,
       "liq": 82416.6231,
       "price": null,
-      "holders": 2096,
+      "holders": 2181,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/cfm_sol/status/2127748793806503977",
