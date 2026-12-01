@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 09:48:27",
+  "generated": "2026-12-01 09:51:28",
   "ca_list": [
     {
       "key": "ca:grxyjs9dzkapjkturnutqjqd2pg3gjjcjuvgfts5eonp",
@@ -219,6 +219,44 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127579277847621952",
+      "ca": "",
+      "symbol": "metadev",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 sorryless.fun",
+      "source_url": "https://x.com/i/status/2127579277847621952",
+      "time": "12-01 09:43",
+      "author": "metadev5",
+      "author_name": "metadev",
+      "text": "its meteora pool, check the tweet. The launchpad works on lean AMM, buy/sell from website https://sorryless.fun/",
+      "zh": "它的 Meteora 池，请查看推文。Launchpad 运行在精简版 AMM 上，可通过网站 https://sorryless.fun/ 进行买卖。"
+    },
+    {
+      "key": "kw:2127578788943020281",
+      "ca": "",
+      "symbol": "Mike Belshe",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:burn · 入口：官网 bitgo.com",
+      "source_url": "https://x.com/i/status/2127578788943020281",
+      "time": "12-01 09:41",
+      "author": "mikebelshe",
+      "author_name": "Mike Belshe",
+      "text": "I agree with Chair Hill. Fully reserved stablecoin issuers don’t need FDIC insurance because they don’t take the credit and liquidity risks that fractional-reserve banks take. There are two very different models here: * Traditional depository banks operate on fractional reserves. They take deposits and lend most of the money out, which creates the credit and liquidity risks that deposit insurance is designed to protect against. The FDIC is the insurance pool funded by those banks for exactly that purpose. * National trust banks like @BitGo Bank & Trust are structured differently. We are an uninsured national trust bank that does not take deposits or lend against them. USD1 is issued against segregated, 1:1 reserves (cash and government money-market funds) that remain fully reserved at all times. Our reserves are verified in two ways that few, if any, fractional-reserve banks can match: monthly independent attestations under AICPA standards (available at https://www.bitgo.com/usd1/attestations/) and a live, on-chain proof-of-reserves feed powered by @chainlink that updates continuously with BitGo custody data on every mint and burn. Because the structure doesn’t create the risks FDIC insurance was built to cover, keeping the Deposit Insurance Fund off-limits is the right outcome. Counterintuitively, when given the choice between an “uninsured bank” and an “insured bank,” most people assume the insured bank is safer. In reality, it carries insurance precisely because it takes a set of real and existential risks. Uninsured trust banks like BitGo simply don’t take those risks and don’t need the insurance to begin with. Asking BitGo to carry FDIC insurance is like asking someone who doesn’t drive to have car insurance. We just don’t need it.",
+      "zh": "我同意希尔主席的观点。完全准备金稳定币发行机构不需要联邦存款保险公司（FDIC）的保险，因为它们不承担部分准备金银行所承担的信用风险和流动性风险。\n\n这里有两种截然不同的模式：\n传统存款银行实行部分准备金制度。它们吸收存款，并将大部分资金贷出，这就产生了信用风险和流动性风险，而存款保险正是为了防范这些风险而设计的。联邦存款保险公司（FDIC）正是由这些银行出资设立的保险基金，其目的正是为了应对这些风险。\n\n* 像@BitGo Bank & Trust 这样的国家信托银行的结构有所不同。我们是一家不提供保险的国家信托银行，不吸收存款，也不以存款为抵押发放贷款。1 美元纸币的发行以隔离的、1:1 的准备金（现金和政府货币市场基金）为抵押，这些准备金始终保持全额储备。\n\n我们的储备金通过两种方式进行验证，这在部分准备金银行中几乎无人能及：一是每月根据美国注册会计师协会 (AICPA) 标准进行的独立认证（可在 https://www.bitgo.com/usd1/attestations/ 查看）；二是与 @chainlink 合作提供的实时链上储备金证明，该证明会持续更新，包含每次增发和销毁时 BitGo 的托管数据。由于这种结构不会产生联邦存款保险公司 (FDIC) 保险旨在规避的风险，因此将存款保险基金排除在外是正确的选择。\n\n与直觉相反，当需要在“无保险银行”和“有保险银行”之间做出选择时，大多数人会认为有保险银行更安全。但实际上，有保险银行之所以购买保险，恰恰是因为它们承担着一系列真实存在的、关乎生存的风险。像BitGo这样的无保险信托银行根本不承担这些风险，因此也根本不需要保险。要求BitGo购买联邦存款保险公司（FDIC）的保险，就好比要求一个不开车的人购买汽车保险一样。我们根本不需要它。"
+    },
     {
       "key": "kw:2127545390991864249",
       "ca": "",
@@ -769,44 +807,6 @@
       "author_name": "MetaHuman",
       "text": "ok so ppl keep asking how $Holders works and why we made it. long post. sorry. WHY every chain has a token that brags about market cap. nobody brags about the dumbest, most honest number there is: how many wallets actually hold the thing. elysium is new. the holder record on it is basically up for grabs. so we made a token with exactly one job: have more holders than any other token on elysium. no roadmap. no utility. no \"ecosystem\". one number, and it goes up. HOW IT WORKS 1. $Holders trades on montra with a 2% fee. 2. most of that fee goes to the creator wallet. normally a dev just keeps it. we dont. a bot claims it every 60 seconds. 3. the bot takes that fee and buys $Holders on the open market. same pool as everyone else, same price as everyone else. 4. the bot sends what it bought to wallets that have been active on elysium. 1,000 $Holders each. hundreds of wallets per transaction. 5. those wallets are now holders. counter goes up. repeat. so every trade, buy or sell, turns into more holders. volume is the fuel. WHAT THE BOT DOES NOT DO - it does not spend anything except the fees it claimed - it does not touch the dev's own tokens - it never sends to the same wallet twice - it does not sell. ever. it only buys and gives away WHO GETS TOKENS wallets that actually traded on elysium recently, on more than one day. real wallets, not contracts. we scan the chain for them and work down the list, most active first. the list gets rescanned so new people get added. if u got 1,000 $Holders out of nowhere, thats why. u dont owe anything and u dont have to do anything. WHY ELYSIUM sending tokens to 200 wallets costs a fraction of a cent here. on most chains this idea would burn more in gas than it gives away. here almost all of the fee turns into tokens in people's wallets. CAN I CHECK ALL THIS yes, thats the point. everything is on chain: - every claim, every buy, every send is a public transaction from the creator wallet - the website shows the live holder count and the list of who got tokens, with a link to each transaction - paste ur wallet on the site to see if u got some. it only reads the chain. it never asks u to connect anything website: https://zingy-capybara-7197d8.netlify.app ca: 0x257Db14CB416846629284864BAEC61F8d8000000 (the real one ends in six zeros) THE HONEST PART this is a meme token and an experiment. the code is not audited. the giveaway only runs while there are fees, so if nobody trades, nobody gets sent anything. we are not promising a price, a listing, or that u will be next on the list. we are promising one thing: every fee this token earns gets turned into holders. thats it. thats the whole plan.",
       "zh": "好的，很多人问$Holders是怎么运作的，以及我们为什么要开发它。帖子有点长，抱歉。\n\n为什么\n\n每条区块链都有一个代币，用来吹嘘市值。但没有人会吹嘘最愚蠢、最诚实的数字：实际持有该代币的钱包数量。\n\nElysium 是一个全新的平台，其持有者数量基本上处于待定状态。因此，我们创建了一种代币，其目标只有一个：拥有比 Elysium 上任何其他代币都多的持有者。\n\n没有路线图，没有实用功能，没有“生态系统”，只有一个数字，而且还在不断上涨。\n\n工作原理\n\n1. $Holders 在 Montra 上交易，手续费为 2%。\n\n2. 这笔费用大部分会进入创作者的钱包。通常开发者会自己保留，但我们不会。我们会让机器人每 60 秒领取一次。\n\n3. 机器人收取手续费后，在公开市场上购买 $Holders。和其他所有人一样，使用同一个资金池，价格也一样。\n\n4. 机器人会将购买的物品发送到在 Elysium 上活跃的钱包。每个钱包 1000 个 $Holders。每次交易涉及数百个钱包。\n\n5. 这些钱包现在变成了持有者。计数器增加。重复。\n\n所以每一笔交易，无论是买入还是卖出，都会增加持有者的数量。交易量就是燃料。\n\n机器人不会做什么\n\n除了所申报的费用外，它没有花费任何其他费用。\n- 它不会触及开发者自己的令牌\n它绝不会向同一个钱包发送两次\n它从不出售任何东西。它只买入，然后赠送出去。\n\n谁能获得代币\n\n我们筛选近期在 Elysium 上进行过交易（超过一天）的钱包。注意，是真实的钱包，而非合约。我们会扫描区块链，并按活跃度从高到低依次筛选。列表会定期更新，以便添加新用户。\n\n如果你凭空获得了1000个$Holders，那就是原因了。你不欠任何东西，也不用做任何事。\n\n为什么选择极乐世界\n\n在这里，向 200 个钱包发送代币只需不到一美分。在大多数区块链上，这种做法消耗的 gas 费用会比收益还多。而在这里，几乎所有费用都会转化为用户钱包中的代币。\n\n我可以检查所有这些吗？\n\n没错，这就是重点。一切都在链式关系中：\n每一次认购、每一次购买、每一次发送，都是创建者钱包中的公开交易。\n该网站显示实时持有者数量和代币获得者列表，并提供每笔交易的链接。\n- 把你的钱包地址粘贴到网站上看看有没有收到。它只会读取区块链，不会要求你连接任何东西。\n\n网站：https://zingy-capybara-7197d8.netlify.app\nca: 0x257Db14CB416846629284864BAEC61F8d8000000\n（实际的那个以六个零结尾）\n\n诚实的部分\n\n这是一个梗图代币，也是一个实验项目。代码未经审计。赠送活动仅在有手续费时进行，因此如果没有人交易，就不会有人收到任何东西。我们不承诺价格、上架，也不保证您会是下一个获得者。\n\n我们承诺一件事：该代币所赚取的每一笔费用都将转化为持有者的收益。\n\n就是这样。这就是全部计划。"
-    },
-    {
-      "key": "kw:2127330279237026019",
-      "ca": "",
-      "symbol": "ME News",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:创始人 · 入口：官网 chat.openai.com",
-      "source_url": "https://x.com/i/status/2127330279237026019",
-      "time": "11-30 17:13",
-      "author": "MetaEraCN",
-      "author_name": "ME News",
-      "text": "4年前的今天OpenAI 推出了 ChatGPT 的免费版本 🎂 4 年前的今天 Sam Altman在 X（当时还是Twitter）上发了一条极为简短的推文： 「Today we launched ChatGPT. try talking with it here: http://chat.openai.com」 没有发布会、没有大新闻稿、没有预热营销。当时正值NeurIPS机器学习大会在新奥尔良举行，大部分AI研究者都在忙着听报告和社交，几乎没人把这个“又一个聊天机器人”当回事。OpenAI内部其实也没怎么看好它。⁠ 联合创始人兼总裁Greg Brockman后来坦言：“我们当中没有谁对它特别着迷，没人觉得‘这东西真的很有用’。”公司原本打算把这个项目搁置，专注更垂直的工具。 GPT-4当时已经训练完成，团队觉得GPT-3.5已经过时。他们在11月几乎是临时决定把基于GPT-3.5的对话版本免费放出来，看看效果。 就是这个决定让AI一路发展到现在，已经走进大家的生活中",
-      "zh": ""
-    },
-    {
-      "key": "kw:2127320043494981697",
-      "ca": "",
-      "symbol": "cooldev",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 dune.com",
-      "source_url": "https://x.com/i/status/2127320043494981697",
-      "time": "11-30 16:33",
-      "author": "cooldevisback",
-      "author_name": "cooldev",
-      "text": "can someone explain to me how come we have much more active traders than we used to in 2024-2025 BUT we're about to hit the first year since pumpfun's creation without a single 1B$ market cap runner? isn't it concerning? I wanted to run a speedrun to 1B coin, but I doubt it will survive. We need something simple with an actual potential to go crazy even after hitting 1B. 2026 was a nightmare. Smallest holding times. Lots of rugs. Absolute lack of conviction from everybody. Every big trader who hit a 7-8-9 figures PNL said the secret was $conviction Being up 100,0004 and holding until 1M, 10M, 100M requires a level of conviction nobody is able to understand until you're the guy making the choice. And most of you always sell after the first green candle. Bring back $conviction. Not only this can be the 1B runner, but it can also bring back the HODL culture in the trenches. I didn't want to do it like superman with his inu coin and send 99% to alon or burn it. I want a real organic runner. Show me your conviction. I am personally convinced this can run to 1B by the end of 2026. data proof: https://dune.com/the_defi_report/pump",
-      "zh": "谁能解释一下，为什么我们在 2024-2025 年的活跃交易者数量比以前多得多，但是自 PumpFun 创建以来，我们即将迎来第一个没有一家市值超过 10 亿美元的公司成立的年份？\n\n难道不令人担忧吗？\n\n我本来想挑战一下速刷10亿金币，但我怀疑它能不能成功。我们需要一个简单易上手，但即使达到10亿金币之后也能持续火爆的玩法。\n\n2026年简直是一场噩梦。\n最短的等待时间。大量的地毯。所有人完全缺乏决心。\n\n所有实现七位数、八位数甚至九位数损益的大型交易员都说，秘诀在于信念。\n\n盈利 100,004 并坚持到 100 万、1000 万、1 亿美元，需要一种信念，这种信念除非是你亲自做出选择，否则没有人能够理解。\n\n而你们大多数人总是在第一根绿色蜡烛出现后就卖出。\n\n重拾信念。这不仅可以成为制胜法宝，还能在基层重振持股精神。\n\n我不想像超人那样对待他的inu币，把99%都转给alon或者直接销毁。我想要一个真正有机增长的币。\n\n拿出你的决心来。\n\n我个人确信，到 2026 年底，这个数字可以达到 10 亿美元。\n\n数据证明：https://dune.com/the_defi_report/pump"
     }
   ],
   "_已有评分对照": {
