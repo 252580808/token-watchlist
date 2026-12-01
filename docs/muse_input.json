@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 02:20:20",
+  "generated": "2026-12-02 02:23:10",
   "ca_list": [
     {
       "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
@@ -33,17 +33,17 @@
       "symbol": "MOLT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/EjBxRGmRSn4oaBKsswzDbSfARt8wRZkP5Ay6LP9SkUa6",
-      "mcap": 181630.0,
+      "mcap": 185519.87,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 02:16",
+      "time": "12-02 02:21",
       "author": "",
       "author_name": "",
-      "text": "CRAZYYY TECH 🚀",
+      "text": "让我们继续前进。很快就会有20K MC。",
       "zh": ""
     },
     {
@@ -2183,9 +2183,9 @@
       "comment": "玩法：无新玩法，只是政策表态；标的：无币可买，锚定 1 美元，不碰；团队：BitGo CEO 实名。"
     },
     "kw:2127579277847621952": {
-      "score": 61,
+      "score": 60,
       "verdict": "观察",
-      "comment": "玩法：零费是真的，势头是冷的；标的：只看不买；团队：化名，有可验证工作记录，仍无实名。"
+      "comment": "玩法：零费是真的，势头更冷了；标的：只看不买；团队：化名，有可验证工作记录，仍无实名。"
     },
     "kw:2127581914202837241": {
       "score": 40,
@@ -2391,6 +2391,11 @@
       "score": 54,
       "verdict": "不碰",
       "comment": "买盘只是象征动作——现在追就是接盘，不碰。"
+    },
+    "kw:2127828402799579239": {
+      "score": 55,
+      "verdict": "不碰",
+      "comment": "产品是真的，但团队查不到、又没有币——不碰。"
     }
   }
 }
