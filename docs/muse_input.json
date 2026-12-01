@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 06:10:32",
+  "generated": "2026-12-02 06:15:39",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +40,29 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 06:04",
+      "time": "12-02 06:14",
       "author": "",
       "author_name": "",
-      "text": "持有并赚取亚马逊股票，这是不言而喻的。",
+      "text": "关注新闻团",
+      "zh": ""
+    },
+    {
+      "key": "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
+      "ca": "6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
+      "symbol": "VBY",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/6wo72vbxFyBzWkcVE7JBBEqXLjKsNmF8riWexwT3BYTE",
+      "mcap": 98888.947,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 06:12",
+      "author": "",
+      "author_name": "",
+      "text": "我从梗中学到了一些东西：如果看起来像长期投资，就买一个好袋子，然后持有几天 🧘🏼‍♂️😮‍💨🫳🏼🫴🏼🕊️",
       "zh": ""
     },
     {
@@ -82,25 +101,6 @@
       "author": "",
       "author_name": "",
       "text": "在这个上被坑了，也许社区在这方面是领先的",
-      "zh": ""
-    },
-    {
-      "key": "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
-      "ca": "6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
-      "symbol": "VBY",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/6wo72vbxFyBzWkcVE7JBBEqXLjKsNmF8riWexwT3BYTE",
-      "mcap": 98888.947,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-02 04:40",
-      "author": "",
-      "author_name": "",
-      "text": "这里是个不错的入场点",
       "zh": ""
     },
     {
@@ -514,11 +514,11 @@
       "holders": 676,
       "dev_count": 2,
       "source": "V9推送",
-      "source_url": "https://x.com/MRossticsknk/status/2127886029772230667",
+      "source_url": "https://x.com/MRossticsknk/status/2127886213507912138",
       "time": "12-01 06:26",
       "author": "MRossticsknk",
       "author_name": "",
-      "text": "@gem_insider $PORTED = composable pTokens for Hyperliquid | $VOLTA = launchpad fees -&gt; buyback + burn | | Two plays, one chain. Early on both. | | $PORTED: ported.finance | | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44 | | $VOLTA CA: 0x0f79931689af199e7cf868ed1107bba2c83c68f7",
+      "text": "@Aurelius0121 @bsc_daily @Stoxesfun @BNBCHAIN $PORTED = composable pTokens for Hyperliquid | $VOLTA = launchpad fees -&gt; buyback + burn | | Two plays, one chain. Early on both. | | $PORTED: ported.finance | | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44 | | $VOLTA CA: 0x0f79931689af199e7cf868ed1107bba2c83c68f7",
       "zh": ""
     }
   ],
