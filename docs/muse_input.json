@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 10:12:29",
+  "generated": "2026-12-01 10:15:23",
   "ca_list": [
     {
       "key": "ca:grxyjs9dzkapjkturnutqjqd2pg3gjjcjuvgfts5eonp",
@@ -158,6 +158,25 @@
       "author": "",
       "author_name": "",
       "text": "对OTC团队进行赌博",
+      "zh": ""
+    },
+    {
+      "key": "ca:0x180a40bb471a7d238c83c829694988d40ebb212f",
+      "ca": "0x180a40bb471a7d238c83c829694988d40ebb212f",
+      "symbol": "BASIS",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x180a40bb471a7d238c83c829694988d40ebb212f",
+      "mcap": 28720.055,
+      "liq": 26403.1044,
+      "price": 0.0,
+      "holders": 264,
+      "dev_count": 1,
+      "source": "主力池",
+      "source_url": "https://x.com/BitmanTW/status/2127297835549045060",
+      "time": "11-30 20:14",
+      "author": "BitmanTW",
+      "author_name": "",
+      "text": "Aped a bag of $BASIS | | HYPE funding is something I watch anyway. @usebasisxyz just launched a vault on Elysium that automates the trade. | | Deposit USDC and Basis buys spot HYPE on Elysium, then opens a matching HYPE short on Hyperliquid. The two positions offset most of the price exposure, and the short collects hourly funding when the rate is positive. A keeper handles margin and rebalances when the hedge drifts by more than 1%. | | The part I like is that you can check the vault’s NAV, hedge size, and funding collected on-chain every hour. The app still shows 0.0% for its 30-day APR, so those reports are what I’ll be watching as the vault gets going. | | Basis takes 10% of the funding it collects. Half of that fee goes toward buying back $BASIS for stakers, who also get lower performance fees and priority access when the vault is full. | | It’s day one, the team is anonymous, and funding can flip negative. DYOR | | CA: 0x180a40bb471a7d238c83c829694988d40ebb212f",
       "zh": ""
     },
     {
