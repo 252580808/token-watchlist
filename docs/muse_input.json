@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-02 03:55:25",
+  "generated": "2026-12-02 04:00:23",
   "ca_list": [
+    {
+      "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
+      "ca": "ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
+      "symbol": "MOLT",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/EjBxRGmRSn4oaBKsswzDbSfARt8wRZkP5Ay6LP9SkUa6",
+      "mcap": 2683.8813975794706,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · HIDEOUT",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "HIDEOUT",
+      "text": "",
+      "zh": ""
+    },
     {
       "key": "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
       "ca": "6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
@@ -40,10 +59,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 03:51",
+      "time": "12-02 03:57",
       "author": "",
       "author_name": "",
-      "text": "这实际上可能真的是真的",
+      "text": "传说太棒了！！",
       "zh": ""
     },
     {
@@ -120,25 +139,6 @@
       "author": "",
       "author_name": "",
       "text": "真实Kintara开发者",
-      "zh": ""
-    },
-    {
-      "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
-      "ca": "ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
-      "symbol": "MOLT",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/EjBxRGmRSn4oaBKsswzDbSfARt8wRZkP5Ay6LP9SkUa6",
-      "mcap": 185519.87,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-02 03:10",
-      "author": "",
-      "author_name": "",
-      "text": "伙计们，让我们继续前进！",
       "zh": ""
     },
     {
@@ -2497,6 +2497,11 @@
       "score": 34,
       "verdict": "不碰",
       "comment": "池子空转、合约安全全未核实——不碰。"
+    },
+    "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte": {
+      "score": 57,
+      "verdict": "不碰",
+      "comment": "DEV 清仓的出货盘，不碰。"
     }
   }
 }
