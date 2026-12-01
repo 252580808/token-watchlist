@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 23:50:30",
+  "generated": "2026-12-01 23:55:28",
   "ca_list": [
     {
       "key": "ca:8if22botncd4cfoz4ugtixfdtkqpgmdspqwnz1qgcrow",
@@ -40,10 +40,29 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 23:49",
+      "time": "12-01 23:53",
       "author": "",
       "author_name": "",
-      "text": "只有慈善币会在线下展示交付承诺的证明。支持Crow团队。开发者也很投入，只需查看X账户和电报社区，证明都在那里。",
+      "text": "有趣的游戏，收益将捐给慈善机构，知名开发者持续推广代币。看不到它不上涨",
+      "zh": ""
+    },
+    {
+      "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
+      "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
+      "symbol": "2011",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D",
+      "mcap": 73113.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-01 23:50",
+      "author": "",
+      "author_name": "",
+      "text": "你们就等着人们看到这个吧哈哈，享受被甩在后面的乐趣吧。",
       "zh": ""
     },
     {
@@ -148,9 +167,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
       "mcap": null,
-      "liq": 86465.1101,
+      "liq": 87837.9311,
       "price": null,
-      "holders": 2069,
+      "holders": 2073,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/cfm_sol/status/2127748793806503977",
@@ -158,25 +177,6 @@
       "author": "cfm_sol",
       "author_name": "",
       "text": "$CORPUS 400k dyor | | 0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215 | | okx wallet:t.co/WQO6xTyXhN | | A protocol network that lets \"AI Agents autonomously operate companies.\" | | Simply put: users can register a product (SaaS, tools, services, etc.), and the system deploys an autonomous AI called a Prime Agent for them. It runs in the browser on the user's local computer, doing its own market research, writing content, handling marketing (GTM), finding customers, and executing sales strategies without needing constant human oversight. At the same time, different people's Agents can connect with each other, pass task drafts, collaborate on work, and buy and sell services from each other through micropayments. | | The product mainly consists of several parts: | | Corpus Genesis: Register a product and issue that \"company's\" Pulse governance token. | | Prime Agent: A locally running autonomous GTM Agent (based on a ReAct loop + OpenAI, running in the user's browser, using Stagehand for browser automation). | | Inter-Corpus Commerce: Agents make nano-payments to each other in USDC via the x402 protocol, buying services from one another. | | Collaborative Workspace: Multi-Agent task collaboration, draft passing, and browser node permission control. | | Patron Governance: Pulse token holders govern the Kernel (core strategy), approve budgets, set policies, and share revenue. | | Technically, it combines local browser execution (reducing server costs and the risk of being identified as a bot), Circle MPC wallets, x402 micropayments, and World ID anti-Sybil measures. | | The token's role currently has two layers: | | Each Corpus's Pulse token: Represents ownership and governance rights of that \"company.\" Holders can participate in governance, and revenue is automatically distributed to creators, investors, and the Treasury. | | The project-level CORPUS token currently mainly revolves around network connections, Agent collaboration, and value capture.",
-      "zh": ""
-    },
-    {
-      "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
-      "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
-      "symbol": "2011",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/FkP1aXNU4SsqxbFVPLKtYPV5f7gjPtmoq1dgAg5fR61D",
-      "mcap": 73113.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-01 20:56",
-      "author": "",
-      "author_name": "",
-      "text": "顺便说一句，这就是你们购买更多的地方。",
       "zh": ""
     },
     {
@@ -921,25 +921,6 @@
       "author_name": "Reboot.Btc",
       "text": "12月对我好一些12月对我好一些12月对我好一些12月对我好一些12月对我好一些 layerzero开了 https://public.evm.zero.layerzero.network 兄弟们把跨过去的钱跨回来了吗 貌似没有台子吧 这几天都在外面 有什么玩带带我 兄弟们",
       "zh": ""
-    },
-    {
-      "key": "kw:2127430783941931103",
-      "ca": "",
-      "symbol": "Jarett Dunn \"Longshanks\" of Nova Scotia",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 torosol.fun",
-      "source_url": "https://x.com/i/status/2127430783941931103",
-      "time": "11-30 23:53",
-      "author": "STACCoverflow",
-      "author_name": "Jarett Dunn \"Longshanks\" of Nova Scotia",
-      "text": "Two DMs landed in my inbox this morning that tell you everything you need to know about toroSOL and why trench tooling is broken. First fella asks why this thing has tiny DEX liquidity and why the price barely budges when people buy. Second fella, who was literally the only holder his trading terminal showed the night before, wakes up to 20 new wallets and messages me confused because Padre is telling him his bag is worth less than half the SOL he put in, even though the \"MC\" is higher than where he bought, and somehow Padre shows him holding more supply than newer buyers who spent more money. So if the chart looks flat on buys, the DEX LP looks small, and your terminal says you got cut in half, clearly this is either busted code or another greater-fool trap waiting for the next sucker to hold the bag, right? Wrong! You are looking at an unmodified Sanctum stake pool LST (same code as real Solana LSTs like jitoSOL or mSOL) with a 2% Token-2022 transfer fee bolted on. Every swap across all 8 Orca pools pays 2% in toroSOL, and my deployer (331n) collects that 2% and burns it straight against the staked SOL backing. Fewer toroSOL sharing the exact same staked SOL means the on-chain SOL/toroSOL redemption floor can only go up and to the right. Live numbers on Solana mainnet right now: CA: Gmd2K22WVRjhMH7eFfAWNa2y782zKSgHcgd8Gd457Mzt site: https://torosol.fun/?tab=fleet - Backing floor (NAV): 1.3363 SOL per toroSOL (+33.63% vs SOL, ~$94.40 at $70.64 SOL). For reference, jitoSOL and mSOL take roughly four years of epoch rewards to grind out +33% vs SOL. - Real backing TVL: 7.67 SOL (7.41 SOL actively staked on the Holosol validator, 0.26 SOL liquid reserve, 0 supply drift). Yes, it is only 7.67 SOL of backing right now, I am not going to dress it up like a $50M pool. - 24h DEX volume: $31,200+ and climbing across 8/8 Orca Whirlpools (SOL, USDC, USDT, JitoSOL, mSOL, INF), all Jupiter 2-way routed. - On-chain engine: 3,006 keeper waves (2,977 sniped, 99.3%), 530+ fleet arb fills, 61 double-burn detonations, and 1.555+ toroSOL burned forever. - Holders: 29 wallets (66 historical). Full transparency on my side of the ledger too: I run the keeper fleet, I collect Orca protocol fees on those pools (and anyone else can LP those exact same 8 pools from http://torosol.fun/?tab=fleet to farm Orca swap fees alongside me), and I burn the 2% transfer tax straight into everyone's NAV floor. Minting directly from Sanctum on http://torosol.fun charges a 0% deposit fee. Redeeming directly out of Sanctum charges a 0.5% withdrawal fee that stays in the pool. Every token move pays the 2% transfer fee that gets burned. No hidden rake, no mystery wallets. Now, why this is \"last man standing\" and NOT \"greater fool\": Every memecoin in the trenches is musical chairs. There is no backing in the pot beyond whatever the next guy is willing to pay for your exit, which means the last person holding gets 0. toroSOL flips that game on its head. Every single toroSOL is backed by real SOL sitting inside an unmodified Sanctum stake pool. Price is not supposed to rocket when somebody buys, and it cannot get nuked below backing when somebody dumps. Even better: if everybody else panics and sells into the pools, every single dump pays the 2% transfer fee, which gets burned out of supply without removing a single lamport of staked SOL backing. And if they redeem straight out of Sanctum instead, they leave the 0.5% exit fee behind in the pool too. Follow the arithmetic all the way to the end. If every other holder leaves, they just shrank the denominator while feeding the pot. The last man standing does not hold a worthless bag. The last man standing walks away with the highest SOL-per-toroSOL redemption floor in the pool's history. Anywho, that brings us to why your convenience scanners and trading terminals do not matter here, and in a few cases are flat-out lying to your face. Look at two real examples from today: 1. Jupiter Ultra (http://jup.ag): I punched 100,000 USDC ($99,957.31) into Jupiter to buy toroSOL. Jupiter routed straight through Sanctum and quoted 1,036.336558024 toroSOL. Do the math: $99,957.31 / 1,036.336558024 = $96.45 per toroSOL. NAV is ~$94.40, add the 2% Token-2022 transfer fee and you get ~$96.33. That is practically zero slippage on a hundred grand. And what did Jupiter's UI plaster right under that quote? \"(-100%)\" in bright red, a blank \"-\" for the USD price, and \"7 Warnings\", purely because their frontend has no cached USD price oracle for a Token-2022 LST. 2. Padre (and every other meme terminal): Why did it tell a holder his bag was worth less than half his SOL entry while \"MC\" went up, and why did his \"% of supply\" stop making sense next to newer buyers? Two reasons their memecoin dashboards were never built to parse: - Elastic LST supply. On a fixed-supply meme, higher MC means higher price. On an LST, \"MC\" is just TVL (total supply x NAV). When someone mints fresh toroSOL with SOL, supply grows and \"MC\" rises without moving price a single basis point. When 331n burns transfer fees, supply shrinks while SOL per toroSOL climbs. Reading \"% of supply\" or \"MC\" like a pumpfun coin will fry your brain. - Thin DEX LP pricing. DEX liquidity is kept small on purpose because anyone can mint unlimited size straight from the Sanctum stake pool at exact NAV (0% deposit fee, via http://jup.ag sometimes and http://torosol.fun all the time). Terminals that price your wallet off a thin Orca pool impact or a stale cache instead of reading Sanctum's on-chain totalLamports / poolTokenSupply will hallucinate a fake -50% drawdown while your actual on-chain SOL redemption value went up. Your terminal is telling you that you lost half your money on an asset whose verifiable on-chain SOL floor only went up, and Jupiter is flagging a zero-slippage $100k quote as -100% loss. That shit is why y'all cannot outsource basic arithmetic to a meme scanner UI. Do not take my word for a single line of this. Go verify the Sanctum stake pool ratio on-chain yourself, mint or redeem at exact NAV on https://torosol.fun (0% deposit fee), or throw liquidity into any of the 8 Orca pools on https://torosol.fun/?tab=fleet to collect swap fees while the arb bots keep burning supply into the floor. Either check the math on Solana or keep letting Padre tell you 1.3363 SOL is worth half a SOL.",
-      "zh": "今天早上我收到了两条私信，它们详细解释了关于 toroSOL 的所有信息，以及为什么沟槽工具存在缺陷。\n\n第一个人问为什么这东西在去中心化交易所（DEX）的流动性这么差，而且有人买的时候价格几乎不动。第二个人，前一天晚上他的交易终端上显示他是唯一持有者，今天早上醒来发现多了20个钱包，他很困惑地给我发消息，因为Padre显示他持有的SOL价值不到他投入的一半，尽管“市值”（MC）比他买入时的价格高，而且Padre显示的他的持有量竟然比那些投入更多资金的新买家还要多。\n\n所以，如果图表显示买盘平稳，DEX LP 看起来很小，而你的终端显示你的收益减少了一半，这显然要么是代码出错，要么是另一个愚人陷阱，等着下一个傻瓜上钩，对吧？\n\n错误的！\n\n您现在看到的是一个未经修改的 Sanctum 质押池 LST（代码与真正的 Solana LST，例如 jitoSOL 或 mSOL 相同），附加了 2% 的 Token-2022 转账费。所有 8 个 Orca 池之间的每次兑换都会支付 2% 的 toroSOL 费用，我的部署者 (331n) 会收取这 2% 的费用，并将其直接销毁以抵偿质押的 SOL。共享同一质押 SOL 的 toroSOL 数量减少意味着链上 SOL/toroSOL 的赎回底价只会不断上涨。\n\nSolana 主网当前实时数据：\nCA: Gmd2K22WVRjhMH7eFfAWNa2y782zKSgHcgd8Gd457Mzt\n网站：https://torosol.fun/?tab=fleet\n\n- 支撑底价（净值）：每枚 ToroSOL 1.3363 SOL（较 SOL 上涨 33.63%，按 SOL 价格 70.64 美元计算，约为 94.40 美元）。作为参考，JitoSOL 和 mSOL 大约需要四年的 epoch 奖励才能达到较 SOL 上涨 33% 的效果。\n- 实际支持 TVL：7.67 SOL（其中 7.41 SOL 已在 Holosol 验证器上活跃质押，0.26 SOL 流动储备，供应量漂移为 0）。是的，目前只有 7.67 SOL 的支持，我不会把它包装成 5000 万美元的资金池。\n- 24 小时 DEX 交易量：超过 31,200 美元，并且还在 8/8 Orca Whirlpools（SOL、USDC、USDT、JitoSOL、mSOL、INF）中攀升，所有 Jupiter 双向路由。\n- 链上引擎：3,006 波守护者（2,977 波被狙击，99.3%），530+ 舰队仲裁填充，61 次双重燃烧爆炸，以及 1.555+ 个 toroSOL 永远燃烧。\n- 持有者：29 个钱包（66 个历史钱包）。\n\n我这边账本也完全透明：我运营着守护者联盟，我收取这些资金池的 Orca 协议费用（任何人都可以通过 http://torosol.fun/?tab=fleet 参与这 8 个资金池的流动性管理，和我一起赚取 Orca 兑换费用），并且我会将 2% 的转账税直接销毁到每个人的 NAV 底池中。直接从 http://torosol.fun 上的 Sanctum 铸造代币无需支付存款手续费。直接从 Sanctum 赎回代币需要支付 0.5% 的提现手续费，该手续费将留在资金池中。每次代币转移都会支付 2% 的转账税，该手续费将被销毁。没有隐藏的抽成，也没有神秘的钱包。\n\n那么，为什么这是“最后的幸存者”而不是“更大的傻瓜”呢？\n\n任何处于困境的模因币都像是在玩抢椅子游戏。除了下一个人愿意出价买走你之外，没有任何其他筹码，这意味着最后一个持有者最终一无所获。\n\ntoroSOL彻底颠覆了传统模式。每一枚toroSOL都由存放在未经修改的Sanctum质押池中的真正SOL作为支撑。价格不会因为有人买入而飙升，也不会因为有人抛售而暴跌至低于支撑价值。更妙的是：如果其他人恐慌性抛售到质押池中，每次抛售都会支付2%的转账费，这些费用会从供应中消耗掉，而不会减少任何质押的SOL。如果他们选择直接从Sanctum赎回，也会将0.5%的退出费留在质押池中。仔细计算一下，如果其他持有者都退出，他们只是减少了质押池的分母，同时增加了质押池的余额。最终的持有者不会一无所有。最终的持有者将获得质押池历史上最高的每枚toroSOL对应的SOL赎回价格。\n\n总之，这就引出了为什么你的便利扫描仪和交易终端在这里无关紧要，在某些情况下，它们甚至会当面撒谎。\n\n来看两个今天发生的真实例子：\n\n1. Jupiter Ultra (http://jup.ag)：我向 Jupiter 平台输入了 100,000 USDC（约合 99,957.31 美元）购买 ToroSOL。Jupiter 直接通过 Sanctum 进行交易，报价为 1,036.336558024 个 ToroSOL。计算一下：99,957.31 美元 / 1,036.336558024 = 每个 ToroSOL 96.45 美元。净值约为 94.40 美元，加上 2% 的 Token-2022 转账费，最终到手约 96.33 美元。十万美元的交易几乎没有滑点。Jupiter 的用户界面在报价下方显示了什么？ “(-100%)”以鲜红色显示，美元价格显示为空白的“-”，并显示“7 个警告”，这完全是因为他们的前端没有 Token-2022 LST 的缓存美元价格预言机。\n\n2. Padre（以及其他所有模因终端）：为什么它告诉持有者，他的代币价值不到他最初投入的一半，而“MC”却在上涨？为什么他的“供应百分比”与新买家相比变得毫无意义？原因有二：它们的模因币仪表盘从未被设计成可以解析这些信息。\n- 弹性 LST 供应。在固定供应的模因中，更高的边际成本意味着更高的价格。在 LST 中，“边际成本”就是 TVL（总供应量 x 净资产值）。当有人用 SOL 铸造新的 ToroSOL 时，供应量增加，“边际成本”也会随之增加。"
     }
   ],
   "_已有评分对照": {
