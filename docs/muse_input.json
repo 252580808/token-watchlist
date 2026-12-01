@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 23:41:08",
+  "generated": "2026-12-01 23:43:26",
   "ca_list": [
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 23:39",
+      "time": "12-01 23:40",
       "author": "",
       "author_name": "",
-      "text": "我真的非常看好我们这次的几率",
+      "text": "这是一种有持有者且能挺住的货币，故事很好，但我们还没有进入美国市场的高峰期，记住这次购买",
       "zh": ""
     },
     {
@@ -2322,6 +2322,11 @@
       "score": 52,
       "verdict": "不碰",
       "comment": "三天以内、市值跌掉约 2.3 万、只剩 1.2 万，不碰——上线即崩，没人托底。"
+    },
+    "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj": {
+      "score": 56,
+      "verdict": "不碰",
+      "comment": "早期资金已出清、只剩散户接力，不碰。"
     }
   }
 }
