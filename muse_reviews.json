@@ -9530,6 +9530,50 @@
         "“bn实验室投资台子”未核实——查到的是 YZi Labs 等机构投资母公司 Sats Terminal 团队"
       ],
       "verdict": "不碰"
+    },
+    "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6": {
+      "analysis": "MOLT：Meme 币（官网 molt.site、X @SolanaMolt，产品未见），三天以内——2026-12-01 23:39 CST 上线，币龄约 2 小时。\n好的：LP 已烧 100%，无增发、无黑名单，RugCheck 干净；24h 净买入 +$17K、1h +$8K 仍在净买，早期买家 24 行里 19 行仍持有。\n庄家行为：未发现——无回购执行、无 KOL/聪明钱标签，DEV 买入 11.52 SOL 后有转账转出（未计卖出）；早期最大剩余仅 2.59%，无集中建仓证据。\n问题：税 2%/2% 仅 GMGN 单一来源、无第二处对照；团队匿名；同名 MOLT 已有多个（Monkey Cult 2026-02 上线），认错 CA 即买错币。\n公式 72 分，事实门未过，封顶 69。\n\nMuse短评：只看不买——涨得快但没东西托底。\n距70还差：官网公示 CA、税两处对上、团队实名可查、出现 KOL/聪明钱买入。",
+      "comment": "只看不买——涨得快但没东西托底。",
+      "date": "2026-12-02",
+      "items": [
+        {
+          "max": 30,
+          "name": "安全",
+          "score": 24
+        },
+        {
+          "max": 25,
+          "name": "筹码",
+          "score": 19
+        },
+        {
+          "max": 30,
+          "name": "庄家",
+          "score": 18
+        },
+        {
+          "max": 15,
+          "name": "叙事",
+          "score": 8
+        }
+      ],
+      "score": 69,
+      "tags": [
+        "结论:观察",
+        "纯Meme",
+        "团队匿名",
+        "同名撞车"
+      ],
+      "to70": "官网公示 CA、税两处对上、团队实名可查、出现 KOL/聪明钱买入。",
+      "unverified": [
+        "税第二来源对照（GMGN 2%/2%，RugCheck 未报税率）",
+        "团队实名（X @SolanaMolt 未核实到真人）",
+        "官网 molt.site 是否公示本 CA（站内为 JS 单页，未读到文本；Dexscreener 列出该站）",
+        "早期买家资金来源聚类（多为 CEX 钱包，链路已断）",
+        "Dexscreener 01:28 数据滞后（h1 零交易/市值 $30.7K，与 GMGN 实时页不一致）",
+        "Rat Trader 占比（页面未单独显示）"
+      ],
+      "verdict": "观察"
     }
   }
 }
