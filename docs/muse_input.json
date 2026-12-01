@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-02 06:40:32",
+  "generated": "2026-12-02 06:45:24",
   "ca_list": [
+    {
+      "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
+      "ca": "ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
+      "symbol": "AI",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
+      "mcap": 191311.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 06:41",
+      "author": "",
+      "author_name": "",
+      "text": "你们心里很清楚这个代币加上股票季节和新闻能做什么",
+      "zh": ""
+    },
     {
       "key": "ca:0xdc29cb6697ed292891dad7658b875c42dbee216b",
       "ca": "0xdc29cb6697ed292891dad7658b875c42dbee216b",
@@ -44,25 +63,6 @@
       "author": "Aaron0x666",
       "author_name": "",
       "text": "用任何代币作抵押借款，它会利用链上的价格历史来决定你能借多少 已经有老外测试了 技术成立 网站做的很好 dev推特活跃 | | 刚发射 可能是今天E链上的金狗 | | 0xdc29cb6697ed292891dad7658b875c42dbee216b | | #DUX",
-      "zh": ""
-    },
-    {
-      "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
-      "ca": "ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
-      "symbol": "AI",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 191311.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-02 06:15",
-      "author": "",
-      "author_name": "",
-      "text": "因此我赌AI",
       "zh": ""
     },
     {
@@ -395,7 +395,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 21483.13,
+      "liq": 20293.95,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -1092,25 +1092,6 @@
       "author_name": "nev",
       "text": "umm in the article they talk about lattice cryptography and this warcoin is signed by four post-quantum algorithms from two different families of math. To forge one, you'd have to break SHA-256 and lattices. Its highlighted on the PQC Launchpad. BcYo8HmyjMAwaZTRHnQes85D7Upx4dGso5gyKN4TSdCT https://pqc.market/",
       "zh": "嗯，文章里提到了格密码学，这种战争币是由来自两个不同数学体系的四个后量子算法签名的。要伪造这种战争币，你必须破解 SHA-256 和格密码学。\n\n它在 PQC Launchpad 上被重点提及。\n\nBcYo8HmyjMAwaZTRHnQes85D7Upx4dGso5gyKN4TSdCT\n\nhttps://pqc.market/"
-    },
-    {
-      "key": "kw:2127533845465493955",
-      "ca": "",
-      "symbol": "rayblanco.eth",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 proofofdev.xyz",
-      "source_url": "https://x.com/i/status/2127533845465493955",
-      "time": "12-01 06:42",
-      "author": "Rayblancoeth",
-      "author_name": "rayblanco.eth",
-      "text": "First use case for @bankrbot launchpad proof of dev. https://www.proofofdev.xyz Bankr can you explain what it does?",
-      "zh": "@bankrbot launchpad 的第一个用例，开发证明。\n\nhttps://www.proofofdev.xyz\n\nBankr，你能解释一下它是做什么的吗？"
     }
   ],
   "_已有评分对照": {
