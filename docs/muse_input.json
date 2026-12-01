@@ -25,27 +25,8 @@
       }
     }
   },
-  "generated": "2026-12-01 10:51:54",
+  "generated": "2026-12-01 10:57:42",
   "ca_list": [
-    {
-      "key": "ca:0x57073bd51a4e260cd076bb64cf7a9ce3bbebc0d4",
-      "ca": "0x57073bd51a4e260cd076bb64cf7a9ce3bbebc0d4",
-      "symbol": "aka",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x57073bd51a4e260cd076bb64cf7a9ce3bbebc0d4",
-      "mcap": null,
-      "liq": 7136.9328,
-      "price": null,
-      "holders": 201,
-      "dev_count": 1,
-      "source": "主力池",
-      "source_url": "https://x.com/Loong998/status/2127530181506314715",
-      "time": "12-01 10:49",
-      "author": "Loong998",
-      "author_name": "",
-      "text": "这个看起来很不错 | | 0x57073bd51a4e260cd076bb64cf7a9ce3bbebc0d4 x.com/Loong998/status/2127530181506314715/photo/1",
-      "zh": ""
-    },
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
       "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -59,10 +40,29 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 10:39",
+      "time": "12-01 10:54",
       "author": "",
       "author_name": "",
-      "text": "我觉得我看到了远处的史莱克",
+      "text": "how high",
+      "zh": ""
+    },
+    {
+      "key": "ca:0x57073bd51a4e260cd076bb64cf7a9ce3bbebc0d4",
+      "ca": "0x57073bd51a4e260cd076bb64cf7a9ce3bbebc0d4",
+      "symbol": "aka",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x57073bd51a4e260cd076bb64cf7a9ce3bbebc0d4",
+      "mcap": null,
+      "liq": 6959.7898,
+      "price": null,
+      "holders": 198,
+      "dev_count": 1,
+      "source": "主力池",
+      "source_url": "https://x.com/Loong998/status/2127530181506314715",
+      "time": "12-01 10:49",
+      "author": "Loong998",
+      "author_name": "",
+      "text": "这个看起来很不错 | | 0x57073bd51a4e260cd076bb64cf7a9ce3bbebc0d4 x.com/Loong998/status/2127530181506314715/photo/1",
       "zh": ""
     },
     {
