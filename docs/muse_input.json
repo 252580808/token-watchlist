@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 00:20:28",
+  "generated": "2026-12-02 00:25:34",
   "ca_list": [
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -44,6 +44,25 @@
       "author": "",
       "author_name": "",
       "text": "这是一个很棒的入门！隐私 + 环 + Doge",
+      "zh": ""
+    },
+    {
+      "key": "ca:0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
+      "ca": "0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
+      "symbol": "RATE",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
+      "mcap": 33613.10399999996,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · 丸机8弹",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "丸机8弹",
+      "text": "",
       "zh": ""
     },
     {
@@ -134,11 +153,11 @@
       "holders": 250,
       "dev_count": 1,
       "source": "V9推送",
-      "source_url": "https://x.com/ha_li60704/status/2127772174975140176",
+      "source_url": "https://x.com/zhongzhish58733/status/2127799786644636072",
       "time": "12-01 21:44",
-      "author": "ha_li60704",
+      "author": "zhongzhish58733",
       "author_name": "",
-      "text": "一群傻屌，人家锁个仓，显示转移，就砸盘。这里是Elysium，不是你们的BSC | | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+      "text": "CA：0x9275fb896b67f30c9467d7c76ec5f080253f481a | | $AITEKS | Elysium | | 兄弟们，才刚开始。 | 高点 120k，现在回调到 60k。 | 没上到车的可以上车了，我感觉是 M 级别的标！！ | | Dev 一直在做事，同时回购锁仓，有些人可能看到锁仓显示转移就砸盘，这里要提醒一下，这里是 Elysium，不是 BSC，别拿老思维套新链。 | | 官网每天更新卡牌、对战、榜单、OI 追踪，真有产品、真有数据、真有效用。 | | 官网：t.co/hnACYaNWIj | 官推：@AITEKSDOTAI | | 真东西，早的才有肉。🚀",
       "zh": ""
     },
     {
@@ -167,9 +186,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
       "mcap": null,
-      "liq": 82456.9387,
+      "liq": 86992.688,
       "price": null,
-      "holders": 2075,
+      "holders": 2091,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/cfm_sol/status/2127748793806503977",
@@ -864,25 +883,6 @@
       "author_name": "Reppo",
       "text": "November was our best month ever for Eval API revenue growth, which now sits at 231k ARR. The most recent buyback of 530K REPPO was completed just minutes ago ( tx in comments) All buyback and burns are verifiable on https://reppo.xyz/token ⛽️⛽️⛽️",
       "zh": "11 月是我们 Eval API 收入增长最好的一个月，目前 ARR 为 231k。\n\n最近一次53万股的REPPO回购已于几分钟前完成（详情见评论）。\n\n所有回购和销毁操作均可在 https://reppo.xyz/token 上进行验证。\n\n⛽️⛽️⛽️"
-    },
-    {
-      "key": "kw:2127438686425903307",
-      "ca": "",
-      "symbol": "VeniceStats",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 venicestats.com",
-      "source_url": "https://x.com/i/status/2127438686425903307",
-      "time": "12-01 00:24",
-      "author": "venicestats",
-      "author_name": "VeniceStats",
-      "text": "We like @VeniceAI Minds a lot, so we built them a page: every public Mind by category, each with its own $VVV burn counter. The burns are still residual, 54 VVV so far. The Minds are not. https://venicestats.com/minds",
-      "zh": "我们非常喜欢 @VeniceAI Minds，所以我们为他们创建了一个页面：按类别列出的每个公开 Mind，每个 Mind 都有自己的 $VVV 消耗计数器。\n\n烧伤仍有后遗症，目前已达54 VVV。但精神状态并非如此。\n\nhttps://venicestats.com/minds"
     }
   ],
   "_已有评分对照": {
