@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 22:10:25",
+  "generated": "2026-12-01 22:15:29",
   "ca_list": [
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
@@ -371,6 +371,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127765483768406230",
+      "ca": "",
+      "symbol": "Bitget Wallet 中文频道 🩵",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:新资产 · 入口：官网 frontiertraders.com",
+      "source_url": "https://x.com/i/status/2127765483768406230",
+      "time": "12-01 22:03",
+      "author": "BitgetWalletCN",
+      "author_name": "Bitget Wallet 中文频道 🩵",
+      "text": "Bitget Wallet 正式成为 Solana Frontier Traders 官方指定移动端钱包。@solana @joinfrontier Frontier Traders 是 Solana 生态的链上交易者社区，汇集交易竞赛、排行榜及丰富的交易奖励。 从发现新资产到参与链上交易，Bitget Wallet 将持续陪你探索 Solana。 更多内容即将解锁，提前加入： https://www.frontiertraders.com/",
+      "zh": ""
+    },
     {
       "key": "kw:2127761843347202404",
       "ca": "",
