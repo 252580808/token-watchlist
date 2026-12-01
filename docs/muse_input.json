@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 11:06:47",
+  "generated": "2026-12-01 11:12:21",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -40,10 +40,29 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 11:04",
+      "time": "12-01 11:07",
       "author": "",
       "author_name": "",
-      "text": "一切都在漂浮",
+      "text": "当这个可以涨到几百万时，没有理由要卖掉",
+      "zh": ""
+    },
+    {
+      "key": "ca:0x067d37c945f53af8f6e17a64f9f6ac110220486d",
+      "ca": "0x067d37c945f53af8f6e17a64f9f6ac110220486d",
+      "symbol": "Leyora",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x067d37c945f53af8f6e17a64f9f6ac110220486d",
+      "mcap": null,
+      "liq": 10728.1138,
+      "price": null,
+      "holders": 233,
+      "dev_count": 1,
+      "source": "主力池",
+      "source_url": "https://x.com/Loong998/status/2127534437189705891",
+      "time": "12-01 11:05",
+      "author": "Loong998",
+      "author_name": "",
+      "text": "$Leyora | 0x067d37c945f53af8f6e17a64f9f6ac110220486d | | Elysium 上的隐私链，可以把一切tx都私有化 | 隐私是需要的 | | 链产生的费用一部分将用于回购销毁代币 | | 目前市值仅为40k | Dyor x.com/Loong998/status/2127534437189705891/photo/1",
       "zh": ""
     },
     {
@@ -158,25 +177,6 @@
       "author": "Jtank4399",
       "author_name": "",
       "text": "这个做隐私的，虽然被洗走了，但确实是好项目，只怪认知不足了 | 0xe3ef2f06a1cc59c027507817a0270ab6f2dd3ea2",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x067d37c945f53af8f6e17a64f9f6ac110220486d",
-      "ca": "0x067d37c945f53af8f6e17a64f9f6ac110220486d",
-      "symbol": "Leyora",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x067d37c945f53af8f6e17a64f9f6ac110220486d",
-      "mcap": 15674.264999999985,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · Exclusive",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "Exclusive",
-      "text": "",
       "zh": ""
     },
     {
