@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-02 05:45:31",
+  "generated": "2026-12-02 05:48:12",
   "ca_list": [
+    {
+      "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
+      "ca": "ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
+      "symbol": "AI",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
+      "mcap": 191311.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 05:45",
+      "author": "",
+      "author_name": "",
+      "text": "亚马逊全力投入AI。这可能会给RH的AI带来活力。想想看。",
+      "zh": ""
+    },
     {
       "key": "ca:fj1ynt5nqhktfohumwpezuthvmfvtuqcndybrcc4ncpm",
       "ca": "fj1ynt5nqhktfohumwpezuthvmfvtuqcndybrcc4ncpm",
@@ -44,25 +63,6 @@
       "author": "",
       "author_name": "",
       "text": "在这个上被坑了，也许社区在这方面是领先的",
-      "zh": ""
-    },
-    {
-      "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
-      "ca": "ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
-      "symbol": "AI",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 191311.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-02 05:44",
-      "author": "",
-      "author_name": "",
-      "text": "Stonk是为了高天花板和持有",
       "zh": ""
     },
     {
@@ -376,7 +376,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 21410.01,
+      "liq": 22084.64,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -1260,9 +1260,9 @@
       "comment": "不碰：没有可买的依据，现在下注等于闭眼买。"
     },
     "kw:2126719979018158217": {
-      "score": 66,
+      "score": 65,
       "verdict": "观察",
-      "comment": "只看不买：核心信任锚点（实名/链上数据）缺失。"
+      "comment": "只看不买：LP未锁，核心信任锚点缺失。"
     },
     "kw:2126706446834311457": {
       "score": 58,
