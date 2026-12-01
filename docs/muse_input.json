@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 21:53:11",
+  "generated": "2026-12-01 21:55:37",
   "ca_list": [
+    {
+      "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
+      "ca": "lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
+      "symbol": "LB01",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj",
+      "mcap": 75707.67,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-01 21:53",
+      "author": "",
+      "author_name": "",
+      "text": "人工智能在直播中发疯了",
+      "zh": ""
+    },
     {
       "key": "ca:0x9275fb896b67f30c9467d7c76ec5f080253f481a",
       "ca": "0x9275fb896b67f30c9467d7c76ec5f080253f481a",
@@ -44,25 +63,6 @@
       "author": "jujujuju_baby",
       "author_name": "",
       "text": "@gem_insider $AITEKS @AITEKSDOTAI aiteks.ai/ | 0x9275fb896b67f30c9467d7c76ec5f080253f481a | | pls check. sir | maybe a gems.",
-      "zh": ""
-    },
-    {
-      "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
-      "ca": "lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
-      "symbol": "LB01",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj",
-      "mcap": 75707.67,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-01 21:39",
-      "author": "",
-      "author_name": "",
-      "text": "这实际上是有意义的，DEX + PF手机叠加，钱包余额，以及像自行车实际发生一样的聊天询问，看起来像是在运行Xbox构建的Foxhound团队在做的黑客式开发工作。",
       "zh": ""
     },
     {
