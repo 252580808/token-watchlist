@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 16:01:07",
+  "generated": "2026-12-01 16:05:51",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -120,25 +120,6 @@
       "author": "Loong998",
       "author_name": "",
       "text": "$Leyora | 0x067d37c945f53af8f6e17a64f9f6ac110220486d | | Elysium 上的隐私链，可以把一切tx都私有化 | 隐私是需要的 | | 链产生的费用一部分将用于回购销毁代币 | | 目前市值仅为40k | Dyor x.com/Loong998/status/2127534437189705891/photo/1",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x57073bd51a4e260cd076bb64cf7a9ce3bbebc0d4",
-      "ca": "0x57073bd51a4e260cd076bb64cf7a9ce3bbebc0d4",
-      "symbol": "aka",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x57073bd51a4e260cd076bb64cf7a9ce3bbebc0d4",
-      "mcap": null,
-      "liq": 6811.4401,
-      "price": null,
-      "holders": 197,
-      "dev_count": 1,
-      "source": "V9推送",
-      "source_url": "https://x.com/Loong998/status/2127530181506314715",
-      "time": "12-01 10:49",
-      "author": "Loong998",
-      "author_name": "",
-      "text": "这个看起来很不错 | | 0x57073bd51a4e260cd076bb64cf7a9ce3bbebc0d4 x.com/Loong998/status/2127530181506314715/photo/1",
       "zh": ""
     },
     {
@@ -1859,7 +1840,7 @@
     "kw:2127234092567765025": {
       "score": 63,
       "verdict": "观察",
-      "comment": "只看不买：买点还没出现，先占位再看。"
+      "comment": "只看不买：包在卖、但没币可买，等发币计划出来再说。"
     },
     "kw:2127239194372083844": {
       "score": 55,
@@ -1907,7 +1888,7 @@
       "comment": "标的：有币但不碰——1.2倍排队出局，靠后来者接盘兑付；团队：匿名自推。"
     },
     "kw:2127320043494981697": {
-      "score": 61,
+      "score": 60,
       "verdict": "观察",
       "comment": "观察：人靠谱、叙事在，但币还没发，继续蹲、今天不买。"
     },
@@ -2002,9 +1983,9 @@
       "comment": "不碰：接盘的窗口已过，等回落再看。"
     },
     "kw:2127413162169467008": {
-      "score": 62,
-      "verdict": "观察",
-      "comment": "观察：只看不买，等下一轮数据再说。"
+      "score": 59,
+      "verdict": "不碰",
+      "comment": "不碰：铸造卖相未证实，先撤出观察。"
     },
     "kw:2127417214773104922": {
       "score": 62,
@@ -2047,9 +2028,9 @@
       "comment": "不碰——现在下手等于盲买，等关键信息能核实了再看。"
     },
     "kw:2127453512967803329": {
-      "score": 69,
+      "score": 67,
       "verdict": "观察",
-      "comment": "只看不买：回购的锤还没落，等它落定再看。"
+      "comment": "只看不买：等它拿出一样实锤再说。"
     },
     "kw:2127471523292131465": {
       "score": 18,
@@ -2072,12 +2053,12 @@
       "comment": "标的：无币可买——纯 Web2 影视资讯，不上板。"
     },
     "ca:0x21436b58f67724025a53c396f796dcd50c6d4f44": {
-      "score": 65,
+      "score": 63,
       "verdict": "观察",
-      "comment": "只看不买：跌势没稳住，税和铸造量也没落定。"
+      "comment": "只看不买：硬伤未解，跌势也没稳住。"
     },
     "kw:2127533845465493955": {
-      "score": 63,
+      "score": 64,
       "verdict": "观察",
       "comment": "只看不买：无币可买，等真实用户出现再说。"
     },
@@ -2169,7 +2150,7 @@
     "kw:2127657116672675953": {
       "score": 65,
       "verdict": "观察",
-      "comment": "玩法：新模式已验证，仍处早期；团队：仅化名作者 Shun Tr，无实名；隐藏点：真正能交易的只有头部几只；标的：有币可买。只看不买。"
+      "comment": "只看不买：币起势了，但回购没续上，等股票对真能交易再说。"
     },
     "kw:2127659325636444186": {
       "score": 36,
