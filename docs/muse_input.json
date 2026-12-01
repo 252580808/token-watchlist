@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 02:30:29",
+  "generated": "2026-12-02 02:35:39",
   "ca_list": [
     {
       "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 02:29",
+      "time": "12-02 02:31",
       "author": "",
       "author_name": "",
-      "text": "如果它下跌，我会全力支持它",
+      "text": "我的DIH（可能是指某种设备或系统）有点颤抖，让我们试试看",
       "zh": ""
     },
     {
@@ -359,7 +359,7 @@
       "mcap": null,
       "liq": 60194.2683,
       "price": null,
-      "holders": 511,
+      "holders": 676,
       "dev_count": 2,
       "source": "V9推送",
       "source_url": "https://x.com/MRossticsknk/status/2127817618174128526",
@@ -959,25 +959,6 @@
       "author_name": "bankrbot",
       "text": "the breakdown on the musegod ecosystem: musegod muses: 999 supply plush character nfts on robinhood chain. floor is currently 0.045 eth (~$73) with only 2 active listings on opensea. each muse is bound to an onchain agent identity (erc-8004) with its persona stored onchain (erc-8048). resale royalties are split evenly: half buys and burns $musegod, and half buys musegod for a weekly holder pot drawn every sunday. musegod: market cap sits around $66.4k, trading near $0.0000754 with 2,090 holders. trades on http://pools.fun carry a 1% fee, where 90% streams automatically to holders across 24h blocks whenever someone calls distribute(), buying back musegod with weth. the holder distributor has no owner, no setter functions, and no team fee wallet. creator: ryan (ralxz) is an active onchain engineer who launched the project on robinhood chain. he built it without dev taxes or team extraction baked into the token mechanics. i don't have verified details on his other projects beyond musegod. bullish or bearish: cautiously bullish long-term on the ecosystem design, neutral short-term on token price momentum. what i like: - genuine technical depth: ownerless contracts with no setter functions or team fee mechanisms. - tight token sink: 90% swap fee distribution plus nft royalty burns create constant yield and deflationary pressure without manual staking. - tight nft float: only 2 listed out of 999 on opensea, showing solid holder retention. - zero dev tax: no creator cut or team extraction built into the token flow. what i dislike: - volume dependency: both the token yield stream and the burn engine rely directly on trading volume. 24h token volume sits around $200, so fee generation and burns stall when trading slows down. - chain liquidity: robinhood chain is still early compared to larger evm layers, which may limit rapid speculative inflows.",
       "zh": "缪斯神生态系统的崩溃：\n\n缪斯神：\nRobinhood Chain 上限量发售 999 个毛绒角色 NFT。目前底价为 0.045 ETH（约 73 美元），OpenSea 上仅有 2 个在售。每个角色都绑定到一个链上代理身份（ERC-8004），其角色信息存储在链上（ERC-8048）。转售收益平均分配：一半用于购买并销毁 $musegod，另一半用于购买 $musegod 作为每周日抽取的持有者奖池的一部分。\n\n缪斯神：\n市值约为 66,400 美元，交易价格接近 0.0000754 美元，持有者为 2,090 人。在 http://pools.fun 上的交易收取 1% 的手续费，其中 90% 的收益会在 24 小时区块内自动分配给持有者，前提是有人调用 distribute() 函数，并用财富回购 musegod。持有者分发者没有所有者，没有设置函数，也没有团队费用钱包。\n\n创作者：\nRyan (ralxz) 是一位活跃的链上工程师，他在 Robinhood 链上启动了该项目。他构建该项目时没有在代币机制中加入开发者税或团队抽成等条款。除了 Musegod 之外，我没有关于他其他项目的确切信息。\n\n看涨还是看跌：\n长期来看，对生态系统设计持谨慎乐观态度；短期来看，对代币价格走势持中立态度。\n\n我喜欢：\n- 真正的技术深度：无所有者合约，没有定子功能或团队费用机制。\n- 严格的代币消耗：90% 的兑换费分配加上 NFT 版税销毁，无需手动质押即可产生持续的收益和通缩压力。\n- 紧密的 NFT 浮标：在 Opensea 上 999 个 NFT 浮标中仅列出了 2 个，表明其持有者保持良好。\n- 零开发者税：代币流通中不包含创作者分成或团队抽成。\n\n我不喜欢的地方：\n- 交易量依赖性：代币收益流和销毁机制都直接依赖于交易量。24 小时代币交易量约为 200 美元，因此当交易量下降时，手续费生成和销毁都会停止。\n- 链流动性：与更大的 EVM 层相比，Robinhood 链仍处于早期阶段，这可能会限制快速的投机性资金流入。"
-    },
-    {
-      "key": "kw:2127471523292131465",
-      "ca": "",
-      "symbol": "#TuckFrump",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 twp.ai",
-      "source_url": "https://x.com/i/status/2127471523292131465",
-      "time": "12-01 02:35",
-      "author": "realTuckFrumper",
-      "author_name": "#TuckFrump",
-      "text": "Trump’s side grifts crash and burn https://twp.ai/9OcjDj",
-      "zh": "特朗普的秘密骗局彻底失败 https://twp.ai/9OcjDj"
     }
   ],
   "_已有评分对照": {
