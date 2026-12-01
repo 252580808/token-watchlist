@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 00:45:14",
+  "generated": "2026-12-02 00:50:27",
   "ca_list": [
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 00:37",
+      "time": "12-02 00:45",
       "author": "",
       "author_name": "",
-      "text": "本来打算放狗狗币",
+      "text": "不要过度思考这个投资。看看交易量和持有者数量。放大图表并没有跌破某个低点。时间会证明一切。",
       "zh": ""
     },
     {
@@ -2333,6 +2333,11 @@
       "score": 72,
       "verdict": "重点跟踪",
       "comment": "玩法：Canton 首个发射台+创作者月奖励是新模式；团队：CEO 实名，Coinbase Ventures、YZi Labs 背书；隐藏点：JOSE 1% 成本涨约 16 倍（推文说法）——重点跟踪，不追高。"
+    },
+    "kw:2127804219256410502": {
+      "score": 39,
+      "verdict": "不碰",
+      "comment": "标的：官币量死、持币人不分钱，不碰；隐藏点：激活一件要 10 万币（半烧半入国库），币是耗材不是资产。"
     }
   }
 }
