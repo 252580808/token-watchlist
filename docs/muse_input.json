@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 15:47:56",
+  "generated": "2026-12-01 15:51:22",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -314,6 +314,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127671306581843972",
+      "ca": "",
+      "symbol": "Hyper EVM中文站",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:首个 高:回购 · 入口：官网 dawn.trade",
+      "source_url": "https://x.com/i/status/2127671306581843972",
+      "time": "12-01 15:49",
+      "author": "HyperEVM_CN",
+      "author_name": "Hyper EVM中文站",
+      "text": "01 生态核心数据 Hyperliquid L1（@HyperliquidX） Chain Fees 约 ~$40.05k（+80.7%）； Chain Revenue 约 ~$40.05k（+80.7%），已高于周五约 $27.72k。 App Fees 约~$682.6k App Revenue 约~$152.7k， 02 协议与流动性 Elysium（@Enter_Elysium） / Kinetiq（@Kinetiq_xyz） Elysium 单日交易笔数创纪录，达 5,867,757 笔，峰值约 159 笔/秒；上线仅数周，累计笔数已接近 2025 年 2 月以来 HyperEVM 总笔数的 25%。 Kinetiq 转发 http://dawn.trade（@dawndottrade）：可交易任意 Elysium 代币，桥接费用为 0，无冷却，余额内可直接兑换。 双方转发 AscendLaunch（@AscendLaunch）：King of the Hill 回购奖池已超过 $100K，目前为 2 个 $KNTQ 交易对与 1 个 $HYPE 交易对。 nest（@NestExchange） 本 epoch 用 NEST 加入 HYPE Engine Vault，可分享 240 枚 HYPE；新锁仓还将获得额外 KNTQ 奖励。 本周回购完成，再复利 6.76M NEST，累计已达 162.4M NEST。称 Elysium 上的 KNTQ 回购在加快，并将进入新锁仓者钱包。 现货 Anthropic（EQANT）已覆盖 Hyperliquid Core 订单簿，以及 nest 在 HyperEVM 与 Elysium 上的池；EQANT-USDC 池可赚兑换费与 NEST 激励。 Project X（@prjx_hl） 称 $HYPE 的 LP 即将变得更容易，窗口内仅有预告，未公布具体机制。 其他 HyperSwap（@HyperSwapX）、Hybra（@HybraFinance）窗口内无新帖。 03 用户侧活动与激励 Iceberg（@Icebergdotcash） 上线 1 Step Turbo：入门约 $19 起的 $5K 账户，一档达标（盈利 9%）即可获资金；最大回撤与日回撤均为 3%，交易者保留 80% 利润，$25 起可申请出金，账户不过期，规模 $5K–$100K，并提供 Elysium Mode。 全站商品码「ICE」9 折至 12 月 3 日、×3 ICE 积分至 12 月 5 日仍在进行。 KittenSwap（@KittenswapHype） 本周 Kitten Academy 锁仓 KITTEN 可获得 veKITTEN 与 HYPE；11 月 30 日上午发帖时距截止不到 3 天。 fomo（@fomo） 已上线转发（Reposts），可转发或引用观点帖。 Legend（@legendtrade） Legend Capital 的 Instant Accounts 已上线：无需考核、即时开通，利润分成最高 95%；账户为模拟盘，条款与出金条件适用。社交功能已在 Web、iOS 与 Android 上线。 Based（@BasedOneX） ATLAS 已于 11 月 30 日 23:00 UTC（北京时间 12 月 1 日 07:00）与 LayerZero（@LayerZero_Core）的 Zero 链同步上线；Based 首日支持，初期邀请制。 Builder Codes 累计收入已超过 $140M。前端 Phantom 用户已超过 220,000；Trust Wallet 用户已超过 37,500。 04 基础设施与开发进展 现货预言机 Bitfinex 将被加入为现货预言机。 stHYPE（@stakedhype） 持有 stHYPE 可免费获得 hypedexer（@hypedexer）节点的白名单 IP，以连接 Hyperliquid L1，无需月费；通过循环，约 1 万枚 stHYPE 起即可获得该连接，另有面向更小持仓的方案。 Ethy（@ethy_agent） V3（AI Trading Desk，含 Trading Quant、Strategy Lab、跟单与自动化）已完成并在合作方早鸟中运行；为把原定 V3.1 的能力一并在首发提供，上线时间将晚于 11 月。 Dreamcash（@Dreamcash） 正在接入「自带 agent」功能，询问用户使用哪类 agent。 其他 HypurrCollective（@hypurr_co）转发 Grayscale（@Grayscale）：Hyperliquid Staking ETF $HYPG 被称为全球最大的 Hyperliquid 基金，适逢 $HYPE 两周年。$HYPE 纳入富兰克林 EZPZ 指数 ETF 的日期为今日（12 月 1 日），窗口内未见官方确认帖。 Rysk（@ryskfinance）窗口内无 V8 正式上线宣布；社区介绍称累计已支付超过 $25M 权利金，并提及 V8 将承担自动化。Papertrade（@papertrade_xyz）、官方 @HyperliquidX 窗口内无新帖。 05 新市场与交易资产 新 ticker 与成交 entropy（@entropyIO）上线 GraniteShares 2x Long NVDA Daily ETF（$NVDL），杠杆 15x。 http://trade.xyz（@tradexyz）的 $XYZ100 累计成交已超过 $100B，为其首个达到该里程碑的交易对。窗口内 http://trade.xyz 官方无新帖。 $SP500 未平仓已超过 $500M（约 $501M），较 9 月 3 日低点约 $333M 上升约 50%。 现货 Anthropic（EQANT）已在 Core 订单簿及 nest（@NestExchange）的 HyperEVM、Elysium 池交易。 持仓与短线 一钱包持有 300,000 枚 $ANT 空单（10x，名义约 $30.1M），约占全部 $ANT 空头未平仓的 8.5%，均价约 $99.03，当时浮亏约 $341K。 过去 24 小时最大永续盈亏为一笔 $ANT 多单：352,056 枚（约 $36.03M），24 小时盈亏约 +$4.20M。 股票 / Pre-IPO 永续 Liquid（@liquidtrading）：按 FactSet 数据与纳斯达克公开规则，$CRWV（CoreWeave）周一反弹不足，面临被移出纳斯达克 100；$NBIS（Nebius）勉强保住。官方重组结果预计 12 月 11 日公布。Nvidia（$NVDA）宣布与 Nebius 合作在以色列大规模建设 AI 基础设施。SpaceX（$SPCX）被移出 Golden Dome 导弹防御项目；计划在得州数据中心使用 Bloom Energy（$BE）燃料电池，约 4.3GW。Michael Burry 做空苹果（$AAPL）。 entropy（@entropyIO）：SK Hynix 在其盘上由约 $830 涨至约 $907（约 +9%），背景是韩国金融机构开始为约 10.76 万亿韩元 的股市稳定基金注资；Anthropic 相关消息公布后，其盘上约 +8%。 Paradigm 已向 SEC 申报，持有 HypeStrat（$PURR）约 7.3%（2,010 万股，约 $156.78M），超过贝莱德成为第一大股东。",
+      "zh": ""
+    },
     {
       "key": "kw:2127666411049005469",
       "ca": "",
@@ -863,25 +882,6 @@
       "author": "runes_leo",
       "author_name": "Leo｜LeoLabs.me",
       "text": "Zero 计划今天上线，我刚查了它生态里的 Launchpad @T0dotfun。 Base Sepolia 上的 Launchpad、T0 测试代币和质押合约都能读到实际链上代码。但测试网积分页面已经显示 Season 0 sealed，榜单封存；主网页仍显示积分活动尚未开放。 这意味着现在能打开测试网页，不等于还能获得第一季权益。 我会关注新链真正开通之后，第一批应用的交易量、费用分配和下一轮参与规则。比起追着过期任务刷积分，先把这三个状态分清楚：合约存在、产品可用、奖励仍有效。 https://testnet.tzer0.fun/points",
-      "zh": ""
-    },
-    {
-      "key": "kw:2127380692917190937",
-      "ca": "",
-      "symbol": "CryptoBitxin 🔶 BNB🧲🛡️",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:平台币 · 入口：官网 stoxes.fun",
-      "source_url": "https://x.com/i/status/2127380692917190937",
-      "time": "11-30 20:34",
-      "author": "bitxinxin",
-      "author_name": "CryptoBitxin 🔶 BNB🧲🛡️",
-      "text": "兄弟们注意了！http://Stoxes.fun 不是那种光喊口号的项目，每个代币背后都有真实可赎回的储备 backing，代币化股票、RWA、分红一条龙，全在 BNB Chain 上跑。 bonding curve 启动，满了直接毕业到 Pancake，数据公开透明，想查链上随时查。现在还早期，想玩真正有资产支撑的，自己去看看，别光听别人说。🟡 MEME现在完全没有流动性，不妨看看平台应用类项目 STX CA平台币 0x95c7bd108fd67ae14705577ead2361c3abfb9999",
       "zh": ""
     },
     {
