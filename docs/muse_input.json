@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 18:16:17",
+  "generated": "2026-12-01 18:21:24",
   "ca_list": [
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 18:14",
+      "time": "12-01 18:19",
       "author": "",
       "author_name": "",
-      "text": "目前为止已有56小时的游玩时长被计入费用",
+      "text": "人工智能玩GTA6 😂",
       "zh": ""
     },
     {
@@ -314,6 +314,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127704265921638647",
+      "ca": "",
+      "symbol": "BlockBeats｜We're hiring!",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:新币 · 入口：官网 pump.fun",
+      "source_url": "https://x.com/i/status/2127704265921638647",
+      "time": "12-01 18:00",
+      "author": "BlockBeatsAsia",
+      "author_name": "BlockBeats｜We're hiring!",
+      "text": "5/6 @solana 发币平台每月仍有约 100 万个新币上线。难的是，第二天还有人交易。 DWF 引用的数据显示，https://pump.fun 上 79% 的代币在发行首日后再无成交。截至报告统计时，2026 年新发的 Meme 币中，没有一个市值达到过 10 亿美元，最高的也只到过约 3 亿至 4 亿美元。…",
+      "zh": ""
+    },
     {
       "key": "kw:2127689904322982288",
       "ca": "",
@@ -882,25 +901,6 @@
       "author": "sleepy0x13",
       "author_name": "",
       "text": "Claude、ChatGPT 和 Gemini 难得达成了一次共识。 | | 它们的老板以后可能不光要卖模型，还要开工厂、建实验室，甚至做保险生意。 | | Axios 联合创始人 Jim VandeHei 让三个模型互相辩论、挑错了三轮，试图找出 AI 时代最可能诞生的新行业。 | | 最后三个模型都提到了四门生意： | | 验证公司：检查 AI 写的代码、做的设计、给出的方案到底靠不靠谱，并为出错提供保险。 | | 机器人实验室：AI 提出科研假设，机器人全天候负责做实验、收集数据。 | | 无人工厂：把 AI 设计出来的东西直接变成可以销售的商品。 | | 商业化机构：帮助 AI 发现的",
-      "zh": ""
-    },
-    {
-      "key": "kw:2127359359319765325",
-      "ca": "",
-      "symbol": "BNBBuilder",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:第一个 · 入口：官网 finance.sina.com.cn",
-      "source_url": "https://x.com/i/status/2127359359319765325",
-      "time": "11-30 19:09",
-      "author": "BNBBuilder_dev",
-      "author_name": "BNBBuilder",
-      "text": "拉萨官方媒体报道的 2027年拉萨藏晚吉祥物-噜吖啵 这是第一个央视官方公布的吉祥物 由藏语“ལུག་ཡག་པོ།”音译而来，意为“好绵羊”。 抖音链接https://www.douyin.com/video/7709492738329319515 新浪财经链接https://finance.sina.com.cn/jjxw/2026-11-18/doc-inizcrpi1670237.shtml?push_animated=1&show_loading=0&webview_progress_bar=1&theme=light&cref=cj",
       "zh": ""
     }
   ],
