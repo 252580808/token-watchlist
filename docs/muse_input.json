@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 19:35:56",
+  "generated": "2026-12-01 19:40:26",
   "ca_list": [
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
@@ -314,6 +314,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127729260140101647",
+      "ca": "",
+      "symbol": "狗哥",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:回购 · 入口：官网 dexdata.org",
+      "source_url": "https://x.com/i/status/2127729260140101647",
+      "time": "12-01 19:39",
+      "author": "jingouwang888",
+      "author_name": "狗哥",
+      "text": "@dexdataorg solana:63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump 是Solana链上的数据筛选器与验证代币档案平台，提供隐私增强的代币信息及DEX数据API。 $29 付费加 Enhanced 资料，69% 自动回购。已有 37 笔订单完成回购。 市值 ~$300K，流动性 ~$50K，持有人 1000+，Mint/Freeze 已撤销。 有真实产品 + API + AI 接入叙事。#DYOR CA：63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump https://dexdata.org",
+      "zh": ""
+    },
     {
       "key": "kw:2127710037095444884",
       "ca": "",
@@ -863,25 +882,6 @@
       "author": "runes_leo",
       "author_name": "Leo｜LeoLabs.me",
       "text": "Zero 计划今天上线，我刚查了它生态里的 Launchpad @T0dotfun。 Base Sepolia 上的 Launchpad、T0 测试代币和质押合约都能读到实际链上代码。但测试网积分页面已经显示 Season 0 sealed，榜单封存；主网页仍显示积分活动尚未开放。 这意味着现在能打开测试网页，不等于还能获得第一季权益。 我会关注新链真正开通之后，第一批应用的交易量、费用分配和下一轮参与规则。比起追着过期任务刷积分，先把这三个状态分清楚：合约存在、产品可用、奖励仍有效。 https://testnet.tzer0.fun/points",
-      "zh": ""
-    },
-    {
-      "key": "kw:2127380692917190937",
-      "ca": "",
-      "symbol": "CryptoBitxin 🔶 BNB🧲🛡️",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:平台币 · 入口：官网 stoxes.fun",
-      "source_url": "https://x.com/i/status/2127380692917190937",
-      "time": "11-30 20:34",
-      "author": "bitxinxin",
-      "author_name": "CryptoBitxin 🔶 BNB🧲🛡️",
-      "text": "兄弟们注意了！http://Stoxes.fun 不是那种光喊口号的项目，每个代币背后都有真实可赎回的储备 backing，代币化股票、RWA、分红一条龙，全在 BNB Chain 上跑。 bonding curve 启动，满了直接毕业到 Pancake，数据公开透明，想查链上随时查。现在还早期，想玩真正有资产支撑的，自己去看看，别光听别人说。🟡 MEME现在完全没有流动性，不妨看看平台应用类项目 STX CA平台币 0x95c7bd108fd67ae14705577ead2361c3abfb9999",
       "zh": ""
     }
   ],
@@ -2210,6 +2210,11 @@
       "score": 40,
       "verdict": "不碰",
       "comment": "标的：无币可买——只是交易所的折扣认购活动，不碰。"
+    },
+    "ca:0x5fefaff1b2a120097628dc26d54aaece750d0581": {
+      "score": 47,
+      "verdict": "不碰",
+      "comment": "不碰——早期买家前 23 名几乎全部清仓、DEV 已清仓，最早进场的人全走了。"
     }
   }
 }
