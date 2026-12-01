@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 21:35:29",
+  "generated": "2026-12-01 21:40:37",
   "ca_list": [
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 21:24",
+      "time": "12-01 21:39",
       "author": "",
       "author_name": "",
-      "text": "twitch : https://www.twitch.tv/lifebuild01",
+      "text": "这实际上是有意义的，DEX + PF手机叠加，钱包余额，以及像自行车实际发生一样的聊天询问，看起来像是在运行Xbox构建的Foxhound团队在做的黑客式开发工作。",
       "zh": ""
     },
     {
@@ -72,9 +72,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
       "mcap": null,
-      "liq": 76621.0358,
+      "liq": 86788.399,
       "price": null,
-      "holders": 2018,
+      "holders": 2089,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/cfm_sol/status/2127748793806503977",
