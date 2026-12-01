@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 01:40:26",
+  "generated": "2026-12-02 01:42:09",
   "ca_list": [
     {
       "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
@@ -33,17 +33,17 @@
       "symbol": "MOLT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/EjBxRGmRSn4oaBKsswzDbSfARt8wRZkP5Ay6LP9SkUa6",
-      "mcap": 134274.03,
+      "mcap": 151640.0,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 01:38",
+      "time": "12-02 01:40",
       "author": "",
       "author_name": "",
-      "text": "在200k MC时，我们绝对会飞上月球 🚀🚀🚀🚀",
+      "text": "Molt!",
       "zh": ""
     },
     {
@@ -2284,9 +2284,9 @@
       "comment": "不碰：现在进去就是接盘，别碰。"
     },
     "ca:0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215": {
-      "score": 66,
+      "score": 69,
       "verdict": "观察",
-      "comment": "只看不买——托底的钱没跟上来。"
+      "comment": "只看不买——托底的钱还是没进来。"
     },
     "kw:2127759308184228149": {
       "score": 41,
@@ -2344,7 +2344,7 @@
       "comment": "不碰——未到观察线。"
     },
     "ca:0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf": {
-      "score": 60,
+      "score": 61,
       "verdict": "观察",
       "comment": "只看不买：庄还没进场，等有人托底、税落定再说。"
     },
