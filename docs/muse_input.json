@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 21:50:27",
+  "generated": "2026-12-01 21:52:54",
   "ca_list": [
     {
       "key": "ca:0x9275fb896b67f30c9467d7c76ec5f080253f481a",
@@ -91,9 +91,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
       "mcap": null,
-      "liq": 86788.399,
+      "liq": 90785.3656,
       "price": null,
-      "holders": 2089,
+      "holders": 2101,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/cfm_sol/status/2127748793806503977",
@@ -2254,6 +2254,11 @@
       "score": 41,
       "verdict": "不碰",
       "comment": "标的：无新币可买——只是交易所的亏损挖矿营销活动，不碰。"
+    },
+    "ca:0x9275fb896b67f30c9467d7c76ec5f080253f481a": {
+      "score": 58,
+      "verdict": "不碰",
+      "comment": "不碰：现在进场，买的只是热度。"
     }
   }
 }
