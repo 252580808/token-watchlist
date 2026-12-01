@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:07:57.791848Z",
+  "generated_at": "2026-12-01T22:24:23.544475Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
@@ -7,10 +7,10 @@
   "stats": {
     "signals_total": 468,
     "with_ca": 111,
-    "list_posts_total": 3796,
-    "unique_cas": 1439,
-    "dedup_merged_posts": 2357,
-    "passed": 13,
+    "list_posts_total": 3802,
+    "unique_cas": 1441,
+    "dedup_merged_posts": 2361,
+    "passed": 14,
     "dropped_dev": 44,
     "dropped_old": 217,
     "dropped_no_time": 269,
@@ -19,21 +19,21 @@
     "pending_retry": 0,
     "verdict_cached": 731,
     "tags_refreshed": 20,
-    "dev_rechecked": 0,
+    "dev_rechecked": 2,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 0,
-    "site_rechecked": 0,
+    "site_rechecked": 1,
     "site_recheck_blocked": 0,
     "site_blocked_live": 5,
-    "dead_blocked_live": 79,
+    "dead_blocked_live": 78,
     "pool_too_old_live": 14,
-    "v9_rechecked": 2,
-    "v9_ready": 0,
+    "v9_rechecked": 5,
+    "v9_ready": 1,
     "v9_not_ready": 16,
     "security_unknown": 0,
     "dropped_detail": {
-      "l2_suffix": 708,
       "old": 217,
+      "l2_suffix": 709,
       "holders_low": 38,
       "no_pool": 267,
       "mcap_liq_high": 12,
@@ -47,9 +47,41 @@
     },
     "today_new": 10,
     "today_pushed": 2,
-    "v9_new_protected": 1
+    "v9_new_protected": 2
   },
   "items": [
+    {
+      "ca": "0xdc29cb6697ed292891dad7658b875c42dbee216b",
+      "chain": "elysium",
+      "symbol": "DUX",
+      "dev_count": 1,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "",
+      "smart_degen_count": 3,
+      "renowned_count": 2,
+      "ready_to_push": true,
+      "net_buy_count": 5,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-12-01T22:22:26.102282Z",
+      "pair_created_at": "2026-12-01T14:54:12Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-12-01T18:01:45Z",
+      "post_count": 1,
+      "unique_authors": 1,
+      "posts": [
+        {
+          "author": "Aaron0x666",
+          "author_name": "Aaron0x666",
+          "post_time": "2026-12-01T18:01:45Z",
+          "text_clean": "用任何代币作抵押借款，它会利用链上的价格历史来决定你能借多少 已经有老外测试了 技术成立 网站做的很好 dev推特活跃 | | 刚发射 可能是今天E链上的金狗 | | 0xdc29cb6697ed292891dad7658b875c42dbee216b | | #DUX",
+          "tweet_url": "https://x.com/Aaron0x666/status/2127825495970685378"
+        }
+      ]
+    },
     {
       "ca": "0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "chain": "elysium",
@@ -318,7 +350,7 @@
       "pair_created_at": "2026-11-30T17:20:36Z",
       "freshness": "24h",
       "first_seen_at": "2026-11-30T17:47:50Z",
-      "post_count": 11,
+      "post_count": 13,
       "unique_authors": 3,
       "posts": [
         {
@@ -397,6 +429,20 @@
           "post_time": "2026-12-01T22:00:02Z",
           "text_clean": "@EzMoneyGems @unseendotmoney $PORTED = composable pTokens for Hyperliquid | $VOLTA = launchpad fees -&gt; buyback + burn | | Two plays, one chain. Early on both. | | $PORTED: ported.finance | | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44 | | $VOLTA CA: 0x0f79931689af199e7cf868ed1107bba2c83c68f7",
           "tweet_url": "https://x.com/MRossticsknk/status/2127885459325923388"
+        },
+        {
+          "author": "MRossticsknk",
+          "author_name": "MRossticsknk",
+          "post_time": "2026-12-01T22:02:18Z",
+          "text_clean": "@gem_insider $PORTED = composable pTokens for Hyperliquid | $VOLTA = launchpad fees -&gt; buyback + burn | | Two plays, one chain. Early on both. | | $PORTED: ported.finance | | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44 | | $VOLTA CA: 0x0f79931689af199e7cf868ed1107bba2c83c68f7",
+          "tweet_url": "https://x.com/MRossticsknk/status/2127886029772230667"
+        },
+        {
+          "author": "MRossticsknk",
+          "author_name": "MRossticsknk",
+          "post_time": "2026-12-01T22:03:02Z",
+          "text_clean": "@Aurelius0121 @bsc_daily @Stoxesfun @BNBCHAIN $PORTED = composable pTokens for Hyperliquid | $VOLTA = launchpad fees -&gt; buyback + burn | | Two plays, one chain. Early on both. | | $PORTED: ported.finance | | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44 | | $VOLTA CA: 0x0f79931689af199e7cf868ed1107bba2c83c68f7",
+          "tweet_url": "https://x.com/MRossticsknk/status/2127886213507912138"
         }
       ]
     },
