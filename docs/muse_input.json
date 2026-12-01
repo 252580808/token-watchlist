@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 22:48:17",
+  "generated": "2026-12-01 22:50:29",
   "ca_list": [
+    {
+      "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
+      "ca": "lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
+      "symbol": "LB01",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj",
+      "mcap": 75707.67,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-01 22:49",
+      "author": "",
+      "author_name": "",
+      "text": "我不会离开的！",
+      "zh": ""
+    },
     {
       "key": "ca:0x0e0daf3ad9810d5b9de09086768dab6abfb119f4",
       "ca": "0x0e0daf3ad9810d5b9de09086768dab6abfb119f4",
@@ -44,25 +63,6 @@
       "author": "panzonhl",
       "author_name": "",
       "text": "With Lethe you trade exactly like on Hyperliquid (same liquidity, same markets, hedging on HyperCore) but with sealed orders and private matching. | No one sees your size or intention, so no more front-running or liquidation hunting from the public order book. | Like for example: Aster was created to hide trade etc, now, Aster becomes way less interesting: you can now have hidden orders directly inside the Hyperliquid ecosystem. | | 0x0e0daf3ad9810d5b9de09086768dab6abfb119f4",
-      "zh": ""
-    },
-    {
-      "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
-      "ca": "lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
-      "symbol": "LB01",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj",
-      "mcap": 75707.67,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-01 22:38",
-      "author": "",
-      "author_name": "",
-      "text": "对于那些无法理解代币是什么的人来说，请查看这个直播：https://www.twitch.tv/lifebuild01",
       "zh": ""
     },
     {
