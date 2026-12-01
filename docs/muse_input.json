@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 05:25:27",
+  "generated": "2026-12-02 05:29:20",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +40,29 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 05:24",
+      "time": "12-02 05:27",
       "author": "",
       "author_name": "",
-      "text": "Bottom",
+      "text": "牛市季节，好行情",
+      "zh": ""
+    },
+    {
+      "key": "ca:fj1ynt5nqhktfohumwpezuthvmfvtuqcndybrcc4ncpm",
+      "ca": "fj1ynt5nqhktfohumwpezuthvmfvtuqcndybrcc4ncpm",
+      "symbol": "stonker",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/Fj1Ynt5nqHKtFoHumWPezuthvmfVtuqcNDybrCC4nCpm",
+      "mcap": 41214.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 05:26",
+      "author": "",
+      "author_name": "",
+      "text": "拿出你的大牛股",
       "zh": ""
     },
     {
@@ -72,7 +91,7 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 27500.6156,
+      "liq": 26920.9923,
       "price": null,
       "holders": 401,
       "dev_count": 1,
