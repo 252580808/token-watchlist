@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 00:55:28",
+  "generated": "2026-12-02 00:59:15",
   "ca_list": [
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -2170,9 +2170,9 @@
       "comment": "不碰：量枯了，等量回来再说。"
     },
     "ca:0x50406a751c7daf490b38e4ca118243c2e3b6fafc": {
-      "score": 61,
-      "verdict": "观察",
-      "comment": "观察不追高——硬伤未改，涨得再快也只是看。"
+      "score": 53,
+      "verdict": "不碰",
+      "comment": "不碰——等量回来再说。"
     },
     "ca:0x5c390de2b2d3a2b47da636d84c699f2a53999209": {
       "score": 48,
@@ -2265,9 +2265,9 @@
       "comment": "不碰：现在进去就是接盘，别碰。"
     },
     "ca:0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215": {
-      "score": 67,
+      "score": 66,
       "verdict": "观察",
-      "comment": "只看不买——净买入只剩零头，托底的钱没跟上来。"
+      "comment": "只看不买——托底的钱没跟上来。"
     },
     "kw:2127759308184228149": {
       "score": 41,
