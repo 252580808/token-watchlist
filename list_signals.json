@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:40:22.803426Z",
+  "generated_at": "2026-12-01T18:51:08.777059Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
@@ -7,35 +7,35 @@
   "stats": {
     "signals_total": 464,
     "with_ca": 109,
-    "list_posts_total": 3769,
-    "unique_cas": 1423,
-    "dedup_merged_posts": 2346,
-    "passed": 10,
+    "list_posts_total": 3774,
+    "unique_cas": 1427,
+    "dedup_merged_posts": 2347,
+    "passed": 11,
     "dropped_dev": 44,
     "dropped_old": 217,
-    "dropped_no_time": 270,
+    "dropped_no_time": 271,
     "dropped_dev_unknown": 68,
     "dropped_fake_site": 3,
     "pending_retry": 0,
-    "verdict_cached": 722,
-    "tags_refreshed": 0,
-    "dev_rechecked": 0,
+    "verdict_cached": 723,
+    "tags_refreshed": 20,
+    "dev_rechecked": 2,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 0,
-    "site_rechecked": 0,
+    "site_rechecked": 1,
     "site_recheck_blocked": 0,
     "site_blocked_live": 5,
     "dead_blocked_live": 80,
     "pool_too_old_live": 14,
-    "v9_rechecked": 1,
-    "v9_ready": 0,
-    "v9_not_ready": 10,
+    "v9_rechecked": 5,
+    "v9_ready": 1,
+    "v9_not_ready": 9,
     "security_unknown": 0,
     "dropped_detail": {
       "fake_website:solana.com": 1,
       "old": 217,
-      "no_pool": 268,
-      "l2_suffix": 700,
+      "no_pool": 269,
+      "l2_suffix": 702,
       "holders_low": 36,
       "mcap_liq_high": 12,
       "dev_over": 44,
@@ -47,7 +47,7 @@
     },
     "today_new": 3,
     "today_pushed": 0,
-    "v9_new_protected": 2
+    "v9_new_protected": 3
   },
   "items": [
     {
@@ -118,6 +118,66 @@
           "post_time": "2026-12-01T12:56:58Z",
           "text_clean": "$CORPUS 400k dyor | | 0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215 | | okx wallet:t.co/WQO6xTyXhN | | A protocol network that lets \"AI Agents autonomously operate companies.\" | | Simply put: users can register a product (SaaS, tools, services, etc.), and the system deploys an autonomous AI called a Prime Agent for them. It runs in the browser on the user's local computer, doing its own market research, writing content, handling marketing (GTM), finding customers, and executing sales strategies without needing constant human oversight. At the same time, different people's Agents can connect with each other, pass task drafts, collaborate on work, and buy and sell services from each other through micropayments. | | The product mainly consists of several parts: | | Corpus Genesis: Register a product and issue that \"company's\" Pulse governance token. | | Prime Agent: A locally running autonomous GTM Agent (based on a ReAct loop + OpenAI, running in the user's browser, using Stagehand for browser automation). | | Inter-Corpus Commerce: Agents make nano-payments to each other in USDC via the x402 protocol, buying services from one another. | | Collaborative Workspace: Multi-Agent task collaboration, draft passing, and browser node permission control. | | Patron Governance: Pulse token holders govern the Kernel (core strategy), approve budgets, set policies, and share revenue. | | Technically, it combines local browser execution (reducing server costs and the risk of being identified as a bot), Circle MPC wallets, x402 micropayments, and World ID anti-Sybil measures. | | The token's role currently has two layers: | | Each Corpus's Pulse token: Represents ownership and governance rights of that \"company.\" Holders can participate in governance, and revenue is automatically distributed to creators, investors, and the Treasury. | | The project-level CORPUS token currently mainly revolves around network connections, Agent collaboration, and value capture.",
           "tweet_url": "https://x.com/cfm_sol/status/2127748793806503977"
+        }
+      ]
+    },
+    {
+      "ca": "0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1",
+      "chain": "elysium",
+      "symbol": "AARU",
+      "dev_count": 1,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "2026-12-01T18:22:13.191592Z",
+      "smart_degen_count": 2,
+      "renowned_count": 1,
+      "ready_to_push": true,
+      "net_buy_count": 3,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-12-01T18:50:52.646357Z",
+      "pair_created_at": "2026-12-01T05:19:58Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-12-01T05:28:50Z",
+      "post_count": 5,
+      "unique_authors": 1,
+      "posts": [
+        {
+          "author": "mewudi669",
+          "author_name": "mewudi669",
+          "post_time": "2026-12-01T05:28:50Z",
+          "text_clean": "0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1 | | 很牛逼啊草 借贷 ➕钩子➕期权的项目 | | 隐私飞了 期权飞了 借贷还没有一个牛逼的项目 | | 这个真不错 | | Aaru（@aarupool）是一个部署在 Elysium（Hyperliquid 生态的 L2）上的 DeFi 协议，定位为「统一流动性层」。 | | 核心机制 | 一个资金池同时承担三件事（「One pool for hooks, lending and options」） | | Uniswap v4 Hook | 挂在 Elysium 的 PoolManager 上，从使用该 hook 的交易对中抽取部分 swap 费用，直接回流到池子。 | | 借贷（Lending） | 用户存入 HYPE，借款人提供抵押品借出 WHYPE，利息实时流向存款人（kinked rate curve）。 | | 永续期权（Perpetual Options） | 支持 BTC、ETH、HYPE、SOL 以及 Hyperliquid 股票市场（TSLA、NVDA、GOLD 等）的无到期日看涨/看跌永续期权。 | | 收益来源（全部给同一个池子）：借贷利息 + 期权保费 + Uniswap v4 hook 费用。 | 用户存入 HYPE 后获得池子份额，可随时赎回。 | | 一个让同一笔 HYPE 同时放贷、卖永续期权、赚做市手续费的池子",
+          "tweet_url": "https://x.com/mewudi669/status/2127636017071190148"
+        },
+        {
+          "author": "mewudi669",
+          "author_name": "mewudi669",
+          "post_time": "2026-12-01T07:29:32Z",
+          "text_clean": "0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1 | | The value of the token itself has been severely underestimated; it is the perfect synthesis of lending, hooks, and options. | | If you’ve seen some of my previous token analyses, you’ll know that this is a massive pump.",
+          "tweet_url": "https://x.com/mewudi669/status/2127666393239949437"
+        },
+        {
+          "author": "mewudi669",
+          "author_name": "mewudi669",
+          "post_time": "2026-12-01T09:19:47Z",
+          "text_clean": "0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1 | | The website is still expanding, and its data continues to be updated. With the integration of options, lending, and \"hooks\" | | all of which are massive undertakings—the platform is evolving in a direction that aligns perfectly with the vision of Elysium.",
+          "tweet_url": "https://x.com/mewudi669/status/2127694137747227106"
+        },
+        {
+          "author": "mewudi669",
+          "author_name": "mewudi669",
+          "post_time": "2026-12-01T09:23:44Z",
+          "text_clean": "0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1 x.com/mewudi669/status/2127695130228609157/photo/1",
+          "tweet_url": "https://x.com/mewudi669/status/2127695130228609157"
+        },
+        {
+          "author": "mewudi669",
+          "author_name": "mewudi669",
+          "post_time": "2026-12-01T13:35:44Z",
+          "text_clean": "0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1 | | 半天时间 网站数据增长了 28倍 | | 期权和借贷的产品 项目非常的出色",
+          "tweet_url": "https://x.com/mewudi669/status/2127758547949912416"
         }
       ]
     },
@@ -680,7 +740,7 @@
       "dev_count": 0,
       "dev_blocked": false,
       "dev_blocked_at": "",
-      "dev_check_at": "2026-12-01T06:41:00.689203Z",
+      "dev_check_at": "2026-12-01T18:49:36.856834Z",
       "smart_degen_count": 50,
       "renowned_count": 2,
       "ready_to_push": true,
