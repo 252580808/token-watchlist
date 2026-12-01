@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-02 04:30:26",
+  "generated": "2026-12-02 04:35:37",
   "ca_list": [
+    {
+      "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
+      "ca": "ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
+      "symbol": "AI",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
+      "mcap": 56401.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 04:33",
+      "author": "",
+      "author_name": "",
+      "text": "这是一个相当大的新闻，可以成为一家巨头的亚马逊，通过制造 AI 芯片与 NVDA 竞争，亚马逊 INU = AI",
+      "zh": ""
+    },
     {
       "key": "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
       "ca": "6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte",
@@ -40,10 +59,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 04:29",
+      "time": "12-02 04:31",
       "author": "",
       "author_name": "",
-      "text": "可能是某件事。看起来它在支撑，而不是割韭菜！",
+      "text": "1M tonight.",
       "zh": ""
     },
     {
