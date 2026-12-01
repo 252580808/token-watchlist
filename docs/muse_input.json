@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 13:11:09",
+  "generated": "2026-12-01 13:16:13",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-01 12:51",
+      "time": "12-01 13:09",
       "author": "",
       "author_name": "",
-      "text": "这将是下一个浮点跑者",
+      "text": "浮点优势",
       "zh": ""
     },
     {
@@ -314,6 +314,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127631361863504302",
+      "ca": "",
+      "symbol": "静香小姐",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:头矿 · 入口：官网 bit.ly",
+      "source_url": "https://x.com/i/status/2127631361863504302",
+      "time": "12-01 13:10",
+      "author": "btc_jx",
+      "author_name": "静香小姐",
+      "text": "CoinW 这波挖矿也太卷了吧！上线才 3 天就挖出 230 万+ 枚 CWL 了 🥵 还在头矿期，门槛低到几乎白给： ✨ 1U 交易流水 = 10 枚 CWL（新朋友直接拿 12 枚！） ✨ 5000 万枚就减半，早挖早享受 ✨ 净充值还能把挖矿速度拉到最高 2 倍 ⚡ 别等减半了再拍大腿，赶紧去占个坑呀 👇 https://bit.ly/cwl_btc_jx",
+      "zh": ""
+    },
     {
       "key": "kw:2127618230982439113",
       "ca": "",
@@ -882,25 +901,6 @@
       "author": "Ox011111",
       "author_name": "零一",
       "text": "@BGOATverse 的平台币 BGOAT 今天可以 mint 了，用 BGOAT 在发射台参与认购，好像自主研发的做市工具不错。有兴趣可以走我链接 https://bgoat.xyz/presale/invite/0x54c6358d3B86F77aC4cD1e4DB7967514FB8DeCB5",
-      "zh": ""
-    },
-    {
-      "key": "kw:2127340762492961096",
-      "ca": "",
-      "symbol": "52Hz.eth（Summer）",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:原生代币 高:回购 高:销毁 高:台子 · 入口：官网 ave.ai",
-      "source_url": "https://x.com/i/status/2127340762492961096",
-      "time": "11-30 17:55",
-      "author": "52Hz_eth",
-      "author_name": "52Hz.eth（Summer）",
-      "text": "@AscendLaunch和@MontraXYZ 这两个Elysium链的台子，我认@AscendLaunch更有前途也更符合 $HYPE 的生态需求，理由如下： 首先是从L2的角度：主网二层比如罗宾汉和base就从没有在乎过 $ETH 的生死，它们是主网上的寄生虫； @Kinetiq_xyz 本身就是 $HYPE 生态里最重要的流动性质押提供商和基石支柱，而Elysium是@Kinetiq_xyz推出的 $HYPE 上的L2； 这条L2和以往许多L2的区别是它将部分收入用于回购并销毁 $KNTQ ，而大多数L2不这样做。L2要脱颖而出就需要拥有一个能惠及原生代币和生态的生态闭环； Kinetiq做L2本身不是为了另起炉灶，而是因为作为Hyperliquid最大的流动性质押协议，他们发现HyperEVM的性能天花板限制了生态进一步增长； 所以Elysium是他们补上的快速通道，在更快更高吞吐的同时Gas用 $HYPE、结算回HyperEVM、与HyperCore互联，并把部分收入直接反馈给 $KNTQ； 其次是Kinetiq的核心设计和理念就是让生态里各种产品的收入、staking、Markets等都往 $KNTQ 回购和销毁上汇聚，从而让 $KNTQ 成为整个生态的价值中心； 第三就是根据以上逻辑，判断哪个发射台最有潜力的标准就是谁更靠近 $HYPE 和 $KNTQ ； @AscendLaunch 发射台： 它的机制是硬编码偏向 $KNTQ 的，没有自己的代币去抢价值，协议收入大部分直接转成 $KNTQ，另外一部分销毁和用于支持自己发射台的生态； 它选择不发自己的代币+把协议费用大比例路由给 $KNTQ，本质上是在放大这个飞轮而不是再做一个和 $KNTQ 竞争代币； @MontraXYZ 发射台： 更接近传统发射台模式，自己发代币，然后把协议收入主要回流给自己的代币。这本身没问题，但和把 $KNTQ 作为唯一价值中心的设计方向是有差异的； 它虽使用 $KNTQ 作为配对资产，产生不少 $KNTQ 交易量和买入量。但协议收入的主要去向是 $MONTRA 回购销毁，而不是系统性地给 $KNTQ 做回购； 总的来说：如果看谁给 $KNTQ 生态带来更多竞争力，那么在生态、回购力等维度来说@AscendLaunch更贴合 $KNTQ 生态理念。Montra的优势在于自己的代币和流动性设计，但不系统性喂养 $KNTQ ； 目前Montra在发射数量和交易量上都明显领先，它的发射量大概是Ascend的20倍以上，规模优势确实明显。Ascend虽然在 $KNTQ 回购和生态绑定上更强，但在纯数量和交易活跃度上目前确实落后，但我个人依然看好它的发展前景； 最后 @aveai_info 五周年最后一天了，今晚23:59收官，AI钱包申购理财≥1000U完成理财航段，明天起按年化15%计； 差一段阳光奖的可以用理财补齐，理财奖池2000U，目前申购仅11万U左右，所以参与少分得多。这个活动只认AI钱包，请先登录 AI钱包再操作：http://ave.ai/anniversary",
       "zh": ""
     }
   ],
