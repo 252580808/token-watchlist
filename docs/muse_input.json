@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 07:50:22",
+  "generated": "2026-12-02 07:53:12",
   "ca_list": [
     {
       "key": "ca:cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
@@ -433,7 +433,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 16354.9,
+      "liq": 16650.85,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2623,6 +2623,11 @@
       "score": 59,
       "verdict": "不碰",
       "comment": "里面没人了，只剩散户接力，不碰。"
+    },
+    "kw:2127910597304168582": {
+      "score": 58,
+      "verdict": "不碰",
+      "comment": "玩法：模式是真东西，BNCB 搭上币安 bStocks 顺风；团队：完全匿名；隐藏点：STX 只是社区币，持有人拿不到平台手续费、无分红无回购；标的：有币可买。只看不买。"
     }
   }
 }
