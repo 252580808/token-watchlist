@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 19:01:30",
+  "generated": "2026-12-01 19:05:13",
   "ca_list": [
     {
       "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
@@ -169,7 +169,7 @@
       "mcap": null,
       "liq": 10728.1138,
       "price": null,
-      "holders": 233,
+      "holders": 249,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Loong998/status/2127534437189705891",
@@ -2192,9 +2192,9 @@
       "comment": "玩法：Agent 自主发币是新方向，背书是真的；标的：无官方币可买，只看不买；团队：CEO 化名无实名。"
     },
     "ca:0xb3e8037e3e06db7f9366094584c91ce97fd39e22": {
-      "score": 40,
+      "score": 45,
       "verdict": "不碰",
-      "comment": "不碰：税、LP 锁仓、持仓分布全未核实，官网也没公示这个地址，没法买。"
+      "comment": "不碰：早期钱跑光了，新钱也没进来，接不住。"
     },
     "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej": {
       "score": 60,
