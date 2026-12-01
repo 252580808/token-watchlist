@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-01 14:31:09",
+  "generated": "2026-12-01 14:36:15",
   "ca_list": [
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -314,6 +314,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127651948472189237",
+      "ca": "",
+      "symbol": "Reload Dev",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:首个 · 入口：官网 xhslink.cn",
+      "source_url": "https://x.com/i/status/2127651948472189237",
+      "time": "12-01 14:32",
+      "author": "ReloadCooks",
+      "author_name": "Reload Dev",
+      "text": "新华社最新发布视频： 最美基层民警的警犬爆火 并上台展示， 首个最美基层民警警犬上台， 还给出了名字 https://xhslink.cn/o/7xvcW4up1Hi",
+      "zh": ""
+    },
     {
       "key": "kw:2127643867214184781",
       "ca": "",
@@ -883,25 +902,6 @@
       "author_name": "BNBBuilder",
       "text": "拉萨官方媒体报道的 2027年拉萨藏晚吉祥物-噜吖啵 这是第一个央视官方公布的吉祥物 由藏语“ལུག་ཡག་པོ།”音译而来，意为“好绵羊”。 抖音链接https://www.douyin.com/video/7709492738329319515 新浪财经链接https://finance.sina.com.cn/jjxw/2026-11-18/doc-inizcrpi1670237.shtml?push_animated=1&show_loading=0&webview_progress_bar=1&theme=light&cref=cj",
       "zh": ""
-    },
-    {
-      "key": "kw:2127349393749905447",
-      "ca": "",
-      "symbol": "赵大雷",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:第一个 · 入口：官网 kontra.family",
-      "source_url": "https://x.com/i/status/2127349393749905447",
-      "time": "11-30 18:29",
-      "author": "zhaodalei_bsc",
-      "author_name": "赵大雷",
-      "text": "0x961e8e01d5f0966b1879b26d0978f03392f686a2 https://www.kontra.family 官网上已经有了第一个币",
-      "zh": "0x961e8e01d5f0966b1879b26d0978f03392f686a2 https://www.kontra.family 官网上已经有了第一个币"
     }
   ],
   "_已有评分对照": {
