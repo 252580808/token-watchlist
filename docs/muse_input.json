@@ -25,27 +25,8 @@
       }
     }
   },
-  "generated": "2026-12-02 05:40:27",
+  "generated": "2026-12-02 05:45:31",
   "ca_list": [
-    {
-      "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
-      "ca": "ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
-      "symbol": "AI",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 191311.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-02 05:39",
-      "author": "",
-      "author_name": "",
-      "text": "亚马逊将与英伟达AI竞争",
-      "zh": ""
-    },
     {
       "key": "ca:fj1ynt5nqhktfohumwpezuthvmfvtuqcndybrcc4ncpm",
       "ca": "fj1ynt5nqhktfohumwpezuthvmfvtuqcndybrcc4ncpm",
@@ -59,10 +40,29 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 05:39",
+      "time": "12-02 05:45",
       "author": "",
       "author_name": "",
-      "text": "我们是斯托克人",
+      "text": "在这个上被坑了，也许社区在这方面是领先的",
+      "zh": ""
+    },
+    {
+      "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
+      "ca": "ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
+      "symbol": "AI",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
+      "mcap": 191311.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 05:44",
+      "author": "",
+      "author_name": "",
+      "text": "Stonk是为了高天花板和持有",
       "zh": ""
     },
     {
@@ -91,7 +91,7 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 26920.9923,
+      "liq": 23767.6399,
       "price": null,
       "holders": 401,
       "dev_count": 1,
@@ -1111,25 +1111,6 @@
       "author_name": "rayblanco.eth",
       "text": "First use case for @bankrbot launchpad proof of dev. https://www.proofofdev.xyz Bankr can you explain what it does?",
       "zh": "@bankrbot launchpad 的第一个用例，开发证明。\n\nhttps://www.proofofdev.xyz\n\nBankr，你能解释一下它是做什么的吗？"
-    },
-    {
-      "key": "kw:2127519323086270818",
-      "ca": "",
-      "symbol": "CBR",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 cbr.com",
-      "source_url": "https://x.com/i/status/2127519323086270818",
-      "time": "12-01 05:45",
-      "author": "CBR",
-      "author_name": "CBR",
-      "text": "Hulu has one of the decade’s most unsettling horror series hiding in plain sight. Gannibal mixes folk horror, cannibalism, psychological paranoia and a slow-burn mystery across just 15 episodes. #Gannibal #Hulu #Horror #FolkHorror #JapaneseHorror https://www.cbr.com/hulu-gannibal-folk-horror-series/?utm_campaign=TrueAnthem-CBR&utm_medium=Social-Distribution&utm_source=Twitter",
-      "zh": "Hulu 上隐藏着十年来最令人不安的恐怖剧集之一，它就摆在人们的眼前。\n\n《食人魔》将民间恐怖、食人、心理偏执和慢热悬疑元素融合在一起，仅用了 15 集就讲述了一个故事。\n\n#Gannibal #Hulu #恐怖 #民间恐怖 #日本恐怖\nhttps://www.cbr.com/hulu-gannibal-folk-horror-series/?utm_campaign=TrueAnthem-CBR&utm_medium=Social-Distribution&utm_source=Twitter"
     }
   ],
   "_已有评分对照": {
