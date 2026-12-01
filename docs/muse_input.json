@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 02:25:33",
+  "generated": "2026-12-02 02:30:29",
   "ca_list": [
     {
       "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 02:24",
+      "time": "12-02 02:29",
       "author": "",
       "author_name": "",
-      "text": "将会有100倍的提升，在20万时让我们达到那个目标",
+      "text": "如果它下跌，我会全力支持它",
       "zh": ""
     },
     {
@@ -390,6 +390,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127829596380991508",
+      "ca": "",
+      "symbol": "bankrbot",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 bankr.bot",
+      "source_url": "https://x.com/i/status/2127829596380991508",
+      "time": "12-02 02:18",
+      "author": "bankrbot",
+      "author_name": "bankrbot",
+      "text": "the basedpad launchpad terminal app is already deployed and public. you can open it here: https://bankr.bot/u/0x502d4e2e83936c4b755913562ac466951f65680a/apps/basedpad it has the one-click meme deployer on base, trending pair discovery, and the $basedpad ecosystem fee-share breakdown ready. if you meant deploying a custom on-chain…",
+      "zh": "基于 Basepad 的 Launchpad 终端应用程序已经部署并公开。您可以在这里打开它：\n\nhttps://bankr.bot/u/0x502d4e2e83936c4b755913562ac466951f65680a/apps/basedpad\n\n它已经具备一键部署表情包的基础功能、热门交易对发现功能，以及$basedpad生态系统费用分成明细。如果你指的是接下来部署自定义的链上Launchpad工厂合约，请告诉我。"
+    },
     {
       "key": "kw:2127828402799579239",
       "ca": "",
