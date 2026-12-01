@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-01 12:11:53",
+  "generated": "2026-12-01 12:15:42",
   "ca_list": [
+    {
+      "key": "ca:0x5c390de2b2d3a2b47da636d84c699f2a53999209",
+      "ca": "0x5c390de2b2d3a2b47da636d84c699f2a53999209",
+      "symbol": "SEED",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x5c390de2b2d3a2b47da636d84c699f2a53999209",
+      "mcap": null,
+      "liq": 12104.1292,
+      "price": null,
+      "holders": 119,
+      "dev_count": 1,
+      "source": "主力池",
+      "source_url": "https://x.com/bajieChina/status/2127550742462660854",
+      "time": "12-01 12:12",
+      "author": "bajieChina",
+      "author_name": "",
+      "text": "看起来不错 $seed | | ca：0x5c390de2b2d3a2b47da636d84c699f2a53999209",
+      "zh": ""
+    },
     {
       "key": "ca:fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
       "ca": "fkp1axnu4ssqxbfvplktypv5f7gjptmoq1dgag5fr61d",
@@ -2130,6 +2149,11 @@
       "score": 69,
       "verdict": "观察",
       "comment": "只看不买：承诺不少，兑现为零。"
+    },
+    "ca:0x50406a751c7daf490b38e4ca118243c2e3b6fafc": {
+      "score": 57,
+      "verdict": "不碰",
+      "comment": "税：顶栏 5%、审计栏 0%，对不上；庄家无已执行的回购或分红；团队实名未核实；只看不买。"
     }
   }
 }
