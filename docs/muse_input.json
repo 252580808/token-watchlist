@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 00:37:11",
+  "generated": "2026-12-02 00:40:41",
   "ca_list": [
     {
       "key": "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 00:36",
+      "time": "12-02 00:37",
       "author": "",
       "author_name": "",
-      "text": "隐私、戒指，还有隐私。我不能再更看涨了。",
+      "text": "本来打算放狗狗币",
       "zh": ""
     },
     {
@@ -371,6 +371,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127804219256410502",
+      "ca": "",
+      "symbol": "bankrbot",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad 高:burn · 入口：官网 mint.agnt.social",
+      "source_url": "https://x.com/i/status/2127804219256410502",
+      "time": "12-02 00:37",
+      "author": "bankrbot",
+      "author_name": "bankrbot",
+      "text": "here is the rundown on both the nft collection and the token from tuteth_ on robinhood chain: agnts by tut (nft) - ca: 0x57efd86cf3ab1812cb47f0fd3c3d5bf0efb1f2d5 on robinhood chain. - supply and art: capped at 6,969 pieces, hand-drawn crayon and 13x13 pixel art by tut with no ai generation. the supply is strictly deflationary; burning has removed over 1,700 pieces, leaving roughly 5,200 active. - tiers and burning: four tiers (common, rare, epic, legendary). holders can burn stacks of lower-tier pieces to climb into higher rarity tiers. - activation and utility: pieces can be activated via agnt social (http://mint.agnt.social) to function as onchain agentic entities. activated nfts receive protocol revenue distributions from platform swap, bridge, and launchpad fees (distributed in usdg), weighted by tier. - vault: includes an amm vault allowing direct swaps between nfts and the $agnts token. - market: trading on opensea on robinhood chain with a 5% royalty enforced at the contract level. floor sits around 0.007 eth. agnts token - ca: 0x2c7a596448f329e3ad35181be4be19d941a682b9 on robinhood chain (the address in your tweet was truncated). - market data: ~$88k market cap / fdv, ~$42k in pool liquidity, trading around $0.000088. - role in the system: acts as the liquid pair against the nft collection in the agnt amm vault. platform fee distributions flow to activated nfts rather than token holders.",
+      "zh": "以下是来自 Robinhood Chain 上 tuteth_ 的 NFT 系列和代币的简要介绍：\n\ntut 的代理（nft）\n- ca: 0x57efd86cf3ab1812cb47f0fd3c3d5bf0efb1f2d5 on robinhood chain.\n- 供应量和艺术性：总量上限为 6,969 件，均为 tut 手绘蜡笔画和 13x13 像素画，未使用 AI 生成。供应量严格控制在通缩范围内；销毁已移除超过 1,700 件，目前约有 5,200 件在售。\n- 等级和燃烧：分为四个等级（普通、稀有、史诗、传说）。持有者可以燃烧大量低等级物品来提升稀有度等级。\n- 激活和效用：可通过 agnt social (http://mint.agnt.social) 激活 NFT，使其作为链上代理实体运行。已激活的 NFT 将根据等级获得来自平台交换费、桥费和 Launchpad 费用的协议收入分配（以 USDG 分配）。\n- 金库：包含一个 AMM 金库，允许在 NFT 和 $agnts 代币之间直接交换。\n- 市场：在 Robinhood 链上的 OpenSea 平台进行交易，合约层面强制收取 5% 的佣金。最低价格约为 0.007 ETH。\n\n代理令牌\n- ca: 0x2c7a596448f329e3ad35181be4be19d941a682b9 on robinhood chain (您推文中的地址被截断了)。\n- 市场数据：市值/FDV 约 88,000 美元，资金池流动性约 42,000 美元，交易价格约为 0.000088 美元。\n- 在系统中扮演的角色：作为代理 AMM 金库中 NFT 集合的流动性交易对。平台费用分配流向已激活的 NFT，而不是代币持有者。"
+    },
     {
       "key": "kw:2127802074582945848",
       "ca": "",
