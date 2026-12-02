@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 17:05:47",
+  "generated": "2026-12-02 17:07:15",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -547,7 +547,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 20458.17,
+      "liq": 20522.57,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -3039,6 +3039,21 @@
       "score": 36,
       "verdict": "不碰",
       "comment": "不碰——厨艺新闻，没有币也没有玩法。"
+    },
+    "kw:2128050950354911552": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "纯 Web2 名人八卦，无币无玩法，不碰。"
+    },
+    "kw:2128050267786563923": {
+      "score": 49,
+      "verdict": "不碰",
+      "comment": "不碰，等不到币。"
+    },
+    "kw:2128049360604905940": {
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "不碰——东西是真，但现在没得买。"
     }
   }
 }
