@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 20:55:20",
+  "generated": "2026-12-02 21:00:54",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -72,9 +72,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
       "mcap": 35938.387,
-      "liq": 7021.0467,
+      "liq": 5661.2412,
       "price": 0.0,
-      "holders": 133,
+      "holders": 126,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Jtank4399/status/2128010714111778833",
