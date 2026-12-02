@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-02 15:35:34",
+  "generated": "2026-12-02 15:38:01",
   "ca_list": [
+    {
+      "key": "ca:0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
+      "ca": "0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
+      "symbol": "LQDM",
+      "chain": "eth",
+      "gmgn": "https://gmgn.ai/eth/token/0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
+      "mcap": 137992363.95,
+      "liq": 176392.6906,
+      "price": 0.1776,
+      "holders": 170,
+      "dev_count": 0,
+      "source": "1号 List 推送",
+      "source_url": "https://x.com/0xWhy_26/status/2127956836246814891",
+      "time": "12-02 15:35",
+      "author": "0xWhy_26",
+      "author_name": "",
+      "text": "真实小岛背书，@LQDmanzana | 0x62da71e8e2bd84dc718bdf570f56e077fbb9c502 x.com/0xWhy_26/status/2127956836246814891/photo/1",
+      "zh": ""
+    },
     {
       "key": "ca:0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
       "ca": "0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
@@ -158,25 +177,6 @@
       "author": "Loong998",
       "author_name": "",
       "text": "$Norce 30k | | 0x528bd0520a3e568252653115df608058c6f6aaee | | 一个无需代码的交易代理，支持多种交易策略和模拟交易，Elysium 就是为这类技术而打造的",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
-      "ca": "0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
-      "symbol": "LQDM",
-      "chain": "eth",
-      "gmgn": "https://gmgn.ai/eth/token/0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
-      "mcap": 176532379.8,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · ELC",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "ELC",
-      "text": "",
       "zh": ""
     },
     {
@@ -509,7 +509,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 20949.67,
+      "liq": 20319.08,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -580,6 +580,82 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128029241019150337",
+      "ca": "",
+      "symbol": "geoff",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:agent 高:agent · 入口：GitHub ghuntley/feedback_tool",
+      "source_url": "https://x.com/i/status/2128029241019150337",
+      "time": "12-02 15:31",
+      "author": "GeoffreyHuntley",
+      "author_name": "geoff",
+      "text": "this tweet is powered by poutine and beer. i have a hypothesis that all agents should have a feedback_tool which an agent or mcp can use to self report feedback on how an agent can RSI all mcps within an org should have this primitive https://github.com/ghuntley/feedback_tool extended…",
+      "zh": "这条推文的灵感来自肉汁奶酪薯条和啤酒。\n\n我有一个假设，所有智能体都应该配备一个反馈工具，智能体或主控人员可以使用该工具自我报告关于自身如何进行重复性劳损的反馈。\n\n组织内的所有 MCP 都应该具备此基本功能\n\nhttps://github.com/ghuntley/feedback_tool\n\n后续将发布更详细的博文。"
+    },
+    {
+      "key": "kw:2128028910122385569",
+      "ca": "",
+      "symbol": "GitHubDaily",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:开源 · 入口：GitHub ixiehao/ezntfs",
+      "source_url": "https://x.com/i/status/2128028910122385569",
+      "time": "12-02 15:30",
+      "author": "GitHub_Daily",
+      "author_name": "GitHubDaily",
+      "text": "从 Windows 换到 Mac，移动硬盘里的文件看得到，想往里面复制一个文件却不行，才发现卡在 NTFS 格式上。 ezNTFS 是一个免费开源的 Mac 硬盘读写工具，接上 NTFS 硬盘，点「挂载读写」，就能在访达里复制文件，原来的格式和文件都保留。 常用的硬盘可以单独打开自动挂载，下次插上就接着用，不用每次进软件点一遍。 GitHub：http://github.com/ixiehao/ezNTFS 我更看重它的「复制并校验」，复制完会逐个读回副本核对，整批通过后再放进新文件夹，拷重要素材时多一道检查。 装好后可以常驻菜单栏，关掉主窗口也还在。用完点「安全弹出」，会把整块硬盘和里面的卷一起弹出。 Apple 芯片和 Intel Mac 都有安装包，也有中文界面。经常拿同一块硬盘在两种系统间传文件的，可以试试。",
+      "zh": ""
+    },
+    {
+      "key": "kw:2128028130564792698",
+      "ca": "",
+      "symbol": "Jason Zhu (Yansen Zhu）",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:开源 · 入口：官网 jasonzhu.ai",
+      "source_url": "https://x.com/i/status/2128028130564792698",
+      "time": "12-02 15:26",
+      "author": "GoSailGlobal",
+      "author_name": "Jason Zhu (Yansen Zhu）",
+      "text": "开源 SKILL.md（一行命令装进 Claude Code / Cursor）： https://jasonzhu.ai/zh/skills/seo-content-factory-audit 免费 26 项 AI 可读性与实体扫描： https://jasonzhu.ai/zh/go-global/ai-readiness",
+      "zh": "开源 SKILL.md（一行命令装进 Claude Code / Cursor）：\nhttps://jasonzhu.ai/zh/skills/seo-content-factory-audit\n\n免费 26 项 AI 可读性与实体扫描：\nhttps://jasonzhu.ai/zh/go-global/ai-readiness"
+    },
+    {
+      "key": "kw:2128028109480096134",
+      "ca": "",
+      "symbol": "Jason Zhu (Yansen Zhu）",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:开源 · 入口：推特文章 2128023209937408000",
+      "source_url": "https://x.com/i/status/2128028109480096134",
+      "time": "12-02 15:26",
+      "author": "GoSailGlobal",
+      "author_name": "Jason Zhu (Yansen Zhu）",
+      "text": "跑完 657 条 AI 回答、47 道无品牌题，拿到硬实证： • 进 Google 前 20：ChatGPT 引用 56% • 没进前 20：0%（p=0.0002） 把 Gemini 4 Neon + OpenSEO MCP 搭成 GEO 工厂：CSV 交接、冻结锁与跨页同质化质检，开源 SKILL.md 见评论区👇 https://x.com/i/article/2128023209937408000",
+      "zh": ""
+    },
     {
       "key": "kw:2128027756197994506",
       "ca": "",
@@ -1168,44 +1244,6 @@
       "author_name": "OhMyJackCCS",
       "text": "Solana degens are starting to bridge to Elysium, and $VOLTA remains one of the most asymmetric bets in the ecosystem. The higher $MONTRA goes, the more bullish I become on $VOLTA. This is not PvP. A growing ecosystem creates room for multiple winners. We saw it on Robinhood Chain with LONG, NOXA, $PONS and Launch . fun They all captured market share. History could repeat itself on @Enter_Elysium . Meanwhile, the underdog launchpad: • Reached a $7M ATH before mainnet. • Already burned 13% of its total supply. • Kept building and shipping updates throughout brutal market conditions. • Is paired with $HYPE . The fundamentals are stronger than during the first run, while the valuation is significantly lower. Fresh liquidity, new builders, upcoming precompiles and an increasingly deflationary supply. The market is sleeping on VoltaFamily. Underdogs make the best comeback stories. Remember https://x.com/ohmyjack/status/2127746139407745264",
       "zh": ""
-    },
-    {
-      "key": "kw:2127704265921638647",
-      "ca": "",
-      "symbol": "BlockBeats｜We're hiring!",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:新币 · 入口：官网 pump.fun",
-      "source_url": "https://x.com/i/status/2127704265921638647",
-      "time": "12-01 18:00",
-      "author": "BlockBeatsAsia",
-      "author_name": "BlockBeats｜We're hiring!",
-      "text": "5/6 @solana 发币平台每月仍有约 100 万个新币上线。难的是，第二天还有人交易。 DWF 引用的数据显示，https://pump.fun 上 79% 的代币在发行首日后再无成交。截至报告统计时，2026 年新发的 Meme 币中，没有一个市值达到过 10 亿美元，最高的也只到过约 3 亿至 4 亿美元。…",
-      "zh": ""
-    },
-    {
-      "key": "kw:2127689904322982288",
-      "ca": "",
-      "symbol": "Moss AI",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 beta.moss.site",
-      "source_url": "https://x.com/i/status/2127689904322982288",
-      "time": "12-01 17:02",
-      "author": "MossAI_Official",
-      "author_name": "Moss AI",
-      "text": "Apply here: https://beta.moss.site/launchpad Stay tuned for more details. Follow our CEO @zeroxmin as she talks more about what we are building with Moss.",
-      "zh": "请点击此处申请：https://beta.moss.site/launchpad\n\n敬请关注后续详情。\n\n请关注我们的首席执行官 @zeroxmin，了解她将如何详细介绍我们与 Moss 共同打造的产品。"
     }
   ],
   "_已有评分对照": {
@@ -2863,6 +2901,11 @@
       "score": 58,
       "verdict": "不碰",
       "comment": "不碰——好东西，但不是板上能买的东西。"
+    },
+    "kw:2128027756197994506": {
+      "score": 73,
+      "verdict": "重点跟踪",
+      "comment": "重点跟踪——口子已开，等第一批股票模因。"
     }
   }
 }
