@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 15:41:13",
+  "generated": "2026-12-02 15:47:11",
   "ca_list": [
     {
       "key": "ca:0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
@@ -356,8 +356,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 85454,
-      "liq": 30713.56,
+      "mcap": 97549,
+      "liq": 32856.58,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2906,6 +2906,26 @@
       "score": 73,
       "verdict": "重点跟踪",
       "comment": "重点跟踪——口子已开，等第一批股票模因。"
+    },
+    "kw:2128029241019150337": {
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "不碰——工具归工具，标的归标的。"
+    },
+    "kw:2128028910122385569": {
+      "score": 39,
+      "verdict": "不碰",
+      "comment": "不碰，别等它。"
+    },
+    "kw:2128028130564792698": {
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "不碰，别等它。"
+    },
+    "kw:2128028109480096134": {
+      "score": 53,
+      "verdict": "不碰",
+      "comment": "无币可买，只看不买。"
     }
   }
 }
