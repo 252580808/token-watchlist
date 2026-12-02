@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 09:30:24",
+  "generated": "2026-12-02 09:33:39",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -167,9 +167,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 25167.8112,
+      "liq": 25727.7451,
       "price": null,
-      "holders": 400,
+      "holders": 398,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
@@ -1121,9 +1121,9 @@
       "comment": "游戏根本不存在，只是借 GTA VI 的名字讲故事，没有 Rockstar 任何背书。"
     },
     "ca:0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "靠一句“持币送合约持仓”喊单，兑付证据一个没有。"
+      "score": 60,
+      "verdict": "观察",
+      "comment": "只看不买：涨得快、站不住。"
     },
     "kw:2125974103207084045": {
       "score": 30,
