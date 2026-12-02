@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 21:40:33",
+  "generated": "2026-12-02 21:45:51",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -52,7 +52,7 @@
       "symbol": "WRAPPED",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 48433.0,
+      "mcap": 46396.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -62,7 +62,7 @@
       "time": "12-02 20:22",
       "author": "",
       "author_name": "",
-      "text": "像YouTube总结视频，但针对前线，等到大KOL们用它来炫耀为止",
+      "text": "哈哈，这居然真的管用，可以看到这已经成为CT上的一个巨大趋势",
       "zh": ""
     },
     {
@@ -394,7 +394,7 @@
       "symbol": "AI",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 141503.1385178605,
+      "mcap": 150333.75717725008,
       "liq": null,
       "price": null,
       "holders": null,
@@ -404,7 +404,7 @@
       "time": "12-02 03:59",
       "author": "",
       "author_name": "",
-      "text": "AMZN 即将成为 Stonk/SOL 配对中的 NVDA $AI 的直接竞争对手，与 AMZN 配对的 Pons/RH 即将成为 $AI 的直接竞争对手，NVDA 价格即将剧烈变动 📈",
+      "text": "如果这能颠覆AI领域呢 😂",
       "zh": ""
     },
     {
@@ -443,25 +443,6 @@
       "author": "",
       "author_name": "",
       "text": "净买入 KOL+聪明钱 3 ≥ 2（KOL 2 · 聪明钱 1；地板 流动 $39,216 / 24h 量 $581,515）",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x9275fb896b67f30c9467d7c76ec5f080253f481a",
-      "ca": "0x9275fb896b67f30c9467d7c76ec5f080253f481a",
-      "symbol": "AITEKS",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x9275fb896b67f30c9467d7c76ec5f080253f481a",
-      "mcap": null,
-      "liq": 6111.8528,
-      "price": null,
-      "holders": 166,
-      "dev_count": 1,
-      "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/zhongzhish58733/status/2128092916648460367",
-      "time": "12-01 21:44",
-      "author": "zhongzhish58733",
-      "author_name": "",
-      "text": "@52Hz_eth 好吧 给你，52 老师 | | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
       "zh": ""
     }
   ],
