@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 16:40:41",
+  "generated": "2026-12-02 16:42:23",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -3014,6 +3014,11 @@
       "score": 53,
       "verdict": "不碰",
       "comment": "不碰——拉升派发已走完，进去就是接最后一棒。"
+    },
+    "kw:2128044667493392797": {
+      "score": 41,
+      "verdict": "不碰",
+      "comment": "不碰——只是个查币工具，不是可买的资产。"
     }
   }
 }
