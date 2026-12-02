@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 13:25:35",
+  "generated": "2026-12-02 13:27:49",
   "ca_list": [
     {
       "key": "ca:0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
@@ -452,7 +452,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 18740.78,
+      "liq": 18815.53,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -579,6 +579,25 @@
       "author_name": "letterbomb",
       "text": "in the middle of social trading wave, everyone is missing an another important thing fees. average fees from CEX is 0.08-0.1% for makers and 0.1-0.2% for takers memecoin launchpad takes at least 1% to infinite% and the true feeless launchpad from reliable person is being built I hope this feature leads the future of trenches https://sorryless.fun/t/GRXyJs9dzkApjktURNutQJQD2Pg3GjjCjUVGfTs5eoNP nfa, dyor",
       "zh": "在社交交易浪潮中，每个人都忽略了另一件重要的事情。\n\n费用。\n\n中心化交易所的平均手续费，挂单方为 0.08-0.1%，吃单方为 0.1-0.2%。\n\nmemecoin 启动平台至少需要 1% 到无限% 的资金。\n\n真正来自可靠人士的零费用启动平台正在构建中。\n\n我希望这项功能能够引领战壕的未来发展。\n\nhttps://sorryless.fun/t/GRXyJs9dzkApjktURNutQJQD2Pg3GjjCjUVGfTs5eoNP\n\nnfa，gyor"
+    },
+    {
+      "key": "kw:tg88184",
+      "ca": "",
+      "symbol": "全链 战士",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:销毁 · 入口：官网链接",
+      "source_url": "https://t.me/chengzi_golden/2387513",
+      "time": "",
+      "author": "全链 战士",
+      "author_name": "全链 战士",
+      "text": "开盘时 95%(1995 万)由部署者一次性打进 Uniswap V4 的 Warren/BRKBB [主池](https://dexscreener.com/bsc/0x618ab334f743a68226f945b5249a0238d3d0357be509271c12e556d7082a7729),LP NFT 已转到销毁地址,撤不出来;另外 5 个地址各拿 1%,目前都还没动。主池没有 hook,合约也不能在没有授权的情况下划走别人的币。这不是伯克希尔官方产品,只是巴菲特主题的 meme;交易对的另一边是 BRKBB(站点标成伯克希尔代币化股票,我没有独立核实)。",
+      "zh": ""
     },
     {
       "key": "kw:2127954745457299636",
@@ -847,6 +866,25 @@
       "zh": "$SHROOMS 已在 Robinhood Chain 上线🍄\n\n无排放。无解锁。无团队包。\n\nSPORES 只能用国库中已有的 ETH（来自实际交易手续费）铸造。供应量是凭证，而非承诺。可随时兑换——价格底线在数学上不会下跌。\n\n8 个真实的 Uniswap 资金池。添加流动性，质押仓位，除了资金池支付的手续费外，还能赚取 SPORES。\n\n🌐 http://shroomshype.fun\n🎮 http://shroomsrun.online\n💬 http://t.me/shroomshype\n🛠 http://github.com/Shroomshype\n✅CA，RH：0x86810c4e2dabc24a45fb0c41402f14330c029f1c\n✅PONS：https://ponsfamily.com/launchpad/0x86810c4e2dabc24a45fb0c41402f14330c029f1c"
     },
     {
+      "key": "kw:tg88136",
+      "ca": "",
+      "symbol": "小 草",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:第一个 · 入口：ca",
+      "source_url": "https://t.me/chengzi_golden/2385573",
+      "time": "",
+      "author": "小 草",
+      "author_name": "小 草",
+      "text": "然后马斯克开心了,直接发CA 然后历史上第一个100B的MEME就出现了",
+      "zh": ""
+    },
+    {
       "key": "kw:2127770497563701655",
       "ca": "",
       "symbol": "imsheepsol",
@@ -883,6 +921,25 @@
       "author_name": "nostalgicgareth",
       "text": "took this literally and built a launchpad around it. leanpad is a pumpfun launchpad where every coin ships with a math proof of its bonding curve, written in lean 4. lean is a proof language. you write the proof and the computer checks every single step. if you get stuck you can write \"sorry\" to skip a step, and lean lets it slide. leanpad has 9 theorems and 0 sorry. nothing skipped. proven: - a buy can't drain the curve's tokens - a sell can't pay out more sol than the curve holds - supply can't pass the cap - the fee can't change after launch every coin page shows the proofs and runs live on-chain checks against the real coin. you sign your own launch, no keys held, no site fee. toly has followed me and interacted with launchpad's I've made recently, regarding tech he wanted. github: http://github.com/nostalgicgarethdev/leanpad web: http://leanpad.click",
       "zh": "完全按照这个思路，并以此为基础建立了一个发射平台。\n\nleanpad 是一个 pumpfun 的发布平台，每个代币都附带一个用 lean 4 编写的其结合曲线的数学证明。\n\nLean 是一种证明语言。你编写证明，计算机检查每一步。如果你遇到困难，可以写“sorry”跳过某一步，Lean 会忽略它。\n\nleanpad 有 9 个定理，0 个错误。没有遗漏。已证明：\n- 一次购买操作不会耗尽曲线的代币数量\n- 卖出所得的收益不能超过曲线的预期收益。\n供应量无法超过上限\n- 上线后费用不能更改\n\n每个币种页面都会显示验证信息，并实时进行链上验证，确保与真实币种一致。您可以自行签署发行协议，无需持有任何密钥，也无需支付任何网站费用。\n\ntoly 一直关注着我，并与我最近创建的 Launchpad 互动，表达了他想要的技术。\n\nGitHub：\nhttp://github.com/nostalgicgarethdev/leanpad\n\n网址：\nhttp://leanpad.click"
+    },
+    {
+      "key": "kw:tg88107",
+      "ca": "",
+      "symbol": "OhMyJackCCS",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：推特链接",
+      "source_url": "https://t.me/OhMyJackCCS/14077",
+      "time": "",
+      "author": "OhMyJackCCS",
+      "author_name": "OhMyJackCCS",
+      "text": "Solana degens are starting to bridge to Elysium, and $VOLTA remains one of the most asymmetric bets in the ecosystem. The higher $MONTRA goes, the more bullish I become on $VOLTA. This is not PvP. A growing ecosystem creates room for multiple winners. We saw it on Robinhood Chain with LONG, NOXA, $PONS and Launch . fun They all captured market share. History could repeat itself on @Enter_Elysium . Meanwhile, the underdog launchpad: • Reached a $7M ATH before mainnet. • Already burned 13% of its total supply. • Kept building and shipping updates throughout brutal market conditions. • Is paired with $HYPE . The fundamentals are stronger than during the first run, while the valuation is significantly lower. Fresh liquidity, new builders, upcoming precompiles and an increasingly deflationary supply. The market is sleeping on VoltaFamily. Underdogs make the best comeback stories. Remember https://x.com/ohmyjack/status/2127746139407745264",
+      "zh": ""
     },
     {
       "key": "kw:2127704265921638647",
