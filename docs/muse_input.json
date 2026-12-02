@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 15:47:11",
+  "generated": "2026-12-02 15:49:20",
   "ca_list": [
     {
       "key": "ca:0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
@@ -580,6 +580,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128032737156313168",
+      "ca": "",
+      "symbol": "鲁与班|Bird🕊️",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:免费 mint 高:mint · 入口：官网 clawlings.app",
+      "source_url": "https://x.com/i/status/2128032737156313168",
+      "time": "12-02 15:45",
+      "author": "luyuban69",
+      "author_name": "鲁与班|Bird🕊️",
+      "text": "Clawlings 白名单开了 总量 5,555，免费 mint Robinhood Chain，OpenSea 发行 申请去 https://clawlings.app/collabs mint 时间还没公布 DYOR @ClawlingsRH",
+      "zh": ""
+    },
     {
       "key": "kw:2128030810288816301",
       "ca": "",
@@ -1168,25 +1187,6 @@
       "author_name": "Genius",
       "text": "$wXIAOx and $wBANKCx are now available on https://Genius.fun. 🧠 Creators can now launch tokens paired with wrapped Xiaomi and wrapped Bank of China tokenized equities on Genius launchpad.",
       "zh": "$wXIAOx 和 $wBANKCx 现已在 https://Genius.fun 上线。🧠\n\n现在，开发者可以在 Genius 启动平台上发行与小米和中国银行代币化股票配对的代币。"
-    },
-    {
-      "key": "kw:2127792215191634267",
-      "ca": "",
-      "symbol": "Naur 🧝‍♂️",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 shroomshype.fun",
-      "source_url": "https://x.com/i/status/2127792215191634267",
-      "time": "12-01 23:49",
-      "author": "Naur_ALV",
-      "author_name": "Naur 🧝‍♂️",
-      "text": "$SHROOMS is live on Robinhood Chain 🍄 No emissions. No unlocks. No team bag. SPORES can only be minted against ETH already sitting in the treasury from real trading fees. Supply is a receipt, not a promise. Redeem whenever — at a floor that mathematically cannot go down. 8 real Uniswap pools. Add liquidity, stake the position, earn SPORES on top of the fees that pool already pays you. 🌐 http://shroomshype.fun 🎮 http://shroomsrun.online 💬 http://t.me/shroomshype 🛠 http://github.com/Shroomshype ✅CA, RH: 0x86810c4e2dabc24a45fb0c41402f14330c029f1c ✅PONS: https://ponsfamily.com/launchpad/0x86810c4e2dabc24a45fb0c41402f14330c029f1c",
-      "zh": "$SHROOMS 已在 Robinhood Chain 上线🍄\n\n无排放。无解锁。无团队包。\n\nSPORES 只能用国库中已有的 ETH（来自实际交易手续费）铸造。供应量是凭证，而非承诺。可随时兑换——价格底线在数学上不会下跌。\n\n8 个真实的 Uniswap 资金池。添加流动性，质押仓位，除了资金池支付的手续费外，还能赚取 SPORES。\n\n🌐 http://shroomshype.fun\n🎮 http://shroomsrun.online\n💬 http://t.me/shroomshype\n🛠 http://github.com/Shroomshype\n✅CA，RH：0x86810c4e2dabc24a45fb0c41402f14330c029f1c\n✅PONS：https://ponsfamily.com/launchpad/0x86810c4e2dabc24a45fb0c41402f14330c029f1c"
     },
     {
       "key": "kw:tg88136",
