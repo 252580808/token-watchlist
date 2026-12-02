@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 22:40:31",
+  "generated": "2026-12-02 22:45:28",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -409,6 +409,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128136922837225610",
+      "ca": "",
+      "symbol": "Nuwa World｜AI Face Search",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:ai agent 高:ai agent 高:founder · 入口：官网 nuwa.world",
+      "source_url": "https://x.com/i/status/2128136922837225610",
+      "time": "12-02 22:39",
+      "author": "nuwa_world",
+      "author_name": "Nuwa World｜AI Face Search",
+      "text": "Kernel just raised a $60M Series B at a $600M valuation. CEO @juecd__ is a two-time YC founder (Sway Finance, then Kernel) who led forward deployed engineering at Cash App. Kernel has launched 200M+ browsers for AI agents. Who's next? Look anyone up: https://nuwa.world",
+      "zh": "Kernel 刚刚完成 6000 万美元的 B 轮融资，估值达 6 亿美元。其 CEO @juecd__ 曾两次在 YC 创业（先是 Sway Finance，后是 Kernel），并在 Cash App 领导过前沿部署工程。Kernel 已为 AI 代理部署了超过 2 亿个浏览器。\n\n下一个是谁？随便搜一下：https://nuwa.world"
+    },
     {
       "key": "kw:2128131595068489977",
       "ca": "",
@@ -2394,6 +2413,11 @@
       "score": 44,
       "verdict": "不碰",
       "comment": "不碰：已有项目的讲解视频，没有新东西。"
+    },
+    "ca:hcnvnxjkrtqwc7hrzh5rxaxphyus24vgwgjo2sbxzucj": {
+      "score": 46,
+      "verdict": "不碰",
+      "comment": "不碰——Raydium 池 1h 跌 57%，买了就是接盘。"
     }
   }
 }
