@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 04:01:01",
+  "generated": "2026-12-03 04:11:02",
   "ca_list": [
     {
       "key": "ca:0xc6f9055c9fd7f36e298ba3bfe13fc9450c5227b3",
@@ -2761,6 +2761,11 @@
       "score": 42,
       "verdict": "不碰",
       "comment": "不碰：喊单的涨幅已经走完，接力已经断了——现在买就是接喊单的盘。"
+    },
+    "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp": {
+      "score": 63,
+      "verdict": "观察",
+      "comment": "观察：合约干净、玩法是新的，但里面已经没人托着。"
     }
   }
 }
