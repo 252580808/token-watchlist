@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 16:38:24",
+  "generated": "2026-12-02 16:40:41",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -204,8 +204,8 @@
       "symbol": "NORTHSTAR",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
-      "mcap": 41997,
-      "liq": 19073.97,
+      "mcap": 36589,
+      "liq": 17453.39,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -394,8 +394,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 112318,
-      "liq": 35819,
+      "mcap": 112788,
+      "liq": 35533.28,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -618,6 +618,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128046136732877121",
+      "ca": "",
+      "symbol": "Hindustan Times",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:founder · 入口：官网 hindustantimes.com",
+      "source_url": "https://x.com/i/status/2128046136732877121",
+      "time": "12-02 16:38",
+      "author": "htTweets",
+      "author_name": "Hindustan Times",
+      "text": "AirAsia co-founder Tony Fernandes's fintech company BigPay faces days of disruptions: Report https://www.hindustantimes.com/business/airasia-co-founder-fernandes-fintech-company-bigpay-faces-days-of-disruptions-report-101796199819770.html",
+      "zh": "据报道，亚航联合创始人托尼·费尔南德斯的金融科技公司BigPay将面临数日运营中断。\n\nhttps://www.hindustantimes.com/business/airasia-co-founder-fernandes-fintech-company-bigpay-faces-days-of-disruptions-report-101796199819770.html"
+    },
     {
       "key": "kw:2128044667493392797",
       "ca": "",
@@ -1187,25 +1206,6 @@
       "author_name": "链上达人",
       "text": "VAR空投终于来了，撸过的尽快去官网注册，2月27日关闭。 我的积分很大一部分来自头矿，即积分上线之前盲刷的部分，拿分效率是后面的N倍。不出意外，VAR是本年度回报率最高的项目。 自Var之后，凡是涉及交易类的项目，我的策略就是猛肝头矿，在积分上线之前尽可能多刷，因为头矿人少不卷，拿分效率往往最高。 接下来重点肝的头矿是币安系新晋宠儿 @SmartXTerminal ，已在App Store 和 Google Play 上线，面向所有人开放，积分计划尚未启动，妥妥的头矿。 SmartX支持的资产很全，包括Memecoin、主流币、代币化股票，大家可以根据自己的擅长开刷，坐等积分追溯：https://www.smartx.io/app?invite_code=wenxue600 如果你不想踏空，欢迎点击上述链接注册，公测期间手续费 5 折，之后永久 9 折。 跟其他项目一样，我这边拿到的返佣后续会全部返给大家，主打一个帮大家省钱🫡",
       "zh": ""
-    },
-    {
-      "key": "kw:2127923301049946295",
-      "ca": "",
-      "symbol": "Jerry Pan",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 docs.o1.exchange",
-      "source_url": "https://x.com/i/status/2127923301049946295",
-      "time": "12-02 08:30",
-      "author": "stambouli_o1",
-      "author_name": "Jerry Pan",
-      "text": "Saw some other rando launchpads released their sdk and think it's time to share some advice for peer builders. Pareto distribution and outsized return are the fundamental presumptions in ventures and building products/companies. Per @a16z style: always stick to the winner, aka the category leader. @o1_exchange Launchpad is the Launchpad on @base with 90% market share including the biggest runners on @base. When we released @o1_exchange Launchpad API/SDK (https://docs.o1.exchange/launchpad/api/introduction) and open sourced @o1_exchange launch contracts (https://github.com/o1exchange/o1-launch-contracts) which powered $1.4B volume in merely 3 months, we have incredible amt of builders quickly switching it on. One notable example is @clanker_world @toady_hawk who immediately switched on using @o1_exchange launch contracts as new clanker v5 contracts, and their launchpad vol quickly jumped to a much higher baseline. If you're building/launching on @base and not launching on the Launchpad @o1_exchange, you should ask yourself why not the default option. If you're building launchpads on @base, you should ask yourself why not the o1 API/SDK + launch contracts.",
-      "zh": "看到其他一些不知名的 Launchpad 项目发布了他们的 SDK，觉得是时候给其他开发者分享一些建议了。\n\n帕累托分布和超额回报是创业和产品/公司建设的基本假设。正如@a16z所言：永远坚持选择赢家，也就是行业领导者。\n\n@o1_exchange Launchpad 是 @base 平台上的 Launchpad，拥有 90% 的市场份额，其中包括 @base 上最大的几家交易所。我们发布了 @o1_exchange Launchpad API/SDK（https://docs.o1.exchange/launchpad/api/introduction）并开源了 @o1_exchange Launch 合约（https://github.com/o1exchange/o1-launch-contracts），仅三个月就促成了 14 亿美元的交易量，目前已有大量开发者迅速启用该平台。\n\n一个值得注意的例子是 @clanker_world 和 @toady_hawk，他们立即开始使用 @o1_exchange 的启动合约作为新的 clanker v5 合约，他们的 launchpad 交易量迅速跃升至更高的基线水平。\n\n如果你在 @base 上构建/发布，而不是在 Launchpad @o1_exchange 上发布，你应该问问自己为什么不选择默认选项。\n\n如果你正在使用 @base 构建启动平台，你应该问问自己为什么不使用 o1 API/SDK + 启动合约。"
     },
     {
       "key": "kw:2127810000991227920",
