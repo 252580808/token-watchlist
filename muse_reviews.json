@@ -11884,6 +11884,36 @@
       "analysis": "标的：无币可买——免费开源工具，无代币、无发币计划。\n玩法：AI 发币核查技能（GitHub Gkisokay/crypto-skills）：给 Claude Code 等助手一个 CA，就能查创建者、早期买家、资金来源与合约陷阱；仓库 11-15 创建，半个月，今日仍在更新。\n官网真实性：仓库真实，README、代码与测试齐全，但 0 星 0 fork，尚无采用信号。\n团队：作者 Graeme（@gkisokay），化名，有 GitHub 提交记录，实名未核实。\n\nMuse短评：不碰——只是个查币工具，不是可买的资产。",
       "comment": "不碰——只是个查币工具，不是可买的资产。",
       "unverified": "工具实际运行效果未亲自验证。"
+    },
+    "kw:2128046136732877121": {
+      "analysis": "标的：无币可买——纯财经新闻，无代币、无 CA、无发币信号。\n玩法：Hindustan Times 报道，亚航联合创始人 Tony Fernandes 的金融科技公司 BigPay 面临数日运营中断；不是新模式、新资产发行。\n官网真实性：Hindustan Times 真实报道；BigPay 是 2017 年成立的老牌电子钱包，产品真实存在。\n团队：Tony Fernandes 与 BigPay 联合创始人兼 CEO Salim Dhanani 均实名可查；年龄段老项目。\n\nMuse短评：不碰——连可买的标的都没有，只是一条老牌钱包出故障的新闻。",
+      "comment": "不碰——连可买的标的都没有，只是一条老牌钱包出故障的新闻。",
+      "date": "2026-12-02",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 5
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 18
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 15
+        }
+      ],
+      "score": 38,
+      "tags": [
+        "结论:不碰",
+        "无币无加密信号",
+        "产品型"
+      ],
+      "unverified": "Hindustan Times 原文未直接打开（经多家信源交叉核实 BigPay 背景属实）；中断的具体原因与恢复时间未核实。",
+      "verdict": "不碰"
     }
   }
 }
