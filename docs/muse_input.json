@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 14:05:33",
+  "generated": "2026-12-02 14:10:30",
   "ca_list": [
     {
       "key": "ca:0xfe01996ac68a3edca03156c6579b972865689e6d",
@@ -542,6 +542,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128007155999772705",
+      "ca": "",
+      "symbol": "鲁与班|Bird🕊️",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:免费 mint · 入口：官网 theascendants.io",
+      "source_url": "https://x.com/i/status/2128007155999772705",
+      "time": "12-02 14:03",
+      "author": "luyuban69",
+      "author_name": "鲁与班|Bird🕊️",
+      "text": "今晚免费 mint，Ascendants 总量 5,000 今晚 22:00–00:00 Guaranteed 免费 00:00–02:00 FCFS 免费 白名单先去 https://theascendants.io/checkwhitelist 查一下 DYOR @ascendantsgames",
+      "zh": ""
+    },
     {
       "key": "kw:2127980781880709403",
       "ca": "",
