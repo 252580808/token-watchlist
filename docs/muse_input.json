@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 11:55:15",
+  "generated": "2026-12-02 12:00:37",
   "ca_list": [
     {
       "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
@@ -348,6 +348,25 @@
       "author": "",
       "author_name": "",
       "text": "有趣的游戏，收益将捐给慈善机构，知名开发者持续推广代币。看不到它不上涨",
+      "zh": ""
+    },
+    {
+      "key": "ca:0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+      "ca": "0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+      "symbol": "AITEKS",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+      "mcap": null,
+      "liq": 6111.8528,
+      "price": null,
+      "holders": 178,
+      "dev_count": 1,
+      "source": "V9推送",
+      "source_url": "https://x.com/jujujuju_baby/status/2127954570844549580",
+      "time": "12-01 21:44",
+      "author": "jujujuju_baby",
+      "author_name": "",
+      "text": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | | You can do it, bro! | next 200k. ❤️",
       "zh": ""
     },
     {
