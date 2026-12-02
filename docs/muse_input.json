@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 17:47:14",
+  "generated": "2026-12-02 17:49:43",
   "ca_list": [
     {
       "key": "ca:0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
@@ -619,6 +619,25 @@
   ],
   "keyword_list": [
     {
+      "key": "kw:2128063644743385145",
+      "ca": "",
+      "symbol": "Donny (강동윤)",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:agent 高:ai agent 高:agent 高:ai agent · 入口：GitHub e2e-inc/e2e",
+      "source_url": "https://x.com/i/status/2128063644743385145",
+      "time": "12-02 17:48",
+      "author": "kdy1dev",
+      "author_name": "Donny (강동윤)",
+      "text": "I turned Wi-Fi off. Then I ran an AI agent that tests my app from plain English. It still passed. The model runs on my laptop. No cloud. No API key. https://github.com/e2e-inc/e2e or @e2e",
+      "zh": "我关闭了Wi-Fi。\n\n然后我运行了一个人工智能代理，它可以用纯英语测试我的应用程序。\n\n还是通过了。\n\n模型运行在我的笔记本电脑上。没有使用云端，也没有API密钥。\n\nhttps://github.com/e2e-inc/e2e 或 @e2e"
+    },
+    {
       "key": "kw:2128059828685963673",
       "ca": "",
       "symbol": "Economic Times",
@@ -1168,25 +1187,6 @@
       "author_name": "Jason Zhu (Yansen Zhu）",
       "text": "开源 SKILL.md（一行命令装进 Claude Code / Cursor）： https://jasonzhu.ai/zh/skills/seo-content-factory-audit 免费 26 项 AI 可读性与实体扫描： https://jasonzhu.ai/zh/go-global/ai-readiness",
       "zh": "开源 SKILL.md（一行命令装进 Claude Code / Cursor）：\nhttps://jasonzhu.ai/zh/skills/seo-content-factory-audit\n\n免费 26 项 AI 可读性与实体扫描：\nhttps://jasonzhu.ai/zh/go-global/ai-readiness"
-    },
-    {
-      "key": "kw:2128028109480096134",
-      "ca": "",
-      "symbol": "Jason Zhu (Yansen Zhu）",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:开源 · 入口：推特文章 2128023209937408000",
-      "source_url": "https://x.com/i/status/2128028109480096134",
-      "time": "12-02 15:26",
-      "author": "GoSailGlobal",
-      "author_name": "Jason Zhu (Yansen Zhu）",
-      "text": "跑完 657 条 AI 回答、47 道无品牌题，拿到硬实证： • 进 Google 前 20：ChatGPT 引用 56% • 没进前 20：0%（p=0.0002） 把 Gemini 4 Neon + OpenSEO MCP 搭成 GEO 工厂：CSV 交接、冻结锁与跨页同质化质检，开源 SKILL.md 见评论区👇 https://x.com/i/article/2128023209937408000",
-      "zh": ""
     },
     {
       "key": "kw:tg88184",
@@ -3104,6 +3104,11 @@
       "score": 46,
       "verdict": "不碰",
       "comment": "不碰——纯 Web2 AI 旧闻，不进观察名单。"
+    },
+    "ca:5necemgj8dn9iiced8wjhokgw82una3tcwzt98ysbncu": {
+      "score": 33,
+      "verdict": "不碰",
+      "comment": "不碰：官网称暂无代币，此币非官方。"
     }
   }
 }
