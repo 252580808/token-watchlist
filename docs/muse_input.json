@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 20:50:43",
+  "generated": "2026-12-02 20:55:20",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -2426,6 +2426,11 @@
       "score": 47,
       "verdict": "不碰",
       "comment": "不碰：开盘即崩，没人接盘。"
+    },
+    "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp": {
+      "score": 60,
+      "verdict": "观察",
+      "comment": "观察：只看不买，等买盘重新转强再说。"
     }
   }
 }
