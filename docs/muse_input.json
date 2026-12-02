@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 12:16:15",
+  "generated": "2026-12-02 12:20:30",
   "ca_list": [
     {
       "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
@@ -167,9 +167,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 23007.096,
+      "liq": 23048.4033,
       "price": null,
-      "holders": 398,
+      "holders": 396,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
@@ -261,8 +261,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 130051,
-      "liq": 38836.26,
+      "mcap": 115946,
+      "liq": 36659.73,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -1111,25 +1111,6 @@
       "author_name": "静香小姐",
       "text": "CoinW 这波挖矿也太卷了吧！上线才 3 天就挖出 230 万+ 枚 CWL 了 🥵 还在头矿期，门槛低到几乎白给： ✨ 1U 交易流水 = 10 枚 CWL（新朋友直接拿 12 枚！） ✨ 5000 万枚就减半，早挖早享受 ✨ 净充值还能把挖矿速度拉到最高 2 倍 ⚡ 别等减半了再拍大腿，赶紧去占个坑呀 👇 https://bit.ly/cwl_btc_jx",
       "zh": ""
-    },
-    {
-      "key": "kw:2127618230982439113",
-      "ca": "",
-      "symbol": "Shun Tr",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 quadracomputer.xyz",
-      "source_url": "https://x.com/i/status/2127618230982439113",
-      "time": "12-01 12:18",
-      "author": "madebyshun",
-      "author_name": "Shun Tr",
-      "text": "quick morning ship on @quadracomputer just enabled the last 17 stock pairs onchain from terminal. all 65 liquid tokenized us stocks on base are now live on quadra launchpad, including gme, rddt, uber, and rblx. https://quadracomputer.xyz/launchpad/stocks",
-      "zh": "@quadracomputer 早上快速发货\n\n刚刚通过终端启用了链上最后 17 个股票交易对。所有 65 只流动性强的美国代币化股票（包括 GME、RDDT、Uber 和 RBLX）现在都已在 Quadra Launchpad 上线。\n\nhttps://quadracomputer.xyz/launchpad/stocks"
     }
   ],
   "_已有评分对照": {
