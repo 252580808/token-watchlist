@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 17:42:16",
+  "generated": "2026-12-02 17:45:38",
   "ca_list": [
     {
       "key": "ca:0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
@@ -62,7 +62,7 @@
       "time": "12-02 16:47",
       "author": "",
       "author_name": "",
-      "text": "Grr",
+      "text": "非常有趣的想法，通过Gremlin推出一种代币，并将创作者奖励用作抵押品，以支持人们在推出的该代币上进行杠杆交易。",
       "zh": ""
     },
     {
@@ -614,25 +614,6 @@
       "author": "",
       "author_name": "LucidityFNF",
       "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
-      "ca": "lifevsrw34jtxdyzrzjqzvckrmjjo68xfwwzwmdxyej",
-      "symbol": "LB01",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj",
-      "mcap": 75707.67,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-01 17:45",
-      "author": "",
-      "author_name": "",
-      "text": "https://www.twitch.tv/lifebuild01",
       "zh": ""
     }
   ],
