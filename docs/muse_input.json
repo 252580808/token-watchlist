@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 23:04:14",
+  "generated": "2026-12-02 23:19:11",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -256,25 +256,6 @@
       "zh": ""
     },
     {
-      "key": "ca:0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
-      "ca": "0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
-      "symbol": "RATE",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": 139,
-      "dev_count": 1,
-      "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/kang1_wei/status/2127793980532478090",
-      "time": "12-02 12:37",
-      "author": "kang1_wei",
-      "author_name": "",
-      "text": "0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf | | 由 @corpus_protocol 提供技术支持的永续意见市场协议 | | 而 @corpus_protocol 也的确关注这个项目 值得一提的是现在corpus protocol 在700k-800k市值之间",
-      "zh": ""
-    },
-    {
       "key": "ca:0x528bd0520a3e568252653115df608058c6f6aaee",
       "ca": "0x528bd0520a3e568252653115df608058c6f6aaee",
       "symbol": "NORCE",
@@ -356,8 +337,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 128272,
-      "liq": 38604.43,
+      "mcap": 130166,
+      "liq": 39137.36,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -385,6 +366,25 @@
       "time": "",
       "author": "",
       "author_name": "磁铁帮🧲",
+      "text": "",
+      "zh": ""
+    },
+    {
+      "key": "ca:0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
+      "ca": "0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
+      "symbol": "RATE",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
+      "mcap": 34781.47699999996,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "1号脚本 List 推送",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "丸机8弹",
       "text": "",
       "zh": ""
     }
@@ -503,25 +503,6 @@
       "author_name": "Finch中文",
       "text": "🚀 Finch 新上线 Agent：EVUUN Global Hotel Deals Hunter 出差、开会、周末出游，订酒店总要在好几个平台之间来回比价？难订的餐厅还得自己打电话？🏨 EVUUN 是一款酒店预订 + 多语言礼宾 AI Agent 🤖 告诉它目的地、入住和退房日期、人数、房间数和预算，它会： ✅ 在 260 多万家酒店中查询实时房态和会员专享价 ✅ 对比房型、早餐、税费和取消政策 ✅ 生成可下载的对比方案，附上 http://evuun.com 专属链接，由你选房确认预订 难订的餐厅和专属体验，它还能通过多语言电话或邮件帮你联系，整理出核实过的选项和关键条款 🍽️ 👉 免费试用：https://www.finchtech.ai/market/chips/agent-20ca15dd-a859-4950-8464-e39e6a5c0c65/run?utm_source=x&utm_medium=social&utm_campaign=agent_promotion&utm_content=post_evuun_global_insider_concierge_v1",
       "zh": ""
-    },
-    {
-      "key": "kw:2128054372802212011",
-      "ca": "",
-      "symbol": "nostalgicgareth",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first 高:launchpad · 入口：官网 monpad.bond",
-      "source_url": "https://x.com/i/status/2128054372802212011",
-      "time": "12-02 17:11",
-      "author": "Nostalgicgareth",
-      "author_name": "nostalgicgareth",
-      "text": "BINANCE IS LISTING MONAD WITHIN 1 HR, HAD TO BE THE FIRST TO THE TECH, FOR THE TRENCHES monpad is a solana launchpad where every coin is paired with MON instead of SOL. this could be giga seeing binance is about to list monad, enitre ecosystem could go insane http://monpad.bond",
-      "zh": "币安将在1小时内上线MONAD，必须抢占先机，为底层用户提供技术支持。\n\nmonpad 是一个 Solana 启动平台，其中每种加密货币都与 MON 而不是 SOL 配对。\n\n鉴于币安即将上线 Monad，这可能是件大事，整个生态系统可能会因此而疯狂。\n\nhttp://monpad.bond"
     },
     {
       "key": "kw:tg88184",
@@ -2428,6 +2409,11 @@
       "score": 22,
       "verdict": "不碰",
       "comment": "标的：无币可买，不碰；玩法：AI 打游戏直播并不新。"
+    },
+    "ca:0x20f92cfff787eee0f9a1169c48f6448f59e47823": {
+      "score": 35,
+      "verdict": "不碰",
+      "comment": "1h 零交易，买盘已停，不碰。"
     }
   }
 }
