@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 14:50:32",
+  "generated": "2026-12-02 14:53:19",
   "ca_list": [
     {
       "key": "ca:0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
@@ -356,8 +356,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 105221,
-      "liq": 34511.1,
+      "mcap": 100904,
+      "liq": 33685.09,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -1149,25 +1149,6 @@
       "author_name": "Michel | BNB 🔸",
       "text": "https://Stoxes.fun 并不是一个普通的 Launchpad。 他们不只是制造交易量，每一笔交易都在为 Tokenized Stock（BNCB、NVDAB 等）创造需求，同时燃烧真正的 BNB。 运作机制： • 使用 BNB 或 bStock 创建交易对 • 通过 Bonding Curve 交易，达到条件后 Graduation 到 PancakeSwap •…",
       "zh": ""
-    },
-    {
-      "key": "kw:2127657116672675953",
-      "ca": "",
-      "symbol": "Shun Tr",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:buyback 高:burn · 入口：官网 basescan.org",
-      "source_url": "https://x.com/i/status/2127657116672675953",
-      "time": "12-01 14:52",
-      "author": "madebyshun",
-      "author_name": "Shun Tr",
-      "text": "all contracts live on base buyback and burn tx https://basescan.org/tx/0xbfcaab53b6f12ca662b07cfe7537a9194126187c97aef3b67ab638a36fedbfeb launchhook https://basescan.org/address/0x0d9ddcc907658e3c61318d0f979f978e600aa880 feerouter https://basescan.org/address/0xfad19ece5eb90cc4442589541fa3be9d0853169c quadrafurnace https://basescan.org/address/0x519498577958fc2f3d0212a7bf3c8743d67d5102 backstop https://basescan.org/address/0xc5b6ca155e17a4ff45ffc056ff39468d48940409",
-      "zh": "所有合同均在基地有效\n\n回购和销毁 TX\nhttps://basescan.org/tx/0xbfcaab53b6f12ca662b07cfe7537a9194126187c97aef3b67ab638a36fedbfeb\n\n发射钩\nhttps://basescan.org/address/0x0d9ddcc907658e3c61318d0f979f978e600aa880\n\n仙女路由器\nhttps://basescan.org/address/0xfad19ece5eb90cc4442589541fa3be9d0853169c\n\n四重炉\nhttps://basescan.org/address/0x519498577958fc2f3d0212a7bf3c8743d67d5102\n\n挡板\nhttps://basescan.org/address/0xc5b6ca155e17a4ff45ffc056ff39468d48940409"
     }
   ],
   "_已有评分对照": {
@@ -2790,6 +2771,11 @@
       "score": 69,
       "verdict": "观察",
       "comment": "只看不买：东西是真的，但现在没得买。"
+    },
+    "ca:0xc9e9cb5b982fa6f268766f12af55343675c9dc70": {
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "不碰：持仓高度集中在少数钱包手里，这盘没法接。"
     }
   }
 }
