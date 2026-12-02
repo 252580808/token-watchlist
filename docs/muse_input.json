@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 01:54:12",
+  "generated": "2026-12-03 02:03:53",
   "ca_list": [
     {
       "key": "ca:0x4d6013fbb6ec1bbac465ebcd9fbabece8be0daca",
@@ -318,7 +318,7 @@
       "symbol": "AI",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 117656.76163735567,
+      "mcap": 116214.52713337702,
       "liq": null,
       "price": null,
       "holders": null,
@@ -328,7 +328,7 @@
       "time": "12-02 03:59",
       "author": "",
       "author_name": "",
-      "text": "上帝，请赐予我平静接受无法改变的事，勇气去改变我能改变的事，以及智慧去分辨两者的区别。阿门。",
+      "text": "区块上的新INU在pumpfun上仍然很受欢迎。即将迎来数百万的流入，我只希望你能听从我的警告。现在便宜买进或者以后更高价买入。我乐意坐着积累我的Amazo",
       "zh": ""
     },
     {
@@ -356,8 +356,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 135743,
-      "liq": 39605.73,
+      "mcap": 177342,
+      "liq": 45765.05,
       "price": null,
       "holders": null,
       "dev_count": null,
