@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 19:40:39",
+  "generated": "2026-12-02 19:45:19",
   "ca_list": [
     {
       "key": "ca:0xfbb412467908c23225aced56c1b31fb4b9971c29",
@@ -598,25 +598,6 @@
       "author_name": "Graeme",
       "text": "The free launch-check skill is here, https://github.com/Gkisokay/crypto-skills. Give Claude Code, Codex or Cursor a token address and it checks who launched it, who bought first, who funded them and who holds it.",
       "zh": "免费的启动检查技能在这里：https://github.com/Gkisokay/crypto-skills。\n\n给 Claude Code、Codex 或 Cursor 一个代币地址，它会检查是谁发起的、谁第一个购买的、谁为他们提供了资金以及谁持有该代币。"
-    },
-    {
-      "key": "kw:2128036945611599964",
-      "ca": "",
-      "symbol": "狗哥",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:零知识证明 · 入口：官网 injective.com",
-      "source_url": "https://x.com/i/status/2128036945611599964",
-      "time": "12-02 16:01",
-      "author": "jingouwang888",
-      "author_name": "狗哥",
-      "text": "Injective 把 CypherOS 开到测试网了。先能做的是 INJ 和 USDC 的屏蔽转账：发送方、接收方和金额，对外不公开。 官博写了三条。屏蔽：把资产从钱包放进屏蔽余额，INJ 会自动包成 wINJ。私下转：输入金额和对方的 Private Transfer Address。再提回公开地址。私下转不用自己付 gas，由 relayer 提交并垫网络费；细节用浏览器里生成的 Groth16 零知识证明绑死，relayer 改不了。 他们把标题写成面向互联网资本市场的隐私。私下转只是起点。私人询价、交易、永续和代币化资产，官博写的是后续方向，测试网今天还没交付。 测试币没有价值，主网还没开。先看屏蔽转账能不能跑稳，再谈市场隐私。 信心来源： https://injective.com/blog/introducing-the-cypher-os-testnet-privacy-for-internet-capital-markets",
-      "zh": ""
     },
     {
       "key": "kw:tg88184",
@@ -2134,7 +2115,7 @@
       "comment": "标的：不碰——官网是空壳、同名币多个分不清，买无可买。"
     },
     "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj": {
-      "score": 62,
+      "score": 63,
       "verdict": "观察",
       "comment": "观察：涨是散户接力、无庄托底，只看不买。"
     },
@@ -2497,6 +2478,11 @@
       "score": 43,
       "verdict": "不碰",
       "comment": "不碰——产品是真的，但买盘已死，量缩了八成。"
+    },
+    "ca:f6ues7esmzdvtwurr3fzaxnasheepknud4tpvca5dzm": {
+      "score": 67,
+      "verdict": "观察",
+      "comment": "超新产品币，底子未稳，不追高。"
     }
   }
 }
