@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 02:33:07",
+  "generated": "2026-12-03 02:42:25",
   "ca_list": [
     {
       "key": "ca:0x4d6013fbb6ec1bbac465ebcd9fbabece8be0daca",
@@ -769,25 +769,6 @@
       "author_name": "Christoph Nakazawa",
       "text": "That is so awesome! Btw since you have kids using apps - check out the platform piece of https://void.cloud - you can install your own cloud on Cloudflare and then the kids can safely deploy apps there. You can control security/access etc.",
       "zh": "太棒了！对了，既然你家孩子用App，不妨看看https://void.cloud 的平台部分——你可以在 Cloudflare 上搭建自己的云环境，这样孩子们就可以安全地在上面部署App了。你还可以控制安全性和访问权限等等。"
-    },
-    {
-      "key": "kw:2128115305989783830",
-      "ca": "",
-      "symbol": "Stacked Poker",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:onchain · 入口：官网 stackedpoker.io",
-      "source_url": "https://x.com/i/status/2128115305989783830",
-      "time": "12-02 21:13",
-      "author": "stacked_poker",
-      "author_name": "Stacked Poker",
-      "text": "YOUR NEXT POKER SESSION IS JUST A CLICK AWAY! Real players, community-driven tables, and onchain poker. That's what Stacked is all about. 🔥 And in less than 2 hours, we're kicking off another weekly showdown! 🌵 HIGH NOON | $20 GTD 💰 Just $2 to enter 🎁 +20% starting chips for early registration 🕒 15:00 UTC Grab your seat. Play your game. Take your shot at the prize pool! 🏆 🎮 https://stackedpoker.io/tournament/634",
-      "zh": "只需点击一下，即可开始您的下一场扑克游戏！\n\n真实玩家、社区驱动的牌桌，以及链上扑克。这就是 Stacked 的全部意义所在。🔥\n\n不到 2 小时，我们就要开始新一轮的每周对决了！\n\n🌵 正午 | 20 美元保底\n💰 只需 2 美元即可参加\n🎁 提前注册可享额外20%起始筹码\n🕒 15:00 UTC\n\n找个座位坐下，开始游戏，赢取奖金！🏆\n🎮 https://stackedpoker.io/tournament/634"
     },
     {
       "key": "kw:tg88184",
