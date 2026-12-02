@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 00:34:13",
+  "generated": "2026-12-03 00:36:29",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -43,7 +43,7 @@
       "time": "12-02 20:37",
       "author": "",
       "author_name": "",
-      "text": "所以很简单。你购买$VAMP，就会自动收到其他Vamps的代币。如果你购买那些Vamps代币，就会导致$VAMP被购买并销毁。",
+      "text": "所以很简单。你购买$VAMP，就会自动收到其他Vamps的代币。如果你购买那些Vamps代币，会导致$VAMP被购买并销毁。",
       "zh": ""
     },
     {
@@ -52,7 +52,7 @@
       "symbol": "WRAPPED",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 43587.176,
+      "mcap": 47437.843,
       "liq": null,
       "price": null,
       "holders": null,
@@ -62,7 +62,7 @@
       "time": "12-02 20:22",
       "author": "",
       "author_name": "",
-      "text": "我把圣诞礼物包装得像壕沟一样",
+      "text": "适合战壕的好工具",
       "zh": ""
     },
     {
@@ -109,7 +109,7 @@
       "symbol": "ILAUNCH",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM",
-      "mcap": 39297.638,
+      "mcap": 37139.168,
       "liq": null,
       "price": null,
       "holders": null,
@@ -119,7 +119,7 @@
       "time": "12-02 18:51",
       "author": "",
       "author_name": "",
-      "text": "想象一下普通人直接从他们的Apple Pay钱包启动",
+      "text": "被告知技术园区没有自我测试",
       "zh": ""
     },
     {
@@ -166,7 +166,7 @@
       "symbol": "POD",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
-      "mcap": 11574.949637569964,
+      "mcap": 11629.095417965056,
       "liq": null,
       "price": null,
       "holders": null,
@@ -195,7 +195,7 @@
       "time": "12-02 15:12",
       "author": "",
       "author_name": "",
-      "text": "嘶！Genny技术，山羊开发者，还有ddd在$rugriot上发布了？我正在模仿中！！",
+      "text": "嘿咻！Genny tech、山羊开发者和ddd在$rugriot上发布了？我要加入进来了！！",
       "zh": ""
     },
     {
@@ -223,7 +223,7 @@
       "symbol": "RBTQ",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xfe01996ac68a3edca03156c6579b972865689e6d",
-      "mcap": 9354.89099999999,
+      "mcap": 9533.53479999999,
       "liq": null,
       "price": null,
       "holders": null,
@@ -233,6 +233,25 @@
       "time": "",
       "author": "",
       "author_name": "LucidityFNF",
+      "text": "",
+      "zh": ""
+    },
+    {
+      "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
+      "ca": "0xbb91a61e741ffc1c34fc89cda423df4803064a48",
+      "symbol": "KORE",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0xbb91a61e741ffc1c34fc89cda423df4803064a48",
+      "mcap": 43704.82599999996,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · GDC",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "GDC",
       "text": "",
       "zh": ""
     },
@@ -261,7 +280,7 @@
       "symbol": "LQDM",
       "chain": "eth",
       "gmgn": "https://gmgn.ai/eth/token/0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
-      "mcap": 189302390.34,
+      "mcap": 176532379.8,
       "liq": null,
       "price": null,
       "holders": null,
@@ -272,6 +291,25 @@
       "author": "",
       "author_name": "ELC",
       "text": "",
+      "zh": ""
+    },
+    {
+      "key": "ca:cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
+      "ca": "cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
+      "symbol": "BUFFETT",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp",
+      "mcap": 99267.76,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 07:22",
+      "author": "",
+      "author_name": "",
+      "text": "will run",
       "zh": ""
     },
     {
@@ -299,7 +337,7 @@
       "symbol": "AI",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 145062.32720109823,
+      "mcap": 160938.01556737654,
       "liq": null,
       "price": null,
       "holders": null,
@@ -309,7 +347,7 @@
       "time": "12-02 03:59",
       "author": "",
       "author_name": "",
-      "text": "亚马逊在硬件和（开放）模型两方面进入人工智能竞赛，感觉非常策略性，这就是为什么我不认为这个故事会就此消失，我将继续持有人工智能（亚马逊）的长期头寸。",
+      "text": "现在我们开始行动 🚀",
       "zh": ""
     },
     {
@@ -318,7 +356,7 @@
       "symbol": "CEDENT",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x40fb0b9c9cbbaca302c7a21506257a0ff7be8748",
-      "mcap": 16449.276999999984,
+      "mcap": 50536.75599999995,
       "liq": null,
       "price": null,
       "holders": null,
@@ -337,8 +375,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 92340,
-      "liq": 32184.96,
+      "mcap": 105913,
+      "liq": 34626.62,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -349,28 +387,28 @@
       "author_name": "",
       "text": "净买入 KOL+聪明钱 3 ≥ 2（KOL 2 · 聪明钱 1；地板 流动 $39,216 / 24h 量 $581,515）",
       "zh": ""
-    },
+    }
+  ],
+  "keyword_list": [
     {
-      "key": "ca:0x20f92cfff787eee0f9a1169c48f6448f59e47823",
-      "ca": "0x20f92cfff787eee0f9a1169c48f6448f59e47823",
-      "symbol": "EM",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x20f92cfff787eee0f9a1169c48f6448f59e47823",
-      "mcap": 10522.76899999999,
+      "key": "kw:2128166300950446580",
+      "ca": "",
+      "symbol": "GANG",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
-      "source": "战队通过 · 磁铁帮🧲",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "磁铁帮🧲",
-      "text": "",
-      "zh": ""
-    }
-  ],
-  "keyword_list": [
+      "source": "关键词：高:agent 高:agent · 入口：官网 gang.fun",
+      "source_url": "https://x.com/i/status/2128166300950446580",
+      "time": "12-03 00:36",
+      "author": "gangdotfun",
+      "author_name": "GANG",
+      "text": "gang agent is on the desktop. scan markets, audit contracts, and launch on bnb chain. your wallet signs. the agent never holds a key. https://gang.fun/app",
+      "zh": "帮派特工正在桌面上。\n\n扫描市场，审核合同，并在 BNB Chain 上推出。\n你的钱包上有标记。经纪人从来不持有钥匙。\n\nhttps://gang.fun/app"
+    },
     {
       "key": "kw:2128158569333928124",
       "ca": "",
@@ -1827,7 +1865,7 @@
     "ca:0x21436b58f67724025a53c396f796dcd50c6d4f44": {
       "score": 65,
       "verdict": "观察",
-      "comment": "观察：只看不买，等站稳再说。"
+      "comment": "观察：只看不买，涨势还在但没人接盘。"
     },
     "kw:2127533845465493955": {
       "score": 68,
@@ -2117,7 +2155,7 @@
     "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj": {
       "score": 63,
       "verdict": "观察",
-      "comment": "观察：只看不买，1h 净买入转负，托底的人全走了。"
+      "comment": "观察：只看不买，聪明钱小额买、早期大户已走。"
     },
     "kw:2127867168104775698": {
       "score": 54,
@@ -2330,7 +2368,7 @@
       "comment": "不碰——不在币圈的狩猎范围。"
     },
     "kw:2128036945611599964": {
-      "score": 67,
+      "score": 66,
       "verdict": "观察",
       "comment": "只看不买，等隐私交易真正落地再说。"
     },
