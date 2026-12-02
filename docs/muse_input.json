@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 11:25:33",
+  "generated": "2026-12-02 11:30:30",
   "ca_list": [
     {
       "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
@@ -167,9 +167,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 21899.2811,
+      "liq": 21360.51,
       "price": null,
-      "holders": 392,
+      "holders": 390,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
@@ -214,7 +214,7 @@
       "time": "12-02 03:59",
       "author": "",
       "author_name": "",
-      "text": "董事会席位 📈",
+      "text": "即将突破阻力，飞升 📈",
       "zh": ""
     },
     {
@@ -261,8 +261,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 128171,
-      "liq": 39215.71,
+      "mcap": 88311,
+      "liq": 31631.7,
       "price": null,
       "holders": null,
       "dev_count": null,
