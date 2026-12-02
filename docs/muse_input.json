@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 09:10:33",
+  "generated": "2026-12-02 09:12:11",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -395,7 +395,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 16669.32,
+      "liq": 16706.91,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2305,7 +2305,7 @@
       "comment": "不碰：量缩过半、早期买家跑光了。"
     },
     "kw:2127533845465493955": {
-      "score": 64,
+      "score": 68,
       "verdict": "观察",
       "comment": "只看不买：无币可买，等真实用户出现再说。"
     },
@@ -2417,7 +2417,7 @@
     "kw:2127689904322982288": {
       "score": 63,
       "verdict": "观察",
-      "comment": "玩法：Agent 自主发币是新方向，背书是真的；标的：无官方币可买，只看不买；团队：CEO 化名无实名。"
+      "comment": "玩法：Agent 自主发币是新方向；标的：暂无可买标的，只看不买；团队：CEO 化名无实名。"
     },
     "ca:0xb3e8037e3e06db7f9366094584c91ce97fd39e22": {
       "score": 45,
@@ -2520,9 +2520,9 @@
       "comment": "不碰：底没看到，等企稳再说。"
     },
     "kw:2127802074582945848": {
-      "score": 70,
-      "verdict": "重点跟踪",
-      "comment": "发射台是真的、团队有背书，但毕业速度跟不上——重点跟踪，不追高。"
+      "score": 68,
+      "verdict": "观察",
+      "comment": "发射台是真的、团队有背书，但毕业速度和 FA 门槛都跟不上——只看不买。"
     },
     "kw:2127804219256410502": {
       "score": 39,
