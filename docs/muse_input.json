@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 17:14:17",
+  "generated": "2026-12-02 17:15:36",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -492,7 +492,7 @@
       "mcap": null,
       "liq": 82416.6231,
       "price": null,
-      "holders": 2181,
+      "holders": 2147,
       "dev_count": 1,
       "source": "1号 List 推送",
       "source_url": "https://x.com/cfm_sol/status/2127748793806503977",
