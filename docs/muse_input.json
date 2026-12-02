@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 19:45:19",
+  "generated": "2026-12-02 19:50:31",
   "ca_list": [
     {
       "key": "ca:0xfbb412467908c23225aced56c1b31fb4b9971c29",
@@ -71,7 +71,7 @@
       "symbol": "ILAUNCH",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM",
-      "mcap": 36674.827,
+      "mcap": 37139.168,
       "liq": null,
       "price": null,
       "holders": null,
@@ -81,7 +81,7 @@
       "time": "12-02 18:51",
       "author": "",
       "author_name": "",
-      "text": "平民们喜欢iLaunch",
+      "text": "被告知技术园区没有自我测试",
       "zh": ""
     },
     {
