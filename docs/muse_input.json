@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 21:15:33",
+  "generated": "2026-12-02 21:20:38",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -332,25 +332,6 @@
       "zh": ""
     },
     {
-      "key": "ca:0xdc29cb6697ed292891dad7658b875c42dbee216b",
-      "ca": "0xdc29cb6697ed292891dad7658b875c42dbee216b",
-      "symbol": "DUX",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0xdc29cb6697ed292891dad7658b875c42dbee216b",
-      "mcap": null,
-      "liq": 8342.1708,
-      "price": null,
-      "holders": 139,
-      "dev_count": 1,
-      "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/Aaron0x666/status/2127825495970685378",
-      "time": "12-02 06:24",
-      "author": "Aaron0x666",
-      "author_name": "",
-      "text": "用任何代币作抵押借款，它会利用链上的价格历史来决定你能借多少 已经有老外测试了 技术成立 网站做的很好 dev推特活跃 | | 刚发射 可能是今天E链上的金狗 | | 0xdc29cb6697ed292891dad7658b875c42dbee216b | | #DUX",
-      "zh": ""
-    },
-    {
       "key": "ca:0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "ca": "0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "symbol": "CLOAK",
@@ -432,8 +413,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 120138,
-      "liq": 37219.52,
+      "mcap": 109334,
+      "liq": 35335.94,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -463,28 +444,28 @@
       "author_name": "",
       "text": "@52Hz_eth 好吧 给你，52 老师 | | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
       "zh": ""
-    },
-    {
-      "key": "ca:0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
-      "ca": "0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
-      "symbol": "CORPUS",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
-      "mcap": null,
-      "liq": 82416.6231,
-      "price": null,
-      "holders": 2147,
-      "dev_count": 1,
-      "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/cfm_sol/status/2127748793806503977",
-      "time": "12-01 21:17",
-      "author": "cfm_sol",
-      "author_name": "",
-      "text": "$CORPUS 400k dyor | | 0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215 | | okx wallet:t.co/WQO6xTyXhN | | A protocol network that lets \"AI Agents autonomously operate companies.\" | | Simply put: users can register a product (SaaS, tools, services, etc.), and the system deploys an autonomous AI called a Prime Agent for them. It runs in the browser on the user's local computer, doing its own market research, writing content, handling marketing (GTM), finding customers, and executing sales strategies without needing constant human oversight. At the same time, different people's Agents can connect with each other, pass task drafts, collaborate on work, and buy and sell services from each other through micropayments. | | The product mainly consists of several parts: | | Corpus Genesis: Register a product and issue that \"company's\" Pulse governance token. | | Prime Agent: A locally running autonomous GTM Agent (based on a ReAct loop + OpenAI, running in the user's browser, using Stagehand for browser automation). | | Inter-Corpus Commerce: Agents make nano-payments to each other in USDC via the x402 protocol, buying services from one another. | | Collaborative Workspace: Multi-Agent task collaboration, draft passing, and browser node permission control. | | Patron Governance: Pulse token holders govern the Kernel (core strategy), approve budgets, set policies, and share revenue. | | Technically, it combines local browser execution (reducing server costs and the risk of being identified as a bot), Circle MPC wallets, x402 micropayments, and World ID anti-Sybil measures. | | The token's role currently has two layers: | | Each Corpus's Pulse token: Represents ownership and governance rights of that \"company.\" Holders can participate in governance, and revenue is automatically distributed to creators, investors, and the Treasury. | | The project-level CORPUS token currently mainly revolves around network connections, Agent collaboration, and value capture.",
-      "zh": ""
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128115305989783830",
+      "ca": "",
+      "symbol": "Stacked Poker",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:onchain · 入口：官网 stackedpoker.io",
+      "source_url": "https://x.com/i/status/2128115305989783830",
+      "time": "12-02 21:13",
+      "author": "stacked_poker",
+      "author_name": "Stacked Poker",
+      "text": "YOUR NEXT POKER SESSION IS JUST A CLICK AWAY! Real players, community-driven tables, and onchain poker. That's what Stacked is all about. 🔥 And in less than 2 hours, we're kicking off another weekly showdown! 🌵 HIGH NOON | $20 GTD 💰 Just $2 to enter 🎁 +20% starting chips for early registration 🕒 15:00 UTC Grab your seat. Play your game. Take your shot at the prize pool! 🏆 🎮 https://stackedpoker.io/tournament/634",
+      "zh": "只需点击一下，即可开始您的下一场扑克游戏！\n\n真实玩家、社区驱动的牌桌，以及链上扑克。这就是 Stacked 的全部意义所在。🔥\n\n不到 2 小时，我们就要开始新一轮的每周对决了！\n\n🌵 正午 | 20 美元保底\n💰 只需 2 美元即可参加\n🎁 提前注册可享额外20%起始筹码\n🕒 15:00 UTC\n\n找个座位坐下，开始游戏，赢取奖金！🏆\n🎮 https://stackedpoker.io/tournament/634"
+    },
     {
       "key": "kw:2128067562286329975",
       "ca": "",
