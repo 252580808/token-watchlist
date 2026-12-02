@@ -13249,6 +13249,36 @@
         "date": "2026-12-03"
       },
       "team_status": "checked_pseudonymous"
+    },
+    "kw:2128171355812061372": {
+      "analysis": "zecpac.wtf 是 Solana 匿名发币工具：全新钱包代发 Pump.fun 币，Dev 费用可领回、SOL 可私下转回主钱包，另带私人 AI 聊天机器人；三天以内（12-03 00:56 推文称已上线）。\n玩法有新意但非首创：同类匿名发射台 turnstilepad.fun 已在做几乎相同的事。\n团队：作者 nostalgicgareth，化名但有可验证开发记录（Hey 的 snorb）。\n问题：官网 zecpac.wtf 打不开（DNS 解析失败，浏览器三次尝试均失败），产品是否真实可用未核实；名字与 Zcash 的 ZECpad 极易混淆。\n标的：无币、无代币计划，无可买标的。\n\nMuse短评：不碰——先等它能打开再说。",
+      "comment": "不碰——先等它能打开再说。",
+      "date": "2026-12-03",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 27
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 8
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 17
+        }
+      ],
+      "score": 52,
+      "tags": [
+        "产品型",
+        "匿名发射台",
+        "三天以内"
+      ],
+      "unverified": "官网是否真实可用；网站上线具体日期；匿名发币流程是否真实跑通（未实测）；与同名 Zcash 隐私发射台项目是否有关联；站内 AI 聊天功能是否存在。",
+      "verdict": "不碰"
     }
   }
 }
