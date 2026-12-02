@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 06:41:00",
+  "generated": "2026-12-03 06:50:59",
   "ca_list": [
     {
       "key": "ca:0xfdf87765b46902c509cb73dfa700ddd1f0cd4d6a",
@@ -123,25 +123,6 @@
       "zh": ""
     },
     {
-      "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
-      "ca": "fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
-      "symbol": "SPLPerp",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/FUU45D2zEkGznGkr7bhP2ReiyeLgiHTwTi1YMmjwperp",
-      "mcap": 43515.080334828635,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-03 03:16",
-      "author": "",
-      "author_name": "",
-      "text": "可能是犯罪吧",
-      "zh": ""
-    },
-    {
       "key": "ca:0x5fefaff1b2a120097628dc26d54aaece750d0581",
       "ca": "0x5fefaff1b2a120097628dc26d54aaece750d0581",
       "symbol": "LOUPR",
@@ -186,7 +167,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/9w223Meofk8mGTuXmw9TYvZhxxgjmtNRiQxDpirVMZS8",
       "mcap": 16739.52,
-      "liq": 10198.55,
+      "liq": 12387.31,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -243,9 +224,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
       "mcap": 35938.387,
-      "liq": 2458.7693,
+      "liq": 2450.4415,
       "price": 0.0,
-      "holders": 88,
+      "holders": 87,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Jtank4399/status/2128010714111778833",
