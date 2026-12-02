@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 16:11:22",
+  "generated": "2026-12-02 16:14:20",
   "ca_list": [
     {
       "key": "ca:0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
@@ -509,7 +509,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 21433.05,
+      "liq": 20709.53,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -580,6 +580,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128038962572787866",
+      "ca": "",
+      "symbol": "Joe Hansen",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 forbes.com",
+      "source_url": "https://x.com/i/status/2128038962572787866",
+      "time": "12-02 16:10",
+      "author": "joehansen",
+      "author_name": "Joe Hansen",
+      "text": "Elon is still the richest person on the planet, and the gap to No. 2 keeps growing. Forbes ranking as of 1 Dec: • Elon $890B, up about $22B in November, the biggest gain on the list • Jeff Bezos 2nd at $377B • Larry Page 3rd at $248B • Jensen Huang down about $44B to $133B, now No. 14 and out of the top 10 for the first time since June 2025 Elon's lead over Bezos is now more than $500B. https://www.forbes.com/sites/forbeswealthteam/article/the-top-ten-richest-people-in-the-world/",
+      "zh": "埃隆仍然是地球上最富有的人，而且与第二名之间的差距还在不断扩大。\n\n截至12月1日的福布斯排名：\n• 马斯克的财富为 8900 亿美元，11 月份增长约 220 亿美元，是榜单上增幅最大的。\n• 杰夫·贝佐斯以3770亿美元的身价位居第二\n• 拉里·佩奇排名第三，身价2480亿美元\n• 黄仁勋的资产规模缩水约440亿美元，至1330亿美元，目前排名第14位，自2025年6月以来首次跌出前十。\n\n埃隆·马斯克目前领先贝佐斯超过5000亿美元。\nhttps://www.forbes.com/sites/forbeswealthteam/article/the-top-ten-richest-people-in-the-world/"
+    },
     {
       "key": "kw:2128036965907849699",
       "ca": "",
@@ -1149,25 +1168,6 @@
       "author_name": "leak",
       "text": "NEW PROJECT: @sentmarkets just went live. The Uniswap V4 launchpad on Elysium locks liquidity from block 1 and routes a 1% swap tax into $SENT buyback burns. 9 KOLs we track followed in the last 24h. Caught early on https://leak.me",
       "zh": "新项目：@sentmarkets 已正式上线。基于 Elysium 平台的 Uniswap V4 启动平台从第一个区块开始锁定流动性，并将 1% 的掉期税用于 $SENT 回购销毁。过去 24 小时内，我们关注的 9 位关键意见领袖 (KOL) 都关注了该项目。\n\n早先在 https://leak.me 上发现了。"
-    },
-    {
-      "key": "kw:2127910597304168582",
-      "ca": "",
-      "symbol": "Michel | BNB 🔸",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 stoxes.fun",
-      "source_url": "https://x.com/i/status/2127910597304168582",
-      "time": "12-02 07:39",
-      "author": "michelMX65",
-      "author_name": "Michel | BNB 🔸",
-      "text": "$STX 刚刚突破历史新高 🚀 而我认为，这可能还不是终点。 http://Stoxes.fun 正在 BNB Chain 上做大家真正需要的东西： • bStocks 上 Stoxes 交易手续费 0% • 买入和卖出均由项目承担 Gas • Pancake Pool 手续费的 50% 返还给交易者 这不只是零手续费，他们还在给交易者返利。 Tokenized Stocks + Launchpad + Fee Rebate + Gas Sponsored，这套组合在 BNB Chain 上确实很有吸引力。 $BNCB 的交易量已经开始爆发，RWA Narrative 正在升温，而 $STX 刚刚突破 ATH。 12 月才刚刚开始。还在观望的，或许该认真关注一下了。 https://stoxes.fun⁠ 0x95c7bd108fd67ae14705577ead2361c3abfb9999 @Stoxesfun @BNBChain @PancakeFi",
-      "zh": ""
     },
     {
       "key": "kw:2127810000991227920",
@@ -2956,6 +2956,11 @@
       "score": 40,
       "verdict": "不碰",
       "comment": "不碰——连可买的标的都没有，只是一条影视新闻。"
+    },
+    "kw:2128036455368774050": {
+      "score": 51,
+      "verdict": "不碰",
+      "comment": "不碰——给程序员用的工具，不是可买的资产。"
     }
   }
 }
