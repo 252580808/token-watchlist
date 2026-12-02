@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 12:00:37",
+  "generated": "2026-12-02 12:05:25",
   "ca_list": [
     {
       "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
@@ -167,7 +167,7 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 22757.5065,
+      "liq": 23007.096,
       "price": null,
       "holders": 398,
       "dev_count": 1,
@@ -433,7 +433,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 17814.99,
+      "liq": 17882.63,
       "price": null,
       "holders": null,
       "dev_count": null,
