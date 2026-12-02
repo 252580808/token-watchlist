@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 22:55:29",
+  "generated": "2026-12-02 22:58:28",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -43,7 +43,7 @@
       "time": "12-02 20:37",
       "author": "",
       "author_name": "",
-      "text": "所以很简单。你购买$VAMP，就会自动收到其他Vamps的代币。如果你购买那些Vamps代币，会导致$VAMP被购买并销毁。",
+      "text": "所以很简单。你购买$VAMP，就会自动收到其他Vamps的代币。如果你购买那些Vamps代币，就会导致$VAMP被购买并销毁。",
       "zh": ""
     },
     {
@@ -62,7 +62,7 @@
       "time": "12-02 20:22",
       "author": "",
       "author_name": "",
-      "text": "你认为Spotify的包装适合你的钱包吗？",
+      "text": "想象一下Spotify为你的钱包包装",
       "zh": ""
     },
     {
@@ -91,7 +91,7 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
       "mcap": 35938.387,
-      "liq": 5355.542,
+      "liq": 5392.8687,
       "price": 0.0,
       "holders": 116,
       "dev_count": 1,
@@ -109,7 +109,7 @@
       "symbol": "ILAUNCH",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM",
-      "mcap": 37139.168,
+      "mcap": 39297.638,
       "liq": null,
       "price": null,
       "holders": null,
@@ -119,7 +119,7 @@
       "time": "12-02 18:51",
       "author": "",
       "author_name": "",
-      "text": "被告知技术园区没有自我测试",
+      "text": "想象一下普通人直接从他们的Apple Pay钱包启动",
       "zh": ""
     },
     {
@@ -166,7 +166,7 @@
       "symbol": "POD",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
-      "mcap": 11629.095417965056,
+      "mcap": 11574.949637569964,
       "liq": null,
       "price": null,
       "holders": null,
@@ -214,7 +214,7 @@
       "time": "12-02 15:12",
       "author": "",
       "author_name": "",
-      "text": "嘿咻！Genny tech、山羊开发者和ddd在$rugriot上发布了？我要加入进来了！！",
+      "text": "嘶！Genny技术，山羊开发者，还有ddd在$rugriot上发布了？我正在模仿中！！",
       "zh": ""
     },
     {
@@ -242,7 +242,7 @@
       "symbol": "RBTQ",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xfe01996ac68a3edca03156c6579b972865689e6d",
-      "mcap": 9533.53479999999,
+      "mcap": 9354.89099999999,
       "liq": null,
       "price": null,
       "holders": null,
@@ -275,25 +275,6 @@
       "zh": ""
     },
     {
-      "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
-      "ca": "0xbb91a61e741ffc1c34fc89cda423df4803064a48",
-      "symbol": "KORE",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0xbb91a61e741ffc1c34fc89cda423df4803064a48",
-      "mcap": 43704.82599999996,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · GDC",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "GDC",
-      "text": "",
-      "zh": ""
-    },
-    {
       "key": "ca:0x528bd0520a3e568252653115df608058c6f6aaee",
       "ca": "0x528bd0520a3e568252653115df608058c6f6aaee",
       "symbol": "NORCE",
@@ -310,25 +291,6 @@
       "author": "Loong998",
       "author_name": "",
       "text": "$Norce 30k | | 0x528bd0520a3e568252653115df608058c6f6aaee | | 一个无需代码的交易代理，支持多种交易策略和模拟交易，Elysium 就是为这类技术而打造的",
-      "zh": ""
-    },
-    {
-      "key": "ca:cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
-      "ca": "cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
-      "symbol": "BUFFETT",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp",
-      "mcap": 99267.76,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-02 07:22",
-      "author": "",
-      "author_name": "",
-      "text": "will run",
       "zh": ""
     },
     {
@@ -375,7 +337,7 @@
       "symbol": "CEDENT",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x40fb0b9c9cbbaca302c7a21506257a0ff7be8748",
-      "mcap": 50536.75599999995,
+      "mcap": 16449.276999999984,
       "liq": null,
       "price": null,
       "holders": null,
@@ -405,6 +367,25 @@
       "author": "",
       "author_name": "",
       "text": "净买入 KOL+聪明钱 3 ≥ 2（KOL 2 · 聪明钱 1；地板 流动 $39,216 / 24h 量 $581,515）",
+      "zh": ""
+    },
+    {
+      "key": "ca:0x20f92cfff787eee0f9a1169c48f6448f59e47823",
+      "ca": "0x20f92cfff787eee0f9a1169c48f6448f59e47823",
+      "symbol": "EM",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x20f92cfff787eee0f9a1169c48f6448f59e47823",
+      "mcap": 10522.76899999999,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · 磁铁帮🧲",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "磁铁帮🧲",
+      "text": "",
       "zh": ""
     }
   ],
