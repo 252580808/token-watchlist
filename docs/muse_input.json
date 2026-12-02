@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 21:35:32",
+  "generated": "2026-12-02 21:38:21",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -44,6 +44,25 @@
       "author": "",
       "author_name": "",
       "text": "下一个跑者将在raydium上",
+      "zh": ""
+    },
+    {
+      "key": "ca:7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
+      "ca": "7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
+      "symbol": "WRAPPED",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+      "mcap": 33460.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 20:22",
+      "author": "",
+      "author_name": "",
+      "text": "tek works，Spotify Wrapped 将会非常火爆，就像那样，但针对战壕，粘贴你的钱包地址，查看你的 Spotify Wrapped",
       "zh": ""
     },
     {
@@ -1864,7 +1883,7 @@
       "comment": "标的：无币可买——不碰，工具再好也轮不到买。"
     },
     "kw:2127689904322982288": {
-      "score": 63,
+      "score": 61,
       "verdict": "观察",
       "comment": "玩法：Agent 自主发币是新方向；标的：暂无可买标的，只看不买；团队：CEO 化名无实名。"
     },
@@ -2039,7 +2058,7 @@
       "comment": "标的：不碰——官网是空壳、同名币多个分不清，买无可买。"
     },
     "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj": {
-      "score": 68,
+      "score": 66,
       "verdict": "观察",
       "comment": "观察：只看不买，等买盘持续再说。"
     },
@@ -2254,7 +2273,7 @@
       "comment": "不碰——不在币圈的狩猎范围。"
     },
     "kw:2128036945611599964": {
-      "score": 69,
+      "score": 67,
       "verdict": "观察",
       "comment": "只看不买，等隐私交易真正落地再说。"
     },
@@ -2409,9 +2428,9 @@
       "comment": "不碰：开盘即崩，没人接盘。"
     },
     "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp": {
-      "score": 60,
-      "verdict": "观察",
-      "comment": "观察：只看不买，等买盘重新转强再说。"
+      "score": 55,
+      "verdict": "不碰",
+      "comment": "不碰：涨不动了，等它自己站稳再说。"
     },
     "kw:2128115305989783830": {
       "score": 38,
