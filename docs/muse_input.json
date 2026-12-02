@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 21:51:00",
+  "generated": "2026-12-02 21:55:44",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -52,7 +52,7 @@
       "symbol": "WRAPPED",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 72862.536,
+      "mcap": 89130.919,
       "liq": null,
       "price": null,
       "holders": null,
@@ -62,7 +62,7 @@
       "time": "12-02 20:22",
       "author": "",
       "author_name": "",
-      "text": "每个人都说他们想要下一个100倍的增长。没有人愿意持有到MC的第一个65k美元。$WRAPPED实际上就是围绕遗憾构建的。不要成为产品。👀",
+      "text": "卖得太早了 😞",
       "zh": ""
     },
     {
@@ -432,8 +432,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 103438,
-      "liq": 34216.45,
+      "mcap": 110333,
+      "liq": 35535.36,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -522,25 +522,6 @@
       "author_name": "Genspark",
       "text": "Amazon Ergo is now live in Genspark — AI Chat and Code Agent! A frontier open weight model for coding and agents: get more done faster, at lower cost. https://genspark.ai",
       "zh": "Amazon Ergo 现已在 Genspark 上线——AI 聊天和代码代理！\n一种面向编码和代理的前沿开放权重模型：以更低的成本更快地完成更多工作。\n\nhttps://genspark.ai"
-    },
-    {
-      "key": "kw:2128046925949657246",
-      "ca": "",
-      "symbol": "铁锤人",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:开源 · 入口：GitHub baidu/unlimited-svg",
-      "source_url": "https://x.com/i/status/2128046925949657246",
-      "time": "12-02 16:41",
-      "author": "lxfater",
-      "author_name": "铁锤人",
-      "text": "把照片和架构图转成可编辑 SVG，百度刚把模型开源了！ 以前把图转矢量，靠描边全是碎路径，根本没法改 文心团队今天放出了 Unlimited SVG，直接让模型写代码 它先认出文字、轮廓和图层，再输出带坐标的 SVG 每个元素都是独立的，改字调线条都很顺手 除了 Logo 图标，这些复杂的图也能转： · 论文架构图、图表 · 复杂排版 PDF · CAD 图纸和户型图 · 实拍照片 复杂图转 SVG 动辄上万 Token，以前只有旗舰大模型扛得住 但它用 DeepSeek-OCR，2048 大图只占 1024 Token 总参数 3.3B 只激活 0.5B，上万 Token 也能流畅跑完 权重 6.7GB，支持 Transformers 和 vLLM 部署 在 Linux 配张支持 BF16 的 N 卡就能跑 拿来拆 2D 动画或皮影部件也挺顺手，画面搞定再把配音音效拉满，成片质感直接上台阶，可以参考我前两天做的皮影戏👇 MIT 协议，代码和权重全开源： https://github.com/baidu/Unlimited-SVG",
-      "zh": ""
     },
     {
       "key": "kw:tg88184",
@@ -2417,6 +2398,11 @@
       "score": 38,
       "verdict": "不碰",
       "comment": "不碰——老产品例行办赛，等不到币。"
+    },
+    "ca:7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq": {
+      "score": 67,
+      "verdict": "观察",
+      "comment": "只看不买——官网没公示这个 CA，币的身份坐实之前不碰。"
     }
   }
 }
