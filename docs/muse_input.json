@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 16:15:32",
+  "generated": "2026-12-02 16:20:11",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -2980,6 +2980,11 @@
       "score": 51,
       "verdict": "不碰",
       "comment": "不碰——给程序员用的工具，不是可买的资产。"
+    },
+    "kw:2128038962572787866": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "不碰——连可买的标的都没有，只是一条富豪榜新闻。"
     }
   }
 }
