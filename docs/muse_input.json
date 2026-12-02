@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 18:32:15",
+  "generated": "2026-12-02 18:35:27",
   "ca_list": [
     {
       "key": "ca:0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
@@ -318,7 +318,7 @@
       "symbol": "AI",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 89994.81333753883,
+      "mcap": 133112.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -328,7 +328,7 @@
       "time": "12-02 03:59",
       "author": "",
       "author_name": "",
-      "text": "人工INU背后有更大的东西，亚马逊INU即将凭借新的ergo计算机芯片接管一切",
+      "text": "最好与亚马逊搭配，而且它正在上涨",
       "zh": ""
     },
     {
