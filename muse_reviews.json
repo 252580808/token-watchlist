@@ -12872,6 +12872,44 @@
         "团队实名（无官网/社媒可查）"
       ],
       "verdict": "不碰"
+    },
+    "kw:2128136922837225610": {
+      "analysis": "Nuwa World 是 AI 人脸搜人工具，传照片找全网身份；老项目，官币 2025 年 9 月上线，三个月以上。\n官网真实可用：人脸搜索与语义搜索可开通，Pro $29/月，有 API；但月访问仅约 795，环比跌约 96%。\n官币 $NUWA（Base，Virtuals 发行）市值约 $1.2 万，24h 成交不足 $0.01，较前高跌约 99%，量已死。\n推文借 Kernel 融资新闻蹭热度，提到的实名 CEO 是 Kernel 的，Nuwa 自身团队未核实。\n\nMuse短评：标的：官币量死，不碰；玩法：老产品，无新东西。",
+      "combined": {
+        "ca": "0x3dc6c3231f3ab298430b02357a6f0a1e370a54c6",
+        "ca_score": 28,
+        "date": "2026-12-02",
+        "method": "0.4*25 + 0.6*28 = 26.8 -> 27",
+        "project_score": 25,
+        "weights": "40:60"
+      },
+      "comment": "标的：官币量死，不碰；玩法：老产品，无新东西。",
+      "date": "2026-12-02",
+      "items": [
+        {
+          "max": 40,
+          "name": "项目",
+          "score": 10
+        },
+        {
+          "max": 60,
+          "name": "官币",
+          "score": 17
+        }
+      ],
+      "score": 27,
+      "tags": [
+        "不碰",
+        "产品型",
+        "综合分"
+      ],
+      "unverified": [
+        "Nuwa 自身团队/创始人未核实（推文提到的实名 CEO juecd__ 是 Kernel 的）",
+        "$NUWA 合约安全未核实（税、增发权限、LP 状态；Dexscreener 无该币对）",
+        "官网未提及 $NUWA 代币，代币与官网的官方关联以 MEXC/Phantom 的“Nuwa World by Virtuals”描述为准",
+        "Kernel $60M B 轮消息未独立核实（推文单方说法）"
+      ],
+      "verdict": "不碰"
     }
   }
 }
