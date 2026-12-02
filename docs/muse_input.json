@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 02:03:53",
+  "generated": "2026-12-03 02:13:51",
   "ca_list": [
     {
       "key": "ca:0x4d6013fbb6ec1bbac465ebcd9fbabece8be0daca",
@@ -110,9 +110,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
       "mcap": 35938.387,
-      "liq": 4703.9066,
+      "liq": 4122.4354,
       "price": 0.0,
-      "holders": 103,
+      "holders": 101,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Jtank4399/status/2128010714111778833",
@@ -294,6 +294,25 @@
       "zh": ""
     },
     {
+      "key": "ca:0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
+      "ca": "0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
+      "symbol": "CLOAK",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
+      "mcap": null,
+      "liq": 23078.7657,
+      "price": null,
+      "holders": 390,
+      "dev_count": 1,
+      "source": "1号脚本 List 推送",
+      "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
+      "time": "12-02 04:39",
+      "author": "Jtank4399",
+      "author_name": "",
+      "text": "这也拿太太太多了吧 | 0x5ded55d1b995088658fd9cd7c4df7d7005a8d877 x.com/Jtank4399/status/2127737300390138017/photo/1",
+      "zh": ""
+    },
+    {
       "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
       "ca": "ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
       "symbol": "MOLT",
@@ -356,8 +375,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 177342,
-      "liq": 45765.05,
+      "mcap": 161973,
+      "liq": 43627.74,
       "price": null,
       "holders": null,
       "dev_count": null,
