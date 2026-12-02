@@ -12769,6 +12769,36 @@
       "comment": "只看不买——官网没公示这个 CA，币的身份坐实之前不碰。",
       "unverified": "官网未公示 CA（trenchwrapped.com 首页未出现本 CA）；团队身份；与 WRAP 代币（8uJCmitV7BmV65F4oRmPfif7YEaZMrcXW4ZmCugT58P5）的关系；@TrenchWrapped26 是否认领本 CA",
       "to70": "官网公示 CA；核实团队身份；核实与 WRAP 代币的关系"
+    },
+    "kw:2128129335290896704": {
+      "score": 49,
+      "verdict": "不碰",
+      "tags": [
+        "产品型",
+        "一个月",
+        "结论:不碰"
+      ],
+      "date": "2026-12-02",
+      "items": [
+        {
+          "name": "玩法",
+          "score": 5,
+          "max": 50
+        },
+        {
+          "name": "官网真实性",
+          "score": 21,
+          "max": 25
+        },
+        {
+          "name": "团队",
+          "score": 23,
+          "max": 25
+        }
+      ],
+      "analysis": "标的：无币可买——纯 Web2 开发工具，官网与公开报道均无代币信号。\n玩法：自托管部署平台，让团队在自有 Cloudflare 账号上安全部署 vibe coding 应用；一个月（2026-10-15 首发）。\n团队实名顶级：Jest/Yarn 作者 Nakazawa 与 Vite 作者 Evan You 领衔。\n隐藏点：产品真实可用、开源可装，但与加密无关，不进观察名单。\n\nMuse短评：不碰。",
+      "comment": "不碰。",
+      "unverified": []
     }
   }
 }
