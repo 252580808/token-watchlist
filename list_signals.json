@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-02T14:57:26.849027Z",
+  "generated_at": "2026-12-02T15:05:44.863489Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
   "stats_note": "signals_total/with_ca 来自主库 signals(只存命中规则的推文)；list_posts_total/unique_cas 来自独立新库(全量带CA推文)，两者口径不同。筛选层按 CA 去重：dedup_merged_posts 是被合并的重复帖子数，原始帖子全保留在 posts 供计票。verdict_cached=本轮照抄历史结论、零接口请求的 CA 数；pending_retry=网络/接口异常、下轮会继续查的 CA 数；tags_refreshed=本轮刷新了聪明钱/KOL 活数的入选币数；dev_rechecked=本轮复查了 dev 的入选币数；dev_recheck_blocked=本轮因 dev 涨过 3 新被屏蔽的币数；dev_blocked_live=当前处于屏蔽状态(dev_blocked=true)的币数。池龄与首筛结论记一次不复查，dev 会定期复查(涨过 3 就屏蔽)，入选币会一直保留到 7 天推文窗口把它滚出去",
   "stats": {
-    "signals_total": 389,
+    "signals_total": 384,
     "with_ca": 91,
-    "list_posts_total": 3782,
-    "unique_cas": 1422,
+    "list_posts_total": 3781,
+    "unique_cas": 1421,
     "dedup_merged_posts": 2360,
-    "passed": 16,
+    "passed": 14,
     "dropped_dev": 50,
     "dropped_old": 216,
     "dropped_no_time": 245,
@@ -19,21 +19,21 @@
     "pending_retry": 0,
     "verdict_cached": 716,
     "tags_refreshed": 20,
-    "dev_rechecked": 6,
+    "dev_rechecked": 1,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 0,
     "site_rechecked": 0,
     "site_recheck_blocked": 0,
     "site_blocked_live": 5,
-    "dead_blocked_live": 98,
-    "pool_too_old_live": 11,
-    "v9_rechecked": 5,
+    "dead_blocked_live": 99,
+    "pool_too_old_live": 12,
+    "v9_rechecked": 0,
     "v9_ready": 0,
     "v9_not_ready": 7,
     "security_unknown": 0,
     "dropped_detail": {
+      "l2_suffix": 705,
       "old": 216,
-      "l2_suffix": 706,
       "no_pool": 243,
       "fake_website:solana.com": 1,
       "dev_blacklist": 13,
@@ -446,38 +446,6 @@
           "post_time": "2026-11-30T22:45:12Z",
           "text_clean": "$Leyora | 0x067d37c945f53af8f6e17a64f9f6ac110220486d | | Elysium 上的隐私链，可以把一切tx都私有化 | 隐私是需要的 | | 链产生的费用一部分将用于回购销毁代币 | | 目前市值仅为40k | Dyor x.com/Loong998/status/2127534437189705891/photo/1",
           "tweet_url": "https://x.com/Loong998/status/2127534437189705891"
-        }
-      ]
-    },
-    {
-      "ca": "0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9",
-      "chain": "robinhood",
-      "symbol": "LTNS",
-      "dev_count": 1,
-      "dev_blocked": false,
-      "dev_blocked_at": "",
-      "dev_check_at": "2026-12-02T08:55:30.122523Z",
-      "smart_degen_count": 24,
-      "renowned_count": 0,
-      "ready_to_push": true,
-      "net_buy_count": 16,
-      "net_buy_pass": true,
-      "net_buy_source": "web_free_holding",
-      "social_ok": true,
-      "v9_reasons": [],
-      "v9_check_at": "2026-12-01T00:50:58.145643Z",
-      "pair_created_at": "2026-11-30T20:24:53Z",
-      "freshness": "24h",
-      "first_seen_at": "2026-11-30T19:44:43Z",
-      "post_count": 1,
-      "unique_authors": 1,
-      "posts": [
-        {
-          "author": "LatensCompute",
-          "author_name": "LatensCompute",
-          "post_time": "2026-11-30T19:44:43Z",
-          "text_clean": "WE ARE LIVE. | | Latens is open: live GPU rates across 8 providers, a private desk where your budget stays hidden from suppliers, and an AI broker grounded in real offers. | | $LTNS CA: 0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9 | Power without exposure. | | latens.trade x.com/LatensCompute/status/2127489017981911421/video/1",
-          "tweet_url": "https://x.com/LatensCompute/status/2127489017981911421"
         }
       ]
     },
@@ -1103,45 +1071,6 @@
           "post_time": "2026-11-30T07:05:01Z",
           "text_clean": "Aped a bag of $BASIS | | HYPE funding is something I watch anyway. @usebasisxyz just launched a vault on Elysium that automates the trade. | | Deposit USDC and Basis buys spot HYPE on Elysium, then opens a matching HYPE short on Hyperliquid. The two positions offset most of the price exposure, and the short collects hourly funding when the rate is positive. A keeper handles margin and rebalances when the hedge drifts by more than 1%. | | The part I like is that you can check the vault’s NAV, hedge size, and funding collected on-chain every hour. The app still shows 0.0% for its 30-day APR, so those reports are what I’ll be watching as the vault gets going. | | Basis takes 10% of the funding it collects. Half of that fee goes toward buying back $BASIS for stakers, who also get lower performance fees and priority access when the vault is full. | | It’s day one, the team is anonymous, and funding can flip negative. DYOR | | CA: 0x180a40bb471a7d238c83c829694988d40ebb212f",
           "tweet_url": "https://x.com/BitmanTW/status/2127297835549045060"
-        }
-      ]
-    },
-    {
-      "ca": "2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX",
-      "chain": "solana",
-      "symbol": "BOPZOP",
-      "dev_count": 0,
-      "dev_blocked": false,
-      "dev_blocked_at": "",
-      "dev_check_at": "2026-12-02T06:59:16.836204Z",
-      "smart_degen_count": 51,
-      "renowned_count": 2,
-      "ready_to_push": true,
-      "net_buy_count": 50,
-      "net_buy_pass": true,
-      "net_buy_source": "web_free_holding",
-      "social_ok": true,
-      "v9_reasons": [],
-      "v9_check_at": "2026-11-30T10:39:17.932457Z",
-      "pair_created_at": "2026-11-29T15:00:36Z",
-      "freshness": "24h",
-      "first_seen_at": "2026-11-30T05:37:14Z",
-      "post_count": 2,
-      "unique_authors": 2,
-      "posts": [
-        {
-          "author": "52Hz_eth",
-          "author_name": "52Hz_eth",
-          "post_time": "2026-11-30T05:37:14Z",
-          "text_clean": "$HEY 引来了图一中这位AI领域大神的关注，他曾在NASA、Google、Meta、Snap、Lyft工作，拥有扎实的科技和大厂背景； | | solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX 是Sol上的社交交易终端，核心不同在于深度整合社交功能。减少在Telegram/Dexscreener/X间反复切换。DEV实名@TraderDahhan，西班牙Sol生态成员，目前已把产品做出来了； | | 图二是在FOMO上几位优质交易大神罕见同车 solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX , @iruletrenches @31337___ @leyten @BitmanTW ,所以我也跟着一起和他们合个影； | | solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX | 2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX | | $HEY | 0xb33eb16782776b4d738c0fd643577cb0284db610",
-          "tweet_url": "https://x.com/52Hz_eth/status/2127275741838713036"
-        },
-        {
-          "author": "yyycoinsol",
-          "author_name": "yyycoinsol",
-          "post_time": "2026-12-02T10:44:03Z",
-          "text_clean": "体验了一下 主打社交+跟单的交易工具 感觉还可以 | | solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX | 2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX x.com/yyycoinsol/status/2128077730596180083/photo/1",
-          "tweet_url": "https://x.com/yyycoinsol/status/2128077730596180083"
         }
       ]
     },
