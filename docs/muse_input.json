@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 20:46:26",
+  "generated": "2026-12-02 20:50:43",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -578,25 +578,6 @@
       "author": "全链 战士",
       "author_name": "全链 战士",
       "text": "开盘时 95%(1995 万)由部署者一次性打进 Uniswap V4 的 Warren/BRKBB [主池](https://dexscreener.com/bsc/0x618ab334f743a68226f945b5249a0238d3d0357be509271c12e556d7082a7729),LP NFT 已转到销毁地址,撤不出来;另外 5 个地址各拿 1%,目前都还没动。主池没有 hook,合约也不能在没有授权的情况下划走别人的币。这不是伯克希尔官方产品,只是巴菲特主题的 meme;交易对的另一边是 BRKBB(站点标成伯克希尔代币化股票,我没有独立核实)。",
-      "zh": ""
-    },
-    {
-      "key": "kw:tg88107",
-      "ca": "",
-      "symbol": "OhMyJackCCS",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：推特链接",
-      "source_url": "https://t.me/OhMyJackCCS/14077",
-      "time": "",
-      "author": "OhMyJackCCS",
-      "author_name": "OhMyJackCCS",
-      "text": "Solana degens are starting to bridge to Elysium, and $VOLTA remains one of the most asymmetric bets in the ecosystem. The higher $MONTRA goes, the more bullish I become on $VOLTA. This is not PvP. A growing ecosystem creates room for multiple winners. We saw it on Robinhood Chain with LONG, NOXA, $PONS and Launch . fun They all captured market share. History could repeat itself on @Enter_Elysium . Meanwhile, the underdog launchpad: • Reached a $7M ATH before mainnet. • Already burned 13% of its total supply. • Kept building and shipping updates throughout brutal market conditions. • Is paired with $HYPE . The fundamentals are stronger than during the first run, while the valuation is significantly lower. Fresh liquidity, new builders, upcoming precompiles and an increasingly deflationary supply. The market is sleeping on VoltaFamily. Underdogs make the best comeback stories. Remember https://x.com/ohmyjack/status/2127746139407745264",
       "zh": ""
     }
   ],
