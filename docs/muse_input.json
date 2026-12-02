@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 00:23:51",
+  "generated": "2026-12-03 00:34:13",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -52,7 +52,7 @@
       "symbol": "WRAPPED",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 37740.869,
+      "mcap": 43587.176,
       "liq": null,
       "price": null,
       "holders": null,
@@ -62,7 +62,7 @@
       "time": "12-02 20:22",
       "author": "",
       "author_name": "",
-      "text": "如果你没注意到，大额抛售正在被消化，我们正在为新币提供一个良好的支撑位。这很快就会爆发。",
+      "text": "我把圣诞礼物包装得像壕沟一样",
       "zh": ""
     },
     {
@@ -91,7 +91,7 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
       "mcap": 35938.387,
-      "liq": 5784.4147,
+      "liq": 6052.9019,
       "price": 0.0,
       "holders": 115,
       "dev_count": 1,
@@ -337,8 +337,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 103411,
-      "liq": 34324.53,
+      "mcap": 92340,
+      "liq": 32184.96,
       "price": null,
       "holders": null,
       "dev_count": null,
