@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 10:05:31",
+  "generated": "2026-12-02 10:07:11",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -395,7 +395,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 17037.35,
+      "liq": 17196.76,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -1083,9 +1083,9 @@
       "comment": "游戏根本不存在，只是借 GTA VI 的名字讲故事，没有 Rockstar 任何背书。"
     },
     "ca:0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9": {
-      "score": 60,
-      "verdict": "观察",
-      "comment": "只看不买：涨得快、站不住。"
+      "score": 55,
+      "verdict": "不碰",
+      "comment": "不碰：涨是倒手撑起来的，站不住。"
     },
     "kw:2125974103207084045": {
       "score": 30,
@@ -2390,7 +2390,7 @@
     "kw:2127729260140101647": {
       "score": 61,
       "verdict": "观察",
-      "comment": "玩法：付费资料+回购反哺的新筛选器；团队：匿名；隐藏点：飞轮还没转起来，规模撑不起买入理由——只看不买。"
+      "comment": "玩法：付费资料+回购反哺的新筛选器；团队：匿名；隐藏点：规模撑不起买入理由——只看不买。"
     },
     "ca:fclgkciazjf9zjxwysgap28h3pxtcngty4itpkvpstra": {
       "score": 52,
