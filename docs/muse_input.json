@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 17:00:33",
+  "generated": "2026-12-02 17:05:47",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -347,7 +347,7 @@
       "time": "12-02 03:59",
       "author": "",
       "author_name": "",
-      "text": "作为即将到来的股票季跑手的定位非常出色，由亚马逊的SI实力引发的芯片市场进入，因此AI",
+      "text": "人工INU背后有更大的东西，亚马逊INU即将凭借新的ergo计算机芯片接管一切",
       "zh": ""
     },
     {
@@ -618,6 +618,44 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128052648763085162",
+      "ca": "",
+      "symbol": "️",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：GitHub xai-org/x-algorithm",
+      "source_url": "https://x.com/i/status/2128052648763085162",
+      "time": "12-02 17:04",
+      "author": "blankspeaker",
+      "author_name": "️",
+      "text": "X just pushed more For You Recommendation Algorithm code to GitHub. Credit to @XOpenSource. What this drop does to your feed: - Rage-share posts can get scored down. Stranger posts with a high repost-to-like mix, or unusually high link-open odds, can have their score cut to about a third. Off unless a switch is on. People you follow are skipped. A Negative Sentiment label can still be stored when demotion is off. - Mute now covers alerts too. If you mute someone you still follow, their posts can now be dropped from notifications, not only when you do not follow them. This is the notifications list. Following and For You still use their own mute rules. - See Less Often can hide the video row. Tapping See Less Often on the video strip can hide that whole row for 72 hours, with undo. Off unless a switch is on. Main-feed videos stay. The row comes back after the window. - New accounts: stranger posts need proof. For new or recently returned accounts, out-of-network posts can be dropped if they lack likes, or if they pile up reports and hides. People you follow still get through. Tiny accounts with few likes can vanish from a new user's For You. - Same clip, fewer copies. Later copies of the same post, quote, or media file can be pulled from the ranked list so you see one version. Off unless a switch is on. The first copy wins. A quote of a clip you already saw can disappear. http://github.com/xai-org/x-algorithm",
+      "zh": "X刚刚在GitHub上推送了更多“为你推荐”算法的代码。感谢@XOpenSource。\n\n这次更新对你的订阅源的影响：\n\n- 带有愤怒情绪的帖子可能会被降低评分。转发点赞比例过高或链接打开率异常高的陌生帖子，其评分可能会被降低至三分之一左右。此功能默认关闭，除非开启。您关注的用户不会被影响。即使关闭降级功能，负面情绪标签仍会被保存。\n\n- 现在“静音”功能也适用于提醒。如果您将某人静音但仍关注他/她，那么现在不仅在您未关注该人时，他们的帖子也会从通知中消失。这是通知列表。“关注”和“为你推荐”仍然使用各自的静音规则。\n\n“减少观看次数”功能可以隐藏视频行。点击视频条上的“减少观看次数”按钮，即可将该行隐藏 72 小时，并可撤销操作。此功能默认关闭，除非开启开关。主视频流视频将保持显示。隐藏时间结束后，该行视频将恢复显示。\n\n- 新账号：陌生人的帖子需要提供证据。对于新账号或近期回归的账号，如果非本平台发布的帖子点赞数不足，或者被举报过多导致帖子被隐藏，则可能会被删除。您关注的用户的帖子仍然会保留。点赞数很少的小号可能会从新用户的“为你推荐”页面消失。\n\n- 相同片段，更少副本。同一帖子、引用或媒体文件的后续副本将从排名列表中移除，因此您只能看到一个版本。此功能默认关闭，除非开启。第一个副本胜出。您已看过的片段的引用可能会消失。\n\nhttp://github.com/xai-org/x-algorithm"
+    },
+    {
+      "key": "kw:2128051667312558351",
+      "ca": "",
+      "symbol": "The Telegraph",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 telegraph.co.uk",
+      "source_url": "https://x.com/i/status/2128051667312558351",
+      "time": "12-02 17:00",
+      "author": "Telegraph",
+      "author_name": "The Telegraph",
+      "text": "The Princess of Wales returned to the annual diplomatic reception on Tuesday evening for the first time in three years. Catherine joined the King, the Queen and the Prince of Wales for the event at Windsor Castle two days after the release of her cancer documentary, Heal. 🔗 https://www.telegraph.co.uk/royal-family/2026/12/02/prince-princess-wales-diplomatic-reception-windsor-castle/?WT.mc_id=tmgoff_tw_post_wales-diplomatic-reception-windsor-castle/",
+      "zh": "威尔士王妃于周二晚间重返年度外交招待会，这是她三年来首次出席该招待会。\n\n在她的抗癌纪录片《治愈》上映两天后，凯瑟琳与国王、王后和威尔士亲王一起出席了在温莎城堡举行的活动。\n\n🔗 https://www.telegraph.co.uk/royal-family/2026/12/02/prince-princess-wales-diplomatic-reception-windsor-castle/?WT.mc_id=tmgoff_tw_post_wales-diplomatic-reception-windsor-castle/"
+    },
     {
       "key": "kw:2128050950354911552",
       "ca": "",
@@ -1149,44 +1187,6 @@
       "author_name": "Mistral AI",
       "text": "GLM-5.4 is available on Mistral Cloud. Day 0. Congrats to the team at https://Z.ai on the launch! This is the first model built on https://Z.ai's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM 5.4 also takes images,…",
       "zh": "GLM-5.4 已在 Mistral Cloud 上线。第 0 天。\n祝贺 http://Z.ai 团队成功上线！\n\n这是首个基于 http://Z.ai 的 Loop Transformer 架构构建的模型，该架构无需添加参数即可增强推理深度。GLM 5.4 还支持图像识别，因此您的智能体可以根据 UI 截图和架构图进行操作。\n\n请访问 http://console.mistral.ai 进行体验。"
-    },
-    {
-      "key": "kw:2128013793657782320",
-      "ca": "",
-      "symbol": "安兹大人",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:第一个 · 入口：官网 testnet.cypheros.injective.tech",
-      "source_url": "https://x.com/i/status/2128013793657782320",
-      "time": "12-02 14:29",
-      "author": "Nazarick_eth",
-      "author_name": "安兹大人",
-      "text": "CypherOS 是 Injective @injective 把隐私做进协议层的第一个可交互版本，已经上线测试网，目前仅支持 INJ 与 USDC 的 ZK 屏蔽转账。 这个阶段的 CypherOS 测试网也主要测这几个功能： - 把 INJ/USDC 从公开钱包转入屏蔽余额（INJ 自动包装为 wINJ） - 用 Private Transfer Address 私发（隐藏发送方、接收方、金额） - unshield 回公开地址。 具体的工作原理，可以看看配图。 区别于目前市面上的隐私类协议，Injective 的 CypherOS 定位是为合规可审计的机构隐私 + 现成的订单簿/perp/RWA 模块服务，毕竟隐私这玩意，一般散户根本不在意，但对机构来说，隐私就是命根子。Injective 这个 CypherOS 摆明了也就是为了继续走大机构大金融的路子。 说再多不如自己体验一下强不强大，虽然这个行情大概率不会再有空投，但这种隐私技术可以体验一把：https://testnet.cypheros.injective.tech/",
-      "zh": ""
-    },
-    {
-      "key": "kw:2128007155999772705",
-      "ca": "",
-      "symbol": "鲁与班|Bird🕊️",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:免费 mint · 入口：官网 theascendants.io",
-      "source_url": "https://x.com/i/status/2128007155999772705",
-      "time": "12-02 14:03",
-      "author": "luyuban69",
-      "author_name": "鲁与班|Bird🕊️",
-      "text": "今晚免费 mint，Ascendants 总量 5,000 今晚 22:00–00:00 Guaranteed 免费 00:00–02:00 FCFS 免费 白名单先去 https://theascendants.io/checkwhitelist 查一下 DYOR @ascendantsgames",
-      "zh": ""
     },
     {
       "key": "kw:tg88184",
