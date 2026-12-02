@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 14:40:41",
+  "generated": "2026-12-02 14:46:03",
   "ca_list": [
     {
       "key": "ca:0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
@@ -580,6 +580,44 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128016945404367301",
+      "ca": "",
+      "symbol": "Daily Mail",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 trib.al",
+      "source_url": "https://x.com/i/status/2128016945404367301",
+      "time": "12-02 14:42",
+      "author": "DailyMail",
+      "author_name": "Daily Mail",
+      "text": "Is this the most extravagant first birthday ever? Content creator shares moments from her son's lavish celebration featuring an ice sculpture, oysters and even an ice princess https://trib.al/dyCu4V2",
+      "zh": "这是史上最奢华的周岁生日派对吗？一位内容创作者分享了她儿子盛大生日派对的精彩瞬间，派对上不仅有冰雕、生蚝，甚至还有冰雪公主。https://trib.al/dyCu4V2"
+    },
+    {
+      "key": "kw:2128016619356012870",
+      "ca": "",
+      "symbol": "Mistral AI",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 z.ai",
+      "source_url": "https://x.com/i/status/2128016619356012870",
+      "time": "12-02 14:41",
+      "author": "MistralAI",
+      "author_name": "Mistral AI",
+      "text": "GLM-5.4 is available on Mistral Cloud. Day 0. Congrats to the team at https://Z.ai on the launch! This is the first model built on https://Z.ai's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM 5.4 also takes images,…",
+      "zh": "GLM-5.4 已在 Mistral Cloud 上线。第 0 天。\n祝贺 http://Z.ai 团队成功上线！\n\n这是首个基于 http://Z.ai 的 Loop Transformer 架构构建的模型，该架构无需添加参数即可增强推理深度。GLM 5.4 还支持图像识别，因此您的智能体可以根据 UI 截图和架构图进行操作。\n\n请访问 http://console.mistral.ai 进行体验。"
+    },
     {
       "key": "kw:2128013793657782320",
       "ca": "",
