@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 14:46:03",
+  "generated": "2026-12-02 14:48:40",
   "ca_list": [
     {
       "key": "ca:0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
@@ -580,6 +580,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128017422028599402",
+      "ca": "",
+      "symbol": "Reload Dev",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:新模型 · 入口：官网 xhslink.cn",
+      "source_url": "https://x.com/i/status/2128017422028599402",
+      "time": "12-02 14:44",
+      "author": "ReloadCooks",
+      "author_name": "Reload Dev",
+      "text": "阿里出的新模型 官方小红书给了准确的名字 类似于deepseek的大肥鱼，太顶级了 评论区滑到最底下就能看见官方的回复小 黑/鸭 https://xhslink.cn/o/7MHuXBzpQAb",
+      "zh": ""
+    },
     {
       "key": "kw:2128016945404367301",
       "ca": "",
@@ -2766,6 +2785,11 @@
       "score": 47,
       "verdict": "不碰",
       "comment": "三天以内，产品看着像回事，但买它等于盲买合约——不碰。"
+    },
+    "kw:2128013793657782320": {
+      "score": 69,
+      "verdict": "观察",
+      "comment": "只看不买：东西是真的，但现在没得买。"
     }
   }
 }
