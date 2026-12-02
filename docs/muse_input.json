@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 22:10:51",
+  "generated": "2026-12-02 22:15:49",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -52,7 +52,7 @@
       "symbol": "WRAPPED",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 68298.245,
+      "mcap": 49241.823,
       "liq": null,
       "price": null,
       "holders": null,
@@ -62,7 +62,7 @@
       "time": "12-02 20:22",
       "author": "",
       "author_name": "",
-      "text": "看看这个网站和他们的X频道。今天CT上一些帖子可能会走红。如果这个代币本身能为失误排行榜创造一些新参与者，那就很有趣了。",
+      "text": "这做得很好，我喜欢这个",
       "zh": ""
     },
     {
@@ -332,25 +332,6 @@
       "zh": ""
     },
     {
-      "key": "ca:0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
-      "ca": "0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
-      "symbol": "CLOAK",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
-      "mcap": null,
-      "liq": 23078.7657,
-      "price": null,
-      "holders": 390,
-      "dev_count": 1,
-      "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
-      "time": "12-02 04:39",
-      "author": "Jtank4399",
-      "author_name": "",
-      "text": "这也拿太太太多了吧 | 0x5ded55d1b995088658fd9cd7c4df7d7005a8d877 x.com/Jtank4399/status/2127737300390138017/photo/1",
-      "zh": ""
-    },
-    {
       "key": "ca:ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
       "ca": "ejbxrgmrsn4oabksswzdbsfart8wrzkp5ay6lp9skua6",
       "symbol": "MOLT",
@@ -413,8 +394,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 110333,
-      "liq": 35535.36,
+      "mcap": 97178,
+      "liq": 33114.92,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -428,6 +409,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128129335290896704",
+      "ca": "",
+      "symbol": "Christoph Nakazawa",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:void 高:void · 入口：官网 void.cloud",
+      "source_url": "https://x.com/i/status/2128129335290896704",
+      "time": "12-02 22:09",
+      "author": "cnakazawa",
+      "author_name": "Christoph Nakazawa",
+      "text": "That is so awesome! Btw since you have kids using apps - check out the platform piece of https://void.cloud - you can install your own cloud on Cloudflare and then the kids can safely deploy apps there. You can control security/access etc.",
+      "zh": "太棒了！对了，既然你家孩子用App，不妨看看https://void.cloud 的平台部分——你可以在 Cloudflare 上搭建自己的云环境，这样孩子们就可以安全地在上面部署App了。你还可以控制安全性和访问权限等等。"
+    },
     {
       "key": "kw:2128115305989783830",
       "ca": "",
