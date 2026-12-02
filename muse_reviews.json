@@ -12454,6 +12454,43 @@
       "analysis": "标的：无币可买——World Labs 无代币、无发币计划，AMD 11 月 16 日已完成收购。\n玩法：Atlas 把 3D 重建、视频生成与真实世界仿真合进一个模型，确有新意；但 9 月 1 日就已首发，不是新东西。\n团队：World Labs 由李飞飞创立，实名且有顶级背书。\n隐藏点：入口 intelligentworld.org 是发推人自己的 AI 资讯/订阅站，并非 World Labs 官网。\n年龄段：一个月，Atlas 11 月 12 日公开上线，距今 20 天。\n\nMuse短评：不碰——纯 Web2 AI 旧闻，不进观察名单。",
       "comment": "不碰——纯 Web2 AI 旧闻，不进观察名单。",
       "unverified": "Atlas 定价未公开；World Labs 未来是否发币无公开信息。"
+    },
+    "ca:5necemgj8dn9iiced8wjhokgw82una3tcwzt98ysbncu": {
+      "key": "ca:5necemgj8dn9iiced8wjhokgw82una3tcwzt98ysbncu",
+      "score": 33,
+      "verdict": "不碰",
+      "tags": [
+        "纯Meme",
+        "结论:不碰",
+        "团队匿名",
+        "仿冒嫌疑"
+      ],
+      "date": "2026-12-02",
+      "items": [
+        {
+          "max": 30,
+          "name": "安全",
+          "score": 10
+        },
+        {
+          "max": 25,
+          "name": "筹码",
+          "score": 12
+        },
+        {
+          "max": 30,
+          "name": "庄家",
+          "score": 6
+        },
+        {
+          "max": 15,
+          "name": "叙事",
+          "score": 5
+        }
+      ],
+      "analysis": "GREMLIN，Solana 喊单币，约 1 小时新（2026-12-02 16:41 上线）。\n合约干净：无增发、无黑名单、LP 已烧 100%，税买卖均为 1.25%；团队匿名（X 仅 111 关注）。\n问题：5m 跌约 68%、持有人 284→256。\n庄家行为：未发现——早期买家全部清仓、5m 净流出 -$2K、无聪明钱/KOL 标签。\n\nMuse短评：不碰：官网称暂无代币，此币非官方。",
+      "comment": "不碰：官网称暂无代币，此币非官方。",
+      "unverified": "税链上二次核实（RugCheck 未出报告）；DEV 锁仓说法（X 称锁至 2028，GMGN 显示 DEV 剩余 0 且已实现 +14.83 SOL，口径矛盾）；团队实名；老鼠仓占比（页面未单独显示）"
     }
   }
 }
