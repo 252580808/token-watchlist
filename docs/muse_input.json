@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 21:30:26",
+  "generated": "2026-12-02 21:35:32",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -72,9 +72,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
       "mcap": 35938.387,
-      "liq": 5613.3017,
+      "liq": 4865.6591,
       "price": 0.0,
-      "holders": 123,
+      "holders": 121,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Jtank4399/status/2128010714111778833",
@@ -375,7 +375,7 @@
       "symbol": "AI",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 131978.94996376443,
+      "mcap": 141503.1385178605,
       "liq": null,
       "price": null,
       "holders": null,
@@ -385,7 +385,7 @@
       "time": "12-02 03:59",
       "author": "",
       "author_name": "",
-      "text": "我无聊，是时候坐下来了",
+      "text": "AMZN 即将成为 Stonk/SOL 配对中的 NVDA $AI 的直接竞争对手，与 AMZN 配对的 Pons/RH 即将成为 $AI 的直接竞争对手，NVDA 价格即将剧烈变动 📈",
       "zh": ""
     },
     {
@@ -413,8 +413,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 109334,
-      "liq": 35335.94,
+      "mcap": 103438,
+      "liq": 34216.45,
       "price": null,
       "holders": null,
       "dev_count": null,
