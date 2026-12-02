@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 02:43:14",
+  "generated": "2026-12-03 02:49:12",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -887,9 +887,9 @@
       "comment": "标的：没有币；玩法：信号群聚合推广，不是新玩法。"
     },
     "ca:0x49c08c6bb912f512a467a2973fb93cb2c91436de": {
-      "score": 52,
-      "verdict": "不碰",
-      "comment": "不碰：核心的人已经走了，剩下的筹码没人兜底，现在买等于给别人接盘。"
+      "score": 61,
+      "verdict": "观察",
+      "comment": "观察：买盘是真的，但托底的人不在——只看不追，等站稳再说。"
     },
     "kw:2126985848805884114": {
       "score": 48,
