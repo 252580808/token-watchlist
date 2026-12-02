@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 09:55:37",
+  "generated": "2026-12-02 10:00:29",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 09:27",
+      "time": "12-02 09:57",
       "author": "",
       "author_name": "",
-      "text": "他已经买进卖出两次了。癌症。可能直接在手续费中就还回去了",
+      "text": "如果你对此不相信，你的信仰已经破碎。确保你把这件事告诉别人，有些人可能还没有找到它。",
       "zh": ""
     },
     {
@@ -167,9 +167,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 26479.6693,
+      "liq": 23891.7934,
       "price": null,
-      "holders": 402,
+      "holders": 398,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
