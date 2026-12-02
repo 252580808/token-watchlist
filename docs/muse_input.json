@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 08:50:23",
+  "generated": "2026-12-02 08:55:25",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -500,25 +500,6 @@
       "author": "Loong998",
       "author_name": "",
       "text": "$Leyora | 0x067d37c945f53af8f6e17a64f9f6ac110220486d | | Elysium 上的隐私链，可以把一切tx都私有化 | 隐私是需要的 | | 链产生的费用一部分将用于回购销毁代币 | | 目前市值仅为40k | Dyor x.com/Loong998/status/2127534437189705891/photo/1",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9",
-      "ca": "0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9",
-      "symbol": "LTNS",
-      "chain": "robinhood",
-      "gmgn": "https://gmgn.ai/robinhood/token/0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": 321,
-      "dev_count": 1,
-      "source": "V9推送",
-      "source_url": "https://x.com/LatensCompute/status/2127489017981911421",
-      "time": "12-01 08:51",
-      "author": "LatensCompute",
-      "author_name": "",
-      "text": "WE ARE LIVE. | | Latens is open: live GPU rates across 8 providers, a private desk where your budget stays hidden from suppliers, and an AI broker grounded in real offers. | | $LTNS CA: 0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9 | Power without exposure. | | latens.trade x.com/LatensCompute/status/2127489017981911421/video/1",
       "zh": ""
     }
   ],
