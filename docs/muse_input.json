@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 16:23:38",
+  "generated": "2026-12-02 16:25:41",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -196,6 +196,25 @@
       "author": "Loong998",
       "author_name": "",
       "text": "$Norce 30k | | 0x528bd0520a3e568252653115df608058c6f6aaee | | 一个无需代码的交易代理，支持多种交易策略和模拟交易，Elysium 就是为这类技术而打造的",
+      "zh": ""
+    },
+    {
+      "key": "ca:0x77c2443929c325d34d917fbfec64168362058565",
+      "ca": "0x77c2443929c325d34d917fbfec64168362058565",
+      "symbol": "NORTHSTAR",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
+      "mcap": 41997,
+      "liq": 19073.97,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "新潜力推群",
+      "source_url": "https://dexscreener.com/elysium/0x77c2443929c325d34d917fbfec64168362058565",
+      "time": "2026-12-02 08:24",
+      "author": "",
+      "author_name": "",
+      "text": "净买入 KOL+聪明钱 2 ≥ 2（KOL 1 · 聪明钱 1；地板 流动 $19,074 / 24h 量 $105,789）",
       "zh": ""
     },
     {
@@ -375,8 +394,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 109177,
-      "liq": 35102.99,
+      "mcap": 112318,
+      "liq": 35819,
       "price": null,
       "holders": null,
       "dev_count": null,
