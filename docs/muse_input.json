@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 15:38:01",
+  "generated": "2026-12-02 15:41:13",
   "ca_list": [
     {
       "key": "ca:0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
@@ -580,6 +580,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128030810288816301",
+      "ca": "",
+      "symbol": "Mercury",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:agent 高:agent · 入口：官网 mercuryagent.sh",
+      "source_url": "https://x.com/i/status/2128030810288816301",
+      "time": "12-02 15:37",
+      "author": "mercury__agent",
+      "author_name": "Mercury",
+      "text": "Open Mercury and there’s always more inside. Research. Coding. Memory. Automation. Bots. Files. Different tools, one agent, ready when you need it. Sometimes the real treasure is having fewer things to do yourself. https://mercuryagent.sh #AI #AIAgents #Automation…",
+      "zh": "打开 Mercury，里面总有更多惊喜。\n\n研究。编码。记忆。自动化。机器人。文件。\n\n多种工具，一位代理人，随时为您服务。\n\n有时候，真正的财富是少做一些自己要做的事情。\n\nhttp://mercuryagent.sh\n\n#人工智能 #人工智能代理 #自动化 #生产力"
+    },
     {
       "key": "kw:2128029241019150337",
       "ca": "",
@@ -1206,25 +1225,6 @@
       "author_name": "",
       "text": "it's built by StealthOS | | we can pair it to doge and give fees too? | | github.com/realstealthninja/stealthos | x.com/DogeOS/status/2127769653619683630 Private Dogecoin is in motion. | | Private swaps and transfers, now live on testnet. | | Such zero-knowledge tech, built by @StealthOS_xyz 🤝 x.com",
       "zh": "它由StealthOS构建 | | 我们可以将其与doge搭配并收取费用吗？ | | github.com/realstealthninja/stealthos | x.com/DogeOS/status/2127769653619683630 私人Dogecoin正在行动。 | | 私人交易和转账，现在在测试网上线。 | | 这是一种零知识技术，由@StealthOS_xyz 🤝构建。x.com"
-    },
-    {
-      "key": "kw:2127761843347202404",
-      "ca": "",
-      "symbol": "nostalgicgareth",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 leanpad.click",
-      "source_url": "https://x.com/i/status/2127761843347202404",
-      "time": "12-01 21:48",
-      "author": "Nostalgicgareth",
-      "author_name": "nostalgicgareth",
-      "text": "took this literally and built a launchpad around it. leanpad is a pumpfun launchpad where every coin ships with a math proof of its bonding curve, written in lean 4. lean is a proof language. you write the proof and the computer checks every single step. if you get stuck you can write \"sorry\" to skip a step, and lean lets it slide. leanpad has 9 theorems and 0 sorry. nothing skipped. proven: - a buy can't drain the curve's tokens - a sell can't pay out more sol than the curve holds - supply can't pass the cap - the fee can't change after launch every coin page shows the proofs and runs live on-chain checks against the real coin. you sign your own launch, no keys held, no site fee. toly has followed me and interacted with launchpad's I've made recently, regarding tech he wanted. github: http://github.com/nostalgicgarethdev/leanpad web: http://leanpad.click",
-      "zh": "完全按照这个思路，并以此为基础建立了一个发射平台。\n\nleanpad 是一个 pumpfun 的发布平台，每个代币都附带一个用 lean 4 编写的其结合曲线的数学证明。\n\nLean 是一种证明语言。你编写证明，计算机检查每一步。如果你遇到困难，可以写“sorry”跳过某一步，Lean 会忽略它。\n\nleanpad 有 9 个定理，0 个错误。没有遗漏。已证明：\n- 一次购买操作不会耗尽曲线的代币数量\n- 卖出所得的收益不能超过曲线的预期收益。\n供应量无法超过上限\n- 上线后费用不能更改\n\n每个币种页面都会显示验证信息，并实时进行链上验证，确保与真实币种一致。您可以自行签署发行协议，无需持有任何密钥，也无需支付任何网站费用。\n\ntoly 一直关注着我，并与我最近创建的 Launchpad 互动，表达了他想要的技术。\n\nGitHub：\nhttp://github.com/nostalgicgarethdev/leanpad\n\n网址：\nhttp://leanpad.click"
     },
     {
       "key": "kw:tg88107",
