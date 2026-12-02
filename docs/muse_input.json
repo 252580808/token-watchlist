@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 18:55:29",
+  "generated": "2026-12-02 18:56:14",
   "ca_list": [
     {
       "key": "ca:0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
@@ -2473,6 +2473,11 @@
       "score": 44,
       "verdict": "不碰",
       "comment": "标的：没有币可买——无币、无发币计划，不碰。"
+    },
+    "ca:71cou7pbatvvgzngcdyn7cbmnem6juvovodpehmuc1qd": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "不碰——买盘已死，只剩一条喊单推文撑场面。"
     }
   }
 }
