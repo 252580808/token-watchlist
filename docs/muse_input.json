@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 13:16:03",
+  "generated": "2026-12-02 13:17:18",
   "ca_list": [
     {
       "key": "ca:0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
@@ -52,7 +52,7 @@
       "symbol": "SBALL",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/8xnKcV6ougQKiLzZLP2UCCWeV69KvGzcWBniaDzdpthS",
-      "mcap": 30709.803336854646,
+      "mcap": 35528.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -62,7 +62,7 @@
       "time": "12-02 11:10",
       "author": "",
       "author_name": "",
-      "text": "为股票滚雪球",
+      "text": "把STONK还给我",
       "zh": ""
     },
     {
@@ -1954,7 +1954,7 @@
     "kw:2127234092567765025": {
       "score": 63,
       "verdict": "观察",
-      "comment": "只看不买：包在卖、但没币可买，等发币计划出来再说。"
+      "comment": "只看不买：等发币计划与团队实名落地再说。"
     },
     "kw:2127239194372083844": {
       "score": 55,
