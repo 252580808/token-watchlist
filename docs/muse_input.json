@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 20:15:31",
+  "generated": "2026-12-02 20:20:46",
   "ca_list": [
     {
       "key": "ca:0xfbb412467908c23225aced56c1b31fb4b9971c29",
@@ -53,9 +53,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
       "mcap": 35938.387,
-      "liq": 8111.5522,
+      "liq": 7681.4902,
       "price": 0.0,
-      "holders": 140,
+      "holders": 137,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Jtank4399/status/2128010714111778833",
@@ -2096,9 +2096,9 @@
       "comment": "标的：不碰——官网是空壳、同名币多个分不清，买无可买。"
     },
     "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj": {
-      "score": 63,
+      "score": 61,
       "verdict": "观察",
-      "comment": "观察：涨是散户接力、无庄托底，只看不买。"
+      "comment": "观察：只看不买，等净买入和聪明钱重新进场再说。"
     },
     "kw:2127867168104775698": {
       "score": 54,
@@ -2273,7 +2273,7 @@
     "kw:2128027756197994506": {
       "score": 67,
       "verdict": "观察",
-      "comment": "只看不买：等第一批股票模因起量再说。"
+      "comment": "只看不买：模因没起来之前不动。"
     },
     "kw:2128029241019150337": {
       "score": 48,
@@ -2461,9 +2461,9 @@
       "comment": "不碰——产品是真的，但买盘已死，量缩了八成。"
     },
     "ca:f6ues7esmzdvtwurr3fzaxnasheepknud4tpvca5dzm": {
-      "score": 67,
-      "verdict": "观察",
-      "comment": "超新产品币，底子未稳，不追高。"
+      "score": 47,
+      "verdict": "不碰",
+      "comment": "不碰：开盘即崩，没人接盘。"
     }
   }
 }
