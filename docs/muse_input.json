@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 15:15:33",
+  "generated": "2026-12-02 15:20:50",
   "ca_list": [
     {
       "key": "ca:0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
@@ -509,7 +509,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 21122.53,
+      "liq": 20949.67,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2853,6 +2853,16 @@
       "score": 40,
       "verdict": "不碰",
       "comment": "不碰——板上没有可跟的东西。"
+    },
+    "kw:2128023977016926234": {
+      "score": 37,
+      "verdict": "不碰",
+      "comment": "不碰——不在本板可买范围内。"
+    },
+    "kw:2128023868409593881": {
+      "score": 58,
+      "verdict": "不碰",
+      "comment": "不碰——好东西，但不是板上能买的东西。"
     }
   }
 }
