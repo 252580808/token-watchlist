@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 22:06:00",
+  "generated": "2026-12-02 22:10:51",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -52,7 +52,7 @@
       "symbol": "WRAPPED",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 67558.0,
+      "mcap": 68298.245,
       "liq": null,
       "price": null,
       "holders": null,
@@ -62,7 +62,7 @@
       "time": "12-02 20:22",
       "author": "",
       "author_name": "",
-      "text": "看起来不错",
+      "text": "看看这个网站和他们的X频道。今天CT上一些帖子可能会走红。如果这个代币本身能为失误排行榜创造一些新参与者，那就很有趣了。",
       "zh": ""
     },
     {
@@ -93,7 +93,7 @@
       "mcap": 35938.387,
       "liq": 4865.6591,
       "price": 0.0,
-      "holders": 121,
+      "holders": 116,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Jtank4399/status/2128010714111778833",
