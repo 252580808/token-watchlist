@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 02:52:23",
+  "generated": "2026-12-03 03:02:27",
   "ca_list": [
     {
       "key": "ca:0x5fefaff1b2a120097628dc26d54aaece750d0581",
@@ -129,9 +129,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
       "mcap": 35938.387,
-      "liq": 3424.4897,
+      "liq": 3214.0411,
       "price": 0.0,
-      "holders": 98,
+      "holders": 94,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Jtank4399/status/2128010714111778833",
@@ -394,8 +394,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 214149,
-      "liq": 50560.52,
+      "mcap": 223251,
+      "liq": 51705.3,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -406,28 +406,28 @@
       "author_name": "",
       "text": "净买入 KOL+聪明钱 3 ≥ 2（KOL 2 · 聪明钱 1；地板 流动 $39,216 / 24h 量 $581,515）",
       "zh": ""
-    },
+    }
+  ],
+  "keyword_list": [
     {
-      "key": "ca:0x20f92cfff787eee0f9a1169c48f6448f59e47823",
-      "ca": "0x20f92cfff787eee0f9a1169c48f6448f59e47823",
-      "symbol": "EM",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x20f92cfff787eee0f9a1169c48f6448f59e47823",
-      "mcap": 10522.76899999999,
+      "key": "kw:2128199777766748316",
+      "ca": "",
+      "symbol": "Dan",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
-      "source": "战队通过 · 磁铁帮🧲",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "磁铁帮🧲",
-      "text": "",
-      "zh": ""
-    }
-  ],
-  "keyword_list": [
+      "source": "关键词：高:launchpad 高:agent 高:agent · 入口：官网 usekeldrin.co",
+      "source_url": "https://x.com/i/status/2128199777766748316",
+      "time": "12-03 02:49",
+      "author": "danbuildss",
+      "author_name": "Dan",
+      "text": "day 3 building keldrin didn't ship anything today spent it on the boring stuff: digging into reliability, finding where requests fail, and talking to a few teams about integrating keldrin some days you build, some days you make sure what you built holds up if you're building a launchpad, wallet, agent or trading app that touches tokenized stocks, plug in keldrin http://usekeldrin.co",
+      "zh": "第三天建造凯尔德林\n\n今天没发货\n\n把时间花在了枯燥乏味的事情上：深入研究可靠性，找出请求失败的原因，以及与几个团队讨论如何集成 Keldrin。\n\n有些日子你负责建造，有些日子你负责确保你建造的东西经得住考验。\n\n如果您正在构建一个涉及代币化股票的启动平台、钱包、代理或交易应用程序，请集成 Keldrin。\n\nhttp://usekeldrin.co"
+    },
     {
       "key": "kw:2128181038522204358",
       "ca": "",
