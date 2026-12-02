@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 12:31:28",
+  "generated": "2026-12-02 12:32:04",
   "ca_list": [
     {
       "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
@@ -433,7 +433,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 17890.61,
+      "liq": 17910.03,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2707,6 +2707,16 @@
       "score": 55,
       "verdict": "不碰",
       "comment": "零费是真的、势头已冷——不碰。"
+    },
+    "kw:2127980781880709403": {
+      "score": 36,
+      "verdict": "不碰",
+      "comment": "不碰——纯 Web2 工具站，等不到币。"
+    },
+    "kw:2127980604818182622": {
+      "score": 53,
+      "verdict": "不碰",
+      "comment": "等它先拿出能用的东西再说，不碰。"
     }
   }
 }
