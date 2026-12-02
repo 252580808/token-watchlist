@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-03 05:10:59",
+  "generated": "2026-12-03 05:21:04",
   "ca_list": [
+    {
+      "key": "ca:hcmnrqjsjl8y9fk9yojzyhrvbwiaeppeuoxzfufhxtff",
+      "ca": "hcmnrqjsjl8y9fk9yojzyhrvbwiaeppeuoxzfufhxtff",
+      "symbol": "RTS",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/HcMNRqJSJL8Y9fk9YoJZYHrVbwiaEppEuoxZfUfHXtfF",
+      "mcap": 40700.401,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-03 04:49",
+      "author": "",
+      "author_name": "",
+      "text": "重返辉煌",
+      "zh": ""
+    },
     {
       "key": "ca:0xc6f9055c9fd7f36e298ba3bfe13fc9450c5227b3",
       "ca": "0xc6f9055c9fd7f36e298ba3bfe13fc9450c5227b3",
@@ -120,25 +139,6 @@
       "author": "",
       "author_name": "",
       "text": "所以很简单。你购买$VAMP，就会自动收到其他Vamps的代币。如果你购买那些Vamps代币，就会导致$VAMP被购买并销毁。",
-      "zh": ""
-    },
-    {
-      "key": "ca:7tchax6aeibbyyvbtzp8dgiujrn6l1xetlggvwwy1u1d",
-      "ca": "7tchax6aeibbyyvbtzp8dgiujrn6l1xetlggvwwy1u1d",
-      "symbol": "SHIP",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/7tcHAx6aeibbYYVbTZP8DGiujrn6L1XEtLgGVwwY1U1D",
-      "mcap": 6812.28,
-      "liq": 10338.81,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "链上监控",
-      "source_url": "https://www.shipfun.io/#/",
-      "time": "2026-12-02 19:52",
-      "author": "",
-      "author_name": "",
-      "text": "新潜力币信号（Dev≤2 + 安全检查 + KOL/聪明钱实际买入 + 流动性达标） ｜ 硬标签: 社媒被抄0次 / 图片被抄0次 / dev状态未知",
       "zh": ""
     },
     {
@@ -329,25 +329,6 @@
       "author": "",
       "author_name": "ELC",
       "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
-      "ca": "ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
-      "symbol": "AI",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 141090.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "加仓 @",
-      "source_url": "",
-      "time": "12-02 05:20",
-      "author": "",
-      "author_name": "",
-      "text": "随着道格的定罪而来。",
       "zh": ""
     }
   ],
