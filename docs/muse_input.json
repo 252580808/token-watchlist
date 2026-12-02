@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 10:47:12",
+  "generated": "2026-12-02 10:50:19",
   "ca_list": [
     {
       "key": "ca:0x528bd0520a3e568252653115df608058c6f6aaee",
@@ -44,6 +44,25 @@
       "author": "Loong998",
       "author_name": "",
       "text": "$Norce 30k | | 0x528bd0520a3e568252653115df608058c6f6aaee | | 一个无需代码的交易代理，支持多种交易策略和模拟交易，Elysium 就是为这类技术而打造的",
+      "zh": ""
+    },
+    {
+      "key": "ca:0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
+      "ca": "0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
+      "symbol": "LQDM",
+      "chain": "eth",
+      "gmgn": "https://gmgn.ai/eth/token/0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
+      "mcap": 176532379.8,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · ELC",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "ELC",
+      "text": "",
       "zh": ""
     },
     {
@@ -129,9 +148,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 24829.4536,
+      "liq": 24509.064,
       "price": null,
-      "holders": 393,
+      "holders": 391,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
@@ -234,25 +253,6 @@
       "author": "",
       "author_name": "",
       "text": "真实Kintara开发者",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1",
-      "ca": "0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1",
-      "symbol": "AARU",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1",
-      "mcap": 10738.489,
-      "liq": 15159.0671,
-      "price": 0.0,
-      "holders": 123,
-      "dev_count": 1,
-      "source": "V9推送",
-      "source_url": "https://x.com/mewudi669/status/2127758547949912416",
-      "time": "12-02 02:51",
-      "author": "mewudi669",
-      "author_name": "",
-      "text": "0x61fa9d7c4d7fac8f9ee6539bbedcce66b89e2cc1 | | 半天时间 网站数据增长了 28倍 | | 期权和借贷的产品 项目非常的出色",
       "zh": ""
     },
     {
@@ -2625,6 +2625,11 @@
       "score": 50,
       "verdict": "不碰",
       "comment": "只看不买，不碰。"
+    },
+    "ca:0x528bd0520a3e568252653115df608058c6f6aaee": {
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "不碰：产品是真的，但 1h 跌 17%——买盘断了。"
     }
   }
 }
