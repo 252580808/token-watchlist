@@ -12832,6 +12832,46 @@
         "团队创始人姓氏与可验证履历",
         "回购销毁的链上独立核实（仅第三方报道）"
       ]
+    },
+    "ca:hcnvnxjkrtqwc7hrzh5rxaxphyus24vgwgjo2sbxzucj": {
+      "analysis": "纯 Meme，赌美股反弹、配对 AAPLx；三天以内（上线 18:37）。\n税：Token-2022 转账收 1%，费率可改；官网未核实。\n庄家行为：未发现——净买入未核实，无回购/集中买入证据。\n\nMuse短评：不碰——Raydium 池 1h 跌 57%，买了就是接盘。",
+      "comment": "不碰——Raydium 池 1h 跌 57%，买了就是接盘。",
+      "date": "2026-12-02",
+      "items": [
+        {
+          "max": 30,
+          "name": "安全",
+          "score": 20
+        },
+        {
+          "max": 25,
+          "name": "筹码",
+          "score": 13
+        },
+        {
+          "max": 30,
+          "name": "庄家",
+          "score": 7
+        },
+        {
+          "max": 15,
+          "name": "叙事",
+          "score": 6
+        }
+      ],
+      "key": "ca:hcnvnxjkrtqwc7hrzh5rxaxphyus24vgwgjo2sbxzucj",
+      "score": 46,
+      "tags": [
+        "纯Meme"
+      ],
+      "unverified": [
+        "净买入（Dexscreener 只给买卖笔数，无买卖金额分拆）",
+        "官网/社媒（Dexscreener 无链接，无法验证 CA 真伪）",
+        "GoPlus 检查失败（系统错误 code 5000）",
+        "早期买家留存、KOL/聪明钱标签（API 分<50，未走浏览器第二阶段）",
+        "团队实名（无官网/社媒可查）"
+      ],
+      "verdict": "不碰"
     }
   }
 }
