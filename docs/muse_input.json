@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 13:40:32",
+  "generated": "2026-12-02 13:47:16",
   "ca_list": [
     {
       "key": "ca:0xfe01996ac68a3edca03156c6579b972865689e6d",
@@ -471,7 +471,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 18815.53,
+      "liq": 19514.01,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2446,7 +2446,7 @@
     "kw:2127802074582945848": {
       "score": 68,
       "verdict": "观察",
-      "comment": "发射台是真的、团队有背书，但第二个毕业币迟迟不来、成交也跟不上——只看不买。"
+      "comment": "发射台是真的、团队有背书，但 FA 门槛比持有人数更难、成交也跟不上——只看不买。"
     },
     "kw:2127804219256410502": {
       "score": 39,
@@ -2624,9 +2624,24 @@
       "comment": "等它先拿出能用的东西再说，不碰。"
     },
     "ca:8xnkcv6ougqkilzzlp2uccwev69kvgzcwbniadzdpths": {
-      "score": 64,
-      "verdict": "观察",
-      "comment": "拉升没底，只看不买。"
+      "score": 45,
+      "verdict": "不碰",
+      "comment": "拉升没底，不碰。"
+    },
+    "kw:tg88107": {
+      "score": 43,
+      "verdict": "不碰",
+      "comment": "有币可买但不碰——较高点跌近九成、成交缩水九成多，只看不买。"
+    },
+    "kw:tg88136": {
+      "score": 15,
+      "verdict": "不碰",
+      "comment": "空想，没有可买的标的，不碰。"
+    },
+    "kw:tg88184": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "不碰——关键安全承诺全凭发帖人一句话，验不出来就等于没有。"
     }
   }
 }
