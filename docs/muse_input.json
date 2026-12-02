@@ -25,27 +25,8 @@
       }
     }
   },
-  "generated": "2026-12-03 01:24:06",
+  "generated": "2026-12-03 01:26:14",
   "ca_list": [
-    {
-      "key": "ca:7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
-      "ca": "7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
-      "symbol": "WRAPPED",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 47437.843,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "加仓 @",
-      "source_url": "",
-      "time": "12-02 21:06",
-      "author": "",
-      "author_name": "",
-      "text": "适合战壕的好工具",
-      "zh": ""
-    },
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
       "ca": "29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -62,7 +43,26 @@
       "time": "12-02 20:37",
       "author": "",
       "author_name": "",
-      "text": "所以很简单。你购买$VAMP，就会自动收到其他Vamps的代币。如果你购买那些Vamps代币，就会导致$VAMP被购买并销毁。",
+      "text": "所以很简单。你购买$VAMP，就会自动收到其他Vamps的代币。如果你购买那些Vamps代币，会导致$VAMP被购买并销毁。",
+      "zh": ""
+    },
+    {
+      "key": "ca:7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
+      "ca": "7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
+      "symbol": "WRAPPED",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+      "mcap": 47437.843,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 20:22",
+      "author": "",
+      "author_name": "",
+      "text": "适合战壕的好工具",
       "zh": ""
     },
     {
@@ -109,7 +109,7 @@
       "symbol": "ILAUNCH",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM",
-      "mcap": 39297.638,
+      "mcap": 37139.168,
       "liq": null,
       "price": null,
       "holders": null,
@@ -119,7 +119,7 @@
       "time": "12-02 18:51",
       "author": "",
       "author_name": "",
-      "text": "想象一下普通人直接从他们的Apple Pay钱包启动",
+      "text": "被告知技术园区没有自我测试",
       "zh": ""
     },
     {
@@ -166,7 +166,7 @@
       "symbol": "POD",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
-      "mcap": 11574.949637569964,
+      "mcap": 11629.095417965056,
       "liq": null,
       "price": null,
       "holders": null,
@@ -195,7 +195,7 @@
       "time": "12-02 15:12",
       "author": "",
       "author_name": "",
-      "text": "嘶！Genny技术，山羊开发者，还有ddd在$rugriot上发布了？我正在模仿中！！",
+      "text": "嘿咻！Genny tech、山羊开发者和ddd在$rugriot上发布了？我要加入进来了！！",
       "zh": ""
     },
     {
@@ -223,7 +223,7 @@
       "symbol": "RBTQ",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xfe01996ac68a3edca03156c6579b972865689e6d",
-      "mcap": 9354.89099999999,
+      "mcap": 9533.53479999999,
       "liq": null,
       "price": null,
       "holders": null,
@@ -233,6 +233,25 @@
       "time": "",
       "author": "",
       "author_name": "LucidityFNF",
+      "text": "",
+      "zh": ""
+    },
+    {
+      "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
+      "ca": "0xbb91a61e741ffc1c34fc89cda423df4803064a48",
+      "symbol": "KORE",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0xbb91a61e741ffc1c34fc89cda423df4803064a48",
+      "mcap": 43704.82599999996,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · GDC",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "GDC",
       "text": "",
       "zh": ""
     },
@@ -261,7 +280,7 @@
       "symbol": "LQDM",
       "chain": "eth",
       "gmgn": "https://gmgn.ai/eth/token/0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
-      "mcap": 189302390.34,
+      "mcap": 176532379.8,
       "liq": null,
       "price": null,
       "holders": null,
@@ -272,6 +291,25 @@
       "author": "",
       "author_name": "ELC",
       "text": "",
+      "zh": ""
+    },
+    {
+      "key": "ca:cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
+      "ca": "cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
+      "symbol": "BUFFETT",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp",
+      "mcap": 99267.76,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 07:22",
+      "author": "",
+      "author_name": "",
+      "text": "will run",
       "zh": ""
     },
     {
@@ -299,7 +337,7 @@
       "symbol": "AI",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 97589.56210880124,
+      "mcap": 160938.01556737654,
       "liq": null,
       "price": null,
       "holders": null,
@@ -309,7 +347,7 @@
       "time": "12-02 03:59",
       "author": "",
       "author_name": "",
-      "text": "石头股再次飙升，亚马逊新AI芯片，AI亚马逊Inu的入场时机正在倒计时",
+      "text": "现在我们开始行动 🚀",
       "zh": ""
     },
     {
@@ -318,7 +356,7 @@
       "symbol": "CEDENT",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x40fb0b9c9cbbaca302c7a21506257a0ff7be8748",
-      "mcap": 16449.276999999984,
+      "mcap": 50536.75599999995,
       "liq": null,
       "price": null,
       "holders": null,
@@ -337,8 +375,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 106695,
-      "liq": 34670.55,
+      "mcap": 123968,
+      "liq": 37554.6,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -349,28 +387,47 @@
       "author_name": "",
       "text": "净买入 KOL+聪明钱 3 ≥ 2（KOL 2 · 聪明钱 1；地板 流动 $39,216 / 24h 量 $581,515）",
       "zh": ""
-    },
+    }
+  ],
+  "keyword_list": [
     {
-      "key": "ca:0x20f92cfff787eee0f9a1169c48f6448f59e47823",
-      "ca": "0x20f92cfff787eee0f9a1169c48f6448f59e47823",
-      "symbol": "EM",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x20f92cfff787eee0f9a1169c48f6448f59e47823",
-      "mcap": 10522.76899999999,
+      "key": "kw:2128177415234986164",
+      "ca": "",
+      "symbol": "GameStop Power Packs",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
-      "source": "战队通过 · 磁铁帮🧲",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "磁铁帮🧲",
-      "text": "",
-      "zh": ""
-    }
-  ],
-  "keyword_list": [
+      "source": "关键词：高:void 高:void · 入口：官网 powerpacks.gamestop.com",
+      "source_url": "https://x.com/i/status/2128177415234986164",
+      "time": "12-03 01:20",
+      "author": "powerpacks",
+      "author_name": "GameStop Power Packs",
+      "text": "No purchase necessary; void where prohibited; terms apply - visit https://powerpacks.gamestop.com/termsofpurchase for full terms &amp; conditions.",
+      "zh": "无需购买；在法律禁止的地区无效；适用条款 - 请访问 https://powerpacks.gamestop.com/termsofpurchase 查看完整条款和条件。"
+    },
+    {
+      "key": "kw:2128177324956721495",
+      "ca": "",
+      "symbol": "Google AI Studio",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first 高:new model · 入口：官网 aistudio.google.com",
+      "source_url": "https://x.com/i/status/2128177324956721495",
+      "time": "12-03 01:19",
+      "author": "GoogleAIStudio",
+      "author_name": "Google AI Studio",
+      "text": "introducing two new models in the Gemini Audio family 1) Gemini 4 Live: cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional high thinking level that improves multi-step reasoning for more reliable task completion try it today in AI Studio and via the Gemini API https://aistudio.google.com/live?model=gemini-4-live 1/2",
+      "zh": "Gemini Audio系列推出两款新型号\n\n1) Gemini 4 Live：与 Gemini 3.8 Live 相比，首次播放音频的时间缩短了 3 倍以上，并提供可选的高级思维模式，可提升多步骤推理能力，从而更可靠地完成任务。\n\n立即在 AI Studio 和 Gemini API 中试用\n\nhttps://aistudio.google.com/live?model=gemini-4-live\n\n1/2"
+    },
     {
       "key": "kw:2128175025371205925",
       "ca": "",
@@ -1863,9 +1920,9 @@
       "comment": "标的：无币可买——纯 Web2 影视资讯，不上板。"
     },
     "ca:0x21436b58f67724025a53c396f796dcd50c6d4f44": {
-      "score": 62,
-      "verdict": "观察",
-      "comment": "观察：只看不买，涨势回吐、买盘跟不上。"
+      "score": 54,
+      "verdict": "不碰",
+      "comment": "不碰：买盘先走了，没人接了。"
     },
     "kw:2127533845465493955": {
       "score": 68,
@@ -2118,7 +2175,7 @@
       "comment": "标的：无币可买；玩法：界面有了，生态还没跑起来。"
     },
     "kw:2127837669929488586": {
-      "score": 68,
+      "score": 67,
       "verdict": "观察",
       "comment": "只看不买：等有人真的接进来再说。"
     },
@@ -2153,9 +2210,9 @@
       "comment": "标的：不碰——官网是空壳、同名币多个分不清，买无可买。"
     },
     "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj": {
-      "score": 61,
-      "verdict": "观察",
-      "comment": "观察：只看不买，聪明钱小额买、早期大户已走。"
+      "score": 54,
+      "verdict": "不碰",
+      "comment": "不碰：喊单的人全走了，没人接了。"
     },
     "kw:2127867168104775698": {
       "score": 54,
