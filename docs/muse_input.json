@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 21:25:52",
+  "generated": "2026-12-02 21:29:14",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -2412,6 +2412,11 @@
       "score": 60,
       "verdict": "观察",
       "comment": "观察：只看不买，等买盘重新转强再说。"
+    },
+    "kw:2128115305989783830": {
+      "score": 38,
+      "verdict": "不碰",
+      "comment": "不碰——老产品例行办赛，等不到币。"
     }
   }
 }
