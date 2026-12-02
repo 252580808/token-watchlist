@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 22:50:36",
+  "generated": "2026-12-02 22:54:16",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -52,7 +52,7 @@
       "symbol": "WRAPPED",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 42281.0,
+      "mcap": 40589.69,
       "liq": null,
       "price": null,
       "holders": null,
@@ -62,7 +62,7 @@
       "time": "12-02 20:22",
       "author": "",
       "author_name": "",
-      "text": "进入这里",
+      "text": "你认为Spotify的包装适合你的钱包吗？",
       "zh": ""
     },
     {
@@ -394,8 +394,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 103756,
-      "liq": 34428.31,
+      "mcap": 128272,
+      "liq": 38604.43,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2437,6 +2437,11 @@
       "score": 46,
       "verdict": "不碰",
       "comment": "不碰——Raydium 池 1h 跌 57%，买了就是接盘。"
+    },
+    "kw:2128136922837225610": {
+      "score": 27,
+      "verdict": "不碰",
+      "comment": "标的：官币量死，不碰；玩法：老产品，无新东西。"
     }
   }
 }
