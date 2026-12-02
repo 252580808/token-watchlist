@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-02 14:20:41",
+  "generated": "2026-12-02 14:26:03",
   "ca_list": [
+    {
+      "key": "ca:0x9c747113a7cfd9d2661edee78a026a05e562c0c5",
+      "ca": "0x9c747113a7cfd9d2661edee78a026a05e562c0c5",
+      "symbol": "VX16Z",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x9c747113a7cfd9d2661edee78a026a05e562c0c5",
+      "mcap": 15508.922,
+      "liq": 9060.7185,
+      "price": 0.0,
+      "holders": 102,
+      "dev_count": 1,
+      "source": "1号 List 推送",
+      "source_url": "https://x.com/ha_li60704/status/2127941183892754454",
+      "time": "12-02 14:25",
+      "author": "ha_li60704",
+      "author_name": "",
+      "text": "0x9c747113a7cfd9d2661edee78a026a05e562c0c5 | | 这个币前两个关注者是这俩 | | 我总感觉这个币是有来头 x.com/ha_li60704/status/2127941183892754454/photo/1",
+      "zh": ""
+    },
     {
       "key": "ca:0xfe01996ac68a3edca03156c6579b972865689e6d",
       "ca": "0xfe01996ac68a3edca03156c6579b972865689e6d",
@@ -318,8 +337,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 132268,
-      "liq": 39069.79,
+      "mcap": 117802,
+      "liq": 36657.35,
       "price": null,
       "holders": null,
       "dev_count": null,
