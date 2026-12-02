@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 22:35:34",
+  "generated": "2026-12-02 22:40:31",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -33,7 +33,7 @@
       "symbol": "VAMP",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp",
-      "mcap": 42567.94795055444,
+      "mcap": 38372.81012720417,
       "liq": null,
       "price": null,
       "holders": null,
@@ -43,7 +43,7 @@
       "time": "12-02 20:37",
       "author": "",
       "author_name": "",
-      "text": "吸血鬼泵",
+      "text": "乐观的科技，吸血鬼PUMP混蛋",
       "zh": ""
     },
     {
@@ -52,7 +52,7 @@
       "symbol": "WRAPPED",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 49456.813,
+      "mcap": 43694.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -62,7 +62,7 @@
       "time": "12-02 20:22",
       "author": "",
       "author_name": "",
-      "text": "网站不错。看着这些失误太难受了。这可能会吸引一些注意力。每个人都看着本可能发生的事情",
+      "text": "Tek运行得很好，就像Spotify的包装版一样，还能让你感到痛苦。P.s.哥们，它显示我在Ansem上失误了40万，FML",
       "zh": ""
     },
     {
@@ -313,25 +313,6 @@
       "zh": ""
     },
     {
-      "key": "ca:0x736406736acfb7fc68ecc3cdc2595f9403f66d51",
-      "ca": "0x736406736acfb7fc68ecc3cdc2595f9403f66d51",
-      "symbol": "Fuel",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x736406736acfb7fc68ecc3cdc2595f9403f66d51",
-      "mcap": null,
-      "liq": 20022.2765,
-      "price": null,
-      "holders": 292,
-      "dev_count": 1,
-      "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/Loong998/status/2127844947718238338",
-      "time": "12-02 07:37",
-      "author": "Loong998",
-      "author_name": "",
-      "text": "$Fuel | Elysium 上的面相Ai的计算市场 | | 0x736406736acfb7fc68ecc3cdc2595f9403f66d51 | | 目前已经开放算力额度",
-      "zh": ""
-    },
-    {
       "key": "ca:cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
       "ca": "cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
       "symbol": "BUFFETT",
@@ -413,8 +394,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 97178,
-      "liq": 33114.92,
+      "mcap": 103756,
+      "liq": 34428.31,
       "price": null,
       "holders": null,
       "dev_count": null,
