@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 16:30:39",
+  "generated": "2026-12-02 16:35:23",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -347,7 +347,7 @@
       "time": "12-02 03:59",
       "author": "",
       "author_name": "",
-      "text": "甚至不到12小时就持有70k层。价格即将调整。这是目前链上最可爱的inu。",
+      "text": "亚洲醒来，看到了新出现的inu",
       "zh": ""
     },
     {
@@ -547,7 +547,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 20709.53,
+      "liq": 20458.17,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -618,6 +618,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128044667493392797",
+      "ca": "",
+      "symbol": "Graeme",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：GitHub gkisokay/crypto-skills.",
+      "source_url": "https://x.com/i/status/2128044667493392797",
+      "time": "12-02 16:32",
+      "author": "gkisokay",
+      "author_name": "Graeme",
+      "text": "The free launch-check skill is here, https://github.com/Gkisokay/crypto-skills. Give Claude Code, Codex or Cursor a token address and it checks who launched it, who bought first, who funded them and who holds it.",
+      "zh": "免费的启动检查技能在这里：https://github.com/Gkisokay/crypto-skills。\n\n给 Claude Code、Codex 或 Cursor 一个代币地址，它会检查是谁发起的、谁第一个购买的、谁为他们提供了资金以及谁持有该代币。"
+    },
     {
       "key": "kw:2128043045216305210",
       "ca": "",
@@ -1187,25 +1206,6 @@
       "author_name": "Jerry Pan",
       "text": "Saw some other rando launchpads released their sdk and think it's time to share some advice for peer builders. Pareto distribution and outsized return are the fundamental presumptions in ventures and building products/companies. Per @a16z style: always stick to the winner, aka the category leader. @o1_exchange Launchpad is the Launchpad on @base with 90% market share including the biggest runners on @base. When we released @o1_exchange Launchpad API/SDK (https://docs.o1.exchange/launchpad/api/introduction) and open sourced @o1_exchange launch contracts (https://github.com/o1exchange/o1-launch-contracts) which powered $1.4B volume in merely 3 months, we have incredible amt of builders quickly switching it on. One notable example is @clanker_world @toady_hawk who immediately switched on using @o1_exchange launch contracts as new clanker v5 contracts, and their launchpad vol quickly jumped to a much higher baseline. If you're building/launching on @base and not launching on the Launchpad @o1_exchange, you should ask yourself why not the default option. If you're building launchpads on @base, you should ask yourself why not the o1 API/SDK + launch contracts.",
       "zh": "看到其他一些不知名的 Launchpad 项目发布了他们的 SDK，觉得是时候给其他开发者分享一些建议了。\n\n帕累托分布和超额回报是创业和产品/公司建设的基本假设。正如@a16z所言：永远坚持选择赢家，也就是行业领导者。\n\n@o1_exchange Launchpad 是 @base 平台上的 Launchpad，拥有 90% 的市场份额，其中包括 @base 上最大的几家交易所。我们发布了 @o1_exchange Launchpad API/SDK（https://docs.o1.exchange/launchpad/api/introduction）并开源了 @o1_exchange Launch 合约（https://github.com/o1exchange/o1-launch-contracts），仅三个月就促成了 14 亿美元的交易量，目前已有大量开发者迅速启用该平台。\n\n一个值得注意的例子是 @clanker_world 和 @toady_hawk，他们立即开始使用 @o1_exchange 的启动合约作为新的 clanker v5 合约，他们的 launchpad 交易量迅速跃升至更高的基线水平。\n\n如果你在 @base 上构建/发布，而不是在 Launchpad @o1_exchange 上发布，你应该问问自己为什么不选择默认选项。\n\n如果你正在使用 @base 构建启动平台，你应该问问自己为什么不使用 o1 API/SDK + 启动合约。"
-    },
-    {
-      "key": "kw:2127921509825982518",
-      "ca": "",
-      "symbol": "nostalgicgareth",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 leanfun.online",
-      "source_url": "https://x.com/i/status/2127921509825982518",
-      "time": "12-02 08:23",
-      "author": "Nostalgicgareth",
-      "author_name": "nostalgicgareth",
-      "text": "made leanfun. (looks like og pumpfun) every launchpad says \"trust the curve.\" leanfun proves it. the bonding curve math is checked in lean 4, the same way toly checked percolator. 29 theorems, 0 sorry. launch from your own wallet. you sign, leanfun holds nothing. http://leanfun.online",
-      "zh": "制作了 leanfun。（看起来像原版 pumpfun）\n\n每个创业平台都说“相信曲线”。\n\nleanfun 证明了这一点。\n结合曲线的数学计算在精益 4 中进行检查，与 toly 检查渗滤器的方式相同。29 个定理，0 个错误。\n\n使用您自己的资金进行购买。\n你签字，LeanFun 没有任何权益。\n\nhttp://leanfun.online"
     },
     {
       "key": "kw:2127810000991227920",
@@ -3004,6 +3004,11 @@
       "score": 40,
       "verdict": "不碰",
       "comment": "不碰——连可买的标的都没有，只是一条富豪榜新闻。"
+    },
+    "kw:2128043045216305210": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "标的：无币可买——纯政治新闻，与加密/代币毫无关系。"
     }
   }
 }
