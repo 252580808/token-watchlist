@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 19:25:28",
+  "generated": "2026-12-02 19:30:31",
   "ca_list": [
     {
       "key": "ca:0xfbb412467908c23225aced56c1b31fb4b9971c29",
@@ -394,8 +394,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 108545,
-      "liq": 34671.09,
+      "mcap": 117540,
+      "liq": 36303.73,
       "price": null,
       "holders": null,
       "dev_count": null,
