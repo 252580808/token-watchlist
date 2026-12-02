@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 18:10:29",
+  "generated": "2026-12-02 18:14:57",
   "ca_list": [
     {
       "key": "ca:0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
@@ -486,25 +486,6 @@
       "zh": ""
     },
     {
-      "key": "kw:2128059828685963673",
-      "ca": "",
-      "symbol": "Economic Times",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:leader · 入口：官网 ecoti.in",
-      "source_url": "https://x.com/i/status/2128059828685963673",
-      "time": "12-02 17:32",
-      "author": "EconomicTimes",
-      "author_name": "Economic Times",
-      "text": "WATCH | During debate on delimitation and women's reservation bills in Rajya Sabha, Leader of Opposition Mallikarjun Kharge says, \"The government has been saying that Congress is not cooperating on this bill. But I want to clarify this. Congress wrote many letters to the PM but never got any responses from the Government. I want an answer from the Prime Minister, who never replied to four letters. Union Home Minister Amit Shah says, \"Before the Delimitation bill, Kiren Rijiju wrote to every political party and spoke with different parties, but Congress never attended the meeting..They want to stop the passage of the women's reservation bill.\" [ANI] 🗳️🏛️ #DelimitationBill 2026 Live Updates ➠ http://ecoti.in/uSK6sa",
-      "zh": "观看 | 在联邦院（Rajya Sabha）就选区划分法案和妇女保留席位法案进行辩论期间，反对党领袖马利卡尔俊·哈尔格（Mallikarjun Kharge）表示：“政府一直声称国大党不配合这项法案。但我想澄清一下。国大党曾多次致函总理，但从未收到政府的任何回复。我希望总理能给我一个答复，因为他从未回复过我们四封信。” 联邦内政部长阿米特·沙阿（Amit Shah）表示：“在选区划分法案出台之前，基伦·里吉朱（Kiren Rijiju）曾致函所有政党，并与各政党进行过沟通，但国大党从未出席会议……他们想阻止妇女保留席位法案的通过。” [ANI]\n🗳️🏛️ #2026年选区划分法案 实时更新 ➠ http://ecoti.in/uSK6sa"
-    },
-    {
       "key": "kw:2128054372802212011",
       "ca": "",
       "symbol": "nostalgicgareth",
@@ -579,6 +560,25 @@
       "author_name": "Graeme",
       "text": "The free launch-check skill is here, https://github.com/Gkisokay/crypto-skills. Give Claude Code, Codex or Cursor a token address and it checks who launched it, who bought first, who funded them and who holds it.",
       "zh": "免费的启动检查技能在这里：https://github.com/Gkisokay/crypto-skills。\n\n给 Claude Code、Codex 或 Cursor 一个代币地址，它会检查是谁发起的、谁第一个购买的、谁为他们提供了资金以及谁持有该代币。"
+    },
+    {
+      "key": "kw:2128036945611599964",
+      "ca": "",
+      "symbol": "狗哥",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:零知识证明 · 入口：官网 injective.com",
+      "source_url": "https://x.com/i/status/2128036945611599964",
+      "time": "12-02 16:01",
+      "author": "jingouwang888",
+      "author_name": "狗哥",
+      "text": "Injective 把 CypherOS 开到测试网了。先能做的是 INJ 和 USDC 的屏蔽转账：发送方、接收方和金额，对外不公开。 官博写了三条。屏蔽：把资产从钱包放进屏蔽余额，INJ 会自动包成 wINJ。私下转：输入金额和对方的 Private Transfer Address。再提回公开地址。私下转不用自己付 gas，由 relayer 提交并垫网络费；细节用浏览器里生成的 Groth16 零知识证明绑死，relayer 改不了。 他们把标题写成面向互联网资本市场的隐私。私下转只是起点。私人询价、交易、永续和代币化资产，官博写的是后续方向，测试网今天还没交付。 测试币没有价值，主网还没开。先看屏蔽转账能不能跑稳，再谈市场隐私。 信心来源： https://injective.com/blog/introducing-the-cypher-os-testnet-privacy-for-internet-capital-markets",
+      "zh": ""
     },
     {
       "key": "kw:tg88184",
