@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 13:10:34",
+  "generated": "2026-12-02 13:15:34",
   "ca_list": [
     {
       "key": "ca:0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
@@ -44,6 +44,25 @@
       "author": "kang1_wei",
       "author_name": "",
       "text": "0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf | | 由 @corpus_protocol 提供技术支持的永续意见市场协议 | | 而 @corpus_protocol 也的确关注这个项目 值得一提的是现在corpus protocol 在700k-800k市值之间",
+      "zh": ""
+    },
+    {
+      "key": "ca:8xnkcv6ougqkilzzlp2uccwev69kvgzcwbniadzdpths",
+      "ca": "8xnkcv6ougqkilzzlp2uccwev69kvgzcwbniadzdpths",
+      "symbol": "SBALL",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/8xnKcV6ougQKiLzZLP2UCCWeV69KvGzcWBniaDzdpthS",
+      "mcap": 30709.803336854646,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 11:10",
+      "author": "",
+      "author_name": "",
+      "text": "为股票滚雪球",
       "zh": ""
     },
     {
@@ -433,7 +452,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 17919.39,
+      "liq": 18740.78,
       "price": null,
       "holders": null,
       "dev_count": null,
