@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 15:05:36",
+  "generated": "2026-12-02 15:09:35",
   "ca_list": [
     {
       "key": "ca:0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
@@ -356,8 +356,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 100904,
-      "liq": 33685.09,
+      "mcap": 102509,
+      "liq": 33968.16,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2357,9 +2357,9 @@
       "comment": "标的：无币可买——纯 Web2 影视资讯，不上板。"
     },
     "ca:0x21436b58f67724025a53c396f796dcd50c6d4f44": {
-      "score": 54,
-      "verdict": "不碰",
-      "comment": "不碰：量缩过半、早期买家跑光了。"
+      "score": 60,
+      "verdict": "观察",
+      "comment": "只看不买：反弹没有买盘托底，站不住。"
     },
     "kw:2127533845465493955": {
       "score": 68,
@@ -2795,6 +2795,21 @@
       "score": 45,
       "verdict": "不碰",
       "comment": "不碰：持仓高度集中在少数钱包手里，这盘没法接。"
+    },
+    "kw:2128017422028599402": {
+      "score": 43,
+      "verdict": "不碰",
+      "comment": "不碰——模型再顶级，也不是板上能买的东西。"
+    },
+    "kw:2128016945404367301": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "不碰——无代币、无发行、仅娱乐新闻。"
+    },
+    "kw:2128016619356012870": {
+      "score": 50,
+      "verdict": "不碰",
+      "comment": "不碰——无发币计划，等不到标的。"
     }
   }
 }
