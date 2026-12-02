@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 15:25:34",
+  "generated": "2026-12-02 15:30:30",
   "ca_list": [
     {
       "key": "ca:0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
@@ -356,8 +356,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 102509,
-      "liq": 33968.16,
+      "mcap": 85454,
+      "liq": 30713.56,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -580,6 +580,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128027756197994506",
+      "ca": "",
+      "symbol": "加密大师兄",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:链上 · 入口：官网 four.meme",
+      "source_url": "https://x.com/i/status/2128027756197994506",
+      "time": "12-02 15:25",
+      "author": "zigmapratama48",
+      "author_name": "加密大师兄",
+      "text": "刚刷到 bStocks 在 http://Four.Meme Stock Meme 上线，三对新交易对挺有看点： TENCENTB是腾讯、TENCENTB是腾讯、MINIMAXB 是 MiniMax、$ZHIPUB 是智谱 AI，全是香港科技和 AI 圈的重量级名字。 关键机制是：创作者能拿这些代币化股票当交易对，在 BNB Chain 上推出股票模因。 也就是说，股票不再只是股票，模因也不再只是模因，两者在链上被拼到一起了。 从华尔街到香港，世界就是你的游乐场。这波港股 AI 巨头上链，值得关注一下。@bstocksfinance",
+      "zh": ""
+    },
     {
       "key": "kw:2128023977016926234",
       "ca": "",
@@ -1187,25 +1206,6 @@
       "author_name": "Moss AI",
       "text": "Apply here: https://beta.moss.site/launchpad Stay tuned for more details. Follow our CEO @zeroxmin as she talks more about what we are building with Moss.",
       "zh": "请点击此处申请：https://beta.moss.site/launchpad\n\n敬请关注后续详情。\n\n请关注我们的首席执行官 @zeroxmin，了解她将如何详细介绍我们与 Moss 共同打造的产品。"
-    },
-    {
-      "key": "kw:2127666411049005469",
-      "ca": "",
-      "symbol": "Michel | BNB 🔸",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 stoxes.fun",
-      "source_url": "https://x.com/i/status/2127666411049005469",
-      "time": "12-01 15:29",
-      "author": "michelMX65",
-      "author_name": "Michel | BNB 🔸",
-      "text": "https://Stoxes.fun 并不是一个普通的 Launchpad。 他们不只是制造交易量，每一笔交易都在为 Tokenized Stock（BNCB、NVDAB 等）创造需求，同时燃烧真正的 BNB。 运作机制： • 使用 BNB 或 bStock 创建交易对 • 通过 Bonding Curve 交易，达到条件后 Graduation 到 PancakeSwap •…",
-      "zh": ""
     }
   ],
   "_已有评分对照": {
