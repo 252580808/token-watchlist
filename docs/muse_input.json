@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 16:00:31",
+  "generated": "2026-12-02 16:02:16",
   "ca_list": [
     {
       "key": "ca:0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
@@ -356,8 +356,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 97549,
-      "liq": 32856.58,
+      "mcap": 109177,
+      "liq": 35102.99,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2433,7 +2433,7 @@
       "comment": "标的：无币可买——纯 Web2 影视资讯，不上板。"
     },
     "ca:0x21436b58f67724025a53c396f796dcd50c6d4f44": {
-      "score": 60,
+      "score": 69,
       "verdict": "观察",
       "comment": "只看不买：反弹没有买盘托底，站不住。"
     },
@@ -2653,9 +2653,9 @@
       "comment": "不碰：底没看到，等企稳再说。"
     },
     "kw:2127802074582945848": {
-      "score": 68,
+      "score": 69,
       "verdict": "观察",
-      "comment": "发射台是真的、团队有背书，但 FA 门槛比持有人数更难、成交也跟不上——只看不买。"
+      "comment": "发射台能连续毕业是实锤，但成交仍极薄——只看不买。"
     },
     "kw:2127804219256410502": {
       "score": 39,
