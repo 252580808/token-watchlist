@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-02 22:25:31",
+  "generated": "2026-12-02 22:30:48",
   "ca_list": [
+    {
+      "key": "ca:7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
+      "ca": "7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
+      "symbol": "WRAPPED",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+      "mcap": 123182.86,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "加仓 @",
+      "source_url": "",
+      "time": "12-02 21:06",
+      "author": "",
+      "author_name": "",
+      "text": "这获得的和将要获得的关注是疯狂的",
+      "zh": ""
+    },
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
       "ca": "29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -44,25 +63,6 @@
       "author": "",
       "author_name": "",
       "text": "吸血鬼泵",
-      "zh": ""
-    },
-    {
-      "key": "ca:7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
-      "ca": "7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
-      "symbol": "WRAPPED",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 40477.074,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-02 20:22",
-      "author": "",
-      "author_name": "",
-      "text": "嘿，伙计们，这东西要涨回来了，你们可能想在别人卖的时候停止卖，别人卖的时候开始买，这很好，它会持续上涨。",
       "zh": ""
     },
     {
@@ -2408,6 +2408,11 @@
       "score": 49,
       "verdict": "不碰",
       "comment": "不碰。"
+    },
+    "kw:2128131595068489977": {
+      "score": 44,
+      "verdict": "不碰",
+      "comment": "不碰：已有项目的讲解视频，没有新东西。"
     }
   }
 }
