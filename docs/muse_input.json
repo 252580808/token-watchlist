@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 17:40:28",
+  "generated": "2026-12-02 17:42:16",
   "ca_list": [
     {
       "key": "ca:0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
@@ -585,7 +585,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 20453.24,
+      "liq": 20307.78,
       "price": null,
       "holders": null,
       "dev_count": null,
