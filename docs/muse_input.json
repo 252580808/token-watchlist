@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 15:51:18",
+  "generated": "2026-12-02 15:54:09",
   "ca_list": [
     {
       "key": "ca:0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
@@ -509,7 +509,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 20319.08,
+      "liq": 21433.05,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2929,6 +2929,11 @@
     },
     "kw:2128030810288816301": {
       "score": 39,
+      "verdict": "不碰",
+      "comment": "不碰，别等它。"
+    },
+    "kw:2128032737156313168": {
+      "score": 47,
       "verdict": "不碰",
       "comment": "不碰，别等它。"
     }
