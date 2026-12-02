@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 06:31:00",
+  "generated": "2026-12-03 06:41:00",
   "ca_list": [
     {
       "key": "ca:0xfdf87765b46902c509cb73dfa700ddd1f0cd4d6a",
@@ -128,7 +128,7 @@
       "symbol": "SPLPerp",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/FUU45D2zEkGznGkr7bhP2ReiyeLgiHTwTi1YMmjwperp",
-      "mcap": 40975.953711675684,
+      "mcap": 43515.080334828635,
       "liq": null,
       "price": null,
       "holders": null,
@@ -138,7 +138,7 @@
       "time": "12-03 03:16",
       "author": "",
       "author_name": "",
-      "text": "https://x.com/SPLPerp/status/2128251475360964702?a=_m5ss3Omh5w_feHh59o&s=20",
+      "text": "可能是犯罪吧",
       "zh": ""
     },
     {
