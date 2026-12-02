@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-02 16:14:20",
+  "generated": "2026-12-02 16:15:32",
   "ca_list": [
+    {
+      "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
+      "ca": "eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
+      "symbol": "POD",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
+      "mcap": 11629.095417965056,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "1号 List 推送",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "JSR - Jawa Sneper Rekt",
+      "text": "",
+      "zh": ""
+    },
     {
       "key": "ca:0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
       "ca": "0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
