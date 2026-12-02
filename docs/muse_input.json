@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 11:10:24",
+  "generated": "2026-12-02 11:15:32",
   "ca_list": [
     {
       "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
@@ -167,9 +167,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 23689.6057,
+      "liq": 21899.2811,
       "price": null,
-      "holders": 391,
+      "holders": 392,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
@@ -253,6 +253,25 @@
       "author": "",
       "author_name": "JSR - Jawa Sneper Rekt",
       "text": "",
+      "zh": ""
+    },
+    {
+      "key": "ca:0x6caee2bebefaa73f20005381742e31693a4eec1b",
+      "ca": "0x6caee2bebefaa73f20005381742e31693a4eec1b",
+      "symbol": "Tod",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
+      "mcap": 128171,
+      "liq": 39215.71,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "新潜力推群",
+      "source_url": "https://dexscreener.com/elysium/0x6caee2bebefaa73f20005381742e31693a4eec1b",
+      "time": "2026-12-02 03:14",
+      "author": "",
+      "author_name": "",
+      "text": "净买入 KOL+聪明钱 3 ≥ 2（KOL 2 · 聪明钱 1；地板 流动 $39,216 / 24h 量 $581,515）",
       "zh": ""
     },
     {
