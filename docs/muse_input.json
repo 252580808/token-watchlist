@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 09:15:27",
+  "generated": "2026-12-02 09:20:32",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -167,9 +167,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 23588.7783,
+      "liq": 25167.8112,
       "price": null,
-      "holders": 398,
+      "holders": 400,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
@@ -462,25 +462,6 @@
       "author": "sharkapescall",
       "author_name": "",
       "text": "🚀🚀 $IMG hits 70x from our call | | Ez win | | CA: 0x50406a751c7daf490b38e4ca118243c2e3b6fafc | | Called $8.1k → $568k (x) | | Chart + trade : gmgn.ai/elysium/token/EkzrgkGr_0x50406a751c7daf490b38e4ca118243c2e3b6fafc | | Bot signal: t.me/ElysiumPremiumSignal/3064 x.com/sharkapescall/status/2127596272903430386/photo/1",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x067d37c945f53af8f6e17a64f9f6ac110220486d",
-      "ca": "0x067d37c945f53af8f6e17a64f9f6ac110220486d",
-      "symbol": "Leyora",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x067d37c945f53af8f6e17a64f9f6ac110220486d",
-      "mcap": null,
-      "liq": 10728.1138,
-      "price": null,
-      "holders": 220,
-      "dev_count": 1,
-      "source": "V9推送",
-      "source_url": "https://x.com/Loong998/status/2127534437189705891",
-      "time": "12-01 11:05",
-      "author": "Loong998",
-      "author_name": "",
-      "text": "$Leyora | 0x067d37c945f53af8f6e17a64f9f6ac110220486d | | Elysium 上的隐私链，可以把一切tx都私有化 | 隐私是需要的 | | 链产生的费用一部分将用于回购销毁代币 | | 目前市值仅为40k | Dyor x.com/Loong998/status/2127534437189705891/photo/1",
       "zh": ""
     }
   ],
