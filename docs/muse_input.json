@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 17:55:25",
+  "generated": "2026-12-02 18:00:35",
   "ca_list": [
     {
       "key": "ca:0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
@@ -204,8 +204,8 @@
       "symbol": "NORTHSTAR",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
-      "mcap": 24637,
-      "liq": 13774.11,
+      "mcap": 19969,
+      "liq": 12099.61,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -356,8 +356,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 122502,
-      "liq": 37059.5,
+      "mcap": 120871,
+      "liq": 36749.55,
       "price": null,
       "holders": null,
       "dev_count": null,
