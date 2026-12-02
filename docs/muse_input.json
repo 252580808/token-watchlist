@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 17:30:16",
+  "generated": "2026-12-02 17:32:14",
   "ca_list": [
     {
       "key": "ca:0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
@@ -3088,6 +3088,11 @@
       "score": 42,
       "verdict": "不碰",
       "comment": "不碰：无币可买，也没有发币计划可等。"
+    },
+    "ca:0x5f3830aedfbfeb383057bb87c830ae6ab46927e9": {
+      "score": 43,
+      "verdict": "不碰",
+      "comment": "不碰：没人玩的小盘子，税、增发、LP 全未核实。"
     }
   }
 }
