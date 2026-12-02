@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 22:46:18",
+  "generated": "2026-12-02 22:50:36",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -33,7 +33,7 @@
       "symbol": "VAMP",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp",
-      "mcap": 38372.81012720417,
+      "mcap": 36081.09558591735,
       "liq": null,
       "price": null,
       "holders": null,
@@ -43,7 +43,7 @@
       "time": "12-02 20:37",
       "author": "",
       "author_name": "",
-      "text": "乐观的科技，吸血鬼PUMP混蛋",
+      "text": "所以很简单。你购买$VAMP，就会自动收到其他Vamps的代币。如果你购买那些Vamps代币，会导致$VAMP被购买并销毁。",
       "zh": ""
     },
     {
@@ -52,7 +52,7 @@
       "symbol": "WRAPPED",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 43694.0,
+      "mcap": 42281.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -62,7 +62,7 @@
       "time": "12-02 20:22",
       "author": "",
       "author_name": "",
-      "text": "Tek运行得很好，就像Spotify的包装版一样，还能让你感到痛苦。P.s.哥们，它显示我在Ansem上失误了40万，FML",
+      "text": "进入这里",
       "zh": ""
     },
     {
@@ -91,7 +91,7 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
       "mcap": 35938.387,
-      "liq": 5392.8687,
+      "liq": 5355.542,
       "price": 0.0,
       "holders": 116,
       "dev_count": 1,
@@ -409,6 +409,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128138013171646680",
+      "ca": "",
+      "symbol": "Clad3815",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 twitch.tv",
+      "source_url": "https://x.com/i/status/2128138013171646680",
+      "time": "12-02 22:43",
+      "author": "Clad3815",
+      "author_name": "Clad3815",
+      "text": "Do you think GPT 6.2 Astra could be a great streamer ? I gave a 100% online computer to GPT ans ask him to animate a stream, go and watch the first ever 100% AI live stream. Currently he is playing pokemon. https://www.twitch.tv/gpt_plays_games",
+      "zh": "你觉得 GPT 6.2 Astra 能成为一个很棒的主播吗？我给 GPT 提供了一台完全联网的电脑，让他来制作直播动画，快去看看史上第一个完全由 AI 控制的直播吧。他现在正在玩宝可梦。\n\nhttps://www.twitch.tv/gpt_plays_games"
+    },
     {
       "key": "kw:2128136922837225610",
       "ca": "",
