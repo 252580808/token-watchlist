@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:08:23.262952Z",
+  "generated_at": "2026-12-02T01:18:19.954955Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
@@ -8,32 +8,32 @@
     "signals_total": 468,
     "with_ca": 111,
     "list_posts_total": 3807,
-    "unique_cas": 1446,
-    "dedup_merged_posts": 2361,
-    "passed": 14,
+    "unique_cas": 1448,
+    "dedup_merged_posts": 2359,
+    "passed": 13,
     "dropped_dev": 45,
     "dropped_old": 216,
     "dropped_no_time": 267,
     "dropped_dev_unknown": 68,
     "dropped_fake_site": 5,
     "pending_retry": 0,
-    "verdict_cached": 730,
+    "verdict_cached": 732,
     "tags_refreshed": 20,
-    "dev_rechecked": 5,
+    "dev_rechecked": 0,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 0,
     "site_rechecked": 1,
     "site_recheck_blocked": 0,
     "site_blocked_live": 5,
-    "dead_blocked_live": 80,
+    "dead_blocked_live": 81,
     "pool_too_old_live": 16,
-    "v9_rechecked": 5,
+    "v9_rechecked": 2,
     "v9_ready": 0,
     "v9_not_ready": 15,
     "security_unknown": 0,
     "dropped_detail": {
+      "l2_suffix": 715,
       "old": 216,
-      "l2_suffix": 714,
       "mcap_liq_high": 11,
       "no_pool": 265,
       "dev_over": 45,
@@ -45,9 +45,9 @@
       "liq_mcap_high": 2,
       "fake_website:linktr.ee": 1
     },
-    "today_new": 12,
+    "today_new": 13,
     "today_pushed": 4,
-    "v9_new_protected": 1
+    "v9_new_protected": 2
   },
   "items": [
     {
@@ -295,38 +295,6 @@
           "post_time": "2026-12-01T02:50:54Z",
           "text_clean": "🚀🚀 $IMG hits 70x from our call | | Ez win | | CA: 0x50406a751c7daf490b38e4ca118243c2e3b6fafc | | Called $8.1k → $568k (x) | | Chart + trade : gmgn.ai/elysium/token/EkzrgkGr_0x50406a751c7daf490b38e4ca118243c2e3b6fafc | | Bot signal: t.me/ElysiumPremiumSignal/3064 x.com/sharkapescall/status/2127596272903430386/photo/1",
           "tweet_url": "https://x.com/sharkapescall/status/2127596272903430386"
-        }
-      ]
-    },
-    {
-      "ca": "0x067d37c945f53af8f6e17a64f9f6ac110220486d",
-      "chain": "elysium",
-      "symbol": "Leyora",
-      "dev_count": 1,
-      "dev_blocked": false,
-      "dev_blocked_at": "",
-      "dev_check_at": "2026-12-01T23:10:13.314188Z",
-      "smart_degen_count": 4,
-      "renowned_count": 6,
-      "ready_to_push": true,
-      "net_buy_count": 10,
-      "net_buy_pass": true,
-      "net_buy_source": "web_free_holding",
-      "social_ok": true,
-      "v9_reasons": [],
-      "v9_check_at": "2026-12-01T03:05:05.775387Z",
-      "pair_created_at": "2026-11-30T19:49:20Z",
-      "freshness": "24h",
-      "first_seen_at": "2026-11-30T22:45:12Z",
-      "post_count": 1,
-      "unique_authors": 1,
-      "posts": [
-        {
-          "author": "Loong998",
-          "author_name": "Loong998",
-          "post_time": "2026-11-30T22:45:12Z",
-          "text_clean": "$Leyora | 0x067d37c945f53af8f6e17a64f9f6ac110220486d | | Elysium 上的隐私链，可以把一切tx都私有化 | 隐私是需要的 | | 链产生的费用一部分将用于回购销毁代币 | | 目前市值仅为40k | Dyor x.com/Loong998/status/2127534437189705891/photo/1",
-          "tweet_url": "https://x.com/Loong998/status/2127534437189705891"
         }
       ]
     },
