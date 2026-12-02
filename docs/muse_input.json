@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 17:25:26",
+  "generated": "2026-12-02 17:30:16",
   "ca_list": [
     {
       "key": "ca:0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
@@ -566,7 +566,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 20522.57,
+      "liq": 20453.24,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -637,6 +637,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128057601825108200",
+      "ca": "",
+      "symbol": "GM Wallet 华语",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:链上 高:onchain · 入口：官网 docs.google.com",
+      "source_url": "https://x.com/i/status/2128057601825108200",
+      "time": "12-02 17:24",
+      "author": "GMWalletHK",
+      "author_name": "GM Wallet 华语",
+      "text": "EPUSDT使用 Onchain OS Payment 收款，领限时奖励🔥 零手续费收款，约 3 分钟开通。将 EPUSDT 升到最新版，备好开发者凭证，就能在后台开通 Onchain OS Payment。买家用钱包签名付款，链上 Gas 费由平台承担，稳定币全额直接到账你的 X Layer 钱包。 活动时间：12 月 2 日至 12 月 11 日（周五）24:00 北京时间 参与条件：在正式站点使用 Onchain OS Payment 完成至少 3 笔真实收款，来自至少 3 个不同的付款地址，每笔实付至少 1U 等值。 活动奖励 • 收款排名奖：按有效收款笔数排名，前三名分别获得 100U、50U、20U。 • 简单参与奖：合格站点完成配置即可领 10U，共 33 份，按完整登记的提交时间先到先得。 • 每个站点最多领一份。 活动登记表单 https://docs.google.com/forms/d/e/1FAIpQLSepOLsZ4lGInrN8cbF18pLmhF4VS6ePcqK-aZ01dFy3mF9jMg/viewform 官方活动讨论群 https://t.me/+QhQ7qQe4GzRhZjQ8",
+      "zh": ""
+    },
     {
       "key": "kw:2128057485106073678",
       "ca": "",
@@ -1187,25 +1206,6 @@
       "author_name": "Arnie Ramesh",
       "text": "Paper now live on arxiv: https://arxiv.org/abs/2612.01376 Give it a skim :) I detail rendering optimizations (5 containers per ec2 g6, vulkan swapchain-&gt;nvenc capture) Also video codec choices, edge cases (e.g. frozen screens) first paper &amp; solo, so any feedback appreciated",
       "zh": "论文现已发布在arXiv上：\nhttps://arxiv.org/abs/2612.01376\n\n粗略浏览一下 :)\n\n我详细介绍了渲染优化（每个 EC2 g6 实例 5 个容器，Vulkan 交换链 > NVENC 捕获）\n\n此外，还有视频编解码器选择、特殊情况（例如屏幕冻结）等问题。\n\n这是我第一次独立完成论文，所以非常感谢任何反馈。"
-    },
-    {
-      "key": "kw:2128023868409593881",
-      "ca": "",
-      "symbol": "TechFlow 深潮｜APP 已上线",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:开源 · 入口：官网 fireblocks.com",
-      "source_url": "https://x.com/i/status/2128023868409593881",
-      "time": "12-02 15:10",
-      "author": "TechFlowPost",
-      "author_name": "TechFlow 深潮｜APP 已上线",
-      "text": "Fireblocks 官方博客拆解与背景介绍 https://www.fireblocks.com/blog/post-quantum-bitcoin-pqb-launch GitHub 开源代码库与命令行工具 https://github.com/fireblocks-labs/pqb PQB 专属链上浏览器，可直接查看主网区块 975813 的真实抗量子交易 https://pqbexplorer.com 另外，我们也写过《比特币抗量子全进展梳理》，欢迎收藏阅读…",
-      "zh": ""
     },
     {
       "key": "kw:tg88184",
@@ -2780,9 +2780,9 @@
       "comment": "标的：不碰——官网是空壳、同名币多个分不清，买无可买。"
     },
     "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj": {
-      "score": 54,
-      "verdict": "不碰",
-      "comment": "不碰：涨完就跌回来，没人接盘了。"
+      "score": 69,
+      "verdict": "观察",
+      "comment": "观察：涨是散户接力、无庄托底，只看不买。"
     },
     "kw:2127867168104775698": {
       "score": 54,
