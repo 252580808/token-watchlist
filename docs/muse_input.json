@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-02 12:35:42",
+  "generated": "2026-12-02 12:40:54",
   "ca_list": [
+    {
+      "key": "ca:0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
+      "ca": "0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
+      "symbol": "RATE",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": 139,
+      "dev_count": 1,
+      "source": "V9推送",
+      "source_url": "https://x.com/kang1_wei/status/2127793980532478090",
+      "time": "12-02 12:37",
+      "author": "kang1_wei",
+      "author_name": "",
+      "text": "0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf | | 由 @corpus_protocol 提供技术支持的永续意见市场协议 | | 而 @corpus_protocol 也的确关注这个项目 值得一提的是现在corpus protocol 在700k-800k市值之间",
+      "zh": ""
+    },
     {
       "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
       "ca": "0xbb91a61e741ffc1c34fc89cda423df4803064a48",
@@ -261,8 +280,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 115946,
-      "liq": 36659.73,
+      "mcap": 170868,
+      "liq": 45242.96,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -291,25 +310,6 @@
       "author": "",
       "author_name": "",
       "text": "真实Kintara开发者",
-      "zh": ""
-    },
-    {
-      "key": "ca:0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
-      "ca": "0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
-      "symbol": "RATE",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
-      "mcap": 33613.10399999996,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · 丸机8弹",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "丸机8弹",
-      "text": "",
       "zh": ""
     },
     {
