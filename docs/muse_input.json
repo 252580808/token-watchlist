@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 08:10:27",
+  "generated": "2026-12-02 08:15:29",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -329,25 +329,6 @@
       "author": "",
       "author_name": "",
       "text": "https://www.twitch.tv/lifebuild01",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x9275fb896b67f30c9467d7c76ec5f080253f481a",
-      "ca": "0x9275fb896b67f30c9467d7c76ec5f080253f481a",
-      "symbol": "AITEKS",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x9275fb896b67f30c9467d7c76ec5f080253f481a",
-      "mcap": null,
-      "liq": 6111.8528,
-      "price": null,
-      "holders": 250,
-      "dev_count": 1,
-      "source": "V9推送",
-      "source_url": "https://x.com/zhongzhish58733/status/2127799786644636072",
-      "time": "12-01 21:44",
-      "author": "zhongzhish58733",
-      "author_name": "",
-      "text": "CA：0x9275fb896b67f30c9467d7c76ec5f080253f481a | | $AITEKS | Elysium | | 兄弟们，才刚开始。 | 高点 120k，现在回调到 60k。 | 没上到车的可以上车了，我感觉是 M 级别的标！！ | | Dev 一直在做事，同时回购锁仓，有些人可能看到锁仓显示转移就砸盘，这里要提醒一下，这里是 Elysium，不是 BSC，别拿老思维套新链。 | | 官网每天更新卡牌、对战、榜单、OI 追踪，真有产品、真有数据、真有效用。 | | 官网：t.co/hnACYaNWIj | 官推：@AITEKSDOTAI | | 真东西，早的才有肉。🚀",
       "zh": ""
     },
     {
