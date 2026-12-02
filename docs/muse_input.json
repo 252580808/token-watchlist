@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 16:45:21",
+  "generated": "2026-12-02 16:51:01",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -347,7 +347,7 @@
       "time": "12-02 03:59",
       "author": "",
       "author_name": "",
-      "text": "我得去睡觉了。欧洲人醒来会发现又出现了一只新的inu。如果你还没注意到，即将迎来重大重估。当我们被验证后就会明白了，所以我先去睡了。",
+      "text": "作为即将到来的股票季跑手的定位非常出色，由亚马逊的SI实力引发的芯片市场进入，因此AI",
       "zh": ""
     },
     {
@@ -618,6 +618,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128047821668413639",
+      "ca": "",
+      "symbol": "The Star",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 thestar.com.my",
+      "source_url": "https://x.com/i/status/2128047821668413639",
+      "time": "12-02 16:45",
+      "author": "staronline",
+      "author_name": "The Star",
+      "text": "Founded in 1987 by celebrated French chef Paul Bocuse, the Bocuse d’Or is a biennial chef championship that takes place in Lyon, France. https://www.thestar.com.my/lifestyle/living/2026/12/02/for-the-first-time-in-13-years-a-malaysian-team-has-made-it-to-the-finals-of-bocuse-d039or-the-culinary-olympics",
+      "zh": "博古斯世界烹饪大赛由法国著名厨师保罗·博古斯于 1987 年创立，是一项两年一度的厨师锦标赛，在法国里昂举行。\nhttps://www.thestar.com.my/lifestyle/living/2026/12/02/for-the-first-time-in-13-years-a-malaysian-team-has-made-it-to-the-finals-of-bocuse-d039or-the-culinary-olympics"
+    },
     {
       "key": "kw:2128046925949657246",
       "ca": "",
@@ -1186,25 +1205,6 @@
       "author": "全链 战士",
       "author_name": "全链 战士",
       "text": "开盘时 95%(1995 万)由部署者一次性打进 Uniswap V4 的 Warren/BRKBB [主池](https://dexscreener.com/bsc/0x618ab334f743a68226f945b5249a0238d3d0357be509271c12e556d7082a7729),LP NFT 已转到销毁地址,撤不出来;另外 5 个地址各拿 1%,目前都还没动。主池没有 hook,合约也不能在没有授权的情况下划走别人的币。这不是伯克希尔官方产品,只是巴菲特主题的 meme;交易对的另一边是 BRKBB(站点标成伯克希尔代币化股票,我没有独立核实)。",
-      "zh": ""
-    },
-    {
-      "key": "kw:2127954745457299636",
-      "ca": "",
-      "symbol": "Jingle Bell 初号机",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:第一个 · 入口：官网 metamask.app.link",
-      "source_url": "https://x.com/i/status/2127954745457299636",
-      "time": "12-02 10:35",
-      "author": "ScarlettWeb3",
-      "author_name": "Jingle Bell 初号机",
-      "text": "小狐狸今年 10 岁了！对很多人来说 MetaMask 应该都是自己的第一个钱包吧？反正我是！ 作为Coinspect 安全评级 EVM 钱包类第一名，我一直还在用小狐狸，但使用频率过低的原因在于之前功能过于单一，但这一年，小狐狸变化让我挺意外的！ 现在打开一看，小狐狸已蜕变一站式加密金融 App。说一下我觉得值得关注的： 1、代币兑换（Swaps）一直都有，但最近加了限价单功能！支持以太坊、Base、BNB 、Robinhood 等主流网络，聚合了几十家 DEX 和流动性来源找最优价格，你一定要相信老牌基础设施的聚合能力！ 2、永续合约（Perps，Powered by Hyperliquid）是的，小狐狸可以开合约了！这是小狐狸今年加的重磅功能。在钱包里直接开合约，包括 BTC、ETH、SOL，股票、外汇、Meme 币都能交易，最高 50 倍杠杆。用任意 EVM 代币就能入金，还可以 Apply Pay 充值，并且经常搞Perps 交易大赛，10月刚结束一场 10 万美元奖池的。 3、预测市场也内置了（Predict，Powered by Kalshi and Polymarket）。体育、政治、加密货币、文化事件都能下注预测。充值提现都不收手续费 4、现实世界资产（RWA），小狐狸通过 Ondo 接入了 470 多只代币化美股、ETF 和大宗商品。苹果、特斯拉、SPY 这些都能直接在钱包里买卖，1:1 底层资产支撑，每周 5 天 24 小时可交易。 5、理财账户 MetaMask Money。闲置的稳定币最高可享约 6% 年化收益率（APY 浮动，不保证收益）。支持 USDC、USDT、DAI 按 1:1 充值为 mUSD，不用锁仓，随时可取交易 or 转账。交易、转账和支付期间资金也在自动产生收益。并且支持一键用于合约预测等，一站式 6、MetaMask Card。这是我个人觉得最实用的功能之一。最近刚扩展到日本、泰国和越南，加上之前的欧洲和拉美，现在覆盖 50 多个国家。在全球超 1.5 亿家接受 Mastercard 的商户可以直接刷卡消费，消费最高可享 3% 返现！ 7、社交交易（Social Trading）这是小狐狸最新上的功能，对标 Fomo。我一直在发帖还挺好玩的，在 MetaMask Social 动态里，你可以看到其他交易者的真实链上交易记录，包括已实现和未实现盈亏。 觉得某个交易者策略不错，可以一键跟单，也可以自己设置交易金额和止盈止损。如果有人跟了你的单，你还能获得手续费 15% 的奖励，并且奖励小狐狸会帮你存入 MetaMask Money 继续产生收益 有人来跟我的单么~~~ 👀 另外小狐狸的 Transaction Shield（交易保障）也值得你看看，这个是付费的，月费 $9.99 或年费 $99，提供每月最高 $10,000 的交易保障额度，覆盖网络钓鱼和助记词泄露造成的损失。14 天免费试用。非常建议小迷糊看看这个，类似于保险。 我试过了小狐狸的 Social，蛮好玩的，信息流筛选也做了。可以按资产、话题过滤内容，交易 Meme 币前还能查看代币安全数据。一站式搞定，之后再也不用在五六个 App 之间切来切去了，再强调一遍，小狐狸是安全评级 EVM 钱包类第一名。累计下载突破 1 亿次。 如果想体验新版 MetaMask 的话，通过我的专属邀请链接加入，首月 Swaps 和 Perps 交易手续费可享 50% 返还👇https://metamask.app.link/invite-social?ref=666888 【邀请码：666888】 @metamask_zh 记得更新到 APP 最新版本哦！！ @MetaMask | #Metamask *加密资产波动性高，你的资金面临风险。收益通过第三方 DeFi 协议产生，APY 浮动且不保证。过往表现不代表未来结果。",
       "zh": ""
     },
     {
@@ -2471,9 +2471,9 @@
       "comment": "标的：无币可买——纯 Web2 影视资讯，不上板。"
     },
     "ca:0x21436b58f67724025a53c396f796dcd50c6d4f44": {
-      "score": 68,
+      "score": 67,
       "verdict": "观察",
-      "comment": "只看不买：买盘全线转负，没人托底。"
+      "comment": "只看不买：跌势未止，等买盘回来再说。"
     },
     "kw:2127533845465493955": {
       "score": 68,
