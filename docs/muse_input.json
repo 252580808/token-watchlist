@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 10:20:26",
+  "generated": "2026-12-02 10:22:52",
   "ca_list": [
     {
       "key": "ca:0x736406736acfb7fc68ecc3cdc2595f9403f66d51",
@@ -157,7 +157,7 @@
       "time": "12-02 03:59",
       "author": "",
       "author_name": "",
-      "text": "幽默的道格拉斯",
+      "text": "Inu将终结所有正在形成的Inu",
       "zh": ""
     },
     {
@@ -357,7 +357,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 17196.76,
+      "liq": 17439.58,
       "price": null,
       "holders": null,
       "dev_count": null,
