@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-02 13:27:49",
+  "generated": "2026-12-02 13:30:29",
   "ca_list": [
+    {
+      "key": "ca:0xfe01996ac68a3edca03156c6579b972865689e6d",
+      "ca": "0xfe01996ac68a3edca03156c6579b972865689e6d",
+      "symbol": "RBTQ",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0xfe01996ac68a3edca03156c6579b972865689e6d",
+      "mcap": 9533.53479999999,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "1号 List 推送",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "LucidityFNF",
+      "text": "",
+      "zh": ""
+    },
     {
       "key": "ca:0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
       "ca": "0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
