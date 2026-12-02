@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 05:34:20",
+  "generated": "2026-12-03 05:39:14",
   "ca_list": [
     {
       "key": "ca:0xc6f9055c9fd7f36e298ba3bfe13fc9450c5227b3",
@@ -91,7 +91,7 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
       "mcap": 35938.387,
-      "liq": 3393.0734,
+      "liq": 3335.7186,
       "price": 0.0,
       "holders": 91,
       "dev_count": 1,
@@ -2715,6 +2715,11 @@
       "score": 48,
       "verdict": "不碰",
       "comment": "不碰：拉升派发已走完，只看不买。"
+    },
+    "kw:2128240311650365653": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "标的：没有币可买，不碰——大厂产品新闻不是新玩法。"
     }
   }
 }
