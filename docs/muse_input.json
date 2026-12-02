@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 12:05:25",
+  "generated": "2026-12-02 12:10:27",
   "ca_list": [
     {
       "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
@@ -261,8 +261,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 122690,
-      "liq": 37495.17,
+      "mcap": 130051,
+      "liq": 38836.26,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -362,11 +362,11 @@
       "holders": 178,
       "dev_count": 1,
       "source": "V9推送",
-      "source_url": "https://x.com/jujujuju_baby/status/2127954570844549580",
+      "source_url": "https://x.com/ha_li60704/status/2127962789784477955",
       "time": "12-01 21:44",
-      "author": "jujujuju_baby",
+      "author": "ha_li60704",
       "author_name": "",
-      "text": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | | You can do it, bro! | next 200k. ❤️",
+      "text": "@abhao92702 0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 回调抄底了，还有一波",
       "zh": ""
     },
     {
@@ -504,6 +504,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127976604525891700",
+      "ca": "",
+      "symbol": "letterbomb",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 sorryless.fun",
+      "source_url": "https://x.com/i/status/2127976604525891700",
+      "time": "12-02 12:02",
+      "author": "gardenersbed",
+      "author_name": "letterbomb",
+      "text": "in the middle of social trading wave, everyone is missing an another important thing fees. average fees from CEX is 0.08-0.1% for makers and 0.1-0.2% for takers memecoin launchpad takes at least 1% to infinite% and the true feeless launchpad from reliable person is being built I hope this feature leads the future of trenches https://sorryless.fun/t/GRXyJs9dzkApjktURNutQJQD2Pg3GjjCjUVGfTs5eoNP nfa, dyor",
+      "zh": "在社交交易浪潮中，每个人都忽略了另一件重要的事情。\n\n费用。\n\n中心化交易所的平均手续费，挂单方为 0.08-0.1%，吃单方为 0.1-0.2%。\n\nmemecoin 启动平台至少需要 1% 到无限% 的资金。\n\n真正来自可靠人士的零费用启动平台正在构建中。\n\n我希望这项功能能够引领战壕的未来发展。\n\nhttps://sorryless.fun/t/GRXyJs9dzkApjktURNutQJQD2Pg3GjjCjUVGfTs5eoNP\n\nnfa，gyor"
+    },
     {
       "key": "kw:2127954745457299636",
       "ca": "",
