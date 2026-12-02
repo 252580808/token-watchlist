@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:38:05.492517Z",
+  "generated_at": "2026-12-02T05:48:39.270349Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
@@ -7,11 +7,11 @@
   "stats": {
     "signals_total": 468,
     "with_ca": 111,
-    "list_posts_total": 3882,
+    "list_posts_total": 3885,
     "unique_cas": 1461,
-    "dedup_merged_posts": 2421,
+    "dedup_merged_posts": 2424,
     "passed": 14,
-    "dropped_dev": 49,
+    "dropped_dev": 50,
     "dropped_old": 217,
     "dropped_no_time": 266,
     "dropped_dev_unknown": 67,
@@ -19,26 +19,26 @@
     "pending_retry": 0,
     "verdict_cached": 740,
     "tags_refreshed": 20,
-    "dev_rechecked": 1,
+    "dev_rechecked": 0,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 0,
-    "site_rechecked": 0,
+    "site_rechecked": 1,
     "site_recheck_blocked": 0,
     "site_blocked_live": 5,
     "dead_blocked_live": 87,
     "pool_too_old_live": 14,
-    "v9_rechecked": 1,
+    "v9_rechecked": 4,
     "v9_ready": 0,
     "v9_not_ready": 14,
     "security_unknown": 0,
     "dropped_detail": {
-      "l2_suffix": 721,
       "old": 217,
+      "l2_suffix": 719,
       "no_pool": 264,
       "dev_blacklist": 18,
       "fake_website:youtube.com": 5,
       "fake_website:solana.com": 1,
-      "dev_over": 49,
+      "dev_over": 50,
       "mcap_liq_high": 10,
       "holders_low": 37,
       "no_created_at": 2,
@@ -46,7 +46,8 @@
       "fake_website:linktr.ee": 1
     },
     "today_new": 17,
-    "today_pushed": 6
+    "today_pushed": 6,
+    "v9_new_protected": 1
   },
   "items": [
     {
@@ -550,7 +551,7 @@
       "pair_created_at": "2026-11-30T11:58:13Z",
       "freshness": "24h",
       "first_seen_at": "2026-11-30T12:06:05Z",
-      "post_count": 50,
+      "post_count": 51,
       "unique_authors": 6,
       "posts": [
         {
@@ -902,6 +903,13 @@
           "post_time": "2026-12-02T03:56:07Z",
           "text_clean": "CA：0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 今日（12月2日）AITEKS更新要点： | •Crew Boards上线：AITEKS代币第二个实际用途。花费代币创建命名团队排行榜，选取指定钱包切片热身板并重新排名。评分与公开板完全一致，不隐藏/修改数据，无奖池、无付费获胜。可分享链接供任何人查看。 | •Data Lab：代币持有者可一次性解锁批量CSV下载（交易者快照表、双赛季板、每币OI日档案）。查看始终免费，仅下载需50 AITEKS，无评分优势。 | •Whale Watch：按账户价值变动幅度排名追踪交易者（支持24h/48h/72h窗口），展示最大仓位，纯历史数据无信号。 | •Rivalries追踪：汇总相同经理间已结算1v1对决，统计场次、胜负、连胜与最后胜利者，形成宿敌记录。 | •免费转会：热身板每赛季可转会一次（换出一张、换入一张）。新卡从转会时刻重新起算，旧卡停止计分，服务器冻结基准，防止择时。 | | 官网：t.co/hnACYaNWIj | | #AITEKS #Hyperliquid #Elysium #FantasyLeague #CryptoTrading #OnChainData #TraderCards",
           "tweet_url": "https://x.com/zhongzhish58733/status/2127975071109320942"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-02T05:04:38Z",
+          "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a",
+          "tweet_url": "https://x.com/ha_li60704/status/2127992313788170480"
         }
       ]
     },
