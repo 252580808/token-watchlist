@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 23:50:25",
+  "generated": "2026-12-02 23:54:08",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -43,7 +43,7 @@
       "time": "12-02 20:37",
       "author": "",
       "author_name": "",
-      "text": "所以很简单。你购买$VAMP，就会自动收到其他Vamps的代币。如果你购买那些Vamps代币，会导致$VAMP被购买并销毁。",
+      "text": "所以很简单。你购买$VAMP，就会自动收到其他Vamps的代币。如果你购买那些Vamps代币，就会导致$VAMP被购买并销毁。",
       "zh": ""
     },
     {
@@ -52,7 +52,7 @@
       "symbol": "WRAPPED",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 47437.843,
+      "mcap": 33819.382,
       "liq": null,
       "price": null,
       "holders": null,
@@ -62,7 +62,7 @@
       "time": "12-02 20:22",
       "author": "",
       "author_name": "",
-      "text": "适合战壕的好工具",
+      "text": "这个项目这么棒，PA怎么会这么糟糕呢？",
       "zh": ""
     },
     {
@@ -109,7 +109,7 @@
       "symbol": "ILAUNCH",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM",
-      "mcap": 37139.168,
+      "mcap": 39297.638,
       "liq": null,
       "price": null,
       "holders": null,
@@ -119,7 +119,7 @@
       "time": "12-02 18:51",
       "author": "",
       "author_name": "",
-      "text": "被告知技术园区没有自我测试",
+      "text": "想象一下普通人直接从他们的Apple Pay钱包启动",
       "zh": ""
     },
     {
@@ -166,7 +166,7 @@
       "symbol": "POD",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
-      "mcap": 11629.095417965056,
+      "mcap": 11574.949637569964,
       "liq": null,
       "price": null,
       "holders": null,
@@ -195,7 +195,7 @@
       "time": "12-02 15:12",
       "author": "",
       "author_name": "",
-      "text": "嘿咻！Genny tech、山羊开发者和ddd在$rugriot上发布了？我要加入进来了！！",
+      "text": "嘶！Genny技术，山羊开发者，还有ddd在$rugriot上发布了？我正在模仿中！！",
       "zh": ""
     },
     {
@@ -223,7 +223,7 @@
       "symbol": "RBTQ",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xfe01996ac68a3edca03156c6579b972865689e6d",
-      "mcap": 9533.53479999999,
+      "mcap": 9354.89099999999,
       "liq": null,
       "price": null,
       "holders": null,
@@ -233,25 +233,6 @@
       "time": "",
       "author": "",
       "author_name": "LucidityFNF",
-      "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
-      "ca": "0xbb91a61e741ffc1c34fc89cda423df4803064a48",
-      "symbol": "KORE",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0xbb91a61e741ffc1c34fc89cda423df4803064a48",
-      "mcap": 43704.82599999996,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · GDC",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "GDC",
       "text": "",
       "zh": ""
     },
@@ -280,7 +261,7 @@
       "symbol": "LQDM",
       "chain": "eth",
       "gmgn": "https://gmgn.ai/eth/token/0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
-      "mcap": 176532379.8,
+      "mcap": 189302390.34,
       "liq": null,
       "price": null,
       "holders": null,
@@ -291,25 +272,6 @@
       "author": "",
       "author_name": "ELC",
       "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
-      "ca": "cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
-      "symbol": "BUFFETT",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp",
-      "mcap": 99267.76,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-02 07:22",
-      "author": "",
-      "author_name": "",
-      "text": "will run",
       "zh": ""
     },
     {
@@ -337,7 +299,7 @@
       "symbol": "AI",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 160938.01556737654,
+      "mcap": 146208.30283405076,
       "liq": null,
       "price": null,
       "holders": null,
@@ -347,7 +309,7 @@
       "time": "12-02 03:59",
       "author": "",
       "author_name": "",
-      "text": "现在我们开始行动 🚀",
+      "text": "这个Inu太厉害了！！！",
       "zh": ""
     },
     {
@@ -356,7 +318,7 @@
       "symbol": "CEDENT",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x40fb0b9c9cbbaca302c7a21506257a0ff7be8748",
-      "mcap": 50536.75599999995,
+      "mcap": 16449.276999999984,
       "liq": null,
       "price": null,
       "holders": null,
@@ -389,12 +351,31 @@
       "zh": ""
     },
     {
+      "key": "ca:0x20f92cfff787eee0f9a1169c48f6448f59e47823",
+      "ca": "0x20f92cfff787eee0f9a1169c48f6448f59e47823",
+      "symbol": "EM",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0x20f92cfff787eee0f9a1169c48f6448f59e47823",
+      "mcap": 10522.76899999999,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · 磁铁帮🧲",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "磁铁帮🧲",
+      "text": "",
+      "zh": ""
+    },
+    {
       "key": "ca:0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
       "ca": "0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
       "symbol": "RATE",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
-      "mcap": 33613.10399999996,
+      "mcap": 34781.47699999996,
       "liq": null,
       "price": null,
       "holders": null,
