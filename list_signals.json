@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:02:08.891863Z",
+  "generated_at": "2026-12-02T08:13:32.829849Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
@@ -7,9 +7,9 @@
   "stats": {
     "signals_total": 468,
     "with_ca": 111,
-    "list_posts_total": 3892,
-    "unique_cas": 1476,
-    "dedup_merged_posts": 2416,
+    "list_posts_total": 3901,
+    "unique_cas": 1478,
+    "dedup_merged_posts": 2423,
     "passed": 17,
     "dropped_dev": 51,
     "dropped_old": 221,
@@ -17,7 +17,7 @@
     "dropped_dev_unknown": 66,
     "dropped_fake_site": 6,
     "pending_retry": 0,
-    "verdict_cached": 745,
+    "verdict_cached": 744,
     "tags_refreshed": 20,
     "dev_rechecked": 0,
     "dev_recheck_blocked": 0,
@@ -27,15 +27,15 @@
     "site_blocked_live": 5,
     "dead_blocked_live": 91,
     "pool_too_old_live": 12,
-    "v9_rechecked": 0,
+    "v9_rechecked": 1,
     "v9_ready": 0,
     "v9_not_ready": 8,
     "security_unknown": 0,
     "dropped_detail": {
-      "old": 221,
-      "l2_suffix": 731,
+      "l2_suffix": 733,
       "dev_blacklist": 17,
       "no_pool": 260,
+      "old": 221,
       "fake_website:solana.com": 1,
       "dev_over": 51,
       "holders_low": 37,
@@ -148,7 +148,7 @@
       "pair_created_at": "2026-12-02T01:12:31Z",
       "freshness": "24h",
       "first_seen_at": "2026-12-02T01:22:46Z",
-      "post_count": 2,
+      "post_count": 3,
       "unique_authors": 1,
       "posts": [
         {
@@ -164,6 +164,13 @@
           "post_time": "2026-12-02T01:41:28Z",
           "text_clean": "0x9c747113a7cfd9d2661edee78a026a05e562c0c5 | | 这个币前两个关注者是这俩 | | 我总感觉这个币是有来头 x.com/ha_li60704/status/2127941183892754454/photo/1",
           "tweet_url": "https://x.com/ha_li60704/status/2127941183892754454"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-02T07:24:45Z",
+          "text_clean": "Elysium集体回撤，这时候挑一些还在干活的少买点赌倍数。 | | 一个0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 一个 | 0x9c747113a7cfd9d2661edee78a026a05e562c0c5 | | 我觉得技术上都没问题，DEV也都没挂VPN | | 新链马上要主网升级，会有一波的。特别是AITEKS，一直在贴主网升级的叙事，刚出的功能也不错。",
+          "tweet_url": "https://x.com/ha_li60704/status/2128027577298407872"
         }
       ]
     },
@@ -668,7 +675,7 @@
       "pair_created_at": "2026-11-30T11:58:13Z",
       "freshness": "24h",
       "first_seen_at": "2026-11-30T12:06:05Z",
-      "post_count": 51,
+      "post_count": 53,
       "unique_authors": 6,
       "posts": [
         {
@@ -1027,6 +1034,20 @@
           "post_time": "2026-12-02T05:04:38Z",
           "text_clean": "0x9275fb896b67f30c9467d7c76ec5f080253f481a",
           "tweet_url": "https://x.com/ha_li60704/status/2127992313788170480"
+        },
+        {
+          "author": "zhongzhish58733",
+          "author_name": "zhongzhish58733",
+          "post_time": "2026-12-02T07:15:03Z",
+          "text_clean": "@Kasperclam Bsc 没量了吧 | | 最新 ely 新链还可以 | | 看看这个0x9275fb896b67f30c9467d7c76ec5f080253f481a | 24k 新链真东西",
+          "tweet_url": "https://x.com/zhongzhish58733/status/2128025135383040351"
+        },
+        {
+          "author": "ha_li60704",
+          "author_name": "ha_li60704",
+          "post_time": "2026-12-02T07:24:45Z",
+          "text_clean": "Elysium集体回撤，这时候挑一些还在干活的少买点赌倍数。 | | 一个0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 一个 | 0x9c747113a7cfd9d2661edee78a026a05e562c0c5 | | 我觉得技术上都没问题，DEV也都没挂VPN | | 新链马上要主网升级，会有一波的。特别是AITEKS，一直在贴主网升级的叙事，刚出的功能也不错。",
+          "tweet_url": "https://x.com/ha_li60704/status/2128027577298407872"
         }
       ]
     },
