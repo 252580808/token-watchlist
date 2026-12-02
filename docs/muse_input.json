@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 20:00:32",
+  "generated": "2026-12-02 20:05:32",
   "ca_list": [
     {
       "key": "ca:0xfbb412467908c23225aced56c1b31fb4b9971c29",
@@ -53,9 +53,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
       "mcap": 35938.387,
-      "liq": 8127.269,
+      "liq": 8111.5522,
       "price": 0.0,
-      "holders": 141,
+      "holders": 140,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Jtank4399/status/2128010714111778833",
@@ -481,25 +481,6 @@
       "author": "",
       "author_name": "LucidityFNF",
       "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:gv4mksgnqxphwe7vtyqxrjysb29vzgjqbjavqj5uzgc8",
-      "ca": "gv4mksgnqxphwe7vtyqxrjysb29vzgjqbjavqj5uzgc8",
-      "symbol": "SPANKMAS",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
-      "mcap": 44228.53,
-      "liq": 19164.52,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "链上监控",
-      "source_url": "https://spankmas.com",
-      "time": "2026-12-01 20:04",
-      "author": "",
-      "author_name": "",
-      "text": "新潜力币信号（Dev≤2 + 安全检查 + KOL/聪明钱实际买入 + 流动性达标） ｜ 硬标签: 社媒被抄0次 / 图片被抄0次 / dev状态未知",
       "zh": ""
     }
   ],
