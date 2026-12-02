@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 16:42:23",
+  "generated": "2026-12-02 16:45:21",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -619,6 +619,44 @@
   ],
   "keyword_list": [
     {
+      "key": "kw:2128046925949657246",
+      "ca": "",
+      "symbol": "铁锤人",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:开源 · 入口：GitHub baidu/unlimited-svg",
+      "source_url": "https://x.com/i/status/2128046925949657246",
+      "time": "12-02 16:41",
+      "author": "lxfater",
+      "author_name": "铁锤人",
+      "text": "把照片和架构图转成可编辑 SVG，百度刚把模型开源了！ 以前把图转矢量，靠描边全是碎路径，根本没法改 文心团队今天放出了 Unlimited SVG，直接让模型写代码 它先认出文字、轮廓和图层，再输出带坐标的 SVG 每个元素都是独立的，改字调线条都很顺手 除了 Logo 图标，这些复杂的图也能转： · 论文架构图、图表 · 复杂排版 PDF · CAD 图纸和户型图 · 实拍照片 复杂图转 SVG 动辄上万 Token，以前只有旗舰大模型扛得住 但它用 DeepSeek-OCR，2048 大图只占 1024 Token 总参数 3.3B 只激活 0.5B，上万 Token 也能流畅跑完 权重 6.7GB，支持 Transformers 和 vLLM 部署 在 Linux 配张支持 BF16 的 N 卡就能跑 拿来拆 2D 动画或皮影部件也挺顺手，画面搞定再把配音音效拉满，成片质感直接上台阶，可以参考我前两天做的皮影戏👇 MIT 协议，代码和权重全开源： https://github.com/baidu/Unlimited-SVG",
+      "zh": ""
+    },
+    {
+      "key": "kw:2128046511724614097",
+      "ca": "",
+      "symbol": "Leo｜LeoLabs.me",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:新玩法 · 入口：官网 competition.delphi.fyi",
+      "source_url": "https://x.com/i/status/2128046511724614097",
+      "time": "12-02 16:40",
+      "author": "runes_leo",
+      "author_name": "Leo｜LeoLabs.me",
+      "text": "今天实际参与了 Delphi 的 Evidence Mining 竞赛。 这个机制挺有意思：除了判断预测市场的结果，还可以通过提供有增量价值的证据，争取获得奖励。 我让 AI 追踪德国官方水文数据，发现 Kaub 水位的最新预测从 107cm 上调到了 111cm，而对应市场的判定门槛是 115cm。 随后通过官方 API 完成了证据提交，目前等待评判。 我比较关注这种 AI × 预测市场的新玩法：不只是让 AI 帮我们下注，而是尝试直接把信息搜集、研究和证据发现能力转化为收益。 接下来看看实际奖励机制和投入产出是否成立。 https://competition.delphi.fyi/markets",
+      "zh": ""
+    },
+    {
       "key": "kw:2128046136732877121",
       "ca": "",
       "symbol": "Hindustan Times",
@@ -1167,44 +1205,6 @@
       "author": "ScarlettWeb3",
       "author_name": "Jingle Bell 初号机",
       "text": "小狐狸今年 10 岁了！对很多人来说 MetaMask 应该都是自己的第一个钱包吧？反正我是！ 作为Coinspect 安全评级 EVM 钱包类第一名，我一直还在用小狐狸，但使用频率过低的原因在于之前功能过于单一，但这一年，小狐狸变化让我挺意外的！ 现在打开一看，小狐狸已蜕变一站式加密金融 App。说一下我觉得值得关注的： 1、代币兑换（Swaps）一直都有，但最近加了限价单功能！支持以太坊、Base、BNB 、Robinhood 等主流网络，聚合了几十家 DEX 和流动性来源找最优价格，你一定要相信老牌基础设施的聚合能力！ 2、永续合约（Perps，Powered by Hyperliquid）是的，小狐狸可以开合约了！这是小狐狸今年加的重磅功能。在钱包里直接开合约，包括 BTC、ETH、SOL，股票、外汇、Meme 币都能交易，最高 50 倍杠杆。用任意 EVM 代币就能入金，还可以 Apply Pay 充值，并且经常搞Perps 交易大赛，10月刚结束一场 10 万美元奖池的。 3、预测市场也内置了（Predict，Powered by Kalshi and Polymarket）。体育、政治、加密货币、文化事件都能下注预测。充值提现都不收手续费 4、现实世界资产（RWA），小狐狸通过 Ondo 接入了 470 多只代币化美股、ETF 和大宗商品。苹果、特斯拉、SPY 这些都能直接在钱包里买卖，1:1 底层资产支撑，每周 5 天 24 小时可交易。 5、理财账户 MetaMask Money。闲置的稳定币最高可享约 6% 年化收益率（APY 浮动，不保证收益）。支持 USDC、USDT、DAI 按 1:1 充值为 mUSD，不用锁仓，随时可取交易 or 转账。交易、转账和支付期间资金也在自动产生收益。并且支持一键用于合约预测等，一站式 6、MetaMask Card。这是我个人觉得最实用的功能之一。最近刚扩展到日本、泰国和越南，加上之前的欧洲和拉美，现在覆盖 50 多个国家。在全球超 1.5 亿家接受 Mastercard 的商户可以直接刷卡消费，消费最高可享 3% 返现！ 7、社交交易（Social Trading）这是小狐狸最新上的功能，对标 Fomo。我一直在发帖还挺好玩的，在 MetaMask Social 动态里，你可以看到其他交易者的真实链上交易记录，包括已实现和未实现盈亏。 觉得某个交易者策略不错，可以一键跟单，也可以自己设置交易金额和止盈止损。如果有人跟了你的单，你还能获得手续费 15% 的奖励，并且奖励小狐狸会帮你存入 MetaMask Money 继续产生收益 有人来跟我的单么~~~ 👀 另外小狐狸的 Transaction Shield（交易保障）也值得你看看，这个是付费的，月费 $9.99 或年费 $99，提供每月最高 $10,000 的交易保障额度，覆盖网络钓鱼和助记词泄露造成的损失。14 天免费试用。非常建议小迷糊看看这个，类似于保险。 我试过了小狐狸的 Social，蛮好玩的，信息流筛选也做了。可以按资产、话题过滤内容，交易 Meme 币前还能查看代币安全数据。一站式搞定，之后再也不用在五六个 App 之间切来切去了，再强调一遍，小狐狸是安全评级 EVM 钱包类第一名。累计下载突破 1 亿次。 如果想体验新版 MetaMask 的话，通过我的专属邀请链接加入，首月 Swaps 和 Perps 交易手续费可享 50% 返还👇https://metamask.app.link/invite-social?ref=666888 【邀请码：666888】 @metamask_zh 记得更新到 APP 最新版本哦！！ @MetaMask | #Metamask *加密资产波动性高，你的资金面临风险。收益通过第三方 DeFi 协议产生，APY 浮动且不保证。过往表现不代表未来结果。",
-      "zh": ""
-    },
-    {
-      "key": "kw:2127930671620333655",
-      "ca": "",
-      "symbol": "Yoda",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 o1.exchange",
-      "source_url": "https://x.com/i/status/2127930671620333655",
-      "time": "12-02 08:59",
-      "author": "yodacalls",
-      "author_name": "Yoda",
-      "text": "Bro your launchpad b20 literally stucked millions of money from traders and you never refunded. Also you put the Biggest Scammer Sahil with https://o1.exchange badge on twitter",
-      "zh": "兄弟，你的 Launchpad B20 平台让交易员损失了数百万美元，你却从未退款。而且你还在推特上放了那个最大的骗子 Sahil 的 https://o1.exchange 徽章。"
-    },
-    {
-      "key": "kw:2127924555104780634",
-      "ca": "",
-      "symbol": "链上达人",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:头矿 · 入口：官网 smartx.io",
-      "source_url": "https://x.com/i/status/2127924555104780634",
-      "time": "12-02 08:35",
-      "author": "wenxue600",
-      "author_name": "链上达人",
-      "text": "VAR空投终于来了，撸过的尽快去官网注册，2月27日关闭。 我的积分很大一部分来自头矿，即积分上线之前盲刷的部分，拿分效率是后面的N倍。不出意外，VAR是本年度回报率最高的项目。 自Var之后，凡是涉及交易类的项目，我的策略就是猛肝头矿，在积分上线之前尽可能多刷，因为头矿人少不卷，拿分效率往往最高。 接下来重点肝的头矿是币安系新晋宠儿 @SmartXTerminal ，已在App Store 和 Google Play 上线，面向所有人开放，积分计划尚未启动，妥妥的头矿。 SmartX支持的资产很全，包括Memecoin、主流币、代币化股票，大家可以根据自己的擅长开刷，坐等积分追溯：https://www.smartx.io/app?invite_code=wenxue600 如果你不想踏空，欢迎点击上述链接注册，公测期间手续费 5 折，之后永久 9 折。 跟其他项目一样，我这边拿到的返佣后续会全部返给大家，主打一个帮大家省钱🫡",
       "zh": ""
     },
     {
@@ -3019,6 +3019,11 @@
       "score": 41,
       "verdict": "不碰",
       "comment": "不碰——只是个查币工具，不是可买的资产。"
+    },
+    "kw:2128046136732877121": {
+      "score": 38,
+      "verdict": "不碰",
+      "comment": "不碰——连可买的标的都没有，只是一条老牌钱包出故障的新闻。"
     }
   }
 }
