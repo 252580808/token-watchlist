@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 10:40:24",
+  "generated": "2026-12-02 10:45:36",
   "ca_list": [
     {
       "key": "ca:0x528bd0520a3e568252653115df608058c6f6aaee",
@@ -176,7 +176,7 @@
       "time": "12-02 03:59",
       "author": "",
       "author_name": "",
-      "text": "到大家意识到这一点的时候，这将是数百万。SI和Artificial已经超越了所有人的预期。这是你需要的唯一一个inu，需要更高的价值",
+      "text": "发送Inu。这将是股票的AI。就像AI对PONS一样。成千上万的人编码。",
       "zh": ""
     },
     {
@@ -376,7 +376,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 17439.58,
+      "liq": 17514.37,
       "price": null,
       "holders": null,
       "dev_count": null,
