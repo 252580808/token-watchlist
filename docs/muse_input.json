@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 04:41:01",
+  "generated": "2026-12-03 04:50:59",
   "ca_list": [
     {
       "key": "ca:0xc6f9055c9fd7f36e298ba3bfe13fc9450c5227b3",
@@ -371,6 +371,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128228895220441424",
+      "ca": "",
+      "symbol": "asdfghdev",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first 高:first launch 高:launchpad · 入口：官网 inucoin.si",
+      "source_url": "https://x.com/i/status/2128228895220441424",
+      "time": "12-03 04:44",
+      "author": "asdfhgdev_pf",
+      "author_name": "asdfghdev",
+      "text": "Introducing $INU, the first launchpad where every token is paired with Inucoin. What's the difference? The platform rewards holders with 30% of the trading fees in tokenized stocks corresponding to their Inu. For example: Nvidia Inu / $INU → Earn $NVDAx Apple Inu / $INU → Earn $AAPLx Tesla Inu / $INU → Earn $TSLAx Try it: http://inucoin.si",
+      "zh": "隆重推出 $INU，这是首个所有代币都与 Inucoin 配对的发行平台。\n\n有什么区别？该平台会将交易手续费的 30% 以代币化股票的形式奖励持有者，这些股票与其持有的 Inu 值相对应。\n\n例如：\n\nNvidia Inu / $INU → 赚取 $NVDAx\nApple Inu / $INU → 赚取 $AAPLx\nTesla Inu / $INU → 赚取 $TSLAx\n\n试试看：http://inucoin.si"
+    },
     {
       "key": "kw:2128224758911353105",
       "ca": "",
