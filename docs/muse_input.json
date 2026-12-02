@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 14:55:44",
+  "generated": "2026-12-02 15:00:38",
   "ca_list": [
     {
       "key": "ca:0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
@@ -509,7 +509,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 19546.7,
+      "liq": 21122.53,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -580,6 +580,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128019852010951023",
+      "ca": "",
+      "symbol": "BBC News (UK)",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 bbc.in",
+      "source_url": "https://x.com/i/status/2128019852010951023",
+      "time": "12-02 14:54",
+      "author": "BBCNews",
+      "author_name": "BBC News (UK)",
+      "text": "Navigating the first Christmas without a loved one - from those who have done it https://bbc.in/4Am4tSw",
+      "zh": "如何度过第一个没有挚爱的圣诞节——来自过来人的经验分享 https://bbc.in/4Am4tSw"
+    },
     {
       "key": "kw:2128017422028599402",
       "ca": "",
