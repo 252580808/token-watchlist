@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 20:35:32",
+  "generated": "2026-12-02 20:40:29",
   "ca_list": [
     {
       "key": "ca:0xfbb412467908c23225aced56c1b31fb4b9971c29",
@@ -53,9 +53,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
       "mcap": 35938.387,
-      "liq": 7681.4902,
+      "liq": 7021.0467,
       "price": 0.0,
-      "holders": 137,
+      "holders": 133,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Jtank4399/status/2128010714111778833",
@@ -413,8 +413,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 119560,
-      "liq": 37189.87,
+      "mcap": 121871,
+      "liq": 37637.09,
       "price": null,
       "holders": null,
       "dev_count": null,
