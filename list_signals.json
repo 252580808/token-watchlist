@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:48:18.698324Z",
+  "generated_at": "2026-12-02T17:57:15.160589Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
@@ -7,10 +7,10 @@
   "stats": {
     "signals_total": 359,
     "with_ca": 87,
-    "list_posts_total": 3730,
-    "unique_cas": 1406,
-    "dedup_merged_posts": 2324,
-    "passed": 11,
+    "list_posts_total": 3727,
+    "unique_cas": 1404,
+    "dedup_merged_posts": 2323,
+    "passed": 12,
     "dropped_dev": 51,
     "dropped_old": 216,
     "dropped_no_time": 237,
@@ -19,7 +19,7 @@
     "pending_retry": 0,
     "verdict_cached": 712,
     "tags_refreshed": 20,
-    "dev_rechecked": 1,
+    "dev_rechecked": 0,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 0,
     "site_rechecked": 0,
@@ -29,10 +29,10 @@
     "pool_too_old_live": 12,
     "v9_rechecked": 2,
     "v9_ready": 0,
-    "v9_not_ready": 9,
+    "v9_not_ready": 8,
     "security_unknown": 0,
     "dropped_detail": {
-      "l2_suffix": 694,
+      "l2_suffix": 692,
       "no_pool": 235,
       "old": 216,
       "fake_website:solana.com": 1,
@@ -291,6 +291,52 @@
           "post_time": "2026-12-01T23:12:19Z",
           "text_clean": "$Norce 30k | | 0x528bd0520a3e568252653115df608058c6f6aaee | | 一个无需代码的交易代理，支持多种交易策略和模拟交易，Elysium 就是为这类技术而打造的",
           "tweet_url": "https://x.com/Loong998/status/2127903652560187562"
+        }
+      ]
+    },
+    {
+      "ca": "0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
+      "chain": "elysium",
+      "symbol": "CLOAK",
+      "dev_count": 1,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "2026-12-02T12:22:52.822623Z",
+      "smart_degen_count": 2,
+      "renowned_count": 1,
+      "ready_to_push": true,
+      "net_buy_count": 3,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-12-01T20:37:44.548502Z",
+      "pair_created_at": "2026-12-01T11:56:40Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-12-01T12:06:38Z",
+      "post_count": 3,
+      "unique_authors": 3,
+      "posts": [
+        {
+          "author": "kang1_wei",
+          "author_name": "kang1_wei",
+          "post_time": "2026-12-01T12:06:38Z",
+          "text_clean": "0x5ded55d1b995088658fd9cd7c4df7d7005a8d877 | | @CryptoTomYT 关注的平台终于发币了 含金量多高就不用我说了吧",
+          "tweet_url": "https://x.com/kang1_wei/status/2127736127465660762"
+        },
+        {
+          "author": "n37834743",
+          "author_name": "n37834743",
+          "post_time": "2026-12-01T12:08:31Z",
+          "text_clean": "0x5ded55d1b995088658fd9cd7c4df7d7005a8d877 | 天局",
+          "tweet_url": "https://x.com/n37834743/status/2127736599203266985"
+        },
+        {
+          "author": "Jtank4399",
+          "author_name": "Jtank4399",
+          "post_time": "2026-12-01T12:11:18Z",
+          "text_clean": "这也拿太太太多了吧 | 0x5ded55d1b995088658fd9cd7c4df7d7005a8d877 x.com/Jtank4399/status/2127737300390138017/photo/1",
+          "tweet_url": "https://x.com/Jtank4399/status/2127737300390138017"
         }
       ]
     },
