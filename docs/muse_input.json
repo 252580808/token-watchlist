@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 08:25:26",
+  "generated": "2026-12-02 08:28:16",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 08:24",
+      "time": "12-02 08:25",
       "author": "",
       "author_name": "",
-      "text": "Lf9ih lmr3od d zeb mat9d tholde hta 2min baghi trb7 f 1min poorgoat omadarhsh awld l9hba",
+      "text": "这是什么狗屁语言",
       "zh": ""
     },
     {
@@ -523,6 +523,44 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127921509825982518",
+      "ca": "",
+      "symbol": "nostalgicgareth",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 leanfun.online",
+      "source_url": "https://x.com/i/status/2127921509825982518",
+      "time": "12-02 08:23",
+      "author": "Nostalgicgareth",
+      "author_name": "nostalgicgareth",
+      "text": "made leanfun. (looks like og pumpfun) every launchpad says \"trust the curve.\" leanfun proves it. the bonding curve math is checked in lean 4, the same way toly checked percolator. 29 theorems, 0 sorry. launch from your own wallet. you sign, leanfun holds nothing. http://leanfun.online",
+      "zh": "制作了 leanfun。（看起来像原版 pumpfun）\n\n每个创业平台都说“相信曲线”。\n\nleanfun 证明了这一点。\n结合曲线的数学计算在精益 4 中进行检查，与 toly 检查渗滤器的方式相同。29 个定理，0 个错误。\n\n使用您自己的资金进行购买。\n你签字，LeanFun 没有任何权益。\n\nhttp://leanfun.online"
+    },
+    {
+      "key": "kw:2127917379158184348",
+      "ca": "",
+      "symbol": "leak",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad 高:buyback · 入口：官网 leak.me",
+      "source_url": "https://x.com/i/status/2127917379158184348",
+      "time": "12-02 08:06",
+      "author": "leakmealpha",
+      "author_name": "leak",
+      "text": "NEW PROJECT: @sentmarkets just went live. The Uniswap V4 launchpad on Elysium locks liquidity from block 1 and routes a 1% swap tax into $SENT buyback burns. 9 KOLs we track followed in the last 24h. Caught early on https://leak.me",
+      "zh": "新项目：@sentmarkets 已正式上线。基于 Elysium 平台的 Uniswap V4 启动平台从第一个区块开始锁定流动性，并将 1% 的掉期税用于 $SENT 回购销毁。过去 24 小时内，我们关注的 9 位关键意见领袖 (KOL) 都关注了该项目。\n\n早先在 https://leak.me 上发现了。"
+    },
     {
       "key": "kw:2127910597304168582",
       "ca": "",
