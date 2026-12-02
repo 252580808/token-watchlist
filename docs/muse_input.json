@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 08:40:24",
+  "generated": "2026-12-02 08:45:24",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -523,6 +523,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127924555104780634",
+      "ca": "",
+      "symbol": "链上达人",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:头矿 · 入口：官网 smartx.io",
+      "source_url": "https://x.com/i/status/2127924555104780634",
+      "time": "12-02 08:35",
+      "author": "wenxue600",
+      "author_name": "链上达人",
+      "text": "VAR空投终于来了，撸过的尽快去官网注册，2月27日关闭。 我的积分很大一部分来自头矿，即积分上线之前盲刷的部分，拿分效率是后面的N倍。不出意外，VAR是本年度回报率最高的项目。 自Var之后，凡是涉及交易类的项目，我的策略就是猛肝头矿，在积分上线之前尽可能多刷，因为头矿人少不卷，拿分效率往往最高。 接下来重点肝的头矿是币安系新晋宠儿 @SmartXTerminal ，已在App Store 和 Google Play 上线，面向所有人开放，积分计划尚未启动，妥妥的头矿。 SmartX支持的资产很全，包括Memecoin、主流币、代币化股票，大家可以根据自己的擅长开刷，坐等积分追溯：https://www.smartx.io/app?invite_code=wenxue600 如果你不想踏空，欢迎点击上述链接注册，公测期间手续费 5 折，之后永久 9 折。 跟其他项目一样，我这边拿到的返佣后续会全部返给大家，主打一个帮大家省钱🫡",
+      "zh": ""
+    },
     {
       "key": "kw:2127923301049946295",
       "ca": "",
