@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 13:35:32",
+  "generated": "2026-12-02 13:37:17",
   "ca_list": [
     {
       "key": "ca:0xfe01996ac68a3edca03156c6579b972865689e6d",
@@ -318,8 +318,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 130412,
-      "liq": 38835.29,
+      "mcap": 144584,
+      "liq": 41024.64,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2622,6 +2622,11 @@
       "score": 53,
       "verdict": "不碰",
       "comment": "等它先拿出能用的东西再说，不碰。"
+    },
+    "ca:8xnkcv6ougqkilzzlp2uccwev69kvgzcwbniadzdpths": {
+      "score": 64,
+      "verdict": "观察",
+      "comment": "拉升没底，只看不买。"
     }
   }
 }
