@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 09:25:25",
+  "generated": "2026-12-02 09:29:20",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 09:12",
+      "time": "12-02 09:27",
       "author": "",
       "author_name": "",
-      "text": "超过尘埃，他的2小时平均巴基斯坦持有时间现在结束了，我们现在发送safu哈哈",
+      "text": "他已经买进卖出两次了。癌症。可能直接在手续费中就还回去了",
       "zh": ""
     },
     {
@@ -395,7 +395,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 16706.91,
+      "liq": 16728.1,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2624,6 +2624,21 @@
       "score": 57,
       "verdict": "不碰",
       "comment": "Elysium 发射台 $SENT，玩法有新意、但信任底座是空的，不碰。"
+    },
+    "kw:2127930671620333655": {
+      "score": 55,
+      "verdict": "不碰",
+      "comment": "不碰——没有可等的增量。"
+    },
+    "kw:2127923301049946295": {
+      "score": 52,
+      "verdict": "不碰",
+      "comment": "等新催化或解锁明朗再看，现在不碰。"
+    },
+    "kw:2127924555104780634": {
+      "score": 38,
+      "verdict": "不碰",
+      "comment": "不碰：无币可买，跟单再好也与买币无关。"
     }
   }
 }
