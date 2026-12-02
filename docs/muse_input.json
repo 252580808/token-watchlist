@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 08:55:25",
+  "generated": "2026-12-02 08:59:15",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -40,10 +40,10 @@
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 08:30",
+      "time": "12-02 08:57",
       "author": "",
       "author_name": "",
-      "text": "停止破坏蜡烛，停止出售。有人在拉盘吗？也告诉他们。还有其他地方",
+      "text": "它是贝索斯",
       "zh": ""
     },
     {
@@ -395,7 +395,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 16738.42,
+      "liq": 16669.32,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2652,6 +2652,16 @@
       "score": 51,
       "verdict": "不碰",
       "comment": "新闻热度已过、里面没人托底——不碰。"
+    },
+    "kw:2127921509825982518": {
+      "score": 55,
+      "verdict": "不碰",
+      "comment": "leanfun 官币里已经没人了，不碰。"
+    },
+    "kw:2127917379158184348": {
+      "score": 57,
+      "verdict": "不碰",
+      "comment": "Elysium 发射台 $SENT，玩法有新意、但信任底座是空的，不碰。"
     }
   }
 }
