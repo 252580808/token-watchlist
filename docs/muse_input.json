@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 21:05:52",
+  "generated": "2026-12-02 21:10:30",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -112,7 +112,7 @@
       "mcap": 15608.159,
       "liq": 6856.8191,
       "price": 0.0,
-      "holders": 127,
+      "holders": 115,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/mewudi669/status/2128036722223313084",
