@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 17:15:36",
+  "generated": "2026-12-02 17:17:14",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -2471,9 +2471,9 @@
       "comment": "标的：无币可买——纯 Web2 影视资讯，不上板。"
     },
     "ca:0x21436b58f67724025a53c396f796dcd50c6d4f44": {
-      "score": 67,
+      "score": 69,
       "verdict": "观察",
-      "comment": "只看不买：跌势未止，等买盘回来再说。"
+      "comment": "只看不买：反弹没站稳，等买盘确认再说。"
     },
     "kw:2127533845465493955": {
       "score": 68,
@@ -3064,6 +3064,11 @@
       "score": 37,
       "verdict": "不碰",
       "comment": "纯新闻条目，不碰。"
+    },
+    "kw:2128054063379968261": {
+      "score": 42,
+      "verdict": "不碰",
+      "comment": "不碰：无币可买，也没有发币计划可等。"
     }
   }
 }
