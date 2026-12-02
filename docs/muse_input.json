@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 06:27:12",
+  "generated": "2026-12-03 06:29:12",
   "ca_list": [
     {
       "key": "ca:0xfdf87765b46902c509cb73dfa700ddd1f0cd4d6a",
@@ -2740,6 +2740,11 @@
       "score": 48,
       "verdict": "不碰",
       "comment": "不碰：产品和团队都是真的，但这是一个老入口、没有新东西可等。"
+    },
+    "ca:0xfdf87765b46902c509cb73dfa700ddd1f0cd4d6a": {
+      "score": 33,
+      "verdict": "不碰",
+      "comment": "不碰——1小时跌六成，已经崩了。"
     }
   }
 }
