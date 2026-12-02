@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 22:15:49",
+  "generated": "2026-12-02 22:20:44",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -52,7 +52,7 @@
       "symbol": "WRAPPED",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 49241.823,
+      "mcap": 40423.118,
       "liq": null,
       "price": null,
       "holders": null,
@@ -62,7 +62,7 @@
       "time": "12-02 20:22",
       "author": "",
       "author_name": "",
-      "text": "这做得很好，我喜欢这个",
+      "text": "早上还早，有些信心",
       "zh": ""
     },
     {
@@ -409,6 +409,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128131595068489977",
+      "ca": "",
+      "symbol": "Danny",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 montramarkets.xyz",
+      "source_url": "https://x.com/i/status/2128131595068489977",
+      "time": "12-02 22:18",
+      "author": "defiufo",
+      "author_name": "Danny",
+      "text": "made a 47 second explainer for @MontraXYZ , the launchpad on Elysium one transaction to launch. whole supply locked as liquidity in its own pool. no bonding curve, no migration. trades from block one. Start here - https://montramarkets.xyz/",
+      "zh": "为 Elysium 上的 Launchpad 项目 @MontraXYZ 制作了一个 47 秒的讲解视频。\n\n只需一笔交易即可启动。所有供应量锁定在独立的流动性池中。没有绑定曲线，没有迁移。交易从第一个区块开始。\n\n从这里开始 - https://montramarkets.xyz/"
+    },
     {
       "key": "kw:2128129335290896704",
       "ca": "",
