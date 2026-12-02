@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 18:25:25",
+  "generated": "2026-12-02 18:30:34",
   "ca_list": [
     {
       "key": "ca:0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
@@ -188,7 +188,7 @@
       "mcap": null,
       "liq": 9910.1975,
       "price": null,
-      "holders": 108,
+      "holders": 226,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Loong998/status/2127903652560187562",
