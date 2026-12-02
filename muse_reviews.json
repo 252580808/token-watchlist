@@ -12547,6 +12547,40 @@
       "analysis": "EVUUN，AI Agent 酒店预订 MCP（evuun.com），半个月（2026-11-15 已收录）。\n好的：产品是真的，官网可打开，Glama/SourceWeft 均已收录，8 个工具覆盖查房、比价、订房、取消；Finch 创始人 Gary Yang 实名，15 项 ERC 提案中 12 项已并入以太坊仓库，结算已上 Avalanche。\n问题：入口内容与之前一样，不是新东西；EVUUN 自身团队未核实。\n\nMuse短评：标的：没有币可买——无币、无发币计划，不碰。",
       "unverified": "EVUUN 自身团队身份未核实；Finch 是否有发币计划未核实（公开材料未提及）；酒店预订端到端可用性未实测。",
       "comment": "标的：没有币可买——无币、无发币计划，不碰。"
+    },
+    "ca:71cou7pbatvvgzngcdyn7cbmnem6juvovodpehmuc1qd": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "纯Meme"
+      ],
+      "date": "2026-12-02",
+      "items": [
+        {
+          "name": "安全",
+          "score": 20,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 10,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 5,
+          "max": 30
+        },
+        {
+          "name": "叙事",
+          "score": 5,
+          "max": 15
+        }
+      ],
+      "analysis": "GTECH INNOVATION，Solana 链 RugRiot 发射，2026-12-02 15:03 上线，三天以内。\n合约干净：增发、冻结权限已撤销，链上无转账税。\n1h 成交 $25.73，5m 零交易，价格 1h 跌 13.12%。\n庄家行为：未发现——回购与集中买入均未见证据，净买入未核实。\n团队、官网、产品均未核实。\n\nMuse短评：不碰——买盘已死，只剩一条喊单推文撑场面。",
+      "comment": "不碰——买盘已死，只剩一条喊单推文撑场面。",
+      "unverified": "官网未核实：Dexscreener 无官网/社交链接，代币元数据 URI 仅为 RugRiot 扫描接口，非项目官网；LP 锁定/销毁未核实；前十持仓、DEV 持仓、早期买家留存未核实；团队是否实名未核实；RugCheck 报告生成失败、GoPlus 系统错误。"
     }
   }
 }
