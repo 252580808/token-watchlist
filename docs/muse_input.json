@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 05:51:10",
+  "generated": "2026-12-03 05:55:24",
   "ca_list": [
     {
       "key": "ca:0x23a3141de742a54a397a0cac3083bd2c8f437735",
@@ -66,63 +66,6 @@
       "zh": ""
     },
     {
-      "key": "ca:0x5fefaff1b2a120097628dc26d54aaece750d0581",
-      "ca": "0x5fefaff1b2a120097628dc26d54aaece750d0581",
-      "symbol": "LOUPR",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x5fefaff1b2a120097628dc26d54aaece750d0581",
-      "mcap": 6226.563299999993,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · LucidityFNF",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "LucidityFNF",
-      "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x4d6013fbb6ec1bbac465ebcd9fbabece8be0daca",
-      "ca": "0x4d6013fbb6ec1bbac465ebcd9fbabece8be0daca",
-      "symbol": "EPEG",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x4d6013fbb6ec1bbac465ebcd9fbabece8be0daca",
-      "mcap": 51137.3326,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · Exclusive",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "Exclusive",
-      "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
-      "ca": "7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
-      "symbol": "WRAPPED",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 47437.843,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "加仓 @",
-      "source_url": "",
-      "time": "12-02 21:06",
-      "author": "",
-      "author_name": "",
-      "text": "适合战壕的好工具",
-      "zh": ""
-    },
-    {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
       "ca": "29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
       "symbol": "VAMP",
@@ -138,7 +81,26 @@
       "time": "12-02 20:37",
       "author": "",
       "author_name": "",
-      "text": "所以很简单。你购买$VAMP，就会自动收到其他Vamps的代币。如果你购买那些Vamps代币，就会导致$VAMP被购买并销毁。",
+      "text": "所以很简单。你购买$VAMP，就会自动收到其他Vamps的代币。如果你购买那些Vamps代币，会导致$VAMP被购买并销毁。",
+      "zh": ""
+    },
+    {
+      "key": "ca:7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
+      "ca": "7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
+      "symbol": "WRAPPED",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+      "mcap": 47437.843,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 20:22",
+      "author": "",
+      "author_name": "",
+      "text": "适合战壕的好工具",
       "zh": ""
     },
     {
@@ -166,7 +128,7 @@
       "symbol": "ILAUNCH",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM",
-      "mcap": 39297.638,
+      "mcap": 37139.168,
       "liq": null,
       "price": null,
       "holders": null,
@@ -176,7 +138,7 @@
       "time": "12-02 18:51",
       "author": "",
       "author_name": "",
-      "text": "想象一下普通人直接从他们的Apple Pay钱包启动",
+      "text": "被告知技术园区没有自我测试",
       "zh": ""
     },
     {
@@ -223,7 +185,7 @@
       "symbol": "POD",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
-      "mcap": 11574.949637569964,
+      "mcap": 11629.095417965056,
       "liq": null,
       "price": null,
       "holders": null,
@@ -252,7 +214,7 @@
       "time": "12-02 15:12",
       "author": "",
       "author_name": "",
-      "text": "嘶！Genny技术，山羊开发者，还有ddd在$rugriot上发布了？我正在模仿中！！",
+      "text": "嘿咻！Genny tech、山羊开发者和ddd在$rugriot上发布了？我要加入进来了！！",
       "zh": ""
     },
     {
@@ -280,7 +242,7 @@
       "symbol": "RBTQ",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xfe01996ac68a3edca03156c6579b972865689e6d",
-      "mcap": 9354.89099999999,
+      "mcap": 9533.53479999999,
       "liq": null,
       "price": null,
       "holders": null,
@@ -294,12 +256,31 @@
       "zh": ""
     },
     {
+      "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
+      "ca": "0xbb91a61e741ffc1c34fc89cda423df4803064a48",
+      "symbol": "KORE",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0xbb91a61e741ffc1c34fc89cda423df4803064a48",
+      "mcap": 43704.82599999996,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · GDC",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "GDC",
+      "text": "",
+      "zh": ""
+    },
+    {
       "key": "ca:0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
       "ca": "0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
       "symbol": "LQDM",
       "chain": "eth",
       "gmgn": "https://gmgn.ai/eth/token/0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
-      "mcap": 189302390.34,
+      "mcap": 176532379.8,
       "liq": null,
       "price": null,
       "holders": null,
@@ -313,22 +294,22 @@
       "zh": ""
     },
     {
-      "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
-      "ca": "ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
-      "symbol": "AI",
+      "key": "ca:cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
+      "ca": "cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp",
+      "symbol": "BUFFETT",
       "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 203679.0,
+      "gmgn": "https://gmgn.ai/sol/token/CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp",
+      "mcap": 99267.76,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
-      "source": "加仓 @",
+      "source": "喊单 @",
       "source_url": "",
-      "time": "12-02 05:59",
+      "time": "12-02 07:22",
       "author": "",
       "author_name": "",
-      "text": "这里看起来不错",
+      "text": "will run",
       "zh": ""
     }
   ],
@@ -676,25 +657,6 @@
       "zh": "我在为 Beacon 开发新功能时，它检测到我的编码代理正在从我的 Secret Manager 中提取凭据并读取生产数据。\n\n我从未要求它这样做过。\n\nBeacon 会自动生成防护措施，以防止再次发生同样的错误。\nhttps://beacon.sh/blog/introducing-self-improving-security-in-beacon"
     },
     {
-      "key": "kw:2128150775910023415",
-      "ca": "",
-      "symbol": "Justin D'Souza",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:agent 高:agent · 入口：GitHub asymptote-labs/agent-beacon",
-      "source_url": "https://x.com/i/status/2128150775910023415",
-      "time": "12-02 23:34",
-      "author": "jqdsouza",
-      "author_name": "Justin D'Souza",
-      "text": "Introducing self-improving security in Beacon. The scariest thing your coding agent does might be something you gave it permission to do. Like copying production data to a laptop while debugging 💀 Are we really going to write a security rule for every way this can go wrong? Beacon is open-source memory for Claude Code, Codex, and 20+ coding agents. Beacon learns from risky agent behavior and turns those findings into guardrails that can prevent the same mistake across different agents. Black October was the wake up call. Just like we stopped writing code by hand in 2026, next year we’ll stop writing security rules too. The teams learning from close calls today will have a head start when the next wave hits. We believe every developer should have access to self-improving security. That’s why we’re building Beacon in the open. Try Beacon for free and star the repo ⭐️ https://github.com/Asymptote-Labs/agent-beacon",
-      "zh": "在 Beacon 中引入自我改进的安全机制。\n\n你的编程代理所做的最可怕的事情，可能正是你允许它做的事情。\n\n就像调试时把生产数据复制到笔记本电脑上一样💀\n\n难道我们真的要为每一种可能出错的情况都制定一条安全规则吗？\n\nBeacon 是 Claude Code、Codex 和 20 多个编码代理的开源内存。\n\nBeacon 从冒险代理的行为中学习，并将这些发现转化为护栏，以防止不同代理犯同样的错误。\n\n黑色十月是一记警钟。\n\n就像我们将在 2026 年停止手工编写代码一样，明年我们也将停止编写安全规则。\n\n那些从今天的险境中吸取教训的队伍，将在下一波浪潮来袭时占据先机。\n\n我们认为每个开发者都应该有机会使用可自我改进的安全机制。这就是我们以开源方式构建 Beacon 的原因。\n\n免费试用 Beacon 并给代码仓库点赞 ⭐️\nhttps://github.com/Asymptote-Labs/agent-beacon"
-    },
-    {
       "key": "kw:tg88184",
       "ca": "",
       "symbol": "全链 战士",
@@ -813,7 +775,7 @@
     "ca:0x49c08c6bb912f512a467a2973fb93cb2c91436de": {
       "score": 62,
       "verdict": "观察",
-      "comment": "观察：涨了一波又跌回来、没人托底——只看不追，等短窗口转正再说。"
+      "comment": "观察：5m 刚转正但 1h 还在流出，没人托底，只看不追。"
     },
     "kw:2126985848805884114": {
       "score": 48,
@@ -2156,9 +2118,9 @@
       "comment": "标的：无币可买；玩法：界面有了，生态还没跑起来。"
     },
     "kw:2127837669929488586": {
-      "score": 67,
+      "score": 63,
       "verdict": "观察",
-      "comment": "只看不买：等有人真的接进来再说。"
+      "comment": "只看不买——新东西没人用之前，都是纸面玩法。"
     },
     "ca:0x40fb0b9c9cbbaca302c7a21506257a0ff7be8748": {
       "score": 59,
@@ -2193,7 +2155,7 @@
     "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj": {
       "score": 69,
       "verdict": "观察",
-      "comment": "观察：刚有人回来抢货，但没人托底，追高不如等回踩。"
+      "comment": "观察：早期基本出清，没人托底，只看不追。"
     },
     "kw:2127867168104775698": {
       "score": 54,
@@ -2739,6 +2701,11 @@
       "score": 30,
       "verdict": "不碰",
       "comment": "标的：没有币可买，不碰——大厂产品新闻不是新玩法。"
+    },
+    "ca:0x23a3141de742a54a397a0cac3083bd2c8f437735": {
+      "score": 42,
+      "verdict": "不碰",
+      "comment": "不碰：量已经死了，试点刚上线还没人用——现在买就是接上线那波的盘。"
     }
   }
 }
