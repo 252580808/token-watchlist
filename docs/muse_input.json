@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-03 06:01:06",
+  "generated": "2026-12-03 06:11:12",
   "ca_list": [
+    {
+      "key": "ca:0xa9a559460e136bc46a441f4a9f417a18b4a04fa6",
+      "ca": "0xa9a559460e136bc46a441f4a9f417a18b4a04fa6",
+      "symbol": "PIRA",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0xa9a559460e136bc46a441f4a9f417a18b4a04fa6",
+      "mcap": 29386.023677233818,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · KABAL",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "KABAL",
+      "text": "",
+      "zh": ""
+    },
     {
       "key": "ca:0x23a3141de742a54a397a0cac3083bd2c8f437735",
       "ca": "0x23a3141de742a54a397a0cac3083bd2c8f437735",
@@ -44,6 +63,25 @@
       "author": "NiaoShen988",
       "author_name": "",
       "text": "一个专为 AI Agent 在 Robinhood Chain 上构建的私密任务市场。任务在你的浏览器中保持加密，在 Intel TDX 安全区内进行验证，并且只有在交付证明时才会以 USDG 释放支付。隐私、验证和信任内置于每一笔交易中。 | | 0x23a3141de742a54a397a0cac3083bd2c8f437735",
+      "zh": ""
+    },
+    {
+      "key": "ca:leankagr1udvu4u8nqpcncewkgzzqvjpnbksyx4gbvf",
+      "ca": "leankagr1udvu4u8nqpcncewkgzzqvjpnbksyx4gbvf",
+      "symbol": "LEAN",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf",
+      "mcap": 31903.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-03 05:09",
+      "author": "",
+      "author_name": "",
+      "text": "LEAN是Lean SVM的原生代币，一个基于L1的量子后协议，其核心规则是用Lean 4编写和证明的。",
       "zh": ""
     },
     {
@@ -148,9 +186,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
       "mcap": 35938.387,
-      "liq": 3335.7186,
+      "liq": 2941.616,
       "price": 0.0,
-      "holders": 91,
+      "holders": 90,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Jtank4399/status/2128010714111778833",
