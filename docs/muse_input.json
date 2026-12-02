@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-03 01:04:13",
+  "generated": "2026-12-03 01:14:14",
   "ca_list": [
+    {
+      "key": "ca:7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
+      "ca": "7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
+      "symbol": "WRAPPED",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+      "mcap": 47437.843,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "加仓 @",
+      "source_url": "",
+      "time": "12-02 21:06",
+      "author": "",
+      "author_name": "",
+      "text": "适合战壕的好工具",
+      "zh": ""
+    },
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
       "ca": "29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -44,25 +63,6 @@
       "author": "",
       "author_name": "",
       "text": "所以很简单。你购买$VAMP，就会自动收到其他Vamps的代币。如果你购买那些Vamps代币，就会导致$VAMP被购买并销毁。",
-      "zh": ""
-    },
-    {
-      "key": "ca:7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
-      "ca": "7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
-      "symbol": "WRAPPED",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 32851.066,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-02 20:22",
-      "author": "",
-      "author_name": "",
-      "text": "这揭示了大量有趣的信息 🤔 可能比当前用途更重要",
       "zh": ""
     },
     {
@@ -91,9 +91,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
       "mcap": 35938.387,
-      "liq": 5064.7715,
+      "liq": 4803.6998,
       "price": 0.0,
-      "holders": 110,
+      "holders": 106,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Jtank4399/status/2128010714111778833",
@@ -299,7 +299,7 @@
       "symbol": "AI",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 108078.28813869775,
+      "mcap": 97589.56210880124,
       "liq": null,
       "price": null,
       "holders": null,
@@ -309,7 +309,7 @@
       "time": "12-02 03:59",
       "author": "",
       "author_name": "",
-      "text": "第一天我们就已经建立了一个社区，到目前为止我们已经守住了地板并庆祝了我们的新Inu。新Inu在区块中还有不少藏在袖子里的花招。",
+      "text": "石头股再次飙升，亚马逊新AI芯片，AI亚马逊Inu的入场时机正在倒计时",
       "zh": ""
     },
     {
@@ -337,8 +337,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 100956,
-      "liq": 33561.91,
+      "mcap": 106695,
+      "liq": 34670.55,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -371,6 +371,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128171355812061372",
+      "ca": "",
+      "symbol": "nostalgicgareth",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 zecpac.wtf",
+      "source_url": "https://x.com/i/status/2128171355812061372",
+      "time": "12-03 00:56",
+      "author": "Nostalgicgareth",
+      "author_name": "nostalgicgareth",
+      "text": "I created an anonomyous launchpad that lets u claim fees from the anon dev wallet, sell the anon dev wallet dev buy as well as send all sol back to your main wallet - privately THERE IS ALSO A PRIVATE AI CHATBOT ON WEB THAT HELPS U WITH WHATEVER U NEED (shade) zecpad is live. you can make a coin on PumpFun. connect your wallet. type a name and a ticker. add a picture. pay with sol. a new wallet makes the coin. your wallet only pays. anonymous launches. http://zecpac.wtf",
+      "zh": "我创建了一个匿名启动平台，允许你从匿名开发者钱包中领取手续费、出售匿名开发者钱包中的代币（开发者购买），以及将所有代币私下发送回你的主钱包。\n\n网上还有一个私人人工智能聊天机器人，可以帮助你解决任何你需要的问题（讽刺）。\n\nzecpad 已上线。\n\n你可以在 PumpFun 上赚钱。\n\n连接您的钱包。\n输入名称和股票代码。\n添加图片。\n用sol支付。\n\n一个新钱包就能创造硬币。\n你的钱包才会付款。\n匿名发布。\n\nhttp://zecpac.wtf"
+    },
     {
       "key": "kw:2128166300950446580",
       "ca": "",
