@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-02 11:05:26",
+  "generated": "2026-12-02 11:10:24",
   "ca_list": [
+    {
+      "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
+      "ca": "0xbb91a61e741ffc1c34fc89cda423df4803064a48",
+      "symbol": "KORE",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0xbb91a61e741ffc1c34fc89cda423df4803064a48",
+      "mcap": 43704.82599999996,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · GDC",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "GDC",
+      "text": "",
+      "zh": ""
+    },
     {
       "key": "ca:0x528bd0520a3e568252653115df608058c6f6aaee",
       "ca": "0x528bd0520a3e568252653115df608058c6f6aaee",
