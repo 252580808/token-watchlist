@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 11:35:25",
+  "generated": "2026-12-02 11:39:14",
   "ca_list": [
     {
       "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
@@ -167,7 +167,7 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 21360.51,
+      "liq": 22021.0372,
       "price": null,
       "holders": 390,
       "dev_count": 1,
@@ -2668,6 +2668,11 @@
       "score": 48,
       "verdict": "不碰",
       "comment": "不碰：产品是真的，但 1h 跌 17%——买盘断了。"
+    },
+    "ca:0x62da71e8e2bd84dc718bdf570f56e077fbb9c502": {
+      "score": 49,
+      "verdict": "不碰",
+      "comment": "不碰——早期买家 87% 已清仓。"
     }
   }
 }
