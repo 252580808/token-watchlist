@@ -25,8 +25,27 @@
       }
     }
   },
-  "generated": "2026-12-02 20:40:29",
+  "generated": "2026-12-02 20:46:26",
   "ca_list": [
+    {
+      "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
+      "ca": "29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
+      "symbol": "VAMP",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp",
+      "mcap": 52588.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 20:37",
+      "author": "",
+      "author_name": "",
+      "text": "下一个跑者将在raydium上",
+      "zh": ""
+    },
     {
       "key": "ca:0xfbb412467908c23225aced56c1b31fb4b9971c29",
       "ca": "0xfbb412467908c23225aced56c1b31fb4b9971c29",
@@ -435,14 +454,14 @@
       "mcap": null,
       "liq": 6111.8528,
       "price": null,
-      "holders": 178,
+      "holders": 166,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/zhongzhish58733/status/2128065225438175336",
+      "source_url": "https://x.com/zhongzhish58733/status/2128092916648460367",
       "time": "12-01 21:44",
       "author": "zhongzhish58733",
       "author_name": "",
-      "text": "0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 现在的我你爱答不理，以后的我你高攀不起。 | | 不管行情冷热，项目上线以来，dev 一直在做事，一直在回购锁仓，是真的想在新链做出点名堂。 | | 目前 22k，绝对的价值洼地。",
+      "text": "@52Hz_eth 好吧 给你，52 老师 | | 0x9275fb896b67f30c9467d7c76ec5f080253f481a",
       "zh": ""
     },
     {
@@ -2058,9 +2077,9 @@
       "comment": "标的：不碰——官网是空壳、同名币多个分不清，买无可买。"
     },
     "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj": {
-      "score": 61,
+      "score": 68,
       "verdict": "观察",
-      "comment": "观察：只看不买，等净买入和聪明钱重新进场再说。"
+      "comment": "观察：只看不买，等买盘持续再说。"
     },
     "kw:2127867168104775698": {
       "score": 54,
