@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 00:48:16",
+  "generated": "2026-12-03 00:54:18",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -375,8 +375,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 105913,
-      "liq": 34626.62,
+      "mcap": 100956,
+      "liq": 33561.91,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2601,6 +2601,11 @@
       "score": 43,
       "verdict": "不碰",
       "comment": "不碰——个人主页，没有可买的东西。"
+    },
+    "kw:2128166300950446580": {
+      "score": 62,
+      "verdict": "观察",
+      "comment": "项目是真东西、币里已经没人了，只看不买。"
     }
   }
 }
