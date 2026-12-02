@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 08:45:24",
+  "generated": "2026-12-02 08:50:23",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -91,9 +91,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xdc29cb6697ed292891dad7658b875c42dbee216b",
       "mcap": null,
-      "liq": 7727.3426,
+      "liq": 8342.1708,
       "price": null,
-      "holders": 138,
+      "holders": 139,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Aaron0x666/status/2127825495970685378",
@@ -167,9 +167,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 20132.3583,
+      "liq": 22736.9929,
       "price": null,
-      "holders": 398,
+      "holders": 399,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
