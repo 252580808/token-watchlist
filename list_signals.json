@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-02T09:14:56.909438Z",
+  "generated_at": "2026-12-02T09:24:33.569152Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
   "stats_note": "signals_total/with_ca 来自主库 signals(只存命中规则的推文)；list_posts_total/unique_cas 来自独立新库(全量带CA推文)，两者口径不同。筛选层按 CA 去重：dedup_merged_posts 是被合并的重复帖子数，原始帖子全保留在 posts 供计票。verdict_cached=本轮照抄历史结论、零接口请求的 CA 数；pending_retry=网络/接口异常、下轮会继续查的 CA 数；tags_refreshed=本轮刷新了聪明钱/KOL 活数的入选币数；dev_rechecked=本轮复查了 dev 的入选币数；dev_recheck_blocked=本轮因 dev 涨过 3 新被屏蔽的币数；dev_blocked_live=当前处于屏蔽状态(dev_blocked=true)的币数。池龄与首筛结论记一次不复查，dev 会定期复查(涨过 3 就屏蔽)，入选币会一直保留到 7 天推文窗口把它滚出去",
   "stats": {
-    "signals_total": 461,
+    "signals_total": 459,
     "with_ca": 110,
-    "list_posts_total": 3877,
-    "unique_cas": 1468,
-    "dedup_merged_posts": 2409,
-    "passed": 16,
+    "list_posts_total": 3872,
+    "unique_cas": 1467,
+    "dedup_merged_posts": 2405,
+    "passed": 17,
     "dropped_dev": 51,
     "dropped_old": 220,
     "dropped_no_time": 261,
@@ -19,7 +19,7 @@
     "pending_retry": 0,
     "verdict_cached": 741,
     "tags_refreshed": 20,
-    "dev_rechecked": 3,
+    "dev_rechecked": 0,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 0,
     "site_rechecked": 0,
@@ -27,16 +27,16 @@
     "site_blocked_live": 5,
     "dead_blocked_live": 90,
     "pool_too_old_live": 14,
-    "v9_rechecked": 4,
-    "v9_ready": 0,
-    "v9_not_ready": 10,
+    "v9_rechecked": 6,
+    "v9_ready": 1,
+    "v9_not_ready": 9,
     "security_unknown": 0,
     "dropped_detail": {
-      "l2_suffix": 727,
       "dev_blacklist": 16,
       "old": 220,
       "dev_over": 51,
       "no_pool": 259,
+      "l2_suffix": 726,
       "fake_website:solana.com": 1,
       "holders_low": 37,
       "mcap_liq_high": 10,
@@ -171,6 +171,87 @@
           "post_time": "2026-12-02T07:24:45Z",
           "text_clean": "Elysium集体回撤，这时候挑一些还在干活的少买点赌倍数。 | | 一个0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 一个 | 0x9c747113a7cfd9d2661edee78a026a05e562c0c5 | | 我觉得技术上都没问题，DEV也都没挂VPN | | 新链马上要主网升级，会有一波的。特别是AITEKS，一直在贴主网升级的叙事，刚出的功能也不错。",
           "tweet_url": "https://x.com/ha_li60704/status/2128027577298407872"
+        }
+      ]
+    },
+    {
+      "ca": "0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
+      "chain": "elysium",
+      "symbol": "ORDO",
+      "dev_count": 1,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "",
+      "smart_degen_count": 3,
+      "renowned_count": 1,
+      "ready_to_push": true,
+      "net_buy_count": 4,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-12-02T09:23:50.209708Z",
+      "pair_created_at": "2026-12-02T00:08:08Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-12-02T00:15:36Z",
+      "post_count": 8,
+      "unique_authors": 2,
+      "posts": [
+        {
+          "author": "mewudi669",
+          "author_name": "mewudi669",
+          "post_time": "2026-12-02T00:15:36Z",
+          "text_clean": "0x5f3830aedfbfeb383057bb87c830ae6ab46927e9 | | Ordo 是 Elysium（由 Kinetiq 构建的 HYPE L2）上的流动性协议，现已在主网上线，可通过 t.co/L4fpZM8Mmm 访问。在传统的去中心化交易所（DEX）中，流动性集中在资金池内，交易沿特定曲线执行；这意味着大额交易会面临更差的成交价格，且流动性仅限于在该特定资金池内进行交易的用户。Ordo 则将 Elysium 的流动性引入 Hyperliquid 原生的 HYPE 订单簿中。作为 Hyperliquid 的核心引擎，HyperCore 拥有加密货币领域中最深、最活跃的订单簿之一。流动性提供者只需将 HYPE 或 USDC 存入 Elysium 上的 Ordo 金库，并设定提供流动性的价格区间——这与“集中流动性”DEX 的机制类似。Ordo 会将这些区间转化为真实的买单和卖单，挂在 HYPE 订单簿上；Hyperliquid 的交易者可以直接与这些订单成交，获得真实的市场价格，且无需承担曲线滑点。这就是所谓的“在 HyperCore 上实现流动性编程”——这正是 Elysium 团队构建该链的初衷，而 Ordo 现已成为实现这一愿景的实际产品。 | | 这些订单由“质押求解器”（bonded solvers）负责管理。参与者需在链上存入一笔保证金（bond）；若其报价超出了流动性提供者设定的价格区间，保证金将被扣除（即遭受“罚没”）。每分钟，一组独立的验证者（attesters）会对金库的总价值进行链上签名确认；因此，任何人都可以自行验证金库的实际持有资产，而无需盲目信任仪表盘上的数据。流动性提供者可随时调整价格区间或提取资金。所有信息均可在 t.co/L4fpZM8Mmm 上公开查看，包括 HYPE 订单簿上的实时挂单情况、Hyperliquid 交易者的成交记录、网络活动，以及每一份链上验证记录（每份记录均附有区块链浏览器链接）。在上线初期，Ordo 金库的累计交易额已超过 2.3 万美元，总资产规模约为 2400 美元（其中约 2100 美元作为深度挂单活跃在 Hyperliquid 上），并已完成了 134 次链上验证。Ordo 是 Elysium 的基础设施：它让链上的流动性能够直接存在于交易发生的地方，而无需等待交易者去寻找新的资金池。",
+          "tweet_url": "https://x.com/mewudi669/status/2127919575887130979"
+        },
+        {
+          "author": "Jtank4399",
+          "author_name": "Jtank4399",
+          "post_time": "2026-12-02T00:38:00Z",
+          "text_clean": "早晨第一单 | 看看能到多少 | 0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
+          "tweet_url": "https://x.com/Jtank4399/status/2127925214260744381"
+        },
+        {
+          "author": "Jtank4399",
+          "author_name": "Jtank4399",
+          "post_time": "2026-12-02T00:49:33Z",
+          "text_clean": "Ordo 是 Elysium（由 Kinetiq 构建的 HYPE L2）上的流动性协议，现已在主网上线，可通过 ordo.money 访问。在传统的去中心化交易所（DEX）中，流动性集中在资金池内，交易沿特定曲线执行。 | 0x5f3830aedfbfeb383057bb87c830ae6ab46927e9 x.com/Jtank4399/status/2127928121169179059/photo/1",
+          "tweet_url": "https://x.com/Jtank4399/status/2127928121169179059"
+        },
+        {
+          "author": "mewudi669",
+          "author_name": "mewudi669",
+          "post_time": "2026-12-02T01:03:41Z",
+          "text_clean": "0x5f3830aedfbfeb383057bb87c830ae6ab46927e9 | | 目前看到的 内盘里面最好的 预编译产品了 | | 网站上 大概锁了2-3ku的样子 牛逼dev | | 预编译是整个 @Enter_Elysium 目前最需要的叙事",
+          "tweet_url": "https://x.com/mewudi669/status/2127931676190003710"
+        },
+        {
+          "author": "Jtank4399",
+          "author_name": "Jtank4399",
+          "post_time": "2026-12-02T01:09:43Z",
+          "text_clean": "0x5f3830aedfbfeb383057bb87c830ae6ab46927e9 | 今天最好的叙事 锁了大概3KU筹码，说明dev有格局，真要做事情。",
+          "tweet_url": "https://x.com/Jtank4399/status/2127933195123565014"
+        },
+        {
+          "author": "mewudi669",
+          "author_name": "mewudi669",
+          "post_time": "2026-12-02T02:07:59Z",
+          "text_clean": "0x5f3830aedfbfeb383057bb87c830ae6ab46927e9 | | “订单簿原生流动性”协议. @Enter_Elysium | | 网站正在被人使用 网站数据在增长 | | Ordo做的是： | | LP在Elysium上存入HYPE或USDC，选一个价格区间（类似集中流动性）。 | | Bonded solvers（质押保证金的做市者/求解器）把这些区间实时转成HyperCore（Hyperliquid核心订单簿）上的真实挂单（ladder of resting orders）。 | | 交易者直接在HYPE/USDC订单簿上吃这些单，没有曲线滑点，深度就在真正有成交量的地方。 | | 每分钟有独立attesters做链上NAV attestation（2/3签名），报价超出区间会被slash。 | | Ordo是Elysium和HyperCore之间的“流动性桥梁”",
+          "tweet_url": "https://x.com/mewudi669/status/2127947857072378186"
+        },
+        {
+          "author": "mewudi669",
+          "author_name": "mewudi669",
+          "post_time": "2026-12-02T07:44:19Z",
+          "text_clean": "0x5f3830aedfbfeb383057bb87c830ae6ab46927e9 | | 被严重低估的产品 预编译是整个 @Enter_Elysium 最大的叙事 | | 跟预编译有关的 起码都是迁移 这个网站的数据 还在刷新 | | 是有活人在用的 晚上起码能射的 | | 项目： | Elysium 链上可编程的订单簿原生流动性（book native liquidity），通过 bonded solvers 将 LP ranges 转化为 HyperCore 真实深度.",
+          "tweet_url": "https://x.com/mewudi669/status/2128032500488569029"
+        },
+        {
+          "author": "mewudi669",
+          "author_name": "mewudi669",
+          "post_time": "2026-12-02T08:01:06Z",
+          "text_clean": "0x5f3830aedfbfeb383057bb87c830ae6ab46927e9 | | 包飞的 | | 高性能链 @Enter_Elysium 与预编译 产品 就是 @Enter_Elysium @MontraXYZ 最大的叙事 | | 无论龙头还是内盘个币 都会飞的 | | 这波回调 @Enter_Elysium 要是接住了 | | 年底就全是 @Enter_Elysium 的天下了",
+          "tweet_url": "https://x.com/mewudi669/status/2128036722223313084"
         }
       ]
     },
