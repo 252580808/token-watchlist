@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T05:11:08.349252Z",
+  "generated_at": "2026-12-02T05:23:01.297096Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
     "posts_total": 357,
-    "blocked": 48,
-    "no_entry": 291,
-    "events": 14,
+    "blocked": 56,
+    "no_entry": 285,
+    "events": 12,
     "merged_posts": 4,
     "terms_failed": 0,
     "today_events": 1,
@@ -57,41 +57,6 @@
           "text": "jose慢慢悠悠拉到1m了，啥时候拉拉前几个币啊 @onepumpcc canton链上的第一个meme发射台 @onepumpcc | 前三个 | onecat | onebot | npcc | 现在位置都很低，彩票，dyor | www.oneswap.cc/w/T2GWHZ5K x.com/c423855046/status/2121044444149694913/photo/1",
           "url": "https://x.com/c423855046/status/2127810000991227920",
           "post_time": "2026-12-01T17:00:11+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "domain:openrouter.ai",
-      "identity": "domain:openrouter.ai",
-      "identity_type": "domain_bare",
-      "first_seen_at": "2026-12-01T15:53:00Z",
-      "last_seen_at": "2026-12-01T15:53:00Z",
-      "window_bucket": 83154,
-      "post_count": 1,
-      "representative_text": "在 OpenRouter 上面，昨天开发者花在 Google 模型上的钱，第一次超过了 Anthropic，这是 2026 年第一次出现这个顺序。而且 Google 还是那天平台上总花费最高的模型厂商。 | | OpenRouter 呢，就是开发者按 token 数量去付费调用 API 的地方，所以说钱流向哪家，那家就拿到了更多的生产流量。 | | Gemini 4 Neon 的价格表是这样的：Google AI Studio 那边，一级是输入每百万 token 1.50 美元，输出 7.50 美元；Vertex 那边是 3 美元和 15 美元。同一个模型还有另外两档，分别是 3.30 美元和",
-      "keywords": "[\"高:platform token\"]",
-      "tweet_url": "https://x.com/rwayne/status/2127793092682002635",
-      "author": "rwayne",
-      "author_name": "Roland.W",
-      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
-      "list_id": "1887729607585173782",
-      "list_short": "3782",
-      "sig_level": "3",
-      "ent_level": "none",
-      "reason": "命中关键词或条件词，无入口",
-      "kw_strong": "[]",
-      "kw_weak": "[]",
-      "kw_entry": "[]",
-      "followers": 63237,
-      "blue_verified": true,
-      "listed_count": 340,
-      "reg_at": "Fri Jun 02 21:13:29 +0000 2023",
-      "views": "60",
-      "samples": [
-        {
-          "text": "在 OpenRouter 上面，昨天开发者花在 Google 模型上的钱，第一次超过了 Anthropic，这是 2026 年第一次出现这个顺序。而且 Google 还是那天平台上总花费最高的模型厂商。 | | OpenRouter 呢，就是开发者按 token 数量去付费调用 API 的地方，所以说钱流向哪家，那家就拿到了更多的生产流量。 | | Gemini 4 Neon 的价格表是这样的：G",
-          "url": "https://x.com/rwayne/status/2127793092682002635",
-          "post_time": "2026-12-01T15:53:00+00:00"
         }
       ]
     },
@@ -377,41 +342,6 @@
           "text": "昨天发了这篇文章之后，发现大家都深有感触。我简单说说我之前经历过前两轮的心态吧： | | （1）2018年熊 | 那时候，我刚入圈，还基本是小白阶段，手里也没钱，也没有仓位，信息还比较闭塞，只知道大佬们在争吵，BTC要被分叉干死了，BCH BSV才是真的BTC，其实心态还好。 | | （2）2022年熊 | 这个时候，可以说是我全仓度过的第一个熊市，那时候defi兴起，sushi pancake ",
           "url": "https://x.com/MengLayer/status/2125774200468386189",
           "post_time": "2026-11-26T02:10:39+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "domain:openclaw.ai",
-      "identity": "domain:openclaw.ai",
-      "identity_type": "domain_bare",
-      "first_seen_at": "2026-11-25T18:51:31Z",
-      "last_seen_at": "2026-11-25T18:51:31Z",
-      "window_bucket": 83131,
-      "post_count": 1,
-      "representative_text": "openclaw founder hates crypto, but the launch of openclaw kicked off the creativity of many technologists who then went on to adopt tokens created on @bankrbot proving that fair launched tokens provide a new, viable early funding mechanism for ai agents, solo founders and small teams in the age of a",
-      "keywords": "[\"高:fair launch\"]",
-      "tweet_url": "https://x.com/0xDeployer/status/2125663689781195172",
-      "author": "0xDeployer",
-      "author_name": "deployer",
-      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
-      "list_id": "1887729607585173782",
-      "list_short": "3782",
-      "sig_level": "3",
-      "ent_level": "none",
-      "reason": "命中关键词或条件词，无入口",
-      "kw_strong": "[]",
-      "kw_weak": "[]",
-      "kw_entry": "[]",
-      "followers": 59474,
-      "blue_verified": true,
-      "listed_count": 688,
-      "reg_at": "Sun Jul 11 00:39:26 +0000 2021",
-      "views": "875",
-      "samples": [
-        {
-          "text": "openclaw founder hates crypto, but the launch of openclaw kicked off the creativity of many technologists who then went on to adopt tokens created on @bankrbot proving that fair launched tokens provid",
-          "url": "https://x.com/0xDeployer/status/2125663689781195172",
-          "post_time": "2026-11-25T18:51:31+00:00"
         }
       ]
     },
