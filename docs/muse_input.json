@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 11:50:25",
+  "generated": "2026-12-02 11:55:15",
   "ca_list": [
     {
       "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
@@ -167,9 +167,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 22021.0372,
+      "liq": 22757.5065,
       "price": null,
-      "holders": 390,
+      "holders": 398,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
@@ -214,7 +214,7 @@
       "time": "12-02 03:59",
       "author": "",
       "author_name": "",
-      "text": "即将突破阻力，飞升 📈",
+      "text": "股票的AI？📈 股票市场观察者",
       "zh": ""
     },
     {
@@ -261,8 +261,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 77312,
-      "liq": 29215.25,
+      "mcap": 122690,
+      "liq": 37495.17,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -481,25 +481,6 @@
       "author": "",
       "author_name": "磁铁帮🧲",
       "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x50406a751c7daf490b38e4ca118243c2e3b6fafc",
-      "ca": "0x50406a751c7daf490b38e4ca118243c2e3b6fafc",
-      "symbol": "IMG",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x50406a751c7daf490b38e4ca118243c2e3b6fafc",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": 1295,
-      "dev_count": 1,
-      "source": "V9推送",
-      "source_url": "https://x.com/sharkapescall/status/2127596272903430386",
-      "time": "12-01 11:53",
-      "author": "sharkapescall",
-      "author_name": "",
-      "text": "🚀🚀 $IMG hits 70x from our call | | Ez win | | CA: 0x50406a751c7daf490b38e4ca118243c2e3b6fafc | | Called $8.1k → $568k (x) | | Chart + trade : gmgn.ai/elysium/token/EkzrgkGr_0x50406a751c7daf490b38e4ca118243c2e3b6fafc | | Bot signal: t.me/ElysiumPremiumSignal/3064 x.com/sharkapescall/status/2127596272903430386/photo/1",
       "zh": ""
     }
   ],
@@ -2673,6 +2654,16 @@
       "score": 49,
       "verdict": "不碰",
       "comment": "不碰——早期买家 87% 已清仓。"
+    },
+    "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48": {
+      "score": 32,
+      "verdict": "不碰",
+      "comment": "币已崩盘、无人托底，不碰。"
+    },
+    "ca:0x6caee2bebefaa73f20005381742e31693a4eec1b": {
+      "score": 44,
+      "verdict": "不碰",
+      "comment": "无合约安全背书的热度 Meme，涨得凶但没底，不碰。"
     }
   }
 }
