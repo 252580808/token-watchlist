@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 22:20:44",
+  "generated": "2026-12-02 22:25:31",
   "ca_list": [
     {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
@@ -33,7 +33,7 @@
       "symbol": "VAMP",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp",
-      "mcap": 52588.0,
+      "mcap": 42567.94795055444,
       "liq": null,
       "price": null,
       "holders": null,
@@ -43,7 +43,7 @@
       "time": "12-02 20:37",
       "author": "",
       "author_name": "",
-      "text": "下一个跑者将在raydium上",
+      "text": "吸血鬼泵",
       "zh": ""
     },
     {
@@ -52,7 +52,7 @@
       "symbol": "WRAPPED",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 40423.118,
+      "mcap": 40477.074,
       "liq": null,
       "price": null,
       "holders": null,
@@ -62,7 +62,7 @@
       "time": "12-02 20:22",
       "author": "",
       "author_name": "",
-      "text": "早上还早，有些信心",
+      "text": "嘿，伙计们，这东西要涨回来了，你们可能想在别人卖的时候停止卖，别人卖的时候开始买，这很好，它会持续上涨。",
       "zh": ""
     },
     {
@@ -2403,6 +2403,11 @@
       "score": 67,
       "verdict": "观察",
       "comment": "只看不买——官网没公示这个 CA，币的身份坐实之前不碰。"
+    },
+    "kw:2128129335290896704": {
+      "score": 49,
+      "verdict": "不碰",
+      "comment": "不碰。"
     }
   }
 }
