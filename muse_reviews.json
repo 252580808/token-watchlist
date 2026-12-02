@@ -12735,6 +12735,40 @@
         "合约外部审计",
         "真实用户数与收入"
       ]
+    },
+    "ca:7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq": {
+      "score": 67,
+      "verdict": "观察",
+      "tags": [
+        "产品型"
+      ],
+      "date": "2026-12-02",
+      "items": [
+        {
+          "max": 30,
+          "name": "安全",
+          "score": 26
+        },
+        {
+          "max": 25,
+          "name": "筹码",
+          "score": 16
+        },
+        {
+          "max": 25,
+          "name": "庄家",
+          "score": 12
+        },
+        {
+          "max": 20,
+          "name": "叙事",
+          "score": 13
+        }
+      ],
+      "analysis": "钱包版 Spotify Wrapped（trenchwrapped.com 可打开），上线约 1.5 小时，三天以内。\n合约干净：增发与冻结权限已弃、LP 销毁 100%；税两处口径不一，链上 0%、GMGN 显示 1.2%（疑似池子手续费）。\n庄家行为：未发现——无回购执行、聪明钱两人已清仓、24h 净买仅 +$10K。\n早期买家 25 人里 17 人已清仓；团队完全匿名；同概念 WRAP 已存在，关系未核实。\n\nMuse短评：只看不买——官网没公示这个 CA，币的身份坐实之前不碰。\n距70还差：出现回购执行或持续大额净买入。",
+      "comment": "只看不买——官网没公示这个 CA，币的身份坐实之前不碰。",
+      "unverified": "官网未公示 CA（trenchwrapped.com 首页未出现本 CA）；团队身份；与 WRAP 代币（8uJCmitV7BmV65F4oRmPfif7YEaZMrcXW4ZmCugT58P5）的关系；@TrenchWrapped26 是否认领本 CA",
+      "to70": "官网公示 CA；核实团队身份；核实与 WRAP 代币的关系"
     }
   }
 }
