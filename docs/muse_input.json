@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 12:52:32",
+  "generated": "2026-12-02 12:55:33",
   "ca_list": [
     {
       "key": "ca:0xe911bf98aee26d55fa90d48b4f1c5c8e82f679bf",
@@ -280,8 +280,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 170868,
-      "liq": 45242.96,
+      "mcap": 129352,
+      "liq": 38835.06,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -362,11 +362,11 @@
       "holders": 178,
       "dev_count": 1,
       "source": "1号 List 推送",
-      "source_url": "https://x.com/ha_li60704/status/2127962789784477955",
+      "source_url": "https://x.com/zhongzhish58733/status/2127975071109320942",
       "time": "12-01 21:44",
-      "author": "ha_li60704",
+      "author": "zhongzhish58733",
       "author_name": "",
-      "text": "@abhao92702 0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 回调抄底了，还有一波",
+      "text": "CA：0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 今日（12月2日）AITEKS更新要点： | •Crew Boards上线：AITEKS代币第二个实际用途。花费代币创建命名团队排行榜，选取指定钱包切片热身板并重新排名。评分与公开板完全一致，不隐藏/修改数据，无奖池、无付费获胜。可分享链接供任何人查看。 | •Data Lab：代币持有者可一次性解锁批量CSV下载（交易者快照表、双赛季板、每币OI日档案）。查看始终免费，仅下载需50 AITEKS，无评分优势。 | •Whale Watch：按账户价值变动幅度排名追踪交易者（支持24h/48h/72h窗口），展示最大仓位，纯历史数据无信号。 | •Rivalries追踪：汇总相同经理间已结算1v1对决，统计场次、胜负、连胜与最后胜利者，形成宿敌记录。 | •免费转会：热身板每赛季可转会一次（换出一张、换入一张）。新卡从转会时刻重新起算，旧卡停止计分，服务器冻结基准，防止择时。 | | 官网：t.co/hnACYaNWIj | | #AITEKS #Hyperliquid #Elysium #FantasyLeague #CryptoTrading #OnChainData #TraderCards",
       "zh": ""
     },
     {
