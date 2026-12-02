@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 18:45:15",
+  "generated": "2026-12-02 18:50:29",
   "ca_list": [
     {
       "key": "ca:0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
@@ -82,6 +82,25 @@
       "author": "0xWhy_26",
       "author_name": "",
       "text": "真实小岛背书，@LQDmanzana | 0x62da71e8e2bd84dc718bdf570f56e077fbb9c502 x.com/0xWhy_26/status/2127956836246814891/photo/1",
+      "zh": ""
+    },
+    {
+      "key": "ca:71cou7pbatvvgzngcdyn7cbmnem6juvovodpehmuc1qd",
+      "ca": "71cou7pbatvvgzngcdyn7cbmnem6juvovodpehmuc1qd",
+      "symbol": "GTECH",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/71CoU7PbaTVvgznGCdyN7CBmneM6JUVoVodpehMUc1QD",
+      "mcap": 112476.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 15:12",
+      "author": "",
+      "author_name": "",
+      "text": "嘿咻！Genny tech、山羊开发者和ddd在$rugriot上发布了？我要加入进来了！！",
       "zh": ""
     },
     {
@@ -204,8 +223,8 @@
       "symbol": "NORTHSTAR",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
-      "mcap": 25474,
-      "liq": 14021.64,
+      "mcap": 23093,
+      "liq": 13217.21,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -356,8 +375,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 110590,
-      "liq": 34967.83,
+      "mcap": 110419,
+      "liq": 34917.97,
       "price": null,
       "holders": null,
       "dev_count": null,
