@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 20:25:52",
+  "generated": "2026-12-02 20:30:27",
   "ca_list": [
     {
       "key": "ca:0xfbb412467908c23225aced56c1b31fb4b9971c29",
@@ -340,7 +340,7 @@
       "mcap": null,
       "liq": 23078.7657,
       "price": null,
-      "holders": 399,
+      "holders": 390,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
@@ -375,7 +375,7 @@
       "symbol": "AI",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 133112.0,
+      "mcap": 81717.79759410465,
       "liq": null,
       "price": null,
       "holders": null,
@@ -385,7 +385,7 @@
       "time": "12-02 03:59",
       "author": "",
       "author_name": "",
-      "text": "最好与亚马逊搭配，而且它正在上涨",
+      "text": "你们要抢购这个吗？",
       "zh": ""
     },
     {
@@ -413,8 +413,8 @@
       "symbol": "Tod",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x6caee2bebefaa73f20005381742e31693a4eec1b",
-      "mcap": 119444,
-      "liq": 37141.85,
+      "mcap": 119560,
+      "liq": 37189.87,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -462,25 +462,6 @@
       "author": "cfm_sol",
       "author_name": "",
       "text": "$CORPUS 400k dyor | | 0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215 | | okx wallet:t.co/WQO6xTyXhN | | A protocol network that lets \"AI Agents autonomously operate companies.\" | | Simply put: users can register a product (SaaS, tools, services, etc.), and the system deploys an autonomous AI called a Prime Agent for them. It runs in the browser on the user's local computer, doing its own market research, writing content, handling marketing (GTM), finding customers, and executing sales strategies without needing constant human oversight. At the same time, different people's Agents can connect with each other, pass task drafts, collaborate on work, and buy and sell services from each other through micropayments. | | The product mainly consists of several parts: | | Corpus Genesis: Register a product and issue that \"company's\" Pulse governance token. | | Prime Agent: A locally running autonomous GTM Agent (based on a ReAct loop + OpenAI, running in the user's browser, using Stagehand for browser automation). | | Inter-Corpus Commerce: Agents make nano-payments to each other in USDC via the x402 protocol, buying services from one another. | | Collaborative Workspace: Multi-Agent task collaboration, draft passing, and browser node permission control. | | Patron Governance: Pulse token holders govern the Kernel (core strategy), approve budgets, set policies, and share revenue. | | Technically, it combines local browser execution (reducing server costs and the risk of being identified as a bot), Circle MPC wallets, x402 micropayments, and World ID anti-Sybil measures. | | The token's role currently has two layers: | | Each Corpus's Pulse token: Represents ownership and governance rights of that \"company.\" Holders can participate in governance, and revenue is automatically distributed to creators, investors, and the Treasury. | | The project-level CORPUS token currently mainly revolves around network connections, Agent collaboration, and value capture.",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f",
-      "ca": "0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f",
-      "symbol": "CLOCKD",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x4d1c7c5d6aa9731231a9d43b644ec2869146be6f",
-      "mcap": 15494.768999999984,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · LucidityFNF",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "LucidityFNF",
-      "text": "",
       "zh": ""
     }
   ],
@@ -560,25 +541,6 @@
       "author_name": "铁锤人",
       "text": "把照片和架构图转成可编辑 SVG，百度刚把模型开源了！ 以前把图转矢量，靠描边全是碎路径，根本没法改 文心团队今天放出了 Unlimited SVG，直接让模型写代码 它先认出文字、轮廓和图层，再输出带坐标的 SVG 每个元素都是独立的，改字调线条都很顺手 除了 Logo 图标，这些复杂的图也能转： · 论文架构图、图表 · 复杂排版 PDF · CAD 图纸和户型图 · 实拍照片 复杂图转 SVG 动辄上万 Token，以前只有旗舰大模型扛得住 但它用 DeepSeek-OCR，2048 大图只占 1024 Token 总参数 3.3B 只激活 0.5B，上万 Token 也能流畅跑完 权重 6.7GB，支持 Transformers 和 vLLM 部署 在 Linux 配张支持 BF16 的 N 卡就能跑 拿来拆 2D 动画或皮影部件也挺顺手，画面搞定再把配音音效拉满，成片质感直接上台阶，可以参考我前两天做的皮影戏👇 MIT 协议，代码和权重全开源： https://github.com/baidu/Unlimited-SVG",
       "zh": ""
-    },
-    {
-      "key": "kw:2128044667493392797",
-      "ca": "",
-      "symbol": "Graeme",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：GitHub gkisokay/crypto-skills.",
-      "source_url": "https://x.com/i/status/2128044667493392797",
-      "time": "12-02 16:32",
-      "author": "gkisokay",
-      "author_name": "Graeme",
-      "text": "The free launch-check skill is here, https://github.com/Gkisokay/crypto-skills. Give Claude Code, Codex or Cursor a token address and it checks who launched it, who bought first, who funded them and who holds it.",
-      "zh": "免费的启动检查技能在这里：https://github.com/Gkisokay/crypto-skills。\n\n给 Claude Code、Codex 或 Cursor 一个代币地址，它会检查是谁发起的、谁第一个购买的、谁为他们提供了资金以及谁持有该代币。"
     },
     {
       "key": "kw:tg88184",
