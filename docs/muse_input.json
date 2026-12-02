@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 16:25:41",
+  "generated": "2026-12-02 16:30:39",
   "ca_list": [
     {
       "key": "ca:eplketrfcpls32jf6gnwjcntdax5smozytviqkjkupod",
@@ -619,6 +619,25 @@
   ],
   "keyword_list": [
     {
+      "key": "kw:2128043045216305210",
+      "ca": "",
+      "symbol": "DNA",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:leader · 入口：官网 dnaindia.com",
+      "source_url": "https://x.com/i/status/2128043045216305210",
+      "time": "12-02 16:26",
+      "author": "dna",
+      "author_name": "DNA",
+      "text": "Rashtriya Janata Dal (RJD) leader and Leader of Opposition in the Bihar Assembly Tejashwi Yadav on Wednesday reiterated that his party had opposed the Bill and would continue to oppose it in the Rajya Sabha. Read here: https://www.dnaindia.com/india/report-tejashwi-yadav-defends-rjd-stand-on-delimitation-says-cross-voting-by-mps-does-not-change-party-position-3224943 #TejashwiYadav #RJD…",
+      "zh": "比哈尔邦议会反对党领袖、人民党（RJD）领导人特贾什维·亚达夫周三重申，他的政党反对该法案，并将继续在联邦院（Rajya Sabha）反对该法案。\n\n请点击此处阅读：https://www.dnaindia.com/india/report-tejashwi-yadav-defends-rjd-stand-on-delimitation-says-cross-voting-by-mps-does-not-change-party-position-3224943\n\n#TejashwiYadav #RJD #DelimitationBill #DNA"
+    },
+    {
       "key": "kw:2128038962572787866",
       "ca": "",
       "symbol": "Joe Hansen",
@@ -1187,25 +1206,6 @@
       "author_name": "nostalgicgareth",
       "text": "made leanfun. (looks like og pumpfun) every launchpad says \"trust the curve.\" leanfun proves it. the bonding curve math is checked in lean 4, the same way toly checked percolator. 29 theorems, 0 sorry. launch from your own wallet. you sign, leanfun holds nothing. http://leanfun.online",
       "zh": "制作了 leanfun。（看起来像原版 pumpfun）\n\n每个创业平台都说“相信曲线”。\n\nleanfun 证明了这一点。\n结合曲线的数学计算在精益 4 中进行检查，与 toly 检查渗滤器的方式相同。29 个定理，0 个错误。\n\n使用您自己的资金进行购买。\n你签字，LeanFun 没有任何权益。\n\nhttp://leanfun.online"
-    },
-    {
-      "key": "kw:2127917379158184348",
-      "ca": "",
-      "symbol": "leak",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad 高:buyback · 入口：官网 leak.me",
-      "source_url": "https://x.com/i/status/2127917379158184348",
-      "time": "12-02 08:06",
-      "author": "leakmealpha",
-      "author_name": "leak",
-      "text": "NEW PROJECT: @sentmarkets just went live. The Uniswap V4 launchpad on Elysium locks liquidity from block 1 and routes a 1% swap tax into $SENT buyback burns. 9 KOLs we track followed in the last 24h. Caught early on https://leak.me",
-      "zh": "新项目：@sentmarkets 已正式上线。基于 Elysium 平台的 Uniswap V4 启动平台从第一个区块开始锁定流动性，并将 1% 的掉期税用于 $SENT 回购销毁。过去 24 小时内，我们关注的 9 位关键意见领袖 (KOL) 都关注了该项目。\n\n早先在 https://leak.me 上发现了。"
     },
     {
       "key": "kw:2127810000991227920",
