@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 14:30:32",
+  "generated": "2026-12-02 14:35:38",
   "ca_list": [
     {
       "key": "ca:0x9c747113a7cfd9d2661edee78a026a05e562c0c5",
@@ -561,6 +561,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128013793657782320",
+      "ca": "",
+      "symbol": "安兹大人",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:第一个 · 入口：官网 testnet.cypheros.injective.tech",
+      "source_url": "https://x.com/i/status/2128013793657782320",
+      "time": "12-02 14:29",
+      "author": "Nazarick_eth",
+      "author_name": "安兹大人",
+      "text": "CypherOS 是 Injective @injective 把隐私做进协议层的第一个可交互版本，已经上线测试网，目前仅支持 INJ 与 USDC 的 ZK 屏蔽转账。 这个阶段的 CypherOS 测试网也主要测这几个功能： - 把 INJ/USDC 从公开钱包转入屏蔽余额（INJ 自动包装为 wINJ） - 用 Private Transfer Address 私发（隐藏发送方、接收方、金额） - unshield 回公开地址。 具体的工作原理，可以看看配图。 区别于目前市面上的隐私类协议，Injective 的 CypherOS 定位是为合规可审计的机构隐私 + 现成的订单簿/perp/RWA 模块服务，毕竟隐私这玩意，一般散户根本不在意，但对机构来说，隐私就是命根子。Injective 这个 CypherOS 摆明了也就是为了继续走大机构大金融的路子。 说再多不如自己体验一下强不强大，虽然这个行情大概率不会再有空投，但这种隐私技术可以体验一把：https://testnet.cypheros.injective.tech/",
+      "zh": ""
+    },
     {
       "key": "kw:2128007155999772705",
       "ca": "",
