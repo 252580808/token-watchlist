@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 11:45:25",
+  "generated": "2026-12-02 11:47:16",
   "ca_list": [
     {
       "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
@@ -414,7 +414,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 17704.39,
+      "liq": 17814.99,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2257,7 +2257,7 @@
     "kw:2127433200792432645": {
       "score": 67,
       "verdict": "观察",
-      "comment": "只看不买：宣称到齐、实证未到，等 ATLAS 落地再说。"
+      "comment": "只看不买：链上了、引擎还没来，等 12-03 落地再说。"
     },
     "kw:2127430783941931103": {
       "score": 55,
