@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 18:00:35",
+  "generated": "2026-12-02 18:05:31",
   "ca_list": [
     {
       "key": "ca:0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
@@ -433,7 +433,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
       "mcap": 44228.53,
-      "liq": 20307.78,
+      "liq": 19843.99,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -466,6 +466,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128067562286329975",
+      "ca": "",
+      "symbol": "Finch中文",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:agent 高:ai agent 高:agent 高:ai agent · 入口：官网 evuun.com",
+      "source_url": "https://x.com/i/status/2128067562286329975",
+      "time": "12-02 18:03",
+      "author": "FinchTechCN",
+      "author_name": "Finch中文",
+      "text": "🚀 Finch 新上线 Agent：EVUUN Global Hotel Deals Hunter 出差、开会、周末出游，订酒店总要在好几个平台之间来回比价？难订的餐厅还得自己打电话？🏨 EVUUN 是一款酒店预订 + 多语言礼宾 AI Agent 🤖 告诉它目的地、入住和退房日期、人数、房间数和预算，它会： ✅ 在 260 多万家酒店中查询实时房态和会员专享价 ✅ 对比房型、早餐、税费和取消政策 ✅ 生成可下载的对比方案，附上 http://evuun.com 专属链接，由你选房确认预订 难订的餐厅和专属体验，它还能通过多语言电话或邮件帮你联系，整理出核实过的选项和关键条款 🍽️ 👉 免费试用：https://www.finchtech.ai/market/chips/agent-20ca15dd-a859-4950-8464-e39e6a5c0c65/run?utm_source=x&utm_medium=social&utm_campaign=agent_promotion&utm_content=post_evuun_global_insider_concierge_v1",
+      "zh": ""
+    },
     {
       "key": "kw:2128059828685963673",
       "ca": "",
@@ -560,25 +579,6 @@
       "author_name": "Graeme",
       "text": "The free launch-check skill is here, https://github.com/Gkisokay/crypto-skills. Give Claude Code, Codex or Cursor a token address and it checks who launched it, who bought first, who funded them and who holds it.",
       "zh": "免费的启动检查技能在这里：https://github.com/Gkisokay/crypto-skills。\n\n给 Claude Code、Codex 或 Cursor 一个代币地址，它会检查是谁发起的、谁第一个购买的、谁为他们提供了资金以及谁持有该代币。"
-    },
-    {
-      "key": "kw:2128036945611599964",
-      "ca": "",
-      "symbol": "狗哥",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:零知识证明 · 入口：官网 injective.com",
-      "source_url": "https://x.com/i/status/2128036945611599964",
-      "time": "12-02 16:01",
-      "author": "jingouwang888",
-      "author_name": "狗哥",
-      "text": "Injective 把 CypherOS 开到测试网了。先能做的是 INJ 和 USDC 的屏蔽转账：发送方、接收方和金额，对外不公开。 官博写了三条。屏蔽：把资产从钱包放进屏蔽余额，INJ 会自动包成 wINJ。私下转：输入金额和对方的 Private Transfer Address。再提回公开地址。私下转不用自己付 gas，由 relayer 提交并垫网络费；细节用浏览器里生成的 Groth16 零知识证明绑死，relayer 改不了。 他们把标题写成面向互联网资本市场的隐私。私下转只是起点。私人询价、交易、永续和代币化资产，官博写的是后续方向，测试网今天还没交付。 测试币没有价值，主网还没开。先看屏蔽转账能不能跑稳，再谈市场隐私。 信心来源： https://injective.com/blog/introducing-the-cypher-os-testnet-privacy-for-internet-capital-markets",
-      "zh": ""
     },
     {
       "key": "kw:tg88184",
