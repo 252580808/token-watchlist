@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 09:00:24",
+  "generated": "2026-12-02 09:05:30",
   "ca_list": [
     {
       "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
@@ -167,9 +167,9 @@
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x5ded55d1b995088658fd9cd7c4df7d7005a8d877",
       "mcap": null,
-      "liq": 22736.9929,
+      "liq": 23588.7783,
       "price": null,
-      "holders": 399,
+      "holders": 398,
       "dev_count": 1,
       "source": "V9推送",
       "source_url": "https://x.com/Jtank4399/status/2127737300390138017",
@@ -504,6 +504,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2127930671620333655",
+      "ca": "",
+      "symbol": "Yoda",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 o1.exchange",
+      "source_url": "https://x.com/i/status/2127930671620333655",
+      "time": "12-02 08:59",
+      "author": "yodacalls",
+      "author_name": "Yoda",
+      "text": "Bro your launchpad b20 literally stucked millions of money from traders and you never refunded. Also you put the Biggest Scammer Sahil with https://o1.exchange badge on twitter",
+      "zh": "兄弟，你的 Launchpad B20 平台让交易员损失了数百万美元，你却从未退款。而且你还在推特上放了那个最大的骗子 Sahil 的 https://o1.exchange 徽章。"
+    },
     {
       "key": "kw:2127924555104780634",
       "ca": "",
@@ -1111,25 +1130,6 @@
       "author_name": "metadev",
       "text": "its meteora pool, check the tweet. The launchpad works on lean AMM, buy/sell from website https://sorryless.fun/",
       "zh": "它的 Meteora 池，请查看推文。Launchpad 运行在精简版 AMM 上，可通过网站 https://sorryless.fun/ 进行买卖。"
-    },
-    {
-      "key": "kw:2127578788943020281",
-      "ca": "",
-      "symbol": "Mike Belshe",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 bitgo.com",
-      "source_url": "https://x.com/i/status/2127578788943020281",
-      "time": "12-01 09:41",
-      "author": "mikebelshe",
-      "author_name": "Mike Belshe",
-      "text": "I agree with Chair Hill. Fully reserved stablecoin issuers don’t need FDIC insurance because they don’t take the credit and liquidity risks that fractional-reserve banks take. There are two very different models here: * Traditional depository banks operate on fractional reserves. They take deposits and lend most of the money out, which creates the credit and liquidity risks that deposit insurance is designed to protect against. The FDIC is the insurance pool funded by those banks for exactly that purpose. * National trust banks like @BitGo Bank & Trust are structured differently. We are an uninsured national trust bank that does not take deposits or lend against them. USD1 is issued against segregated, 1:1 reserves (cash and government money-market funds) that remain fully reserved at all times. Our reserves are verified in two ways that few, if any, fractional-reserve banks can match: monthly independent attestations under AICPA standards (available at https://www.bitgo.com/usd1/attestations/) and a live, on-chain proof-of-reserves feed powered by @chainlink that updates continuously with BitGo custody data on every mint and burn. Because the structure doesn’t create the risks FDIC insurance was built to cover, keeping the Deposit Insurance Fund off-limits is the right outcome. Counterintuitively, when given the choice between an “uninsured bank” and an “insured bank,” most people assume the insured bank is safer. In reality, it carries insurance precisely because it takes a set of real and existential risks. Uninsured trust banks like BitGo simply don’t take those risks and don’t need the insurance to begin with. Asking BitGo to carry FDIC insurance is like asking someone who doesn’t drive to have car insurance. We just don’t need it.",
-      "zh": "我同意希尔主席的观点。完全准备金稳定币发行机构不需要联邦存款保险公司（FDIC）的保险，因为它们不承担部分准备金银行所承担的信用风险和流动性风险。\n\n这里有两种截然不同的模式：\n传统存款银行实行部分准备金制度。它们吸收存款，并将大部分资金贷出，这就产生了信用风险和流动性风险，而存款保险正是为了防范这些风险而设计的。联邦存款保险公司（FDIC）正是由这些银行出资设立的保险基金，其目的正是为了应对这些风险。\n\n* 像@BitGo Bank & Trust 这样的国家信托银行的结构有所不同。我们是一家不提供保险的国家信托银行，不吸收存款，也不以存款为抵押发放贷款。1 美元纸币的发行以隔离的、1:1 的准备金（现金和政府货币市场基金）为抵押，这些准备金始终保持全额储备。\n\n我们的储备金通过两种方式进行验证，这在部分准备金银行中几乎无人能及：一是每月根据美国注册会计师协会 (AICPA) 标准进行的独立认证（可在 https://www.bitgo.com/usd1/attestations/ 查看）；二是与 @chainlink 合作提供的实时链上储备金证明，该证明会持续更新，包含每次增发和销毁时 BitGo 的托管数据。由于这种结构不会产生联邦存款保险公司 (FDIC) 保险旨在规避的风险，因此将存款保险基金排除在外是正确的选择。\n\n与直觉相反，当需要在“无保险银行”和“有保险银行”之间做出选择时，大多数人会认为有保险银行更安全。但实际上，有保险银行之所以购买保险，恰恰是因为它们承担着一系列真实存在的、关乎生存的风险。像BitGo这样的无保险信托银行根本不承担这些风险，因此也根本不需要保险。要求BitGo购买联邦存款保险公司（FDIC）的保险，就好比要求一个不开车的人购买汽车保险一样。我们根本不需要它。"
     }
   ],
   "_已有评分对照": {
