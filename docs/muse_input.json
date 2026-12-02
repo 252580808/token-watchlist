@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-02 15:10:48",
+  "generated": "2026-12-02 15:15:33",
   "ca_list": [
     {
       "key": "ca:0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
@@ -580,6 +580,44 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128023977016926234",
+      "ca": "",
+      "symbol": "Arnie Ramesh",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 arxiv.org",
+      "source_url": "https://x.com/i/status/2128023977016926234",
+      "time": "12-02 15:10",
+      "author": "arnie_hacker",
+      "author_name": "Arnie Ramesh",
+      "text": "Paper now live on arxiv: https://arxiv.org/abs/2612.01376 Give it a skim :) I detail rendering optimizations (5 containers per ec2 g6, vulkan swapchain-&gt;nvenc capture) Also video codec choices, edge cases (e.g. frozen screens) first paper &amp; solo, so any feedback appreciated",
+      "zh": "论文现已发布在arXiv上：\nhttps://arxiv.org/abs/2612.01376\n\n粗略浏览一下 :)\n\n我详细介绍了渲染优化（每个 EC2 g6 实例 5 个容器，Vulkan 交换链 > NVENC 捕获）\n\n此外，还有视频编解码器选择、特殊情况（例如屏幕冻结）等问题。\n\n这是我第一次独立完成论文，所以非常感谢任何反馈。"
+    },
+    {
+      "key": "kw:2128023868409593881",
+      "ca": "",
+      "symbol": "TechFlow 深潮｜APP 已上线",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:开源 · 入口：官网 fireblocks.com",
+      "source_url": "https://x.com/i/status/2128023868409593881",
+      "time": "12-02 15:10",
+      "author": "TechFlowPost",
+      "author_name": "TechFlow 深潮｜APP 已上线",
+      "text": "Fireblocks 官方博客拆解与背景介绍 https://www.fireblocks.com/blog/post-quantum-bitcoin-pqb-launch GitHub 开源代码库与命令行工具 https://github.com/fireblocks-labs/pqb PQB 专属链上浏览器，可直接查看主网区块 975813 的真实抗量子交易 https://pqbexplorer.com 另外，我们也写过《比特币抗量子全进展梳理》，欢迎收藏阅读…",
+      "zh": ""
+    },
     {
       "key": "kw:2128019852010951023",
       "ca": "",
@@ -2810,6 +2848,11 @@
       "score": 50,
       "verdict": "不碰",
       "comment": "不碰——无发币计划，等不到标的。"
+    },
+    "kw:2128019852010951023": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "不碰——板上没有可跟的东西。"
     }
   }
 }
