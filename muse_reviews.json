@@ -16757,6 +16757,41 @@
       ],
       "unverified": "产品实际用户与收入、SDK 代码未核实；30% 大钱包（无买卖记录）归属未核实；冻结权限 GMGN 未单独显示；团队实名未核实。",
       "verdict": "不碰"
+    },
+    "kw:2128570474590576668": {
+      "analysis": "Starknet 首个 STRK 定价 pump.fun 式发射台，今日 12-04 首发，三天以内。\n玩法是发币用 STRK 计价、一次签名、发币记录写进 Starknet 主网注册表，平台零收费。\n问题是 Starknet 原生曲线与 Ekubo 毕业仍在 Sepolia 测试网，未审计未部署，主网发行未兑现。\n官网可打开，信任模型写得实在；团队是化名开发者 nostalgicgareth（@daosdotfun 开发），有可验证作品，无专家互关。\n隐藏点：同名 StarkFun 币 AaWmGEQa524atTVUtL3iHPNh97gxJmEeHN6GzaLBpump 于 03:22 上线，作者与网站均未公示该 CA，是否官方币未核实；$StarkFun 官币未发，暂无可买的官方币。\n\nMuse短评：观察：先等 Starknet 主网曲线落地，测试网阶段不追。\n距70还差：主网曲线部署审计、官币 CA 官网公示。",
+      "bear_case": "若 Starknet 主网曲线长期停在测试网、审计不过，发射台只剩 Solana 侧套壳，叙事失效；若 $StarkFun 官币迟迟不发、或发币后 0.40% 回购分成不执行，平台币预期落空；若同名 StarkFun 币被证实为仿盘，误认官方币的买家直接受损",
+      "comment": "观察：先等 Starknet 主网曲线落地，测试网阶段不追。",
+      "date": "2026-12-04",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 30
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 20
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 16
+        }
+      ],
+      "score": 66,
+      "tags": [
+        "产品型",
+        "launchpad",
+        "Starknet"
+      ],
+      "to70": [
+        "Starknet 主网曲线/Ekubo 毕业部署并通过审计",
+        "$StarkFun 官币 CA 由官网公示"
+      ],
+      "unverified": "Starknet 主网注册表记录是否真实写入未独立核实；同名 StarkFun 币 AaWmGEQa524atTVUtL3iHPNh97gxJmEeHN6GzaLBpump 是否官方币未核实（官网与作者推文均未公示该 CA）；看板上是否有真实发行未核实（看板数据未加载）；创始人与专家/VC 互关：200 样本内零互关。",
+      "verdict": "观察"
     }
   }
 }
