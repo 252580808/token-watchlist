@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 16:55:39",
+  "generated": "2026-12-03 16:59:40",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -181,6 +181,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128412872833474988",
+      "ca": "",
+      "symbol": "asdfghdev",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 stonk.fun",
+      "source_url": "https://x.com/i/status/2128412872833474988",
+      "time": "12-03 16:55",
+      "author": "asdfhgdev_pf",
+      "author_name": "asdfghdev",
+      "text": "I'm the dev of $q/acc, and there's an obvious vamp opportunity right in front of us. I don't trust the current $PQC (payday) launchpad. I'll launch a new $PQC paired with $QTC on https://Stonk.fun. Let's flip the original and make Stonk the home of the quantum meta.",
+      "zh": "我是 $q/acc 的开发者，我们面前就有一个显而易见的吸血鬼机会。\n\n我不信任目前的$PQC（Payday）启动平台。\n\n我将在 https://Stonk.fun 上推出与 $QTC 配对的新 $PQC。\n\n让我们颠覆原有模式，让 Stonk 成为量子元的家园。"
+    },
     {
       "key": "kw:2128412307583881373",
       "ca": "",
@@ -2829,6 +2848,11 @@
       "score": 58,
       "verdict": "不碰",
       "comment": "不碰——概念虽新，落地点还没影，等上线日期再说。"
+    },
+    "kw:2128412307583881373": {
+      "score": 43,
+      "verdict": "不碰",
+      "comment": "标的：没有平台币可买；今天曝出的是税收显示不透明——不碰。"
     }
   }
 }
