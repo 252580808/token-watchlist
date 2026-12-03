@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 00:58:25",
+  "generated": "2026-12-04 01:03:24",
   "ca_list": [
     {
       "key": "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd",
@@ -36,9 +36,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 29355.2358,
+      "liq": 30224.3681,
       "price": 0.0003,
-      "holders": 2627,
+      "holders": 2610,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
