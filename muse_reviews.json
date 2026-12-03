@@ -15882,6 +15882,54 @@
         "method": "0.4*53 + 0.6*48 = 50.0 -> 50（项目 21.2→21，官币 28.8→29 凑整）",
         "date": "2026-12-03"
       }
+    },
+    "ca:6euimba4axulsgb8jdwhyqrd3uxqne9kua6fectkv9zk": {
+      "key": "ca:6euimba4axulsgb8jdwhyqrd3uxqne9kua6fectkv9zk",
+      "score": 46,
+      "verdict": "不碰",
+      "tags": [
+        "产品型"
+      ],
+      "date": "2026-12-03",
+      "items": [
+        {
+          "name": "硬指标",
+          "score": 30,
+          "max": 50
+        },
+        {
+          "name": "软指标",
+          "score": 16,
+          "max": 50
+        }
+      ],
+      "analysis": "BunkerPad，量子抗性发射平台币，stonkfun 发射，21:04 建池，三天以内。\n合约干净：增发与冻结权限已弃、LP 已烧 100%；早期买家前 25 名无人清仓。\n问题：5m -39%，市值回落到 $33.7K；捆绑 21%、钓鱼 6%，Top Traders 里标 DEV 的钱包已清仓。\n庄家行为：未发现——无回购执行、未见聪明钱/KOL 钱包，短窗口净卖出 $760。\n税：页头 1.25%/1.25%，审计栏未另列税率，无冲突。\n\nMuse短评：概念新、证据空，不碰。",
+      "comment": "概念新、证据空，不碰。",
+      "unverified": "团队实名；产品是否已上线、有无真实用户/收入；官网是否公示 CA；持有人数（GMGN 标签页与面板口径不一）；捆绑钱包具体归属。"
+    },
+    "ca:fqftuudngyabxmsnf4eabxpfieprhzkrzycqvaub8c5m": {
+      "key": "ca:fqftuudngyabxmsnf4eabxpfieprhzkrzycqvaub8c5m",
+      "score": 52,
+      "verdict": "不碰",
+      "tags": [
+        "纯Meme"
+      ],
+      "date": "2026-12-03",
+      "items": [
+        {
+          "name": "硬指标",
+          "score": 37,
+          "max": 50
+        },
+        {
+          "name": "软指标",
+          "score": 15,
+          "max": 50
+        }
+      ],
+      "analysis": "QI，量子叙事纯 Meme，20:56 上线，不到 1 小时，三天以内。\n合约干净：增发与冻结权限已撤销，LP 已烧 100%；推特简介公示的 CA 与本条一致。\n问题：DEV 本人已清仓赚走 241 SOL，唯一聪明钱已离场小亏，早期买家一人资金与 BPAD 开发者同源。\n庄家行为：未发现——无回购执行、无 KOL 钱包在买，1h 净买入仅 $11K。\n税：页头 1.2%/1.2%，审计栏未另列税率，无冲突；同名 54 天老币 Quantum Inu 易混淆。\n\nMuse短评：不碰：DEV 自己先跑了，底下没人托底。",
+      "comment": "不碰：DEV 自己先跑了，底下没人托底。",
+      "unverified": "买卖税（GoPlus 不支持 Solana，链上转账费未独立核实）；净买入金额 5m/1h 以外窗口；持有人数及变化；早期买家留存细节、聪明钱/KOL/捆绑标签后续；团队实名；官网（无官网链接）；捆绑钱包归属。"
     }
   }
 }
