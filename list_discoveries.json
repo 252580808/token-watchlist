@@ -1,21 +1,56 @@
 {
-  "generated_at": "2026-12-03T12:23:45.687304Z",
+  "generated_at": "2026-12-03T12:31:47.516657Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 530,
-    "blocked": 117,
-    "no_entry": 399,
-    "no_action": 11,
-    "events": 3,
+    "posts_total": 545,
+    "blocked": 123,
+    "no_entry": 406,
+    "no_action": 12,
+    "events": 4,
     "merged_posts": 0,
     "terms_failed": 0,
-    "today_events": 3,
+    "today_events": 4,
     "today_pushed": 3
   },
   "events": [
+    {
+      "event_id": "article:2128461826681864192",
+      "identity": "article:2128461826681864192",
+      "identity_type": "tweet_article",
+      "first_seen_at": "2026-12-03T12:17:04Z",
+      "last_seen_at": "2026-12-03T12:17:04Z",
+      "window_bucket": 83162,
+      "post_count": 1,
+      "representative_text": "🥲矿业遭遇「双杀」，5.2 万美元击穿主流风冷关机线 | | 不过，当二级市场还在争论后量子防御的技术路径时，处于比特币网络最底层的矿工群体，已经真真切切地撞上了冰冷的生存红线。 | | 就在几天前的 11 月 27 日，比特币全网挖矿难度不仅没有随行就市下调，反而逆势上调 7.61% 至 145.09T 的高位，导致单位算力的理论产出直接缩水逾 7%。 | | 在今日暴跌之前，衡量矿工收益的核心指标 Hashprice 也失守 30 美元 /PH/s/ 天的低迷线，全网算力同比萎缩约 8%，创下 2021 年以来首次年度负增长。随着现货价格今日骤降至 5.2 万美元，矿业内部的分化与出清瞬间",
+      "keywords": "[\"高:创始人\", \"高:链上\"]",
+      "tweet_url": "https://x.com/Foresight_News/status/2128463528868937842",
+      "author": "Foresight_News",
+      "author_name": "Foresight News丨APP 4.0 时代",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "1",
+      "ent_level": "B",
+      "reason": "命中关键词 + 动作词 + 入口",
+      "kw_strong": "[\"部署\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[\"X\"]",
+      "followers": 62500,
+      "blue_verified": true,
+      "listed_count": 1071,
+      "reg_at": "Thu Jan 06 07:00:03 +0000 2022",
+      "views": "414",
+      "samples": [
+        {
+          "text": "🥲矿业遭遇「双杀」，5.2 万美元击穿主流风冷关机线 | | 不过，当二级市场还在争论后量子防御的技术路径时，处于比特币网络最底层的矿工群体，已经真真切切地撞上了冰冷的生存红线。 | | 就在几天前的 11 月 27 日，比特币全网挖矿难度不仅没有随行就市下调，反而逆势上调 7.61% 至 145.09T 的高位，导致单位算力的理论产出直接缩水逾 7%。 | | 在今日暴跌之前，衡量矿工收益的核心",
+          "url": "https://x.com/Foresight_News/status/2128463528868937842",
+          "post_time": "2026-12-03T12:17:04+00:00"
+        }
+      ]
+    },
     {
       "event_id": "domain:b.ai",
       "identity": "domain:b.ai",
