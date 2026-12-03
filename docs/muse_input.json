@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-03 18:02:56",
+  "generated": "2026-12-03 18:07:09",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -164,6 +164,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128429039228485664",
+      "ca": "",
+      "symbol": "Moss AI",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:agent 高:agent · 入口：官网 beta.moss.site",
+      "source_url": "https://x.com/i/status/2128429039228485664",
+      "time": "12-03 18:00",
+      "author": "MossAI_Official",
+      "author_name": "Moss AI",
+      "text": "Why read prompts instead of charts? A chart shows what already happened. A prompt shows what the agent should do next. Comparing prompts tells you more than comparing charts. Our private beta is now out. Apply at: https://beta.moss.site",
+      "zh": "为什么要阅读提示而不是图表？\n\n图表显示了已经发生的事情。提示信息显示了代理接下来应该做什么。\n\n比较提示信息比比较图表更能说明问题。\n\n我们的内部测试版现已推出。请访问以下网址申请：https://beta.moss.site"
+    },
     {
       "key": "kw:2128423913759604929",
       "ca": "",
@@ -638,25 +657,6 @@
       "author_name": "Bollish",
       "text": "Btw, rn you can only buy coins on @LeanClient launchpad through its website: https://amm.leanclient.app/#launch⁠￼",
       "zh": "顺便一提，目前你只能通过 @LeanClient 的官网在 Launchpad 上购买代币：\n\nhttps://amm.leanclient.app/#launch⁠￼"
-    },
-    {
-      "key": "kw:2128274983059407276",
-      "ca": "",
-      "symbol": "Pigeon",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:open source · 入口：官网 tradingview.com",
-      "source_url": "https://x.com/i/status/2128274983059407276",
-      "time": "12-03 07:47",
-      "author": "level941",
-      "author_name": "Pigeon",
-      "text": "941 Apex officially live biggest upgrade ever shipped. the script is finished long/short. one chart. every level printed with price. stop, entry, target. no hovering. no guessing free. open source. This what people charge $200 and a private discord for https://www.tradingview.com/script/lrXtHZec-941-Apex",
-      "zh": "941 Apex 正式上线\n\n迄今为止最大的升级已发布。脚本已完成。\n\n多空操作。一张图表。每个价位都标明价格。止损、入场、目标价位。无需悬停。无需猜测。\n\n免费开源。这东西，别人居然要价 200 美元外加一个私人 Discord 服务器？\n\nhttps://www.tradingview.com/script/lrXtHZec-941-Apex"
     }
   ],
   "_已有评分对照": {
@@ -2889,6 +2889,16 @@
       "score": 60,
       "verdict": "观察",
       "comment": "官方币未定、作者不背书，只看不买。"
+    },
+    "kw:2128423913759604929": {
+      "score": 57,
+      "verdict": "不碰",
+      "comment": "不碰——老东西没有新玩法可推。"
+    },
+    "kw:2128421839336824949": {
+      "score": 48,
+      "verdict": "不碰",
+      "comment": "不碰：推文没带来任何新东西，飞轮停着，等它动起来再说。"
     }
   }
 }
