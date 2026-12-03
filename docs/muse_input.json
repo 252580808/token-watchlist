@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 06:43:20",
+  "generated": "2026-12-04 06:48:21",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -112,9 +112,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 24522.2612,
+      "liq": 22510.5118,
       "price": 0.0003,
-      "holders": 2437,
+      "holders": 2421,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -145,6 +145,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:tg89204",
+      "ca": "",
+      "symbol": "TechMelonElonMusk",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first launch, 高:first · 入口：官网链接",
+      "source_url": "https://t.me/TechMelonElonMusk/13360",
+      "time": "",
+      "author": "TechMelonElonMusk",
+      "author_name": "TechMelonElonMusk",
+      "text": "🔄 转推 👤 Elon Musk @elonmusk · 239.3M 粉丝 🔄 转推了 America.gov @americagov · 11.2K 粉丝 💬 原推: Getting things done with your government is harder than it should be. You don't know where to start. You end up on a dozen different websites. And somehow, you always need to find a printer that you probably don’t have. http://America.gov was built to change that. It started with a simpler way to get answers directly from official government sources. Next week, the first of many government services will launch on http://America.gov. For the first time, you'll be able to go through the entire p... [⬇️ 原推过长已截断] 🕒 推文时间: 2026-12-04 06:38:38 🔗 查看原文",
+      "zh": ""
+    },
     {
       "key": "kw:2128617819696746565",
       "ca": "",
