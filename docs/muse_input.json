@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 06:29:26",
+  "generated": "2026-12-04 06:43:20",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -112,9 +112,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 24092.0908,
+      "liq": 24522.2612,
       "price": 0.0003,
-      "holders": 2446,
+      "holders": 2437,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -145,6 +145,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128617819696746565",
+      "ca": "",
+      "symbol": "CBR",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 cbr.com",
+      "source_url": "https://x.com/i/status/2128617819696746565",
+      "time": "12-04 06:30",
+      "author": "CBR",
+      "author_name": "CBR",
+      "text": "Pokémon Plakoro is officially introducing its first Evolution Sets since its 2026 revival. Featuring Venusaur, Charizard and Blastoise, all three sets launch December 5 in Japan for approximately $15 each. https://www.cbr.com/pokemon-plakoro-charizard-blastoise-venusaur-evolution-sets/",
+      "zh": "Pokémon Plakoro 正式推出自 2026 年复刻以来的首批进化套装。\n\n包含妙蛙花、喷火龙和水箭龟的三款卡牌将于 12 月 5 日在日本发售，每款售价约为 15 美元。\n\nhttps://www.cbr.com/pokemon-plakoro-charizard-blastoise-venusaur-evolution-sets/"
+    },
     {
       "key": "kw:2128610639685824970",
       "ca": "",
@@ -638,25 +657,6 @@
       "author_name": "",
       "text": "Less than two months ago, $STANDARD was being sold as the onchain central bank of Robinhood Chain. | | If you didn't have your own charter, you weren't gonna make it. | | Today they just announced development is already coming to a close. x.com/i/article/2128512726410702848",
       "zh": ""
-    },
-    {
-      "key": "kw:2128520273787846807",
-      "ca": "",
-      "symbol": "candle",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:agent 高:ai agent 高:agent 高:ai agent · 入口：官网 docs.candle.tv",
-      "source_url": "https://x.com/i/status/2128520273787846807",
-      "time": "12-04 00:02",
-      "author": "candletv",
-      "author_name": "candle",
-      "text": "Most AI agent trading setups still work the same way: hand an agent a private key or hot wallet and hope it doesn't drain you. Candle is built differently. Your agent trades and launches on Solana, Hood, and Hyperliquid without ever touching your private keys. What that looks like in practice: · Funds stay in your wallet - agents never see private keys or recovery phrases. · Default keys can read, trade, and launch, never transfer money out. · Start with a test key, set spend caps outside the model, and revoke access in one action. · Same markets humans trade - curves graduating to Meteora (Solana), Uniswap (Hood), and Hyperliquid perps. · Built to plug right into coding agents with an MCP server, CLI, SDK, and pre-built skills. Trade and launch with AI agents - without handing them the keys to the kingdom. point your agent to http://docs.candle.tv and tell it to get started.",
-      "zh": "大多数 AI 代理交易设置仍然以相同的方式工作：将私钥或热钱包交给代理，然后希望它不会耗尽你的资金。\n\nCandle 的构建方式不同。您的代理会在 Solana、Hood 和 Hyperliquid 上进行交易和发行，而无需接触您的私钥。\n\n实际操作起来是这样的：\n\n·资金保留在您的钱包中 - 特工永远不会看到私钥或助记词。\n· 默认密钥可以读取、交易和启动，但绝不能转出资金。\n· 首先使用测试密钥，在模型之外设置消费上限，然后一次性撤销访问权限。\n· 人类交易的相同市场——曲线逐渐过渡到 Meteora（Solana）、Uniswap（Hood）和 Hyperliquid perps。\n· 专为直接接入编码代理而设计，配备 MCP 服务器、CLI、SDK 和预构建技能。\n\n利用人工智能代理进行交易和发布——但不要把控制权拱手让给它们。\n\n让你的代理访问 http://docs.candle.tv 并告诉它开始运行。"
     },
     {
       "key": "kw:tg88829",
@@ -3200,6 +3200,21 @@
       "score": 39,
       "verdict": "不碰",
       "comment": "不碰：承诺很完整，兑现为零——现在买等于为一张还没跑起来的发射台付钱。"
+    },
+    "kw:2128610639685824970": {
+      "score": 5,
+      "verdict": "不碰",
+      "comment": "不碰：非加密新闻，不在看板范围内。"
+    },
+    "kw:2128607991507108074": {
+      "score": 38,
+      "verdict": "不碰",
+      "comment": "不碰——量子证明无法验证，买的只是叙事，没有底。"
+    },
+    "ca:bjl6ugrcegfc5jvtx7eprvqdcbertqntyvdafwyhetch": {
+      "score": 59,
+      "verdict": "不碰",
+      "comment": "不碰：涨得快、底子散，里面没人托底——站不住。"
     }
   }
 }
