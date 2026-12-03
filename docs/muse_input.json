@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 02:11:22",
+  "generated": "2026-12-04 02:23:20",
   "ca_list": [
     {
       "key": "ca:6euimba4axulsgb8jdwhyqrd3uxqne9kua6fectkv9zk",
@@ -55,9 +55,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 31505.5559,
+      "liq": 26175.0129,
       "price": 0.0003,
-      "holders": 2593,
+      "holders": 2571,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -505,25 +505,6 @@
       "author_name": "B.AI",
       "text": "📢 GLM-5.4 Is Now Live on https://B.AI with an Exclusive 15% Discount GLM-5.4 is the first flagship model from @Zai_org built on the Loop Transformer architecture. Its Scaling Loop mechanism enables deeper reasoning with little change in parameter count, with…",
       "zh": "📢 GLM-5.4 现已在 http://B.AI 上线，限时 15% 折扣！\n\nGLM-5.4 是 @Zai_org 基于 Loop Transformer 架构构建的首款旗舰模型。其 Scaling Loop 机制能够在参数数量变化不大的情况下实现更深层次的推理，其智能程度可与 2T-3T 参数模型相媲美。\n\n该模型支持 100 万个词元的上下文窗口和最多 12.8 万个输出词元，并增加了视觉理解功能。它将编码范围从传统的软件开发扩展到视频制作、游戏开发、3D 建模和机械设计等领域，从而实现更强大的通用编码和长周期任务执行。\n\nhttp://B.AI 现已推出 API 和聊天功能，两者均可享受官方标准价格 15% 的专属折扣。\n\n👉 立即体验：https://chat.b.ai/chat\n🔗 了解更多：https://docs.b.ai/llmservice/models/glm-5-4/"
-    },
-    {
-      "key": "kw:2128429039228485664",
-      "ca": "",
-      "symbol": "Moss AI",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:agent 高:agent · 入口：官网 beta.moss.site",
-      "source_url": "https://x.com/i/status/2128429039228485664",
-      "time": "12-03 18:00",
-      "author": "MossAI_Official",
-      "author_name": "Moss AI",
-      "text": "Why read prompts instead of charts? A chart shows what already happened. A prompt shows what the agent should do next. Comparing prompts tells you more than comparing charts. Our private beta is now out. Apply at: https://beta.moss.site",
-      "zh": "为什么要阅读提示而不是图表？\n\n图表显示了已经发生的事情。提示信息显示了代理接下来应该做什么。\n\n比较提示信息比比较图表更能说明问题。\n\n我们的内部测试版现已推出。请访问以下网址申请：https://beta.moss.site"
     },
     {
       "key": "kw:tg88241",
@@ -2939,6 +2920,16 @@
       "score": 52,
       "verdict": "不碰",
       "comment": "不碰——等发币信号出现再看。"
+    },
+    "kw:2128550610366869694": {
+      "score": 46,
+      "verdict": "不碰",
+      "comment": "不碰——不在狩猎范围。"
+    },
+    "kw:2128550435367817220": {
+      "score": 59,
+      "verdict": "不碰",
+      "comment": "等 Doppler 发币再说，现在不碰。"
     }
   }
 }
