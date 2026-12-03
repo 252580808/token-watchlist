@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 03:18:23",
+  "generated": "2026-12-04 03:25:18",
   "ca_list": [
     {
       "key": "ca:6euimba4axulsgb8jdwhyqrd3uxqne9kua6fectkv9zk",
@@ -2964,6 +2964,11 @@
       "score": 28,
       "verdict": "不碰",
       "comment": "不碰——4chan 老梗复活喊单，没有新进展。"
+    },
+    "kw:2128564344313221356": {
+      "score": 28,
+      "verdict": "不碰",
+      "comment": "标的：官币近归零，设想还没落地，不碰。"
     }
   }
 }
