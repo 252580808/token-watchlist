@@ -15232,6 +15232,39 @@
         "平台币 CA 与手续费归属",
         "同名 LOOP 币与本项目的关系"
       ]
+    },
+    "ca:lh2npmt6w4s8q8nzbn3fksdx2jamtsbdbaerjwxabtc": {
+      "analysis": "QuBitcoin，Solana 跟单喊单 Meme，三天以内，2026-12-03 14:57 建池。\n税：买卖税均为 2.5%；增发权限已弃、无黑名单、LP 烧 100%。\n庄家行为：未发现——DEV 已清仓 0%，前 49 名早期买家全部清仓、剩余 $0，无回购执行。\n问题：1 小时跌约 75%，5 分钟成交仅 $3.8、0 买入。\n\nMuse短评：开盘即遭抛弃，不碰。",
+      "comment": "开盘即遭抛弃，不碰。",
+      "date": "2026-12-03",
+      "items": [
+        {
+          "max": 30,
+          "name": "安全",
+          "score": 16
+        },
+        {
+          "max": 25,
+          "name": "筹码",
+          "score": 6
+        },
+        {
+          "max": 30,
+          "name": "庄家",
+          "score": 5
+        },
+        {
+          "max": 15,
+          "name": "叙事",
+          "score": 3
+        }
+      ],
+      "score": 30,
+      "tags": [
+        "纯Meme"
+      ],
+      "unverified": "团队实名；官网与官方社媒（Dexscreener 无链接）；KOL 买入后是否仍持有；1h 净买入 +$18K 为上线首小时机械流入；GMGN 与 Dexscreener 的 1h 跌幅口径不同（-75% vs -96%），以 GMGN 为准。",
+      "verdict": "不碰"
     }
   }
 }
