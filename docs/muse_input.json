@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 17:31:21",
+  "generated": "2026-12-03 17:45:11",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -181,6 +181,44 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128423913759604929",
+      "ca": "",
+      "symbol": "钦天监 | BSC上首个周期预测应用",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 quantuminuofficial.eligibility.site",
+      "source_url": "https://x.com/i/status/2128423913759604929",
+      "time": "12-03 17:39",
+      "author": "jupiterzhouqi",
+      "author_name": "钦天监 | BSC上首个周期预测应用",
+      "text": "With $QI, I'm curious whether the quantum theme can keep people interested beyond the first few candles. Quantum Inu trades on Solana, with trading access through DEX Screener. 8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ https://quantuminuofficial.eligibility.site",
+      "zh": "对于 $QI，我很好奇量子主题能否在前几根K线之后继续吸引人们的兴趣。\n\nQuantum Inu 在 Solana 交易所交易，可通过 DEX Screener 进行交易。\n\n8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ\n\nhttps://quantuminuofficial.eligibility.site"
+    },
+    {
+      "key": "kw:2128421839336824949",
+      "ca": "",
+      "symbol": "Shun Tr",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:buyback 高:burn · 入口：官网 quadracomputer.xyz",
+      "source_url": "https://x.com/i/status/2128421839336824949",
+      "time": "12-03 17:31",
+      "author": "madebyshun",
+      "author_name": "Shun Tr",
+      "text": "@grok give me a detailed analysis of the Quadra project please cover: > what it is and how it differs from typical token launchpads > technical architecture (Uniswap v4, LaunchHook anti-sniper, stock pairing with Coinbase tokenized equities) > $QUADRA tokenomics (fixed supply, fee flow, Furnace burn/buyback, Backstop) > contract security, admin risks, and current on-chain status > strengths, risks, and realistic potential > official site: http://quadracomputer.xyz CA: 0xB200000000000000000000bdb78b7B145fB15d7F Thanks!",
+      "zh": "@grok 请给我一份关于 Quadra 项目的详细分析。\n\n请覆盖：\n> 它是什么，以及它与典型的代币发行平台有何不同\n技术架构（Uniswap v4、LaunchHook 反狙击机制、与 Coinbase 代币化股票的股票配对）\n> $QUADRA 代币经济学（固定供应量、费用流、熔炉销毁/回购、后备机制）\n合约安全性、管理风险和当前链上状态\n优势、风险和实际潜力\n官方网站：http://quadracomputer.xyz\nCA: 0xB2000000000000000000000bdb78b7B145fB15d7F\n谢谢！"
+    },
     {
       "key": "kw:2128417521250210019",
       "ca": "",
@@ -636,25 +674,6 @@
       "author_name": "Pigeon",
       "text": "941 Apex officially live biggest upgrade ever shipped. the script is finished long/short. one chart. every level printed with price. stop, entry, target. no hovering. no guessing free. open source. This what people charge $200 and a private discord for https://www.tradingview.com/script/lrXtHZec-941-Apex",
       "zh": "941 Apex 正式上线\n\n迄今为止最大的升级已发布。脚本已完成。\n\n多空操作。一张图表。每个价位都标明价格。止损、入场、目标价位。无需悬停。无需猜测。\n\n免费开源。这东西，别人居然要价 200 美元外加一个私人 Discord 服务器？\n\nhttps://www.tradingview.com/script/lrXtHZec-941-Apex"
-    },
-    {
-      "key": "kw:2128250693740060820",
-      "ca": "",
-      "symbol": "three.ws",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:integration 高:ai agent 高:ai agent · 入口：官网 three.ws",
-      "source_url": "https://x.com/i/status/2128250693740060820",
-      "time": "12-03 06:11",
-      "author": "trythreews",
-      "author_name": "three.ws",
-      "text": "done ✅ https://three.ws is open-source 3D AI agents on Solana. nearly 200k 3D models and 5.8k agents, and they can launch coins on https://pump.fun directly. Happy to help with anything you need for the integration",
-      "zh": "完成 ✅ https://three.ws 是基于 Solana 的开源 3D AI 代理。它拥有近 20 万个 3D 模型和 5800 个代理，可以直接在 https://pump.fun 上发行代币。如果您在集成方面需要任何帮助，我很乐意提供。"
     }
   ],
   "_已有评分对照": {
@@ -2882,6 +2901,11 @@
       "score": 43,
       "verdict": "不碰",
       "comment": "美股分红回购新闻，不是币圈机会——板上等不到东西，不碰。"
+    },
+    "kw:2128417521250210019": {
+      "score": 60,
+      "verdict": "观察",
+      "comment": "币是别人发的、作者不背书，只看不买。"
     }
   }
 }
