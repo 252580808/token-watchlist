@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 04:28:21",
+  "generated": "2026-12-04 04:39:21",
   "ca_list": [
     {
       "key": "ca:76t3j57hjgon1ehnkqk56cnwuwrmmdd6527mute7oshi",
@@ -74,9 +74,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 28632.4587,
+      "liq": 26980.4522,
       "price": 0.0003,
-      "holders": 2510,
+      "holders": 2504,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -3019,9 +3019,14 @@
       "comment": "不碰——DEV 开盘买的 14.38% 已全部卖出，自己人先跑了。"
     },
     "kw:2128570474590576668": {
-      "score": 66,
+      "score": 67,
       "verdict": "观察",
-      "comment": "观察：先等 Starknet 主网曲线落地，测试网阶段不追。"
+      "comment": "只看不买，等主网真正落地再说。"
+    },
+    "kw:2128573475954577850": {
+      "score": 62,
+      "verdict": "观察",
+      "comment": "只看不买——等主网曲线落地再说。"
     }
   }
 }
