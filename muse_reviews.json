@@ -14682,6 +14682,39 @@
       "analysis": "wechat-notify-agent（xuliang2024）：自托管企微/微信通知网关，AI Agent 一条 HTTP 把消息推到个人微信；仓库 2026-11-30 创建，三天以内。\n好的：开源 MIT、257 星，README 有开通步骤、Hook 接入写法和 Docker 自部署命令，botcall.me 体验站可打开，产品真实可用。\n问题：Server酱/PushPlus 的开源替代，玩法是老品类；纯 Web2 开发者工具，无代币、无发币计划、无链上功能。\n标的：无币可买。\n\nMuse短评：不碰：好工具，不是标的。",
       "unverified": "团队实名未核实（化名 xuliang2024，GitHub 2013 年注册、162 个公开仓库）；无代币、无代币计划。",
       "comment": "不碰：好工具，不是标的。"
+    },
+    "ca:qq6nsgwzxbfg8ksth8y8sxsjc4uubcveqndqgneppuy": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "纯Meme"
+      ],
+      "date": "2026-12-03",
+      "items": [
+        {
+          "name": "安全",
+          "score": 16,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 10,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 8,
+          "max": 30
+        },
+        {
+          "name": "叙事",
+          "score": 6,
+          "max": 15
+        }
+      ],
+      "analysis": "FEELESS 是 Lean Launch 发射台首个毕业代币（曲线满 85 SOL 后迁入 Meteora），三天以内，2026-12-03 09:02 CST 上线。mint 与 freeze 权限均已撤销，经典 SPL 程序无转账税机制。问题是主池流动性仅 $1,317，全网 7 个池合计也只有 $2,038，LP 锁定/销毁未核实；5m 成交 $0.76，动能已衰竭；持有人分布未核实。庄家行为：未发现——无回购/销毁/分红执行证据，净买入金额未核实。注意它不是 Lean Client 的平台币 $LEAN，别把两者混淆；Dexscreener 上无官网/推特链接，官网未核实。\n\nMuse短评：不碰——毕业即见顶，量已死、池子太薄，买入即被套。",
+      "comment": "不碰——毕业即见顶，量已死、池子太薄，买入即被套。",
+      "unverified": "税（RugCheck 报告拉取失败；但经典 SPL 程序本身无转账税机制）、LP 锁定/销毁状态、持有人分布、净买入金额、官网/推特链接、团队实名"
     }
   }
 }
