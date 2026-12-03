@@ -15367,58 +15367,6 @@
       "unverified": "消息发布时间未核实（Telegram 原帖未读到正文）；作者自述的 2000 收益未核实（未说明币种）；所指具体 AI 开盘工具未核实。",
       "verdict": "不碰"
     },
-    "kw:2128410341193269602": {
-      "analysis": "产品型 AI 动作库 skill，v3 于 12-01 发布，三天以内；让 agent 先学真实品牌片再原创动作。\nv3 新增入职检查、ripomatic 构建器与声音分析，有差异点，但只是已有库的版本迭代，非新模式。\n官网真实：GitHub 可装可用，motionlib.lol 可达，64 stars；作者化名 Ronin，未实名，但有 62 个公开仓库。\n标的：作者称 Pumpfun 上有人发了同名币、手续费归他，但他不背书；链上有多个 MOTION 币，哪个是他的无法确定。\n60→60：仓库无新提交，维持；正反辩论（12-03）：无争议，辩论未执行，维持盲评。\n\nMuse短评：没有官方可买的币，只看不买。\n距70还差：作者公布该币 CA。",
-      "comment": "没有官方可买的币，只看不买。",
-      "date": "2026-12-03",
-      "items": [
-        {
-          "max": 50,
-          "name": "玩法",
-          "score": 24
-        },
-        {
-          "max": 25,
-          "name": "官网真实性",
-          "score": 22
-        },
-        {
-          "max": 25,
-          "name": "团队",
-          "score": 14
-        }
-      ],
-      "score": 60,
-      "tags": [
-        "产品型"
-      ],
-      "to70": "作者公布该币 CA 并核实收益归属。",
-      "unverified": [
-        "作者收手续费的币是哪个 CA（推文未给 CA；Dexscreener 上多个同名 MOTION 币，无法确定归属；本轮 2026-12-03 约 17:10 CST 搜索未见作者公布 CA 的新消息，搜到的 MOTION 币均为无关项目）",
-        "作者实名身份；README 自述的 69 部品牌片、45 个技巧家族是否与 motionlib.lol 库内容逐项一致（仅核实站点可达）",
-        "仓库最新提交仍为 2026-12-01T12:02:17Z（Redesign README），本轮无新提交；stars 64、forks 16（GitHub API 约 17:10 CST）；motionlib.lol 本轮 HTTP 200 可达；v3 发布 12-01，12-04 将出三天窗口，若仍无进展下轮按时效规则折价"
-      ],
-      "verdict": "观察",
-      "debate": {
-        "con": "未执行：无新事实、无争议，未执行反方辩论。",
-        "date": "2026-12-03",
-        "draft": {
-          "conclusion": "没有官方可买的币，只看不买。",
-          "premises": [
-            "GitHub 仓库 ronkenx9/motion-library-skill 本轮无新提交：atom feed（2026-12-03 约 17:10 CST 读取）最新提交仍为 2026-12-01T12:02:17Z Redesign README，与上轮相同；stars 64、forks 16（GitHub REST API），与上轮相同",
-            "motionlib.lol 本轮 curl 返回 HTTP 200，可达；作者化名 Ronin，未实名，但有 62 个公开仓库",
-            "本轮网页搜索未见作者公布该币 CA 的新消息，搜到的 MOTION 币均为无关项目（motion.trading 的 $motion 7xsUiTr…、2CH5cJP…、4yDSFN…），哪个是作者的仍无法确定；to70（作者公布该币 CA 并核实收益归属）未兑现",
-            "v3 于 12-01 发布，仍三天以内；注意 12-04 将出三天窗口，若仍无进展下轮按时效规则折价；关键词关键信息未核实，封顶 69"
-          ],
-          "score": 60,
-          "verdict": "观察"
-        },
-        "final": 60,
-        "moved_by": "60→60：维持盲评分数。辩论未执行（无争议：仓库无新提交、stars 64 未变、motionlib.lol 可达、作者仍未公布 CA，to70 未兑现）。分项维持 24/22/14。评论检查：正确性检查（jimena 链，AI-RUNG: gemini:gemini-3.5-flash-lite）15 项全对；重复检查（qak 链，AI-RUNG: groq:qwen/qwen3.8-27b，gpt-oss-120b 空回落档）通过，无需复查。",
-        "pro": "未执行：无新事实、无争议，未执行正方辩论。"
-      },
-      "bear_case": "如果作者始终不公布 CA、或公布后被证实手续费并不归他，则等待官方币的唯一理由消失，本条目直接失去上板意义；如果 README 宣称的 69 部品牌片、45 个技巧家族被逐项核对证实注水，则先学真片再原创的核心差异点崩塌，产品型定位失效。"
-    },
     "kw:2128410758254141590": {
       "analysis": "玩法：Tacit V2「Starfish」今天首发（三天以内），链的链、密码学可再生，概念新；但只是一页 SOON 预告，无上线日期，V2 还要等比特币契约升级才能落地。\n团队：Ross（z0r0z）化名但战绩可查，ZAMM、zFi 等作品在前，Tacit 链 11 月 7 日已上线。\n官网真实：tacit.finance 可打开，V1 白皮书与链上产品真实存在；Starfish 页无可用产品。\n标的：Starfish 本身无币，TAC 是 5 月已上线的老币，本条无新币可推。\n\nMuse短评：不碰——概念虽新，落地点还没影，等上线日期再说。",
       "comment": "不碰——概念虽新，落地点还没影，等上线日期再说。",
