@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-03 21:03:30",
+  "generated": "2026-12-03 21:27:19",
   "ca_list": [
     {
       "key": "ca:0x41560d89c7dbf3acdcae24230b5248b0bc7b9789",
@@ -47,28 +47,28 @@
       "author_name": "",
       "text": "Holyshito | | 0x41560d89c7dbf3acdcae24230b5248b0bc7b9789 x.com/AminTabaFuriju/status/2128188651188507115/photo/1",
       "zh": ""
-    },
+    }
+  ],
+  "keyword_list": [
     {
-      "key": "ca:7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
-      "ca": "7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
-      "symbol": "WRAPPED",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 123182.86,
+      "key": "kw:tg88706",
+      "ca": "",
+      "symbol": "OhMyJackCCS",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
-      "source": "加仓 @",
-      "source_url": "",
-      "time": "12-02 21:06",
-      "author": "",
-      "author_name": "",
-      "text": "这获得的和将要获得的关注是疯狂的",
+      "source": "关键词：高:buyback, 高:first, 高:burn · 入口：X",
+      "source_url": "https://t.me/OhMyJackCCS/14094",
+      "time": "",
+      "author": "OhMyJackCCS",
+      "author_name": "OhMyJackCCS",
+      "text": "Elysium is going through his second big correction BUT REMEMBER NOBODY IS IN PROFIT ON VOLTA there was too much unrealized PnL on Montra and his top coins Indeed Almost everything is bleeding, except $VOLTA , which is showing relative strength. @VoltaFamily already endured its post-mainnet correction from a $7M ATH. Tourists sold for a loss and top holders have an entry much higher The floor has been tested, weak hands have been shaken out, and the chart is healthy Meanwhile, all that trading volume fueled the buyback & burn mechanism, permanently removing almost 14% of the total supply. Stronger fundamentals. Lower supply. More features. Relentless builders. Other pads like boxa stokium and kleos gave up , Volta kept shipping and its paired with $HYPE so it will benefit also about his upside The underd dog of Elysium is still here 60 x cheaper than $MONTRA The next leg could be far more explosive than the first one. https://x.com/ohmyjack/status/2128479387683266599",
       "zh": ""
-    }
-  ],
-  "keyword_list": [
+    },
     {
       "key": "kw:394895987983103",
       "ca": "",
