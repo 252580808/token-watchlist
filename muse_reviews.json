@@ -16484,6 +16484,64 @@
       ],
       "unverified": "作者前 Hugging Face/OpenClaw 经历为简介自述，未经独立证实；社交圈未全量；官网交互演示未验证。",
       "verdict": "不碰"
+    },
+    "kw:2128550610366869694": {
+      "score": 46,
+      "verdict": "不碰",
+      "tags": [
+        "不碰",
+        "产品型"
+      ],
+      "date": "2026-12-04",
+      "items": [
+        {
+          "name": "玩法",
+          "score": 8,
+          "max": 50
+        },
+        {
+          "name": "官网真实性",
+          "score": 22,
+          "max": 25
+        },
+        {
+          "name": "团队",
+          "score": 16,
+          "max": 25
+        }
+      ],
+      "analysis": "标的：无币可买——推文与官网全无代币或发币信号。\n玩法：给 X 发帖者筛“谁可能买”，排除私密点赞、只算回复/转发/引用，配 agent 的 skill.md 与 npx 命令行；同类买家意向工具已成堆，新意只剩这一个切口。\n官网 lurka.ai 真实可用，榜单与示例会话是近期真实内容；上线时间未核实。\n团队：作者 Luke The Dev 化名，但有可验证的开源履历（Herald OS、Hermes3D），帐号 2009 年注册；社交圈是独立开发者，无加密专家/VC 互关。\n\nMuse短评：不碰——不在狩猎范围。",
+      "comment": "不碰——不在狩猎范围。",
+      "unverified": "上线时间未核实；团队真实姓名未核实；未实测一次完整检查。"
+    },
+    "kw:2128550435367817220": {
+      "score": 59,
+      "verdict": "不碰",
+      "tags": [
+        "产品型",
+        "关键词入口"
+      ],
+      "date": "2026-12-04",
+      "items": [
+        {
+          "name": "玩法",
+          "score": 15,
+          "max": 50
+        },
+        {
+          "name": "官网真实性",
+          "score": 22,
+          "max": 25
+        },
+        {
+          "name": "团队",
+          "score": 22,
+          "max": 25
+        }
+      ],
+      "analysis": "Doppler 官方年度回顾工具 Onchain Wrapped，2026 年版，首发报道即本推文 12-04，三天以内。\n官网可直接打开，输钱包地址生成个人年度交易故事，Powered by Doppler，产品真实可用。\n玩法是 Wrapped 老形式（Base 2025 年已做过同名回顾），无币、无发币计划，Doppler 至今无协议代币。\n团队实名：创始人 Austin Adams（前 Uniswap 研究员），Whetstone 拿过 Pantera 领投 900 万美元种子轮；作者 winny 是 Doppler 团队成员。\n隐藏点：Solana 上有个同名 OCW 币 7pqfUa5JPCKcQTJz2ZrnC3FB9kN2Y5wVPwndYsxJpump，2024 年的老 pump 币，Solflare 已标记风险，与本工具无关，别认错。\n\nMuse短评：等 Doppler 发币再说，现在不碰。",
+      "comment": "等 Doppler 发币再说，现在不碰。",
+      "unverified": "入口确切上线日期未核实；故事生成功能未端到端测试；winternet 社交圈未全量核查（仅查前 200 条关注/粉丝）；推文所称 85 亿美元成交量、1400 万代币、6500 万笔兑换为 Doppler 自报，未独立核实；Doppler 代币计划未核实。"
     }
   }
 }
