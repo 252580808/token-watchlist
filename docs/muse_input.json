@@ -25,46 +25,8 @@
       }
     }
   },
-  "generated": "2026-12-03 08:31:08",
+  "generated": "2026-12-03 08:34:49",
   "ca_list": [
-    {
-      "key": "ca:3sgfcj3ij3jizitymw5kdmr6xehxx9j9pvtxyxvcyxeu",
-      "ca": "3sgfcj3ij3jizitymw5kdmr6xehxx9j9pvtxyxvcyxeu",
-      "symbol": "Omni",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU",
-      "mcap": 192859.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-03 07:23",
-      "author": "",
-      "author_name": "",
-      "text": "在Stonk上通过一个代币创建多个交易对。",
-      "zh": ""
-    },
-    {
-      "key": "ca:12wcpy9sbaszwasgt3cxku8bhhbzktzcphd3zgwejjsu",
-      "ca": "12wcpy9sbaszwasgt3cxku8bhhbzktzcphd3zgwejjsu",
-      "symbol": "CHUD",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/12WCpy9SbASzWaSGt3cXkU8bhHbzKtzCpHD3ZGWEJjsu",
-      "mcap": 77634.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-03 07:19",
-      "author": "",
-      "author_name": "",
-      "text": "这是什么股票钱包开发的？",
-      "zh": ""
-    },
     {
       "key": "ca:0x41560d89c7dbf3acdcae24230b5248b0bc7b9789",
       "ca": "0x41560d89c7dbf3acdcae24230b5248b0bc7b9789",
@@ -82,25 +44,6 @@
       "author": "AminTabaFuriju",
       "author_name": "",
       "text": "Holyshito | | 0x41560d89c7dbf3acdcae24230b5248b0bc7b9789 x.com/AminTabaFuriju/status/2128188651188507115/photo/1",
-      "zh": ""
-    },
-    {
-      "key": "ca:bhyqz2xwuc8kasdh2zi33amyzmyzw55yjaoxjtoxphju",
-      "ca": "bhyqz2xwuc8kasdh2zi33amyzmyzw55yjaoxjtoxphju",
-      "symbol": "CLOUT",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/BHyQZ2XWuC8kaSdh2zi33AMyZmyzW55yJAoxJToxpHjU",
-      "mcap": 63802.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-03 06:54",
-      "author": "",
-      "author_name": "",
-      "text": "持有以待升值",
       "zh": ""
     },
     {
@@ -123,25 +66,6 @@
       "zh": ""
     },
     {
-      "key": "ca:0xa9a559460e136bc46a441f4a9f417a18b4a04fa6",
-      "ca": "0xa9a559460e136bc46a441f4a9f417a18b4a04fa6",
-      "symbol": "PIRA",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0xa9a559460e136bc46a441f4a9f417a18b4a04fa6",
-      "mcap": 29386.023677233818,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · KABAL",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "KABAL",
-      "text": "",
-      "zh": ""
-    },
-    {
       "key": "ca:0x23a3141de742a54a397a0cac3083bd2c8f437735",
       "ca": "0x23a3141de742a54a397a0cac3083bd2c8f437735",
       "symbol": "ENCLAUS",
@@ -158,25 +82,6 @@
       "author": "NiaoShen988",
       "author_name": "",
       "text": "一个专为 AI Agent 在 Robinhood Chain 上构建的私密任务市场。任务在你的浏览器中保持加密，在 Intel TDX 安全区内进行验证，并且只有在交付证明时才会以 USDG 释放支付。隐私、验证和信任内置于每一笔交易中。 | | 0x23a3141de742a54a397a0cac3083bd2c8f437735",
-      "zh": ""
-    },
-    {
-      "key": "ca:leankagr1udvu4u8nqpcncewkgzzqvjpnbksyx4gbvf",
-      "ca": "leankagr1udvu4u8nqpcncewkgzzqvjpnbksyx4gbvf",
-      "symbol": "LEAN",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf",
-      "mcap": 31903.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-03 05:09",
-      "author": "",
-      "author_name": "",
-      "text": "LEAN是Lean SVM的原生代币，一个基于L1的量子后协议，其核心规则是用Lean 4编写和证明的。",
       "zh": ""
     },
     {
@@ -199,82 +104,6 @@
       "zh": ""
     },
     {
-      "key": "ca:0x5fefaff1b2a120097628dc26d54aaece750d0581",
-      "ca": "0x5fefaff1b2a120097628dc26d54aaece750d0581",
-      "symbol": "LOUPR",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x5fefaff1b2a120097628dc26d54aaece750d0581",
-      "mcap": 6226.563299999993,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · LucidityFNF",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "LucidityFNF",
-      "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x4d6013fbb6ec1bbac465ebcd9fbabece8be0daca",
-      "ca": "0x4d6013fbb6ec1bbac465ebcd9fbabece8be0daca",
-      "symbol": "EPEG",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x4d6013fbb6ec1bbac465ebcd9fbabece8be0daca",
-      "mcap": 51137.3326,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · Exclusive",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "Exclusive",
-      "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:9w223meofk8mgtuxmw9tyvzhxxgjmtnriqxdpirvmzs8",
-      "ca": "9w223meofk8mgtuxmw9tyvzhxxgjmtnriqxdpirvmzs8",
-      "symbol": "Leash",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/9w223Meofk8mGTuXmw9TYvZhxxgjmtNRiQxDpirVMZS8",
-      "mcap": 16739.52,
-      "liq": 11208.13,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "链上监控",
-      "source_url": "https://getleash.fun/",
-      "time": "2026-12-02 22:23",
-      "author": "",
-      "author_name": "",
-      "text": "新潜力币信号（Dev≤2 + 安全检查 + KOL/聪明钱实际买入 + 流动性达标） ｜ 硬标签: 社媒被抄0次 / 图片被抄0次 / dev状态未知",
-      "zh": ""
-    },
-    {
-      "key": "ca:7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
-      "ca": "7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
-      "symbol": "WRAPPED",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-      "mcap": 47437.843,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "加仓 @",
-      "source_url": "",
-      "time": "12-02 21:06",
-      "author": "",
-      "author_name": "",
-      "text": "适合战壕的好工具",
-      "zh": ""
-    },
-    {
       "key": "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
       "ca": "29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp",
       "symbol": "VAMP",
@@ -290,7 +119,26 @@
       "time": "12-02 20:37",
       "author": "",
       "author_name": "",
-      "text": "所以很简单。你购买$VAMP，就会自动收到其他Vamps的代币。如果你购买那些Vamps代币，就会导致$VAMP被购买并销毁。",
+      "text": "所以很简单。你购买$VAMP，就会自动收到其他Vamps的代币。如果你购买那些Vamps代币，会导致$VAMP被购买并销毁。",
+      "zh": ""
+    },
+    {
+      "key": "ca:7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
+      "ca": "7mdsoqpnz6wjwagcyuwsha2jeztgfuyverxrzc83uacq",
+      "symbol": "WRAPPED",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+      "mcap": 47437.843,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-02 20:22",
+      "author": "",
+      "author_name": "",
+      "text": "适合战壕的好工具",
       "zh": ""
     },
     {
@@ -299,7 +147,7 @@
       "symbol": "ILAUNCH",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM",
-      "mcap": 39297.638,
+      "mcap": 37139.168,
       "liq": null,
       "price": null,
       "holders": null,
@@ -309,7 +157,7 @@
       "time": "12-02 18:51",
       "author": "",
       "author_name": "",
-      "text": "想象一下普通人直接从他们的Apple Pay钱包启动",
+      "text": "被告知技术园区没有自我测试",
       "zh": ""
     },
     {
@@ -356,7 +204,7 @@
       "symbol": "POD",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
-      "mcap": 11574.949637569964,
+      "mcap": 11629.095417965056,
       "liq": null,
       "price": null,
       "holders": null,
@@ -404,7 +252,7 @@
       "time": "12-02 15:12",
       "author": "",
       "author_name": "",
-      "text": "嘶！Genny技术，山羊开发者，还有ddd在$rugriot上发布了？我正在模仿中！！",
+      "text": "嘿咻！Genny tech、山羊开发者和ddd在$rugriot上发布了？我要加入进来了！！",
       "zh": ""
     },
     {
@@ -432,7 +280,7 @@
       "symbol": "RBTQ",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xfe01996ac68a3edca03156c6579b972865689e6d",
-      "mcap": 9354.89099999999,
+      "mcap": 9533.53479999999,
       "liq": null,
       "price": null,
       "holders": null,
@@ -446,26 +294,45 @@
       "zh": ""
     },
     {
-      "key": "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
-      "ca": "ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj",
-      "symbol": "AI",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "mcap": 203679.0,
+      "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
+      "ca": "0xbb91a61e741ffc1c34fc89cda423df4803064a48",
+      "symbol": "KORE",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0xbb91a61e741ffc1c34fc89cda423df4803064a48",
+      "mcap": 43704.82599999996,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
-      "source": "加仓 @",
+      "source": "战队通过 · GDC",
       "source_url": "",
-      "time": "12-02 09:06",
+      "time": "",
       "author": "",
-      "author_name": "",
-      "text": "这里看起来不错",
+      "author_name": "GDC",
+      "text": "",
       "zh": ""
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128282640134582768",
+      "ca": "",
+      "symbol": "郭宇 guoyu.eth",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:agent 高:agent · 入口：官网 haya.build",
+      "source_url": "https://x.com/i/status/2128282640134582768",
+      "time": "12-03 08:18",
+      "author": "turingou",
+      "author_name": "郭宇 guoyu.eth",
+      "text": "正式发布今年第 24 款产品 https://haya.build，专为 agent 设计的极速云端 iOS 构建服务，iPhone 应用今天上线！ 相信大家最近都遇到这种问题，AI 写代码太快，CI 却太慢，Github 构建又贵又经常宕机，用自己家里的 Mac 构建电脑又太卡， 于是我做了 haya build，给 agent…",
+      "zh": ""
+    },
     {
       "key": "kw:2128281671053255086",
       "ca": "",
@@ -807,25 +674,6 @@
       "author_name": "GANG",
       "text": "gang agent is on the desktop. scan markets, audit contracts, and launch on bnb chain. your wallet signs. the agent never holds a key. https://gang.fun/app",
       "zh": "帮派特工正在桌面上。\n\n扫描市场，审核合同，并在 BNB Chain 上推出。\n你的钱包上有标记。经纪人从来不持有钥匙。\n\nhttps://gang.fun/app"
-    },
-    {
-      "key": "kw:2128158569333928124",
-      "ca": "",
-      "symbol": "Asat",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 asat.builders",
-      "source_url": "https://x.com/i/status/2128158569333928124",
-      "time": "12-03 00:05",
-      "author": "AsatBest",
-      "author_name": "Asat",
-      "text": "Got bored waiting for the market to recover, so I finally built myself a website 😅 From buying my first BTC on Binance to building communities and finding my place in the BNB ecosystem. A few stories, photos and memories along the way. Still learning, trading and building 💛 Thanks for the inspiration @cz_binance @BNBCHAIN 💛 https://www.asat.builders",
-      "zh": "等市场回暖太无聊了，所以我就自己建了个网站😅\n\n从在币安购买我的第一个比特币，到建立社区，再到在 BNB 生态系统中找到自己的位置。一路走来，积累了一些故事、照片和回忆。\n\n仍在学习、交易和建设中💛\n\n感谢 @cz_binance @BNBCHAIN 的启发💛\n\nhttps://www.asat.builders"
     },
     {
       "key": "kw:tg88184",
@@ -1989,9 +1837,9 @@
       "comment": "不碰——团队、官网、'二启'说法均未核实，纯喊单新币。"
     },
     "kw:2127433200792432645": {
-      "score": 67,
+      "score": 68,
       "verdict": "观察",
-      "comment": "只看不买：等引擎落地、链跑起来再说。"
+      "comment": "只看不买：引擎上了，链还没证明在跑。"
     },
     "kw:2127430783941931103": {
       "score": 55,
@@ -2324,9 +2172,9 @@
       "comment": "标的：不碰——官网是空壳、同名币多个分不清，买无可买。"
     },
     "ca:ckwroledvffpxnnckdhvqexg4cfjao9hntdoffwzwzj": {
-      "score": 69,
+      "score": 61,
       "verdict": "观察",
-      "comment": "观察：涨幅撑着分，托底的人又少了——只看不追。"
+      "comment": "只看不追：涨幅还在，里面的人越来越少。"
     },
     "kw:2127867168104775698": {
       "score": 54,
@@ -2919,14 +2767,14 @@
       "comment": "不碰——开盘收割盘，进去就是接盘。"
     },
     "ca:12wcpy9sbaszwasgt3cxku8bhhbzktzcphd3zgwejjsu": {
-      "score": 68,
+      "score": 69,
       "verdict": "观察",
-      "comment": "开盘滚烫但没人托底，只看不买。"
+      "comment": "只看不买：开盘热闹是真的，托底的证据还没看到。"
     },
     "ca:3sgfcj3ij3jizitymw5kdmr6xehxx9j9pvtxyxvcyxeu": {
       "score": 65,
       "verdict": "观察",
-      "comment": "三天以内的新工具币，观察不追，等买盘与产品核实。"
+      "comment": "只看不追：热闹是真的，底子还没站住。"
     },
     "kw:2128274983059407276": {
       "score": 57,
