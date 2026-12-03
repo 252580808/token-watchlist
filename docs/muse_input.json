@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 06:57:21",
+  "generated": "2026-12-04 07:02:21",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -112,9 +112,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 22510.5118,
+      "liq": 23362.9455,
       "price": 0.0003,
-      "holders": 2421,
+      "holders": 2405,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -145,6 +145,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128621208803701002",
+      "ca": "",
+      "symbol": "BLUGATI",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first 高:launchpad 高:burn 高:hooks 高:hooks · 入口：官网 puffoo.fun",
+      "source_url": "https://x.com/i/status/2128621208803701002",
+      "time": "12-04 06:43",
+      "author": "blugati",
+      "author_name": "BLUGATI",
+      "text": "puffoo is live on Base. Base has been in dire need of a real launchpad. We built it. Every coin launches straight into a Uniswap v4 pool, with hooks you pick at launch: - Sniper Shield: bots pay up to 80% at launch, then it melts away - Diamond Hands: cheap to buy, pricey to paper-hand - Anti-Whale: max swap size, 30 min up to permanent - 🔥 Burn: sell fees burn supply on every sell - Liquidity locked forever, from the first second Creators, come launch. Takes under a minute. http://puffoo.fun @puffoofun",
+      "zh": "puffoo 已在 Base 上线。\n\n基地一直急需一个真正的发射平台。我们把它建好了。\n\n每种代币都会直接上线到 Uniswap v4 资金池，您可以在上线时选择所需的接口：\n\n- 狙击护盾：机器人初始支付高达 80% 的费用，然后护盾会逐渐消失\n- 钻石手：购买便宜，制作纸牌价格昂贵\n- 反鲸鱼限制：最大交换大小，30 分钟内可能永久失效\n- 🔥 销毁：每次卖出都会销毁销售费用和供应\n从第一秒起，流动性就被永久锁定。\n\n创作者们，快来发布吧！只需不到一分钟。\n\nhttp://puffoo.fun\n@puffoofun"
+    },
     {
       "key": "kw:tg89204",
       "ca": "",
