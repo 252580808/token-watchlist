@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 10:09:29",
+  "generated": "2026-12-03 10:15:31",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -2762,6 +2762,11 @@
       "score": 38,
       "verdict": "不碰",
       "comment": "开盘即遭抛弃的 Meme，不碰。"
+    },
+    "kw:2128304721173831812": {
+      "score": 38,
+      "verdict": "不碰",
+      "comment": "不碰：新玩法没有，新币也没有——这条推文等不到早期机会。"
     }
   }
 }
