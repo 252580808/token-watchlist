@@ -14938,6 +14938,41 @@
         "method": "0.4*69 + 0.6*44 = 54.0 -> 54",
         "date": "2026-12-03"
       }
+    },
+    "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd": {
+      "key": "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd",
+      "score": 60,
+      "verdict": "观察",
+      "tags": [
+        "纯Meme"
+      ],
+      "date": "2026-12-03",
+      "items": [
+        {
+          "name": "安全",
+          "score": 26,
+          "max": 30
+        },
+        {
+          "name": "筹码",
+          "score": 12,
+          "max": 25
+        },
+        {
+          "name": "庄家",
+          "score": 10,
+          "max": 30
+        },
+        {
+          "name": "叙事",
+          "score": 12,
+          "max": 15
+        }
+      ],
+      "analysis": "PQC（Post-Quantum Cat），纯 Meme 蹭后量子叙事，2026-12-03 11:56 建池，三天以内。\n合约干净：增发/冻结权限已弃，LP 已烧 100%。\n税：GMGN 页头显示 1.1%/1.1%，链上转账费 0%，对不上。\n庄家行为：未发现——早期买家 79 人仅前 10 名仍持有，唯一 KOL 与唯一聪明钱已全部出清，DEV 余仓 0；1h 净买入 +$21K 但 5m 已跌 24%。\n隐患：捆绑钱包 20.3%、钓鱼 12.5%，另有同名 $PQC 代币，认准本 CA。\n\nMuse短评：只看不买：接力的人走了，剩下的只是热闹。\n距70还差：税两处对上、官网公示 CA、5m 止跌企稳。",
+      "comment": "只看不买：接力的人走了，剩下的只是热闹。",
+      "unverified": "税：GMGN 1.1% 与链上 0% 对不上原因；官网未核实（Dexscreener 仅一条 payday.direct 短链）；团队实名；WatcherGuru 推文内容；捆绑/钓鱼钱包动向；KOL/DEV 出清方式（页面卖出 0、剩余 0，疑似转出）。",
+      "to70": "税两处对上、官网公示 CA、5m 止跌企稳。"
     }
   }
 }
