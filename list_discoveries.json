@@ -1,21 +1,91 @@
 {
-  "generated_at": "2026-12-03T16:16:03.831996Z",
+  "generated_at": "2026-12-03T16:24:53.210164Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 886,
-    "blocked": 214,
-    "no_entry": 640,
+    "posts_total": 907,
+    "blocked": 220,
+    "no_entry": 653,
     "no_action": 14,
-    "events": 14,
+    "events": 16,
     "merged_posts": 4,
     "terms_failed": 0,
-    "today_events": 2,
-    "today_pushed": 1
+    "today_events": 4,
+    "today_pushed": 3
   },
   "events": [
+    {
+      "event_id": "article:2128133329598009345",
+      "identity": "article:2128133329598009345",
+      "identity_type": "tweet_article",
+      "first_seen_at": "2026-12-03T16:16:00Z",
+      "last_seen_at": "2026-12-03T16:16:00Z",
+      "window_bucket": 83162,
+      "post_count": 1,
+      "representative_text": "Everyone is rushing into AI PhDs just to land a job at OpenAI or Anthropic. | | The author of this piece (a Cornell Tech professor) makes a brutally honest point: that's probably the worst possible path. | | If your only goal is to get into a frontier lab, just apply to a fellowship or build in publ",
+      "keywords": "[\"高:new model\"]",
+      "tweet_url": "https://x.com/Fred834567/status/2128523655990907353",
+      "author": "Fred834567",
+      "author_name": "Fred-New",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "3",
+      "ent_level": "B",
+      "reason": "三者同现但判为观点讨论（无强启动动作）",
+      "kw_strong": "[\"apply\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[\"X\"]",
+      "followers": 19181,
+      "blue_verified": true,
+      "listed_count": 101,
+      "reg_at": "Sun Jun 21 03:08:09 +0000 2026",
+      "views": "15",
+      "samples": [
+        {
+          "text": "Everyone is rushing into AI PhDs just to land a job at OpenAI or Anthropic. | | The author of this piece (a Cornell Tech professor) makes a brutally honest point: that's probably the worst possible pa",
+          "url": "https://x.com/Fred834567/status/2128523655990907353",
+          "post_time": "2026-12-03T16:16:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "article:2128512726410702848",
+      "identity": "article:2128512726410702848",
+      "identity_type": "tweet_article",
+      "first_seen_at": "2026-12-03T16:14:22Z",
+      "last_seen_at": "2026-12-03T16:14:22Z",
+      "window_bucket": 83162,
+      "post_count": 1,
+      "representative_text": "Less than two months ago, $STANDARD was being sold as the onchain central bank of Robinhood Chain. | | If you didn't have your own charter, you weren't gonna make it. | | Today they just announced development is already coming to a close. x.com/i/article/2128512726410702848",
+      "keywords": "[\"高:onchain\"]",
+      "tweet_url": "https://x.com/CryptoKaleo/status/2128523246303592641",
+      "author": "CryptoKaleo",
+      "author_name": "K A L E O",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "1",
+      "ent_level": "B",
+      "reason": "命中关键词 + 动作词 + 入口",
+      "kw_strong": "[\"coming onchain\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[\"X\"]",
+      "followers": 725217,
+      "blue_verified": true,
+      "listed_count": 11180,
+      "reg_at": "Fri Sep 08 19:15:10 +0000 2017",
+      "views": "3971",
+      "samples": [
+        {
+          "text": "Less than two months ago, $STANDARD was being sold as the onchain central bank of Robinhood Chain. | | If you didn't have your own charter, you weren't gonna make it. | | Today they just announced dev",
+          "url": "https://x.com/CryptoKaleo/status/2128523246303592641",
+          "post_time": "2026-12-03T16:14:22+00:00"
+        }
+      ]
+    },
     {
       "event_id": "domain:vibevibe.fun",
       "identity": "domain:vibevibe.fun",
