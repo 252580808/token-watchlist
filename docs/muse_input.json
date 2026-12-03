@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 14:51:31",
+  "generated": "2026-12-03 15:04:20",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -2765,6 +2765,11 @@
       "score": 66,
       "verdict": "观察",
       "comment": "只看不买：东西是真的，但一周几乎没人付费、币也没发——等它跑出量再说。"
+    },
+    "kw:2128372420364939636": {
+      "score": 53,
+      "verdict": "不碰",
+      "comment": "不碰——美股的利好，链上没标的，蹲不到。"
     }
   }
 }
