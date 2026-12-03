@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 15:09:46",
+  "generated": "2026-12-03 15:16:00",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -219,6 +219,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128385506685980856",
+      "ca": "",
+      "symbol": "币圈荒木｜Araki🪵",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:首发 高:新东西 · 入口：官网 join.looplabs.meme",
+      "source_url": "https://x.com/i/status/2128385506685980856",
+      "time": "12-03 15:07",
+      "author": "HM010169",
+      "author_name": "币圈荒木｜Araki🪵",
+      "text": "BNB 链又有新东西了，刷 X 看到不少打狗的朋友在聊 @looplabsmeme，我也去看了一眼。 它有个比较特别的设定首发 MEME 从 10 万美元市值起步，在达到 6600 万美元市值之前，不会发射第二个代币。 不搞一天发几十个币的流水线，而是主打社区先行，每周最多发射一个 MEME。目前预注册已经超过 10 万，早期还有 NFT 白名单和空投机会。 自己打 BNB 土狗也踩过不少坑，最怕的就是刚买进去，发现自己成了最后一棒。很多项目开盘热闹，过两天社区就没人了。 所以这次想看看 LOOP 能不能把社区真正做起来。先注册占个位置，后面再观察，毕竟打狗这么多年，已经不敢轻易相信每一个百倍故事了 😂 注册拿白名单：https://join.looplabs.meme/zh/i/LOOP-WK8DR?c=k-society",
+      "zh": ""
+    },
     {
       "key": "kw:2128384853036941571",
       "ca": "",
@@ -697,9 +716,9 @@
       "comment": "标的：没有币；玩法：信号群聚合推广，不是新玩法。"
     },
     "ca:0x49c08c6bb912f512a467a2973fb93cb2c91436de": {
-      "score": 58,
-      "verdict": "不碰",
-      "comment": "不碰：量缩六成、买盘翻负，只看不追。"
+      "score": 67,
+      "verdict": "观察",
+      "comment": "异动确认进观察：涨幅量能都回来了，但硬伤未除，只看不追高。"
     },
     "kw:2126985848805884114": {
       "score": 48,
