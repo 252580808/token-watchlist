@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 08:21:02",
+  "generated": "2026-12-03 08:31:08",
   "ca_list": [
     {
       "key": "ca:3sgfcj3ij3jizitymw5kdmr6xehxx9j9pvtxyxvcyxeu",
@@ -33,7 +33,7 @@
       "symbol": "Omni",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU",
-      "mcap": 134463.0,
+      "mcap": 192859.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -43,7 +43,7 @@
       "time": "12-03 07:23",
       "author": "",
       "author_name": "",
-      "text": "我不知道你们是从哪里来的，但我来自另一个地方",
+      "text": "在Stonk上通过一个代币创建多个交易对。",
       "zh": ""
     },
     {
@@ -463,28 +463,28 @@
       "author_name": "",
       "text": "这里看起来不错",
       "zh": ""
-    },
-    {
-      "key": "ca:0x77c2443929c325d34d917fbfec64168362058565",
-      "ca": "0x77c2443929c325d34d917fbfec64168362058565",
-      "symbol": "NORTHSTAR",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
-      "mcap": 5001,
-      "liq": 4681.23,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "1号脚本 List 推送",
-      "source_url": "https://dexscreener.com/elysium/0x77c2443929c325d34d917fbfec64168362058565",
-      "time": "2026-12-02 08:24",
-      "author": "",
-      "author_name": "",
-      "text": "净买入 KOL+聪明钱 2 ≥ 2（KOL 1 · 聪明钱 1；地板 流动 $19,074 / 24h 量 $105,789）",
-      "zh": ""
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128281671053255086",
+      "ca": "",
+      "symbol": "Bollish",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 amm.leanclient.app",
+      "source_url": "https://x.com/i/status/2128281671053255086",
+      "time": "12-03 08:14",
+      "author": "Bollish",
+      "author_name": "Bollish",
+      "text": "Btw, rn you can only buy coins on @LeanClient launchpad through its website: https://amm.leanclient.app/#launch⁠￼",
+      "zh": "顺便一提，目前你只能通过 @LeanClient 的官网在 Launchpad 上购买代币：\n\nhttps://amm.leanclient.app/#launch⁠￼"
+    },
     {
       "key": "kw:2128274983059407276",
       "ca": "",
@@ -826,25 +826,6 @@
       "author_name": "Asat",
       "text": "Got bored waiting for the market to recover, so I finally built myself a website 😅 From buying my first BTC on Binance to building communities and finding my place in the BNB ecosystem. A few stories, photos and memories along the way. Still learning, trading and building 💛 Thanks for the inspiration @cz_binance @BNBCHAIN 💛 https://www.asat.builders",
       "zh": "等市场回暖太无聊了，所以我就自己建了个网站😅\n\n从在币安购买我的第一个比特币，到建立社区，再到在 BNB 生态系统中找到自己的位置。一路走来，积累了一些故事、照片和回忆。\n\n仍在学习、交易和建设中💛\n\n感谢 @cz_binance @BNBCHAIN 的启发💛\n\nhttps://www.asat.builders"
-    },
-    {
-      "key": "kw:2128153326256783684",
-      "ca": "",
-      "symbol": "CSPAN",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 c-span.org",
-      "source_url": "https://x.com/i/status/2128153326256783684",
-      "time": "12-02 23:44",
-      "author": "cspan",
-      "author_name": "CSPAN",
-      "text": "First Lady Participates in Marine Corps Toys for Tots Charity Event – LIVE online here: https://www.c-span.org/event/public-affairs-event/first-lady-participates-in-marine-corps-toys-for-tots-charity-event/450062",
-      "zh": "第一夫人参加海军陆战队“玩具总动员”慈善活动——在线直播链接：https://www.c-span.org/event/public-affairs-event/first-lady-participates-in-marine-corps-toys-for-tots-charity-event/450062"
     },
     {
       "key": "kw:tg88184",
