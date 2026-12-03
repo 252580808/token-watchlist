@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 08:11:01",
+  "generated": "2026-12-03 08:21:02",
   "ca_list": [
     {
       "key": "ca:3sgfcj3ij3jizitymw5kdmr6xehxx9j9pvtxyxvcyxeu",
@@ -33,7 +33,7 @@
       "symbol": "Omni",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU",
-      "mcap": 117304.0,
+      "mcap": 134463.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -43,7 +43,7 @@
       "time": "12-03 07:23",
       "author": "",
       "author_name": "",
-      "text": "现货交易股票",
+      "text": "我不知道你们是从哪里来的，但我来自另一个地方",
       "zh": ""
     },
     {
@@ -243,7 +243,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/9w223Meofk8mGTuXmw9TYvZhxxgjmtNRiQxDpirVMZS8",
       "mcap": 16739.52,
-      "liq": 10182.76,
+      "liq": 11208.13,
       "price": null,
       "holders": null,
       "dev_count": null,
