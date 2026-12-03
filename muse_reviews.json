@@ -16386,6 +16386,72 @@
       ],
       "unverified": "官网未公示 $SQLANA 的 CA，推文 CA 与 pqc.market 的关联未核实；$SQLANA 经 pqc.market 发行的说法无证据。pqc.market 团队实名信息未核实（官推 @pqcmarket 仅关注 2 账号，无专家/VC 互关）。推文作者 CryptoLord100x 为喊单账号，非项目方。",
       "verdict": "不碰"
+    },
+    "kw:tg89152": {
+      "analysis": "标的：无币可买——本条目无 CA、无代币计划，产品与官网均未核实，上线日期未核实。\n玩法：双人押注的链上 PvP 象棋，赢家由合约结算；不新，ChessStake、AlgoChess 等同类已在跑，未见差异点。\n团队：dev 账号 wtitman 未核实，所谓 Svanevik 与 Zefram 关注均未证实，@zefram 是 2007 年的无关个人号。\n隐藏点：TG 帖自称 dev 前作 IQ 币到过 3.3M、所发 CA 全部完成绑定，关联未证实。\n\nMuse短评：玩法是旧东西，人和产品都核实不了，不碰。",
+      "comment": "玩法是旧东西，人和产品都核实不了，不碰。",
+      "date": "2026-12-04",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 12
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 5
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 3
+        }
+      ],
+      "score": 20,
+      "tags": [
+        "结论:不碰",
+        "产品型"
+      ],
+      "team_status": "checked_none",
+      "unverified": [
+        "项目官网与产品是否真实可用未核实（条目无官网链接、无官方账号；网上只找到 ChessStake、AlgoChess 等其他同类项目，未找到本项目）",
+        "dev 账号 wtitman：X 镜像 x-post-reader 4 次查询均 404（exit 2），网上无任何 traces，社交圈与专家在场无法核查",
+        "所谓被 Nansen CEO Alex Svanevik 与 Foglight 创始人 Zefram 关注未证实；@zefram 是 2007 年注册的无关个人号（意大利博洛尼亚，34 粉丝），并非 Foglight 创始人；网上也查无“Foglight privacy 创始人 Zefram”这一人物",
+        "dev 前作 IQ 币到过 3.3M、所发 CA 全部完成绑定的说法未证实，与 dev 的关联未核实",
+        "项目上线日期未核实，年龄段未定",
+        "代币计划与 CA 未核实（本条目无 CA）"
+      ],
+      "verdict": "不碰"
+    },
+    "kw:2128539314485358716": {
+      "score": 31,
+      "verdict": "不碰",
+      "tags": [
+        "产品型",
+        "关键词入口"
+      ],
+      "date": "2026-12-04",
+      "items": [
+        {
+          "name": "玩法",
+          "score": 5,
+          "max": 50
+        },
+        {
+          "name": "官网真实性",
+          "score": 18,
+          "max": 25
+        },
+        {
+          "name": "团队",
+          "score": 8,
+          "max": 25
+        }
+      ],
+      "analysis": "玩法：JSW Motors 首款插混 SUV Combat 上市，是传统汽车新品而非新资产发行，代币玩法为零。\n官网真实性：入口是 IndiaToday 的汽车新闻页，售价 40.99 万卢比起。\n团队：JSW 集团真实存在，但无代币计划、无可跟进的加密团队。\n\nMuse短评：三天以内（12-03 上市）的汽车新闻，与加密无关、没有币可买，不碰。",
+      "comment": "三天以内（12-03 上市）的汽车新闻，与加密无关、没有币可买，不碰。",
+      "unverified": "JSW Motors 官网未打开核对；推文与上市报道中均无代币信号。"
     }
   }
 }
