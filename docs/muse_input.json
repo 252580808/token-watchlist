@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 16:35:41",
+  "generated": "2026-12-03 16:49:33",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -181,6 +181,44 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128410758254141590",
+      "ca": "",
+      "symbol": "tacit",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 tacit.finance",
+      "source_url": "https://x.com/i/status/2128410758254141590",
+      "time": "12-03 16:47",
+      "author": "tacitfi",
+      "author_name": "tacit",
+      "text": "First look at Tacit Starfish, our V2: a chain of chains whose cryptography can regrow, rooted in the tacit chain live today. Stay tuned: https://tacit.finance/starfish",
+      "zh": "首先来看看我们的 V2 版本 Tacit Starfish：一条链的链，其加密技术可以再生，根植于当今存在的 Tacit 链。\n\n敬请关注：https://tacit.finance/starfish"
+    },
+    {
+      "key": "kw:2128410341193269602",
+      "ca": "",
+      "symbol": "Roninxx",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:agent 高:agent · 入口：GitHub ronkenx9/motion-library-skill",
+      "source_url": "https://x.com/i/status/2128410341193269602",
+      "time": "12-03 16:45",
+      "author": "kenn_ronin",
+      "author_name": "Roninxx",
+      "text": "motion library just hit v3 what changed: → onboarding check tells you exactly what's missing before you start → one command to add any brand film to your library → ripomatic builder stitches reference moments into beat order before you build → search moves by job, like \"hook\" or \"orbit\" → sound analysis now finds beats, quiet pockets and sfx hits already using it? tell your agent to pull the latest and run the onboarding check http://github.com/ronkenx9/motion-library-skill Someone launched a coin on pumpfun for motionlib btw and send the fees to me To be clear I am not endorsing or advising anyone to buy the coin, but I'm claiming fees from this coin",
+      "zh": "动作库刚刚更新到v3版本\n\n发生了哪些变化：\n→ 入职检查会在你开始工作前准确地告诉你缺少什么。\n→ 只需一条命令即可将任何品牌的影片添加到您的片库\n→ ripomatic 构建器在构建之前将参考时刻缝合成节拍顺序\n→ 按任务搜索，例如“钩子”或“轨道”\n→ 声音分析现在可以找到节拍、安静的段落和音效冲击\n\n已经在用了？\n\n告诉你的代理人调出最新版本并运行入职检查\n\nhttp://github.com/ronkenx9/motion-library-skill\n\n顺便一提，有人在 Pumpfun 上发行了 Motionlib 的代币，然后把手续费转给了我。\n\n需要澄清的是，我并非在推荐或建议任何人购买这枚硬币，但我确实要从这枚硬币中收取费用。"
+    },
     {
       "key": "kw:tg88241",
       "ca": "",
@@ -579,25 +617,6 @@
       "author_name": "asdfghdev",
       "text": "Introducing $INU, the first launchpad where every token is paired with Inucoin. What's the difference? The platform rewards holders with 30% of the trading fees in tokenized stocks corresponding to their Inu. For example: Nvidia Inu / $INU → Earn $NVDAx Apple Inu / $INU → Earn $AAPLx Tesla Inu / $INU → Earn $TSLAx Try it: http://inucoin.si",
       "zh": "隆重推出 $INU，这是首个所有代币都与 Inucoin 配对的发行平台。\n\n有什么区别？该平台会将交易手续费的 30% 以代币化股票的形式奖励持有者，这些股票与其持有的 Inu 值相对应。\n\n例如：\n\nNvidia Inu / $INU → 赚取 $NVDAx\nApple Inu / $INU → 赚取 $AAPLx\nTesla Inu / $INU → 赚取 $TSLAx\n\n试试看：http://inucoin.si"
-    },
-    {
-      "key": "kw:2128224758911353105",
-      "ca": "",
-      "symbol": "Canuck Investing",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:open source · 入口：GitHub ombriq/ombriq",
-      "source_url": "https://x.com/i/status/2128224758911353105",
-      "time": "12-03 04:28",
-      "author": "CanuckInvesting",
-      "author_name": "Canuck Investing",
-      "text": "$OMBR Another one I aped a good bag of today. Dark pool tek on Elysium. App has been send to @Alchemy App Store Git is fully open sourced: https://github.com/Ombriq/ombriq Could be another 💎 0x6e50368e79439d13decc03206736feb89f4436c9",
-      "zh": "$OMBR\n\n今天我又仿制了一袋不错的。\n\nElysium 上的暗池科技。应用已提交至 @Alchemy App Store。\n\nGit 是完全开源的：https://github.com/Ombriq/ombriq\n\n可能是另一颗💎\n\n0x6e50368e79439d13decc03206736feb89f4436c9"
     }
   ],
   "_已有评分对照": {
@@ -2752,9 +2771,9 @@
       "comment": "不碰：游戏新、币已冷——纸面游戏撑不起一个没讲清用途的官币。"
     },
     "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd": {
-      "score": 69,
+      "score": 64,
       "verdict": "观察",
-      "comment": "只看不买：反弹是散户接力，没有托底的人——先观察。"
+      "comment": "只看不买：跌下来了还是没人托底，散户接力没变——先观察。"
     },
     "kw:2128356157895090501": {
       "score": 37,
@@ -2777,7 +2796,7 @@
       "comment": "不碰——无币可买，再好的安全功能也与板无关。"
     },
     "kw:2128383760727155138": {
-      "score": 68,
+      "score": 69,
       "verdict": "观察",
       "comment": "真项目、实团队，但筹码结构不适合现在追高，只看不买。"
     },
