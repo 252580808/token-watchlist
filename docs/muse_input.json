@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 04:39:21",
+  "generated": "2026-12-04 04:48:19",
   "ca_list": [
     {
       "key": "ca:76t3j57hjgon1ehnkqk56cnwuwrmmdd6527mute7oshi",
@@ -74,9 +74,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 26980.4522,
+      "liq": 27765.4921,
       "price": 0.0003,
-      "holders": 2504,
+      "holders": 2494,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -3027,6 +3027,11 @@
       "score": 62,
       "verdict": "观察",
       "comment": "只看不买——等主网曲线落地再说。"
+    },
+    "kw:2128582444748030055": {
+      "score": 44,
+      "verdict": "不碰",
+      "comment": "不碰——名人卖酒，等不到币。"
     }
   }
 }
