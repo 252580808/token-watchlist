@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 04:55:20",
+  "generated": "2026-12-04 05:09:22",
   "ca_list": [
     {
       "key": "ca:76t3j57hjgon1ehnkqk56cnwuwrmmdd6527mute7oshi",
@@ -74,9 +74,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 28157.3932,
+      "liq": 27791.9415,
       "price": 0.0003,
-      "holders": 2488,
+      "holders": 2486,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -107,6 +107,44 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128593258318332233",
+      "ca": "",
+      "symbol": "Omnia π",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:onchain · 入口：官网 elysium.kinetiq.xyz",
+      "source_url": "https://x.com/i/status/2128593258318332233",
+      "time": "12-04 04:52",
+      "author": "0xOmnia",
+      "author_name": "Omnia π",
+      "text": "Now that Elysium is officially live, it's worth an update about the exponential growth in Kinetiq's revenue and trajectory: Elysium has cleared 2.66x of Robinhood Chain, and 66% of Base revenue today alone, effectively between 10-15x'ing already. A few other interesting observations: 1) this has rapidly accelerated the amount of KNTQ being purchased from the open market and burned, programmatically. On the order of up to 0.1% of circ on a daily basis (36.5%+ p/a as of this week alone) 2) 6.34% (and counting) of circ KNTQ is currently LP'd against tokens on in pools on Elysium, exponentially growing both the stickiness and utility of the asset onchain This is all before factoring in what apps like @MontraXYZ and others purchase in KNTQ programmatically https://elysium.kinetiq.xyz/stats",
+      "zh": "既然 Elysium 已经正式上线，那么有必要更新一下 Kinetiq 的收入和发展轨迹的指数级增长情况：\n\n仅今天一天，Elysium 就已达到 Robinhood Chain 的 2.66 倍和 Base 收入的 66%，实际上已经实现了 10-15 倍的增长。\n\n还有一些其他有趣的观察结果：\n\n1）这导致KNTQ从公开市场被程序化购买和销毁的数量迅速增加。每天的销毁量高达流通量的0.1%（仅本周就超过年化36.5%）。\n\n2) 目前，流通中的 KNTQ 有 6.34%（且仍在增长）以代币作为流动性提供者 (LP) 持有，这些代币存在于 Elysium 的流动性池中，这极大地提升了该资产在链上的粘性和效用。\n\n这还没算上像@MontraXYZ 等应用通过程序化方式购买 KNTQ 的情况。\n\nhttps://elysium.kinetiq.xyz/stats"
+    },
+    {
+      "key": "kw:2128593004743266428",
+      "ca": "",
+      "symbol": "Qbit",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:fair launch 高:presale · 入口：官网 qbit.org",
+      "source_url": "https://x.com/i/status/2128593004743266428",
+      "time": "12-04 04:51",
+      "author": "QbitDotOrg",
+      "author_name": "Qbit",
+      "text": "Quantum-safe isn't enough. This week, the NSA told operators to accelerate their move to post-quantum cryptography, after frontier AI labs privately disclosed findings affecting cryptography in use today. Industry leaders are now warning that anything relying on elliptic-curve cryptography, which secures nearly every major blockchain, should be treated as at risk. Separately, new research described a theoretical quantum attack on structured lattices, the math behind many post-quantum signatures. Quantum-safe is now a default requirement, not a feature. Qbit was designed around what decides whether a quantum-safe chain can last. 1. The launch has to be fair. Money with an allocation has an issuer, and an issuer is someone you have to trust. A fair launch means everyone gets the same opportunity: the same rules, the same starting line, and no one ahead of the public. Qbit was 100% mined: no presale, no insiders, no investors and no team allocation. We launched with a deliberately high starting difficulty, so early miners couldn't collect coins cheaply before the rest of the network arrived. 2. There should be no history to inherit. On BTC, ETH, ZEC and other chains, millions of lost and inactive coins sit behind elliptic-curve signatures and can't migrate. Moving your own coins doesn't remove the risk. Those other coins can still be stolen and sold, or frozen by a rule change, and either outcome changes the money you hold. Qbit has been quantum-safe since block zero, so there are no vulnerable coins to inherit. 3. Signatures shouldn't add new assumptions. Hash functions are the most battle-tested math in crypto. They have secured proof-of-work mining since 2009, and quantum computers don't break them. Most post-quantum signatures rely on newer math that is still being tested, as this week's lattice research shows. Qbit's signatures (SLH-DSA) are built from hash functions alone, without relying on elliptic curves or lattices. 4. Security can't start from zero. A chain is only as secure as it is expensive to attack. A new mining algorithm has little hashrate to overcome, so renting enough to attack it is cheap. Qbit is mined with SHA-256, the deepest pool of mining power in the world. About 40% of Bitcoin's hashrate secures Qbit today, far more than any rental market could supply. And those machines only earn on SHA-256 chains, so their owners have every reason to keep them secure. Learn more about Qbit here: http://qbit.org",
+      "zh": "量子安全还不够。\n\n本周，在尖端人工智能实验室私下披露了影响当今加密技术的研究成果后，美国国家安全局 (NSA) 要求运营商加快向后量子密码学的过渡。\n\n行业领袖们现在警告说，任何依赖椭圆曲线密码学（几乎所有主流区块链都采用这种密码学技术）的系统都应被视为存在风险。此外，一项新的研究描述了一种针对结构化晶格（许多后量子签名背后的数学原理）的理论量子攻击。\n\n量子安全现在已成为默认要求，而非一项功能。Qbit 的设计围绕着决定量子安全链能否持续运行的因素展开。\n\n1. 发布会必须公平公正。\n\n有分配额度的资金由发行方发行，而发行方是你必须信任的对象。公平发行意味着每个人都有相同的机会：相同的规则、相同的起跑线，没有人能凌驾于公众之上。\n\nQbit 完全由矿工挖矿产生：没有预售，没有内部人士，没有投资者，也没有团队分配。我们特意设置了较高的初始挖矿难度，这样早期矿工就无法在其他矿工加入网络之前低价获取代币。\n\n2. 不应该有任何历史需要继承。\n\n在比特币、以太坊、ZEC 和其他区块链上，数百万枚丢失或不活跃的代币被椭圆曲线签名锁定，无法迁移。即使你转移了自己的代币，也无法消除风险。这些代币仍然可能被盗卖，或者因为规则变更而被冻结，无论哪种情况，都会影响你持有的资金。\n\nQbit 从零区块起就是量子安全的，所以不存在易受攻击的币种需要继承。\n\n3. 签名不应增加新的假设。\n\n哈希函数是加密领域经过实战检验的数学算法。自 2009 年以来，它们一直保障着工作量证明挖矿的安全，而且量子计算机也无法破解它们。大多数后量子时代的签名都依赖于仍在测试中的新型数学算法，正如本周的格点研究所示。\n\nQbit 的签名（SLH-DSA）仅由哈希函数构建，不依赖于椭圆曲线或格。\n\n4. 安全不能从零开始。\n\n区块链的安全性取决于攻击成本。新的挖矿算法所需的算力很低，因此租用足够的算力进行攻击成本很低。\n\nQbit 使用 SHA-256 算法挖矿，这是全球算力最雄厚的矿池。目前，Qbit 由比特币约 40% 的算力保障，远远超过任何租赁市场所能提供的算力。而且，这些矿机只能在 SHA-256 链上挖矿，因此其所有者完全有理由确保矿机的安全。\n\n了解更多关于Qbit的信息，请访问：http://qbit.org"
+    },
     {
       "key": "kw:2128582444748030055",
       "ca": "",
@@ -1789,9 +1827,9 @@
       "comment": "标的：无币可买——纯 Web2 影视资讯，不上板。"
     },
     "ca:0x21436b58f67724025a53c396f796dcd50c6d4f44": {
-      "score": 54,
-      "verdict": "不碰",
-      "comment": "不碰：买盘先走了，没人接了。"
+      "score": 64,
+      "verdict": "观察",
+      "comment": "异动确认回观察，但里面的人基本卖光了——只看不买。"
     },
     "kw:2127533845465493955": {
       "score": 64,
@@ -3037,6 +3075,11 @@
       "score": 41,
       "verdict": "不碰",
       "comment": "不碰——先等团队换人再看。"
+    },
+    "ca:76t3j57hjgon1ehnkqk56cnwuwrmmdd6527mute7oshi": {
+      "score": 35,
+      "verdict": "不碰",
+      "comment": "现在买等于给大户接盘，不碰。"
     }
   }
 }
