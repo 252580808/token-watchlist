@@ -1,21 +1,56 @@
 {
-  "generated_at": "2026-12-03T15:49:06.592235Z",
+  "generated_at": "2026-12-03T16:00:08.202938Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 835,
-    "blocked": 204,
-    "no_entry": 606,
+    "posts_total": 854,
+    "blocked": 209,
+    "no_entry": 619,
     "no_action": 14,
-    "events": 11,
+    "events": 12,
     "merged_posts": 0,
     "terms_failed": 0,
-    "today_events": 11,
-    "today_pushed": 11
+    "today_events": 0,
+    "today_pushed": 0
   },
   "events": [
+    {
+      "event_id": "domain:meteora.ag",
+      "identity": "domain:meteora.ag",
+      "identity_type": "domain",
+      "first_seen_at": "2026-12-03T15:54:21Z",
+      "last_seen_at": "2026-12-03T15:54:21Z",
+      "window_bucket": 83162,
+      "post_count": 1,
+      "representative_text": "Actually 3 days / 0 trade. | Dev / LP / DLMM / Launch with @MeteoraAG | | You can use my ref. anyway | www.meteora.ag/ref/EMBER x.com/biiiiymeister/status/2128518209255231521/photo/1",
+      "keywords": "[]",
+      "tweet_url": "https://x.com/biiiiymeister/status/2128518209255231521",
+      "author": "biiiiymeister",
+      "author_name": "billymeth.eth",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "3",
+      "ent_level": "B",
+      "reason": "未三者同现（缺：关键词）",
+      "kw_strong": "[\"launch\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[\"X\"]",
+      "followers": 6659,
+      "blue_verified": true,
+      "listed_count": 34,
+      "reg_at": "Mon Aug 11 09:22:24 +0000 2025",
+      "views": "86",
+      "samples": [
+        {
+          "text": "Actually 3 days / 0 trade. | Dev / LP / DLMM / Launch with @MeteoraAG | | You can use my ref. anyway | www.meteora.ag/ref/EMBER x.com/biiiiymeister/status/2128518209255231521/photo/1",
+          "url": "https://x.com/biiiiymeister/status/2128518209255231521",
+          "post_time": "2026-12-03T15:54:21+00:00"
+        }
+      ]
+    },
     {
       "event_id": "domain:phantom.com",
       "identity": "domain:phantom.com",
