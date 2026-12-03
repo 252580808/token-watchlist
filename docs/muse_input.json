@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 00:32:26",
+  "generated": "2026-12-04 00:46:26",
   "ca_list": [
     {
       "key": "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd",
@@ -36,9 +36,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 28840.5249,
+      "liq": 29355.2358,
       "price": 0.0003,
-      "holders": 2674,
+      "holders": 2627,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -69,6 +69,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128527176534196727",
+      "ca": "",
+      "symbol": "NASA's Johnson Space Center",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 go.nasa.gov",
+      "source_url": "https://x.com/i/status/2128527176534196727",
+      "time": "12-04 00:29",
+      "author": "NASAJohnson",
+      "author_name": "NASA's Johnson Space Center",
+      "text": "Your next career move could be out of this world. First, a little paperwork: NASA's astronaut application window closes TODAY, Dec. 3! We’ve put together a checklist with a rundown of some qualifications. Review the full requirements and apply: https://go.nasa.gov/astro2026",
+      "zh": "你的下一个职业选择可能非同凡响。首先，需要准备一些文件：NASA宇航员申请窗口今天（12月3日）关闭！\n\n我们整理了一份清单，列出了一些资格要求。请查看完整要求并申请：https://go.nasa.gov/astro2026"
+    },
     {
       "key": "kw:2128523655990907353",
       "ca": "",
@@ -504,25 +523,6 @@
       "author": "BoxMrChen",
       "author_name": "Box (mainnet arc)",
       "text": "SuperAgent补完计划 - DS-SuperBox DeepSeek早期发布了SuperAgent，这是一套令人着迷的架构设计，只可惜，原型版本并没有完成太多重要功能。 我把这套系统修改，并且和我自己的Harness进行了融合。 目前加上了多个关键的能力 1. VM能力，使用了gVisor作为虚拟机执行，不选择Docker是因为Docker在某些情况下开的容器会轻松逃逸，比如如果要用虚拟桌面等功能，或者dind，需要开启特权。 没有使用firecracker是因为大部分VPS并没有kvm提供（我也买不起metal的机器） 通过VM能力可以做到 一个Repo绑定一个仓库，多个Worker通过git worktree开发（适用于共享数据库或者其他有需要的情况） 一个Repo按需多个VM，每一个任务创建一个VM，速度快，并且根据设定好的模版，可以快速启动一个工作环境，适用于一个Worker需要调用独立桌面能力的情况，比如需要使用CUA，不希望其他环境干扰的情况，再或需要跑多个独立的docker，但是流程没有对多分支共同开发进行优化的情况。 2.VM安全设置：VM可以提供一个统一的LLM网关，防止真实API Key泄漏，可以注入类似Magpie等工具防止Agent拿走你的Key，保证安全。同时，提供了密钥注入，可以把对应密钥注入到HTTPS请求中，并且设置白名单网站，防止密钥被读取使用。 3. 网络控制：所以网络请求可以被可控的审计，过滤，脱敏，设定好高危环境变量后，请求中的密钥会被自动替换，防止数据泄漏，并且可以设定黑白名单网址，同时所有请求都会记录，用于二次审计。 4.利用Cloudflare Tunnel进行外部暴露：远端环境可能是一个不对外进行任何端口开放的安全环境，如果想要暴露，可以使用内置的CF Tunnel暴露，并且由网关统一管理，随时可以关闭，并且访问时，会有Token和Cookie动态注入，防止爬虫打开网站，注入后Token失效，其他人无法访问。 5.提供4 档接单模式，包括 off：仅响应明确 @ 指派的授权请求； observe（默认）：对潜在信号做研判并记录「本会接单」，不实际动手； speculative（后台静默投机）：在空闲算力下静默试跑与验证，对外零打扰；成功后转「草稿就绪」支持一键采纳或同线程正式请求秒级复用，失败自动清理； auto：命中团队启用规则后自动接单执行。 6. 多角色 Agent Team和完整审计 Worker启动时，会按需进行多模型多角色Agent团队启动。可以设定让Claude，GPT，Gemini进行按需协作，并且所有对话记录会在ds-superbox所在的dsh中会话出现，可审计所有内容和执行情况。 7. Agent 中心与三层自主演进记忆 三层经验记忆： 仓库经验（最高优先）：按仓库沉淀的工程事实与约定； 全局偏好（弱建议，需至少 2 个仓库独立证据，永不覆盖仓库经验）； 临时池与待反思观察：一次性修复与待提炼信号，不占常驻提示词，由 Agent 通过 memory_recall（FTS5 + BM25 + CJK 2-gram）按需召回并自动过期。 可审阅、可回滚：工单结束后自动蒸馏经验，写入前强制过密钥与提示词注入检测；支持面板查看、触发「立即反思」、单条删除及按日志无损撤销，也可直接管理团队公约与提示词版本历史。 8. 看门狗 用于判断工作是否正常进行，如果发现进入了死胡同或者无限循环，会按照设定的处理进行处理 DS-SuperBox：https://github.com/nishuzumi/ds-superbox Truebot（VM管理工具）：https://github.com/nishuzumi/truebot 支持安装到现有的DSH中，或者可以安装全新的专用DSH面板。 @DeepSeekHarness @tianyi",
-      "zh": ""
-    },
-    {
-      "key": "kw:2128385506685980856",
-      "ca": "",
-      "symbol": "币圈荒木｜Araki🪵",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:首发 高:新东西 · 入口：官网 join.looplabs.meme",
-      "source_url": "https://x.com/i/status/2128385506685980856",
-      "time": "12-03 15:07",
-      "author": "HM010169",
-      "author_name": "币圈荒木｜Araki🪵",
-      "text": "BNB 链又有新东西了，刷 X 看到不少打狗的朋友在聊 @looplabsmeme，我也去看了一眼。 它有个比较特别的设定首发 MEME 从 10 万美元市值起步，在达到 6600 万美元市值之前，不会发射第二个代币。 不搞一天发几十个币的流水线，而是主打社区先行，每周最多发射一个 MEME。目前预注册已经超过 10 万，早期还有 NFT 白名单和空投机会。 自己打 BNB 土狗也踩过不少坑，最怕的就是刚买进去，发现自己成了最后一棒。很多项目开盘热闹，过两天社区就没人了。 所以这次想看看 LOOP 能不能把社区真正做起来。先注册占个位置，后面再观察，毕竟打狗这么多年，已经不敢轻易相信每一个百倍故事了 😂 注册拿白名单：https://join.looplabs.meme/zh/i/LOOP-WK8DR?c=k-society",
       "zh": ""
     },
     {
@@ -2870,6 +2870,16 @@
       "score": 45,
       "verdict": "不碰",
       "comment": "与币无关的纯 Web2 赛事直播推广；不碰。"
+    },
+    "kw:2128523655990907353": {
+      "score": 30,
+      "verdict": "不碰",
+      "comment": "纯 Web2 读博建议，不是可推的标的，不碰。"
+    },
+    "kw:2128523246303592641": {
+      "score": 52,
+      "verdict": "不碰",
+      "comment": "不碰——官方亲口承认走不下去，团队转向别处，留下的协议无人再推。"
     }
   }
 }
