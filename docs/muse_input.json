@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-03 21:55:32",
+  "generated": "2026-12-03 22:02:34",
   "ca_list": [
     {
       "key": "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd",
@@ -2853,6 +2853,11 @@
       "score": 35,
       "verdict": "不碰",
       "comment": "标的：有币可买；量已死、无新催化，不碰。"
+    },
+    "kw:2128482394298601672": {
+      "score": 50,
+      "verdict": "不碰",
+      "comment": "不碰——消息是真的，涨是真的，但托底的人都走了，只剩散户在接。"
     }
   }
 }
