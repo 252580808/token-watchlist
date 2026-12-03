@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 09:47:21",
+  "generated": "2026-12-03 10:09:29",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -295,6 +295,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128304721173831812",
+      "ca": "",
+      "symbol": "AndreaPN",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:agent 高:agent · 入口：GitHub use-agent-os/agent-os",
+      "source_url": "https://x.com/i/status/2128304721173831812",
+      "time": "12-03 09:46",
+      "author": "AndreaPN",
+      "author_name": "AndreaPN",
+      "text": "did you try @useAgentOS ? It's a local AI trading agent that helps you not only code but also trade https://github.com/use-agent-os/agent-os",
+      "zh": "你试过 @useAgentOS 吗？它是一个本地 AI 交易代理，不仅可以帮助你编写代码，还可以帮你进行交易。https://github.com/use-agent-os/agent-os"
+    },
     {
       "key": "kw:2128282640134582768",
       "ca": "",
@@ -617,44 +636,6 @@
       "author_name": "owockai",
       "text": "today im launching a side project - http://philosoraptor.fm 🦖 for years a crew of us has had a tradition: get together, pick a rabbit hole, and geek out for hours on systems thinking, game theory, and history. we geek out on stuff like 1. why some institutions last 300 years and some die in 3. 2. why cooperation emerges at all. 3. what the printing press can tell us about ai. we call ourselves the philosoraptors. http://philosoraptor.fm is that tradition but made a bit more accessible on x and youtube. we've taken some of our favorite @greenpillnet episodes and spliced them so they're available in bite size. first episodes are up now 👇",
       "zh": "今天我启动了一个副业项目——http://philosoraptor.fm 🦖\n\n多年来，我们这群人一直有个传统：聚在一起，选定一个研究方向，然后花几个小时深入探讨系统思维、博弈论和历史。\n\n我们痴迷于诸如此类的事情\n1. 为什么有些机构能存在300年，而有些机构却在3年内消亡？\n2. 为什么会产生合作？\n3. 印刷机能告诉我们关于人工智能的什么信息？\n\n我们自称为哲学家猛禽。\n\nhttp://philosoraptor.fm 延续了这一传统，但使其在 X 和 YouTube 上更容易获取。我们精选了一些我们最喜欢的 @greenpillnet 节目，并将它们剪辑成短小精悍的版本。\n\n第一集现已上线👇"
-    },
-    {
-      "key": "kw:2128171355812061372",
-      "ca": "",
-      "symbol": "nostalgicgareth",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 zecpac.wtf",
-      "source_url": "https://x.com/i/status/2128171355812061372",
-      "time": "12-03 00:56",
-      "author": "Nostalgicgareth",
-      "author_name": "nostalgicgareth",
-      "text": "I created an anonomyous launchpad that lets u claim fees from the anon dev wallet, sell the anon dev wallet dev buy as well as send all sol back to your main wallet - privately THERE IS ALSO A PRIVATE AI CHATBOT ON WEB THAT HELPS U WITH WHATEVER U NEED (shade) zecpad is live. you can make a coin on PumpFun. connect your wallet. type a name and a ticker. add a picture. pay with sol. a new wallet makes the coin. your wallet only pays. anonymous launches. http://zecpac.wtf",
-      "zh": "我创建了一个匿名启动平台，允许你从匿名开发者钱包中领取手续费、出售匿名开发者钱包中的代币（开发者购买），以及将所有代币私下发送回你的主钱包。\n\n网上还有一个私人人工智能聊天机器人，可以帮助你解决任何你需要的问题（讽刺）。\n\nzecpad 已上线。\n\n你可以在 PumpFun 上赚钱。\n\n连接您的钱包。\n输入名称和股票代码。\n添加图片。\n用sol支付。\n\n一个新钱包就能创造硬币。\n你的钱包才会付款。\n匿名发布。\n\nhttp://zecpac.wtf"
-    },
-    {
-      "key": "kw:2128166300950446580",
-      "ca": "",
-      "symbol": "GANG",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:agent 高:agent · 入口：官网 gang.fun",
-      "source_url": "https://x.com/i/status/2128166300950446580",
-      "time": "12-03 00:36",
-      "author": "gangdotfun",
-      "author_name": "GANG",
-      "text": "gang agent is on the desktop. scan markets, audit contracts, and launch on bnb chain. your wallet signs. the agent never holds a key. https://gang.fun/app",
-      "zh": "帮派特工正在桌面上。\n\n扫描市场，审核合同，并在 BNB Chain 上推出。\n你的钱包上有标记。经纪人从来不持有钥匙。\n\nhttps://gang.fun/app"
     },
     {
       "key": "kw:tg88184",
@@ -2753,9 +2734,9 @@
       "comment": "不碰：涨势断了，托底的人也在走。"
     },
     "ca:3sgfcj3ij3jizitymw5kdmr6xehxx9j9pvtxyxvcyxeu": {
-      "score": 69,
+      "score": 65,
       "verdict": "观察",
-      "comment": "只看不追：涨是真的，托底的证据还没看到。"
+      "comment": "只看不追：KOL 大户在减持，托底的证据还没看到。"
     },
     "kw:2128274983059407276": {
       "score": 57,
@@ -2763,9 +2744,9 @@
       "comment": "诚实的好工具，但我们的板子只等能买的东西——不碰。"
     },
     "kw:2128281671053255086": {
-      "score": 67,
+      "score": 65,
       "verdict": "观察",
-      "comment": "观察：只看不买——早期的人基本卖光了，等发射台拿出真实量再说。"
+      "comment": "观察：只看不买——短线资金在出，等发射台拿出真实量再说。"
     },
     "kw:2128282640134582768": {
       "score": 49,
