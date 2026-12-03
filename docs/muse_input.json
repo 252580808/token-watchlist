@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 04:15:21",
+  "generated": "2026-12-04 04:28:21",
   "ca_list": [
     {
       "key": "ca:76t3j57hjgon1ehnkqk56cnwuwrmmdd6527mute7oshi",
@@ -74,9 +74,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 26224.4783,
+      "liq": 28632.4587,
       "price": 0.0003,
-      "holders": 2508,
+      "holders": 2510,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -107,6 +107,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128582444748030055",
+      "ca": "",
+      "symbol": "Daily Mail US",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 trib.al",
+      "source_url": "https://x.com/i/status/2128582444748030055",
+      "time": "12-04 04:09",
+      "author": "Daily_MailUS",
+      "author_name": "Daily Mail US",
+      "text": "At home with the Sussexes! Meghan teases fans with what could be first glimpse inside Cotswolds mansion as she pours red wine in front of fire for launch of As Ever Pinot Noir https://trib.al/E4C9vdI",
+      "zh": "与苏塞克斯夫妇在家！梅根在科茨沃尔德豪宅的壁炉前倒红酒，为As Ever黑皮诺葡萄酒的发布造势，并疑似首次向粉丝展示了豪宅内部景象，引发热议。https://trib.al/E4C9vdI"
+    },
     {
       "key": "kw:2128581213711692053",
       "ca": "",
@@ -505,25 +524,6 @@
       "author_name": "danawhite",
       "text": "#PowerSlap28 is now LIVE and FREE on YouTube! Zane vs Woodward is up first! Stream here: https://thrllsports.co/4jtCVDO",
       "zh": "#PowerSlap28 现已在 YouTube 上免费直播！首先上演的是 Zane 对阵 Woodward！\n\n观看直播：https://thrllsports.co/4jtCVDO"
-    },
-    {
-      "key": "kw:2128495189539106999",
-      "ca": "",
-      "symbol": "CryptoBitxin 🔶 BNB🧲🛡️",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:回购 高:销毁 · 入口：官网 stoxes.fun",
-      "source_url": "https://x.com/i/status/2128495189539106999",
-      "time": "12-03 22:22",
-      "author": "bitxinxin",
-      "author_name": "CryptoBitxin 🔶 BNB🧲🛡️",
-      "text": "官方于 2026年12月3日 正式宣布 Stoxes Flywheel 上线，并开放透明仪表盘：https://stoxes.fun/flywheel。[() • 页面已实时显示数据（总供应量 10 亿 STX、已销毁约 204 万枚 / 0.2%、预计首次回购约 $10,240 等）。⁠ • 首次正式周度回购销毁 定于 12月4日（明天）…",
-      "zh": ""
     },
     {
       "key": "kw:tg88829",
@@ -3017,6 +3017,11 @@
       "score": 42,
       "verdict": "不碰",
       "comment": "不碰——DEV 开盘买的 14.38% 已全部卖出，自己人先跑了。"
+    },
+    "kw:2128570474590576668": {
+      "score": 66,
+      "verdict": "观察",
+      "comment": "观察：先等 Starknet 主网曲线落地，测试网阶段不追。"
     }
   }
 }
