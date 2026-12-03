@@ -16104,6 +16104,64 @@
       "unverified": "税率审计栏未核实（页头 2.5%/2.5%，审计栏未显示）；产品真实用户与收入未核实；团队实名未核实；捆绑钱包 20.7% 背后是否同一出资方未核实；KOL/专家后续动向未核实。",
       "verdict": "不碰",
       "key": "ca:3gpmttwugwacrxsl3ag8wt8nforpehsmnrzr1u92ggdr"
+    },
+    "kw:2128520273787846807": {
+      "analysis": "Candle 是 AI Agent 交易终端（Solana/Hood/Hyperliquid），GitHub 仓库建于 2026-08-13。\n标的：无新币可买；官币 CNDL 2026-02-18 已上线，现价约 $0.0009，本条无新催化。\n玩法：受限 API Key 代替私钥是真差异点，但 docs 内容 10 月已有，并非新发布。\n团队：创始人身份未核实；Matt Kim（17.2 万粉）主页挂 candle.tv 疑似创始人，未官宣；关注列表仅 3 人，无专家/VC 互关。\n隐藏点：产品真实可用，MCP/SDK/CLI 齐全、GitHub 12-03 仍在更新；但本条互动极低，仅 4 赞 0 回复。\n\nMuse短评：标的：无新币可买——老项目（三个月以上），等新东西再说，不碰。",
+      "comment": "标的：无新币可买——老项目（三个月以上），等新东西再说，不碰。",
+      "date": "2026-12-04",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 8
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 22
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 12
+        }
+      ],
+      "score": 42,
+      "tags": [
+        "不碰",
+        "产品型"
+      ],
+      "unverified": "创始人身份（Matt Kim 是否创始人未官宣）；@candletv 与 Matt Kim 是否互关（14,865 粉丝仅抽查 200 人）；alpha.candle.tv 实际交易可用性（仅核实 docs，未实测下单）；CNDL 代币分配与手续费归属。",
+      "verdict": "不碰"
+    },
+    "kw:2128519580620673111": {
+      "analysis": "标的：无币可买——PowerSlap28 只是第 28 届赛事直播推广，无代币、无发币计划。\n玩法：老东西，利雅得常规赛事，YouTube 免费直播，无新模式、无新资产发行。\n团队：Dana White 实名创始人，Power Slap 2023 年创立、与 UFC 合作，老项目（三个月以上）。\n隐藏点：thrllsports.co 只是 Bitly 品牌短链，根域名无产品页；但短链直达官方直播页，赛事本身真实。\n\nMuse短评：与币无关的纯 Web2 赛事直播推广；不碰。",
+      "comment": "与币无关的纯 Web2 赛事直播推广；不碰。",
+      "date": "2026-12-04",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 5
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 18
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 22
+        }
+      ],
+      "score": 45,
+      "tags": [
+        "不碰",
+        "产品型"
+      ],
+      "unverified": "Power Slap 未来发币计划未核实（官方渠道目前无任何代币信号）。",
+      "verdict": "不碰"
     }
   }
 }
