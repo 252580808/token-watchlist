@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 10:55:29",
+  "generated": "2026-12-03 10:56:30",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -1799,7 +1799,7 @@
       "comment": "不碰——团队、官网、'二启'说法均未核实，纯喊单新币。"
     },
     "kw:2127433200792432645": {
-      "score": 68,
+      "score": 69,
       "verdict": "观察",
       "comment": "只看不买：引擎上了，链还没证明在跑。"
     },
@@ -2744,9 +2744,9 @@
       "comment": "诚实的好工具，但我们的板子只等能买的东西——不碰。"
     },
     "kw:2128281671053255086": {
-      "score": 65,
+      "score": 66,
       "verdict": "观察",
-      "comment": "观察：只看不买——短线资金在出，等发射台拿出真实量再说。"
+      "comment": "观察：只看不买——币价回升不等于发射台落地，等真实量再说。"
     },
     "kw:2128282640134582768": {
       "score": 49,
@@ -2754,9 +2754,9 @@
       "comment": "只看产品，不碰——这东西跟币没关系。"
     },
     "ca:dvebmukyxjqjaeluacwulh78kutn4hgggjmeyvk2subs": {
-      "score": 70,
-      "verdict": "小仓试",
-      "comment": "新发射台平台币，刚到买入线——可小仓试。"
+      "score": 62,
+      "verdict": "观察",
+      "comment": "观察：先别动手，等它拿出真东西再说。"
     },
     "ca:fdot2woyj73v5kdz9xd2uusedowwk59vfkkoopjdvufp": {
       "score": 38,
