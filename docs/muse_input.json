@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 10:58:25",
+  "generated": "2026-12-03 11:05:25",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -2758,6 +2758,11 @@
       "score": 40,
       "verdict": "不碰",
       "comment": "不碰——毕业即见顶，量已死、池子太薄，买入即被套。"
+    },
+    "kw:tg88233": {
+      "score": 18,
+      "verdict": "不碰",
+      "comment": "不碰：老币轮动复读，没有新东西可等。"
     }
   }
 }
