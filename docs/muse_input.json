@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 16:59:40",
+  "generated": "2026-12-03 17:06:33",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -181,6 +181,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128413938740044071",
+      "ca": "",
+      "symbol": "Benzinga",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:buyback · 入口：官网 benzinga.com",
+      "source_url": "https://x.com/i/status/2128413938740044071",
+      "time": "12-03 17:00",
+      "author": "Benzinga",
+      "author_name": "Benzinga",
+      "text": "Mastercard Approves 15% Dividend Hike, Authorizes Billions in Buyback. https://www.benzinga.com/trading-ideas/movers/26/12/63791620/mastercard-approves-15-dividend-hike-authorizes-billions-in-buyback",
+      "zh": "万事达卡批准股息上调15%，并授权数十亿美元回购股票。\n\nhttps://www.benzinga.com/trading-ideas/movers/26/12/63791620/mastercard-approves-15-dividend-hike-authorizes-billions-in-buyback"
+    },
     {
       "key": "kw:2128412872833474988",
       "ca": "",
@@ -2853,6 +2872,11 @@
       "score": 43,
       "verdict": "不碰",
       "comment": "标的：没有平台币可买；今天曝出的是税收显示不透明——不碰。"
+    },
+    "kw:2128412872833474988": {
+      "score": 44,
+      "verdict": "不碰",
+      "comment": "标的：币还没发，也分不清哪个是他的——不碰。"
     }
   }
 }
