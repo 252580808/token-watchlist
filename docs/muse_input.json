@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 09:43:28",
+  "generated": "2026-12-03 09:47:21",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -2771,6 +2771,16 @@
       "score": 49,
       "verdict": "不碰",
       "comment": "只看产品，不碰——这东西跟币没关系。"
+    },
+    "ca:dvebmukyxjqjaeluacwulh78kutn4hgggjmeyvk2subs": {
+      "score": 70,
+      "verdict": "小仓试",
+      "comment": "新发射台平台币，刚到买入线——可小仓试。"
+    },
+    "ca:fdot2woyj73v5kdz9xd2uusedowwk59vfkkoopjdvufp": {
+      "score": 38,
+      "verdict": "不碰",
+      "comment": "开盘即遭抛弃的 Meme，不碰。"
     }
   }
 }
