@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-03 19:54:13",
+  "generated": "2026-12-03 20:03:53",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -2833,6 +2833,11 @@
       "score": 43,
       "verdict": "不碰",
       "comment": "标的：没有币可买；玩法：老项目（三个月以上），没有新东西——不碰。"
+    },
+    "ca:c4dy8jstkh6mpqftszqpfnj7cwbrtfmqfsywbcfcpts6": {
+      "score": 58,
+      "verdict": "不碰",
+      "comment": "只看不买：没人托底的散户接力，等它证明自己再说。"
     }
   }
 }
