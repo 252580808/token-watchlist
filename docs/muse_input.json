@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 01:22:23",
+  "generated": "2026-12-04 01:41:39",
   "ca_list": [
     {
       "key": "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd",
@@ -36,9 +36,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 31196.0994,
+      "liq": 30812.0102,
       "price": 0.0003,
-      "holders": 2611,
+      "holders": 2617,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -69,6 +69,44 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:tg89152",
+      "ca": "",
+      "symbol": "Anatoly",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:founder, 高:onchain · 入口：contract, CA",
+      "source_url": "https://t.me/mewudi669/492402",
+      "time": "",
+      "author": "Anatoly",
+      "author_name": "Anatoly",
+      "text": "PvP chess with onchain stakes. Both players commit, play live, and the contract settles the winner wtitman dev followed by alex svanevik ceo of nansen ai and followed by zefram founder of Foglight privacy dev previous 3.3m IQ token and all his posted ca bonded",
+      "zh": ""
+    },
+    {
+      "key": "kw:2128539314485358716",
+      "ca": "",
+      "symbol": "IndiaToday",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 indiatoday.in",
+      "source_url": "https://x.com/i/status/2128539314485358716",
+      "time": "12-04 01:18",
+      "author": "IndiaToday",
+      "author_name": "IndiaToday",
+      "text": "JSW Combat launched at Rs 40.99 lakh as brand's first SUV https://www.indiatoday.in/auto/cars/story/jsw-combat-launched-at-rs-4099-lakh-as-brands-first-suv-3053318-2026-12-03",
+      "zh": "JSW Combat 上市，售价 40.99 万卢比，是该品牌首款 SUV。\n\nhttps://www.indiatoday.in/auto/cars/story/jsw-combat-launched-at-rs-4099-lakh-as-brands-first-suv-3053318-2026-12-03"
+    },
     {
       "key": "kw:2128536159001452607",
       "ca": "",
@@ -448,63 +486,6 @@
       "author_name": "Shun Tr",
       "text": "@grok give me a detailed analysis of the Quadra project please cover: > what it is and how it differs from typical token launchpads > technical architecture (Uniswap v4, LaunchHook anti-sniper, stock pairing with Coinbase tokenized equities) > $QUADRA tokenomics (fixed supply, fee flow, Furnace burn/buyback, Backstop) > contract security, admin risks, and current on-chain status > strengths, risks, and realistic potential > official site: http://quadracomputer.xyz CA: 0xB200000000000000000000bdb78b7B145fB15d7F Thanks!",
       "zh": "@grok 请给我一份关于 Quadra 项目的详细分析。\n\n请覆盖：\n> 它是什么，以及它与典型的代币发行平台有何不同\n技术架构（Uniswap v4、LaunchHook 反狙击机制、与 Coinbase 代币化股票的股票配对）\n> $QUADRA 代币经济学（固定供应量、费用流、熔炉销毁/回购、后备机制）\n合约安全性、管理风险和当前链上状态\n优势、风险和实际潜力\n官方网站：http://quadracomputer.xyz\nCA: 0xB2000000000000000000000bdb78b7B145fB15d7F\n谢谢！"
-    },
-    {
-      "key": "kw:2128417521250210019",
-      "ca": "",
-      "symbol": "Roninxx",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:agent 高:agent · 入口：GitHub ronkenx9/motion-library-skill",
-      "source_url": "https://x.com/i/status/2128417521250210019",
-      "time": "12-03 17:14",
-      "author": "kenn_ronin",
-      "author_name": "Roninxx",
-      "text": "motion library just hit v3 what changed: → onboarding check tells you exactly what's missing before you start → one command to add any brand film to your library → ripomatic builder stitches reference moments into beat order before you build → search moves by job, like \"hook\" or \"orbit\" → sound analysis now finds beats, quiet pockets and sfx hits already using it? tell your agent to pull the latest and run the onboarding check http://github.com/ronkenx9/motion-library-skill Someone launched a coin on pumpfun for motionlib btw and send the fees to me To be clear I am not endorsing or advising anyone to buy the coin, but I'm claiming fees from this coin 5FZRzSaCZQQjgxcHhnknTAe4xcSiZqSoKg8NjX7opump",
-      "zh": "动作库刚刚更新到v3版本\n\n发生了哪些变化：\n→ 入职检查会在你开始工作前准确地告诉你缺少什么。\n→ 只需一条命令即可将任何品牌的影片添加到您的片库\n→ ripomatic 构建器在构建之前将参考时刻缝合成节拍顺序\n→ 按任务搜索，例如“钩子”或“轨道”\n→ 声音分析现在可以找到节拍、安静的段落和音效冲击\n\n已经在用了？\n\n告诉你的代理人调出最新版本并运行入职检查\n\nhttp://github.com/ronkenx9/motion-library-skill\n\n顺便一提，有人在 Pumpfun 上发行了 Motionlib 的代币，然后把手续费转给了我。\n\n需要澄清的是，我并非在推荐或建议任何人购买这枚硬币，但我确实要从这枚硬币中收取费用。\n\n5FZRzSaCZQQjgxcHhnknTAe4xcSiZqSoKg8NjX7opump"
-    },
-    {
-      "key": "kw:2128413938740044071",
-      "ca": "",
-      "symbol": "Benzinga",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:buyback · 入口：官网 benzinga.com",
-      "source_url": "https://x.com/i/status/2128413938740044071",
-      "time": "12-03 17:00",
-      "author": "Benzinga",
-      "author_name": "Benzinga",
-      "text": "Mastercard Approves 15% Dividend Hike, Authorizes Billions in Buyback. https://www.benzinga.com/trading-ideas/movers/26/12/63791620/mastercard-approves-15-dividend-hike-authorizes-billions-in-buyback",
-      "zh": "万事达卡批准股息上调15%，并授权数十亿美元回购股票。\n\nhttps://www.benzinga.com/trading-ideas/movers/26/12/63791620/mastercard-approves-15-dividend-hike-authorizes-billions-in-buyback"
-    },
-    {
-      "key": "kw:2128412872833474988",
-      "ca": "",
-      "symbol": "asdfghdev",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 stonk.fun",
-      "source_url": "https://x.com/i/status/2128412872833474988",
-      "time": "12-03 16:55",
-      "author": "asdfhgdev_pf",
-      "author_name": "asdfghdev",
-      "text": "I'm the dev of $q/acc, and there's an obvious vamp opportunity right in front of us. I don't trust the current $PQC (payday) launchpad. I'll launch a new $PQC paired with $QTC on https://Stonk.fun. Let's flip the original and make Stonk the home of the quantum meta.",
-      "zh": "我是 $q/acc 的开发者，我们面前就有一个显而易见的吸血鬼机会。\n\n我不信任目前的$PQC（Payday）启动平台。\n\n我将在 https://Stonk.fun 上推出与 $QTC 配对的新 $PQC。\n\n让我们颠覆原有模式，让 Stonk 成为量子元的家园。"
     },
     {
       "key": "kw:tg88241",
@@ -2885,6 +2866,26 @@
       "score": 47,
       "verdict": "不碰",
       "comment": "标的：没有币可买；玩法：招募公告，不是新玩法。"
+    },
+    "kw:2128536159001452607": {
+      "score": 46,
+      "verdict": "不碰",
+      "comment": "不碰：没有值得下注的点。"
+    },
+    "kw:2128535581512589567": {
+      "score": 77,
+      "verdict": "重点跟踪",
+      "comment": "重点跟踪：老龙头亲自下场做借贷，值得等，但别指望短期推高币价"
+    },
+    "kw:2128534735299526754": {
+      "score": 67,
+      "verdict": "观察",
+      "comment": "只看不买，扩链不等于新机会。"
+    },
+    "kw:2128534377282089406": {
+      "score": 42,
+      "verdict": "不碰",
+      "comment": "不碰——热点现发、根基全无的 meme，没有值得下注的点。"
     }
   }
 }
