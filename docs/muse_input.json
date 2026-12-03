@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 12:40:17",
+  "generated": "2026-12-03 12:49:52",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -2764,6 +2764,16 @@
       "score": 52,
       "verdict": "不碰",
       "comment": "技术是真的，但现在没东西可买，只看不买。"
+    },
+    "kw:2128340824211534192": {
+      "score": 54,
+      "verdict": "不碰",
+      "comment": "不碰：游戏新、币已冷——纸面游戏撑不起一个没讲清用途的官币。"
+    },
+    "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd": {
+      "score": 60,
+      "verdict": "观察",
+      "comment": "只看不买：接力的人走了，剩下的只是热闹。"
     }
   }
 }
