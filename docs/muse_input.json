@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 03:25:18",
+  "generated": "2026-12-04 03:36:22",
   "ca_list": [
     {
       "key": "ca:6euimba4axulsgb8jdwhyqrd3uxqne9kua6fectkv9zk",
@@ -55,9 +55,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 24683.1682,
+      "liq": 26649.6029,
       "price": 0.0003,
-      "holders": 2526,
+      "holders": 2516,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -76,7 +76,7 @@
       "mcap": null,
       "liq": 16952.1492,
       "price": null,
-      "holders": 387,
+      "holders": 405,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/AminTabaFuriju/status/2128519631371673773",
@@ -88,6 +88,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128570474590576668",
+      "ca": "",
+      "symbol": "nostalgicgareth",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 starkfun.bond",
+      "source_url": "https://x.com/i/status/2128570474590576668",
+      "time": "12-04 03:22",
+      "author": "Nostalgicgareth",
+      "author_name": "nostalgicgareth",
+      "text": "First kinda tech on Starknet? starkfun is live. launch a pump.vun coin priced in strk, not sol. your wallet signs once, and the coin's name, ticker, ca and creator get written to a registry on starknet mainnet so anyone can check it. starkfun takes no fee. http://starkfun.bond",
+      "zh": "Starknet 上的第一种技术是什么？\n\nstarkfun 已上线。\n\n推出以 strk 而非 sol 定价的 pump.vun 代币。\n\n您的钱包只需签名一次，该代币的名称、代码、CA 和创建者就会被写入 starknet 主网上的注册表，以便任何人都可以查看。\n\nstarkfun不收取任何费用。\n\nhttp://starkfun.bond"
+    },
     {
       "key": "kw:2128564344313221356",
       "ca": "",
