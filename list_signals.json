@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:21:51.206637Z",
+  "generated_at": "2026-12-03T06:26:19.055664Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
@@ -10,7 +10,7 @@
     "list_posts_total": 3562,
     "unique_cas": 1375,
     "dedup_merged_posts": 2187,
-    "passed": 13,
+    "passed": 12,
     "dropped_dev": 54,
     "dropped_old": 211,
     "dropped_no_time": 231,
@@ -25,9 +25,9 @@
     "site_rechecked": 0,
     "site_recheck_blocked": 0,
     "site_blocked_live": 5,
-    "dead_blocked_live": 105,
-    "pool_too_old_live": 13,
-    "v9_rechecked": 5,
+    "dead_blocked_live": 107,
+    "pool_too_old_live": 12,
+    "v9_rechecked": 0,
     "v9_ready": 0,
     "v9_not_ready": 3,
     "security_unknown": 0,
@@ -196,38 +196,6 @@
           "post_time": "2026-12-02T02:43:39Z",
           "text_clean": "真实小岛背书，@LQDmanzana | 0x62da71e8e2bd84dc718bdf570f56e077fbb9c502 x.com/0xWhy_26/status/2127956836246814891/photo/1",
           "tweet_url": "https://x.com/0xWhy_26/status/2127956836246814891"
-        }
-      ]
-    },
-    {
-      "ca": "0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
-      "chain": "robinhood",
-      "symbol": "HOOJA",
-      "dev_count": 2,
-      "dev_blocked": false,
-      "dev_blocked_at": "",
-      "dev_check_at": "2026-12-03T02:37:52.939024Z",
-      "smart_degen_count": 1,
-      "renowned_count": 1,
-      "ready_to_push": true,
-      "net_buy_count": 2,
-      "net_buy_pass": true,
-      "net_buy_source": "web_free_holding",
-      "social_ok": true,
-      "v9_reasons": [],
-      "v9_check_at": "2026-12-02T06:36:28.557435Z",
-      "pair_created_at": "2026-12-02T00:10:49Z",
-      "freshness": "24h",
-      "first_seen_at": "2026-12-02T01:49:44Z",
-      "post_count": 1,
-      "unique_authors": 1,
-      "posts": [
-        {
-          "author": "VIP10089",
-          "author_name": "VIP10089",
-          "post_time": "2026-12-02T01:49:44Z",
-          "text_clean": "HOOJA | | 看看，是这个项目的：@hoojafun | | 0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
-          "tweet_url": "https://x.com/VIP10089/status/2127943267140641073"
         }
       ]
     },
