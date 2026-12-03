@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 07:45:30",
+  "generated": "2026-12-04 07:50:22",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -112,9 +112,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 20313.6706,
+      "liq": 20719.7288,
       "price": 0.0003,
-      "holders": 2342,
+      "holders": 2324,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -126,6 +126,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128634429979722086",
+      "ca": "",
+      "symbol": "Aspyn 🟩",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:onchain · 入口：官网 netprotocol.app",
+      "source_url": "https://x.com/i/status/2128634429979722086",
+      "time": "12-04 07:36",
+      "author": "AspynPalatnick",
+      "author_name": "Aspyn 🟩",
+      "text": "As a reminder, the entire core of Net is free onchain public goods that live onchain $ALPHA is the community memecoin of the Net ecosystem: https://www.netprotocol.app/app/token/base/0x3d01fe5a38ddbd307fdd635b4cb0e29681226d6f DYOR. No roadmap. Not financial advice",
+      "zh": "再次提醒，Net 的核心是存在于链上的免费链上公共物品。\n\n$ALPHA 是 Net 生态系统的社区模因币：https://www.netprotocol.app/app/token/base/0x3d01fe5a38ddbd307fdd635b4cb0e29681226d6f\n\n请自行研究。没有路线图。这不是财务建议。"
+    },
     {
       "key": "kw:2128621208803701002",
       "ca": "",
@@ -600,25 +619,6 @@
       "author_name": "Circle",
       "text": "EURC, plus expanded CCTP and Bridge Kit support, are now live on @inkonchain. Developers, exchanges, DeFi teams, and other institutions on Ink can now access the world’s largest regulated euro stablecoin for a range of use cases: → DeFi activity: Use EURC for lending, borrowing, trading, and more → Crosschain money movement: Move EURC seamlessly across chains with CCTP for robust liquidity access → Two currencies, one issuer: Circle is the only issuer on Ink offering both a dollar stablecoin (USDC) and a euro stablecoin (EURC) → Simplified crosschain integrations for developers: Bridge Kit lets builders integrate crosschain EURC/USDC transfers to and from Ink in around 10 lines of code Day 1 support: @tydrohq With this integration, EURC is supported natively on 10 blockchains. CCTP is available on 31 blockchains for USDC with EURC now supported on 7, enabling smooth crosschain stablecoin transfers without third-party bridges. Get started today: http://www.circle.com/blog/now-available-eurc-plus-expanded-cctp-and-bridge-kit-support-on-ink",
       "zh": "EURC，以及扩展的 CCTP 和 Bridge Kit 支持，现已在 @inkonchain 上线。\n\nInk 上的开发者、交易所、DeFi 团队和其他机构现在可以访问全球最大的受监管欧元稳定币，用于各种应用场景：\n\n→ DeFi 活动：使用 EURC 进行借贷、交易等\n→ 跨链资金流动：利用 CCTP 在各链间无缝转移 EURC，实现稳健的流动性接入\n→ 两种货币，一个发行方：Circle 是 Ink 平台上唯一一家同时提供美元稳定币 (USDC) 和欧元稳定币 (EURC) 的发行方。\n→ 简化开发者跨链集成：Bridge Kit 让开发者只需大约 10 行代码即可集成 Ink 与 EURC/USDC 之间的跨链转账。\n\n第一天支持：@tydrohq\n\n通过此次集成，EURC 已原生支持 10 条区块链。CCTP 已在 31 条区块链上支持 USDC，而 EURC 现在也支持其中 7 条，从而无需第三方桥接即可实现顺畅的跨链稳定币转账。\n\n立即开始：\nhttp://www.circle.com/blog/now-available-eurc-plus-expanded-cctp-and-bridge-kit-support-on-ink"
-    },
-    {
-      "key": "kw:2128534377282089406",
-      "ca": "",
-      "symbol": "CryptoLord",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 pqc.market",
-      "source_url": "https://x.com/i/status/2128534377282089406",
-      "time": "12-04 00:58",
-      "author": "CryptoLord100x",
-      "author_name": "CryptoLord",
-      "text": "First $SQLANA launched with post-quantum cryptographic proofs via https://PQC.market https://x.com/solana/status/2128527046787871168?a=UbmCm9Sh1y9eW1Nv4UY&s=46 9FBxTdRECcUZws9RUkYRxd7vWEc98NrJuKwhNVWkhkMT",
-      "zh": "$SQLANA 首次推出，采用后量子加密证明，网址为 https://PQC.market\n\nhttps://x.com/solana/status/2128527046787871168?a=UbmCm9Sh1y9eW1Nv4UY&s=46\n\n\n\n9FBxTdRECcUZws9RUkYRxd7vWEc98NrJuKwhNVWkhkMT"
     },
     {
       "key": "kw:2128523655990907353",
