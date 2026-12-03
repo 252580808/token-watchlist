@@ -16588,6 +16588,98 @@
       "analysis": "Doppler 官方年度回顾工具 Onchain Wrapped，2026 年版，首发报道即本推文 12-04，三天以内。\n官网可直接打开，输钱包地址生成个人年度交易故事，Powered by Doppler，产品真实可用。\n玩法是 Wrapped 老形式（Base 2025 年已做过同名回顾），无币、无发币计划，Doppler 至今无协议代币。\n团队实名：创始人 Austin Adams（前 Uniswap 研究员），Whetstone 拿过 Pantera 领投 900 万美元种子轮；作者 winny 是 Doppler 团队成员。\n隐藏点：Solana 上有个同名 OCW 币 7pqfUa5JPCKcQTJz2ZrnC3FB9kN2Y5wVPwndYsxJpump，2024 年的老 pump 币，Solflare 已标记风险，与本工具无关，别认错。\n\nMuse短评：等 Doppler 发币再说，现在不碰。",
       "comment": "等 Doppler 发币再说，现在不碰。",
       "unverified": "入口确切上线日期未核实；故事生成功能未端到端测试；winternet 社交圈未全量核查（仅查前 200 条关注/粉丝）；推文所称 85 亿美元成交量、1400 万代币、6500 万笔兑换为 Doppler 自报，未独立核实；Doppler 代币计划未核实。"
+    },
+    "kw:2128559468317430081": {
+      "analysis": "Cronos 38 号提案（推文 12-04 02:38 披露）：销毁 500 亿 CRO 并取消增发能力；CRO 为 2018 年上线老币，老项目（三个月以上）。\n好在提案是今日新出的治理催化剂，10 月已执行过 2.28 亿 CRO 销毁、月度回购销毁在跑。\n团队实名，作者 Ryan Wyatt 现任 Cronos Labs CEO，前 Polygon 总裁、Optimism 增长负责人。\n战略储备每月仍解锁 11.7 亿 CRO 至 2030 年 3 月，持续解锁对冲销毁利好。\n\nMuse短评：标的：CRO 已有币可买，无新币可等；销毁投票结果未核实，一次治理事件给不了早期红利，不碰。",
+      "comment": "标的：CRO 已有币可买，无新币可等；销毁投票结果未核实，一次治理事件给不了早期红利，不碰。",
+      "date": "2026-12-04",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 15
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 20
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 22
+        }
+      ],
+      "score": 57,
+      "tags": [
+        "产品型",
+        "不碰",
+        "治理销毁投票"
+      ],
+      "unverified": "38 号提案的状态、提交时间、投票截止时间、赞成/反对票数（Mintscan 提案页为 JS 应用读不到文本，Crypto.org LCD 端点 api.crypto.org / lcd-crypto-org.cosmostation.io 等连接失败）；500 亿 CRO 的销毁来源（战略储备还是其他）未核实。",
+      "verdict": "不碰"
+    },
+    "kw:2128562409090756948": {
+      "score": 38,
+      "verdict": "不碰",
+      "tags": [
+        "产品型",
+        "综合分",
+        "不碰"
+      ],
+      "date": "2026-12-04",
+      "combined": {
+        "project_score": 48,
+        "ca_score": 31,
+        "ca": "CqM9iHKXGtKH82pwLr8mqt1HGv73xcYdf8L7vWqrpump",
+        "weights": "40:60",
+        "method": "项目×40%+官币×60%",
+        "date": "2026-12-04"
+      },
+      "items": [
+        {
+          "name": "项目",
+          "score": 19,
+          "max": 40
+        },
+        {
+          "name": "官币",
+          "score": 19,
+          "max": 60
+        }
+      ],
+      "analysis": "easymoney 是共享捆绑设想：扫描市场买 0 买家的 pump.fun 代币、手续费分给持有者，销毁 easymoney 换捆绑包准入；官币 12-04 02:06 上线，三天以内。\n新意在把捆绑民主化，散户也能共享捆绑收益；合约干净，mint 与 freeze 权限已弃，创建者仅持 2%，前十持仓分散。\n问题是产品只有推文里的设想，未上线、不可用，Netlify 与 fly.io 还只是计划。\n官币 1h 成交 $23.5k 但价格 −32%，流动性仅 $1,841。\n\nMuse短评：标的：官币已上线但产品只有设想、还没做出来，币先行，不碰。",
+      "comment": "标的：官币已上线但产品只有设想、还没做出来，币先行，不碰。",
+      "unverified": "产品是否真实可用（只有设想，未上线）；净买入金额（Dexscreener 只给买卖笔数）；持有人数与聪明钱包；作者实名与过往项目记录；AI 选币规则"
+    },
+    "kw:2128562869591535997": {
+      "analysis": "标的：BTC 链 COMB，老项目（2019-10-25 上线），只能申领、无交易所可买。\n玩法：量子抗性隐私币，白皮书与代码真实存在，思路确有独到之处。\n问题：创始人 2020 年 6 月后失联，主仓库自 2020 年 5 月未更新，官网挂求助横幅。\n\nMuse短评：不碰——4chan 老梗复活喊单，没有新进展。",
+      "comment": "不碰——4chan 老梗复活喊单，没有新进展。",
+      "date": "2026-12-04",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 5
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 15
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 8
+        }
+      ],
+      "score": 28,
+      "tags": [
+        "产品型",
+        "老项目"
+      ],
+      "unverified": "当前维护者身份未核实；COMB 链上申领活跃度未核实；社区 2021 年后开发进展未核实。",
+      "verdict": "不碰"
     }
   }
 }
