@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 12:21:07",
+  "generated": "2026-12-03 12:31:08",
   "ca_list": [
     {
       "key": "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd",
@@ -33,7 +33,7 @@
       "symbol": "PQC",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
-      "mcap": 154114.7484887477,
+      "mcap": 273228.8162861451,
       "liq": null,
       "price": null,
       "holders": null,
@@ -43,7 +43,7 @@
       "time": "12-03 11:46",
       "author": "",
       "author_name": "",
-      "text": "让它上升",
+      "text": "今日最佳 满上！操",
       "zh": ""
     },
     {
@@ -52,7 +52,7 @@
       "symbol": "OPOS",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/CKj2RfcAeyM2UbGFJqyMkLLgBtdiCyDuVBdNjrwRakJZ",
-      "mcap": 30128.0,
+      "mcap": 39894.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -62,7 +62,7 @@
       "time": "12-03 09:32",
       "author": "",
       "author_name": "",
-      "text": "只有在solana上才能实现TEK，lean看起来不错",
+      "text": "脑筋急转弯",
       "zh": ""
     },
     {
@@ -147,7 +147,7 @@
       "symbol": "Omni",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU",
-      "mcap": 97352.31290942781,
+      "mcap": 91974.1058635474,
       "liq": null,
       "price": null,
       "holders": null,
@@ -157,7 +157,7 @@
       "time": "12-03 07:23",
       "author": "",
       "author_name": "",
-      "text": "每个人都喜欢并转发AchillesOG的论文",
+      "text": "很快就能看到收益了，不要卖掉，让它继续增长。",
       "zh": ""
     },
     {
@@ -542,6 +542,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128340824211534192",
+      "ca": "",
+      "symbol": "nostalgicgareth",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 runeperps.quest",
+      "source_url": "https://x.com/i/status/2128340824211534192",
+      "time": "12-03 12:09",
+      "author": "Nostalgicgareth",
+      "author_name": "nostalgicgareth",
+      "text": "alright, welcome to the grand exchannge, RunePerps made runeperps: a fantasy trading world where you walk to a booth on the grand exchange and long or short SOL, ETH and BTC with up to 20x leverage. toly asked for a runescape and perps mix, we made it, he replied, we built more and more until perfection welcome to everyone's first grand exchange, RunePerps. http://runeperps.quest",
+      "zh": "好了，欢迎来到盛大的交流会，RunePerps\n\n制作符文：\n\n一个梦幻般的交易世界，你可以走到大型交易所的柜台，以高达 20 倍的杠杆做多或做空 SOL、ETH 和 BTC。\n\n托利想要一个融合了 RuneScape 和 Perps 元素的游戏，我们做到了，他回答说，我们不断改进，直到完美。\n\n欢迎来到各位RunePerps的第一次大型交流会。\n\nhttp://runepers.quest"
+    },
     {
       "key": "kw:2128337199208824880",
       "ca": "",
