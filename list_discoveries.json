@@ -1,21 +1,111 @@
 {
-  "generated_at": "2026-12-03T16:06:59.439921Z",
+  "generated_at": "2026-12-03T16:16:03.831996Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 867,
-    "blocked": 212,
-    "no_entry": 629,
+    "posts_total": 886,
+    "blocked": 214,
+    "no_entry": 640,
     "no_action": 14,
-    "events": 12,
-    "merged_posts": 0,
+    "events": 14,
+    "merged_posts": 4,
     "terms_failed": 0,
-    "today_events": 0,
+    "today_events": 2,
     "today_pushed": 1
   },
   "events": [
+    {
+      "event_id": "domain:vibevibe.fun",
+      "identity": "domain:vibevibe.fun",
+      "identity_type": "domain_bare",
+      "first_seen_at": "2026-12-03T16:09:32Z",
+      "last_seen_at": "2026-12-03T16:12:16Z",
+      "window_bucket": 83162,
+      "post_count": 5,
+      "representative_text": "I pledged $25,000 to the @vibevibefun $VIBEVIBE sale. | | 💎 Mythic tier | 🏆 Top 4% of pledgers so far | | $2M FDV. $100K raise, all locked as liquidity for 40 years. | Pledging is open until 7 Dec, 13:00 UTC. | | Pledge yours: vibevibe.fun/sale/?p=fm5rec9y",
+      "keywords": "[]",
+      "tweet_url": "https://x.com/0xlaomo/status/2128522718098469188",
+      "author": "0xlaomo",
+      "author_name": "老莫",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "3",
+      "ent_level": "B",
+      "reason": "未三者同现（缺：关键词）",
+      "kw_strong": "[\"liquidity\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[\"X\"]",
+      "followers": 178,
+      "blue_verified": true,
+      "listed_count": 6,
+      "reg_at": "Sat Apr 25 02:32:38 +0000 2020",
+      "views": "2",
+      "samples": [
+        {
+          "text": "I pledged $25,000 to the @vibevibefun $VIBEVIBE sale. | | 💎 Mythic tier | 🏆 Top 4% of pledgers so far | | $2M FDV. $100K raise, all locked as liquidity for 40 years. | Pledging is open until 7 Dec, 13",
+          "url": "https://x.com/mrwhite8888888/status/2128522030115172815",
+          "post_time": "2026-12-03T16:09:32+00:00"
+        },
+        {
+          "text": "I pledged $25,000 to the @vibevibefun $VIBEVIBE sale. | | 💎 Mythic tier | ⚡ 2x pledge multiplier | 🏆 Top 4% of pledgers so far | | $2M FDV. $100K raise, all locked as liquidity for 40 years. | Pledgin",
+          "url": "https://x.com/mrwhite8888888/status/2128522215373308123",
+          "post_time": "2026-12-03T16:10:16+00:00"
+        },
+        {
+          "text": "x.com/mrwhite8888888/status/2128522030115172815?a=2xyoXbGbF9syZIQWLXQ&s=20 x.com/mrwhite8888888/status/2128522476489744496/photo/1 I pledged $25,000 to the @vibevibefun $VIBEVIBE sale. | | 💎 Mythic ti",
+          "url": "https://x.com/mrwhite8888888/status/2128522476489744496",
+          "post_time": "2026-12-03T16:11:19+00:00"
+        },
+        {
+          "text": "I pledged $25,000 to the @vibevibefun $VIBEVIBE sale. | | 💎 Mythic tier | ⚡ 2x pledge multiplier | 🏆 Top 4% of pledgers so far | | $2M FDV. $100K raise, all locked as liquidity for 40 years. | Pledgin",
+          "url": "https://x.com/mrwhite8888888/status/2128522691691122951",
+          "post_time": "2026-12-03T16:12:10+00:00"
+        },
+        {
+          "text": "I pledged $25,000 to the @vibevibefun $VIBEVIBE sale. | | 💎 Mythic tier | ⚡ 2x pledge multiplier | 🏆 Top 4% of pledgers so far | | $2M FDV. $100K raise, all locked as liquidity for 40 years. | Pledgin",
+          "url": "https://x.com/0xlaomo/status/2128522718098469188",
+          "post_time": "2026-12-03T16:12:16+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "article:2128516094021214208",
+      "identity": "article:2128516094021214208",
+      "identity_type": "tweet_article",
+      "first_seen_at": "2026-12-03T16:09:08Z",
+      "last_seen_at": "2026-12-03T16:09:08Z",
+      "window_bucket": 83162,
+      "post_count": 1,
+      "representative_text": "If you have ever tried to place a big order you know the best price on the book usually doesn't cover your full size | | in tradfi size like that never touches the public book it goes through OTC desks | | thats what caught my attention about Nado Prime it is an onchain OTC venue so that institution",
+      "keywords": "[\"高:onchain\", \"高:first\"]",
+      "tweet_url": "https://x.com/0xSlyth/status/2128521930596872408",
+      "author": "0xSlyth",
+      "author_name": "Slyth 🎒",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "1",
+      "ent_level": "B",
+      "reason": "命中关键词 + 动作词 + 入口",
+      "kw_strong": "[\"liquidity\", \"trading\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[\"X\"]",
+      "followers": 7068,
+      "blue_verified": true,
+      "listed_count": 173,
+      "reg_at": "Thu May 15 09:05:54 +0000 2025",
+      "views": "79",
+      "samples": [
+        {
+          "text": "If you have ever tried to place a big order you know the best price on the book usually doesn't cover your full size | | in tradfi size like that never touches the public book it goes through OTC desk",
+          "url": "https://x.com/0xSlyth/status/2128521930596872408",
+          "post_time": "2026-12-03T16:09:08+00:00"
+        }
+      ]
+    },
     {
       "event_id": "domain:meteora.ag",
       "identity": "domain:meteora.ag",
