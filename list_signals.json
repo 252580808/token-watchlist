@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:59:53.763283Z",
+  "generated_at": "2026-12-03T06:07:56.580447Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
@@ -7,19 +7,19 @@
   "stats": {
     "signals_total": 297,
     "with_ca": 76,
-    "list_posts_total": 3570,
-    "unique_cas": 1378,
-    "dedup_merged_posts": 2192,
+    "list_posts_total": 3569,
+    "unique_cas": 1379,
+    "dedup_merged_posts": 2190,
     "passed": 13,
     "dropped_dev": 54,
-    "dropped_old": 211,
+    "dropped_old": 212,
     "dropped_no_time": 231,
     "dropped_dev_unknown": 60,
     "dropped_fake_site": 8,
     "pending_retry": 0,
     "verdict_cached": 704,
     "tags_refreshed": 20,
-    "dev_rechecked": 0,
+    "dev_rechecked": 3,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 1,
     "site_rechecked": 0,
@@ -33,8 +33,8 @@
     "security_unknown": 0,
     "dropped_detail": {
       "l2_suffix": 674,
-      "old": 211,
       "no_pool": 229,
+      "old": 212,
       "dev_blacklist": 12,
       "dev_over": 54,
       "mcap_liq_high": 10,
@@ -251,8 +251,8 @@
       "pair_created_at": "2026-12-02T01:12:31Z",
       "freshness": "24h",
       "first_seen_at": "2026-12-02T01:22:46Z",
-      "post_count": 3,
-      "unique_authors": 1,
+      "post_count": 4,
+      "unique_authors": 2,
       "posts": [
         {
           "author": "ha_li60704",
@@ -274,6 +274,13 @@
           "post_time": "2026-12-02T07:24:45Z",
           "text_clean": "Elysium集体回撤，这时候挑一些还在干活的少买点赌倍数。 | | 一个0x9275fb896b67f30c9467d7c76ec5f080253f481a | | 一个 | 0x9c747113a7cfd9d2661edee78a026a05e562c0c5 | | 我觉得技术上都没问题，DEV也都没挂VPN | | 新链马上要主网升级，会有一波的。特别是AITEKS，一直在贴主网升级的叙事，刚出的功能也不错。",
           "tweet_url": "https://x.com/ha_li60704/status/2128027577298407872"
+        },
+        {
+          "author": "abhao92702",
+          "author_name": "abhao92702",
+          "post_time": "2026-12-03T05:06:33Z",
+          "text_clean": "0x9c747113a7cfd9d2661edee78a026a05e562c0c5 | 极致低位 | 26k",
+          "tweet_url": "https://x.com/abhao92702/status/2128355184778920076"
         }
       ]
     },
