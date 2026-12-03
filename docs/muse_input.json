@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-03 19:32:33",
+  "generated": "2026-12-03 19:40:41",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -2828,6 +2828,11 @@
       "score": 73,
       "verdict": "重点跟踪",
       "comment": "重点跟踪：创始人履历已披露，等第一枚 agent 代币上线。"
+    },
+    "kw:2128449523395833887": {
+      "score": 43,
+      "verdict": "不碰",
+      "comment": "标的：没有币可买；玩法：老项目（三个月以上），没有新东西——不碰。"
     }
   }
 }
