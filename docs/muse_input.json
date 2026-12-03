@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 15:24:28",
+  "generated": "2026-12-03 15:26:34",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -2799,6 +2799,11 @@
       "score": 64,
       "verdict": "观察",
       "comment": "真项目、实团队，但筹码结构不适合现在追高，只看不买。"
+    },
+    "kw:2128385506685980856": {
+      "score": 27,
+      "verdict": "不碰",
+      "comment": "不碰——现在只有预注册可玩，等首发定档再看。"
     }
   }
 }
