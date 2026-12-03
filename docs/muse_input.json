@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 11:37:29",
+  "generated": "2026-12-03 11:50:30",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -598,25 +598,6 @@
       "author_name": "ADIN",
       "text": "on December 1, Legion launched its Utah AI renewals pilot. it can renew existing, non-controlled prescriptions for stable patients. it cannot diagnose, start a medication or change a dose. a clinician reviews the first 250 requests before any completes. https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
       "zh": "12月1日，Legion启动了犹他州人工智能续药试点项目。该项目可以为病情稳定的患者续开现有非管制类处方，但不能进行诊断、开始用药或更改剂量。所有申请均需由临床医生审核，审核通过后方可生效。https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/"
-    },
-    {
-      "key": "kw:tg88184",
-      "ca": "",
-      "symbol": "全链 战士",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:销毁 · 入口：官网链接",
-      "source_url": "https://t.me/chengzi_golden/2387513",
-      "time": "",
-      "author": "全链 战士",
-      "author_name": "全链 战士",
-      "text": "开盘时 95%(1995 万)由部署者一次性打进 Uniswap V4 的 Warren/BRKBB [主池](https://dexscreener.com/bsc/0x618ab334f743a68226f945b5249a0238d3d0357be509271c12e556d7082a7729),LP NFT 已转到销毁地址,撤不出来;另外 5 个地址各拿 1%,目前都还没动。主池没有 hook,合约也不能在没有授权的情况下划走别人的币。这不是伯克希尔官方产品,只是巴菲特主题的 meme;交易对的另一边是 BRKBB(站点标成伯克希尔代币化股票,我没有独立核实)。",
-      "zh": ""
     }
   ],
   "_已有评分对照": {
@@ -2231,9 +2212,9 @@
       "comment": "不碰——老项目换个名头再发一轮，没新东西可蹲。"
     },
     "ca:0x9c747113a7cfd9d2661edee78a026a05e562c0c5": {
-      "score": 47,
-      "verdict": "不碰",
-      "comment": "三天以内，产品看着像回事，但买它等于盲买合约——不碰。"
+      "score": 67,
+      "verdict": "观察",
+      "comment": "只看不追：涨幅不等于安全，等复评验合约。"
     },
     "ca:0xc9e9cb5b982fa6f268766f12af55343675c9dc70": {
       "score": 45,
