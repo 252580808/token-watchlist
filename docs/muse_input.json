@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 14:21:06",
+  "generated": "2026-12-03 14:51:07",
   "ca_list": [
     {
       "key": "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd",
@@ -43,7 +43,7 @@
       "time": "12-03 11:46",
       "author": "",
       "author_name": "",
-      "text": "即将流行，逢低买入，这将是个大事件",
+      "text": "是的，它将会达到巨大规模",
       "zh": ""
     },
     {
@@ -147,17 +147,17 @@
       "symbol": "Omni",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU",
-      "mcap": 107878.0,
+      "mcap": 30401.0,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
-      "source": "加仓 @",
+      "source": "喊单 @",
       "source_url": "",
-      "time": "12-03 07:43",
+      "time": "12-03 07:23",
       "author": "",
       "author_name": "",
-      "text": "跟随@[fibs](64a62303-c35d-472c-8fa1-35ebc7e2b2a3)",
+      "text": "Stonk tek是非常好的技术，现在是买入的好时机，让市场平衡一下，你就会看到这是多么的强大。",
       "zh": ""
     },
     {
@@ -501,47 +501,28 @@
       "author_name": "",
       "text": "嘶！Genny技术，山羊开发者，还有ddd在$rugriot上发布了？我正在模仿中！！",
       "zh": ""
-    },
-    {
-      "key": "ca:0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
-      "ca": "0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
-      "symbol": "HOOJA",
-      "chain": "robinhood",
-      "gmgn": "https://gmgn.ai/robinhood/token/0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": 333,
-      "dev_count": 2,
-      "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/VIP10089/status/2127943267140641073",
-      "time": "12-02 14:37",
-      "author": "VIP10089",
-      "author_name": "",
-      "text": "HOOJA | | 看看，是这个项目的：@hoojafun | | 0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x9c747113a7cfd9d2661edee78a026a05e562c0c5",
-      "ca": "0x9c747113a7cfd9d2661edee78a026a05e562c0c5",
-      "symbol": "VX16Z",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x9c747113a7cfd9d2661edee78a026a05e562c0c5",
-      "mcap": 15508.922,
-      "liq": 9060.7185,
-      "price": 0.0,
-      "holders": 86,
-      "dev_count": 1,
-      "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/abhao92702/status/2128355184778920076",
-      "time": "12-02 14:25",
-      "author": "abhao92702",
-      "author_name": "",
-      "text": "0x9c747113a7cfd9d2661edee78a026a05e562c0c5 | 极致低位 | 26k",
-      "zh": ""
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128372420364939636",
+      "ca": "",
+      "symbol": "Yicai 第一财经",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 pony.ai",
+      "source_url": "https://x.com/i/status/2128372420364939636",
+      "time": "12-03 14:15",
+      "author": "yicaichina",
+      "author_name": "Yicai 第一财经",
+      "text": "https://Pony.ai today announced a partnership with European mobility platform Bolt and the municipal government of Málaga to launch robotaxi services in the Spanish city. The first vehicles are expected to arrive in the first quarter of next year. With this latest…",
+      "zh": "http://Pony.ai 今日宣布与欧洲出行平台 Bolt 和马拉加市政府达成合作，将在西班牙马拉加市推出自动驾驶出租车服务。首批车辆预计将于明年第一季度交付。此次合作后，http://Pony.ai 的自动驾驶出租车业务已覆盖四个欧洲国家：西班牙、英国、克罗地亚和卢森堡。@PonyAI_tech"
+    },
     {
       "key": "kw:2128359529327083978",
       "ca": "",
@@ -883,25 +864,6 @@
       "author_name": "Ksenia Moskalenko",
       "text": "NYC FOUNDERS‼️: one application gets you considered for four city-backed accelerators at once. This is the @NYCEDC Founder Fellowship 2027, part of the city's Venture Access NYC push. One central application and you rank the programs you want. What you get: - @ChloeCapital: for founders actively raising seed to Series A, commits at least $300K across 3+ companies from the cohort - @Newlab: critical tech, 12-month Brooklyn Navy Yard membership with lab access, a shot at up to $150K investment - @Company: $250K in direct investment, zero-equity, mentor-led, built around helping you fundraise - @visiblehandsvc: pre-seed firm backing overlooked founders, comes with $10K in non-dilutive capital - program runs March to June 2027 Who qualifies: - at least 1 founder lives in the five boroughs - tech or tech-enabled startup - underrepresented backgrounds - no incorporation needed to apply The catch: you can't do another accelerator during the program, and each cohort is about 15 companies. Deadline: Wed Dec 16, 2026 🖇️ Apply → https://edc.nyc/founder-fellowship",
       "zh": "纽约市创业者们‼️：只需提交一份申请，即可同时获得四个市政府支持的加速器的考虑。\n\n这是纽约市经济发展公司 (NYCEDC) 2027 年创始人奖学金计划，是纽约市“创业准入计划”(Venture Access NYC) 的一部分。只需提交一份申请，即可对感兴趣的项目进行排序。\n\n您将获得：\n- @ChloeCapital：针对积极进行种子轮至A轮融资的创始人，承诺向该批企业中的3家以上公司至少投资30万美元。\n- @Newlab：关键技术，12个月的布鲁克林海军造船厂会员资格（含实验室使用权），以及高达15万美元的投资机会\n- @公司：25万美元直接投资，零股权，导师指导，旨在帮助您筹集资金\n- @visiblehandsvc：一家种子轮前投资公司，支持被忽视的创始人，并提供 1 万美元的非稀释性资金。\n- 该项目运行时间为2027年3月至6月\n\n符合资格的人员：\n- 至少有一位创始人居住在纽约五大区。\n- 科技或科技型初创企业\n- 代表性不足的背景\n无需公司注册即可申请\n\n需要注意的是：在项目进行期间，你不能参加另一个加速器项目，而且每个批次大约有 15 家公司。\n\n截止日期：2026年12月16日，星期三\n\n🖇️ 申请 → https://edc.nyc/founder-fellowship"
-    },
-    {
-      "key": "kw:2128205037440807125",
-      "ca": "",
-      "symbol": "RK_Rocky",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:铸造 · 入口：官网 archive.mylesdaughtry.com",
-      "source_url": "https://x.com/i/status/2128205037440807125",
-      "time": "12-03 03:09",
-      "author": "RK_Bitcoin",
-      "author_name": "RK_Rocky",
-      "text": "TAC 生态得 NFT 项目 铸造费用 $5 总供应量 512张 铸造链接：https://archive.mylesdaughtry.com/#about 还没开需要等",
-      "zh": ""
     }
   ],
   "_已有评分对照": {
