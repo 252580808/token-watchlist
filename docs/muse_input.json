@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 17:06:33",
+  "generated": "2026-12-03 17:12:25",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -2877,6 +2877,11 @@
       "score": 44,
       "verdict": "不碰",
       "comment": "标的：币还没发，也分不清哪个是他的——不碰。"
+    },
+    "kw:2128413938740044071": {
+      "score": 43,
+      "verdict": "不碰",
+      "comment": "美股分红回购新闻，不是币圈机会——板上等不到东西，不碰。"
     }
   }
 }
