@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 08:51:03",
+  "generated": "2026-12-03 08:53:23",
   "ca_list": [
     {
       "key": "ca:3sgfcj3ij3jizitymw5kdmr6xehxx9j9pvtxyxvcyxeu",
@@ -33,7 +33,7 @@
       "symbol": "Omni",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU",
-      "mcap": 194513.9412005569,
+      "mcap": 194211.2294927453,
       "liq": null,
       "price": null,
       "holders": null,
@@ -43,7 +43,7 @@
       "time": "12-03 07:23",
       "author": "",
       "author_name": "",
-      "text": "热门泵动乐趣",
+      "text": "#1 热门话题前五名：PUMP FUN",
       "zh": ""
     },
     {
@@ -329,25 +329,6 @@
       "author": "",
       "author_name": "",
       "text": "赌一把大股票的反弹",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
-      "ca": "0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
-      "symbol": "ORDO",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x5f3830aedfbfeb383057bb87c830ae6ab46927e9",
-      "mcap": 15608.159,
-      "liq": 6856.8191,
-      "price": 0.0,
-      "holders": 115,
-      "dev_count": 1,
-      "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/mewudi669/status/2128036722223313084",
-      "time": "12-02 17:24",
-      "author": "mewudi669",
-      "author_name": "",
-      "text": "0x5f3830aedfbfeb383057bb87c830ae6ab46927e9 | | 包飞的 | | 高性能链 @Enter_Elysium 与预编译 产品 就是 @Enter_Elysium @MontraXYZ 最大的叙事 | | 无论龙头还是内盘个币 都会飞的 | | 这波回调 @Enter_Elysium 要是接住了 | | 年底就全是 @Enter_Elysium 的天下了",
       "zh": ""
     },
     {
