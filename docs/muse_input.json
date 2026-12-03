@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 17:45:11",
+  "generated": "2026-12-03 17:47:23",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -2828,9 +2828,9 @@
       "comment": "不碰：游戏新、币已冷——纸面游戏撑不起一个没讲清用途的官币。"
     },
     "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd": {
-      "score": 64,
+      "score": 69,
       "verdict": "观察",
-      "comment": "只看不买：跌下来了还是没人托底，散户接力没变——先观察。"
+      "comment": "只看不买：涨上来了还是没人托底，散户接力没变——先观察。"
     },
     "kw:2128356157895090501": {
       "score": 37,
@@ -2876,11 +2876,6 @@
       "score": 28,
       "verdict": "不碰",
       "comment": "标的：没有币可买；玩法：只剩看热闹，没有可推的早期机会——不碰。"
-    },
-    "kw:2128410341193269602": {
-      "score": 60,
-      "verdict": "观察",
-      "comment": "没有官方可买的币，只看不买。"
     },
     "kw:2128410758254141590": {
       "score": 58,
