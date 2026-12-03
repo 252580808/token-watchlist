@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 00:27:31",
+  "generated": "2026-12-04 00:32:26",
   "ca_list": [
     {
       "key": "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd",
@@ -69,6 +69,44 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128523655990907353",
+      "ca": "",
+      "symbol": "Fred834567",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:new model · 入口：推特文章 2128133329598009345",
+      "source_url": "https://x.com/Fred834567/status/2128523655990907353",
+      "time": "12-04 00:16",
+      "author": "Fred834567",
+      "author_name": "",
+      "text": "Everyone is rushing into AI PhDs just to land a job at OpenAI or Anthropic. | | The author of this piece (a Cornell Tech professor) makes a brutally honest point: that's probably the worst possible path. | | If your only goal is to get into a frontier lab, just apply to a fellowship or build in publ",
+      "zh": ""
+    },
+    {
+      "key": "kw:2128523246303592641",
+      "ca": "",
+      "symbol": "CryptoKaleo",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:onchain · 入口：推特文章 2128512726410702848",
+      "source_url": "https://x.com/CryptoKaleo/status/2128523246303592641",
+      "time": "12-04 00:14",
+      "author": "CryptoKaleo",
+      "author_name": "",
+      "text": "Less than two months ago, $STANDARD was being sold as the onchain central bank of Robinhood Chain. | | If you didn't have your own charter, you weren't gonna make it. | | Today they just announced development is already coming to a close. x.com/i/article/2128512726410702848",
+      "zh": ""
+    },
     {
       "key": "kw:2128520273787846807",
       "ca": "",
