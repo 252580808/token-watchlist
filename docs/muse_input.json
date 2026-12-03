@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-03 21:40:09",
+  "generated": "2026-12-03 21:55:32",
   "ca_list": [
     {
       "key": "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd",
@@ -36,9 +36,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 37938.6741,
+      "liq": 38760.4908,
       "price": 0.0003,
-      "holders": 2798,
+      "holders": 2828,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -69,6 +69,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128485374842319117",
+      "ca": "",
+      "symbol": "GoYAbEaN ⌐◨-◨",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 getchipped.xyz",
+      "source_url": "https://x.com/i/status/2128485374842319117",
+      "time": "12-03 21:43",
+      "author": "goyabean_eth",
+      "author_name": "GoYAbEaN ⌐◨-◨",
+      "text": "Awhile back I introduced the first liquid token/NFT on @base... It had a fast run up with NFTs selling for $500. Then everyone dumped and it was forgotten. Not long ago I introduced the first Index Token on @base... It's been pretty much ignored as most are only interested in short term speculation and your favorite KOLs were not hyping it up. This coming Tuesday I will launch something that no one has done yet on @base as far as I know. Should be appealing to both speculators and long term investors. Be sure to follow @ChipWorksRWA for the latest/official announcements. We do a bit of Stocks Maxxing 😃🟦 http://Getchipped.xyz",
+      "zh": "前段时间我在@base上推出了第一个流动性代币/NFT……\nNFT价格曾迅速上涨至500美元。但随后人人抛售，它很快就被遗忘了。\n\n不久前，我在 @base 上推出了第一个索引令牌……\n它几乎被忽略了，因为大多数人只对短期投机感兴趣，而且你喜欢的KOL也没有大力宣传它。\n\n下周二我将在@base上推出一项据我所知前所未有的功能。它应该会吸引投机者和长期投资者。\n\n请务必关注 @ChipWorksRWA，获取最新/官方公告。\n\n我们稍微做点股票套现😃🟦\nhttp://Getchipd.xyz"
+    },
     {
       "key": "kw:2128482394298601672",
       "ca": "",
@@ -561,25 +580,6 @@
       "author": "xyjn888",
       "author_name": "xyjn888",
       "text": "$STONK 开拉,昨天才说 $SI 从底部拉到19m,那背后的发射台 stonk 肯定也是要注意的,没想到今天就直接开始拉升了! 对, $MARSCOIN 也开始启动,这个标的前几天的帖子里说过,散户比牛来和哈吉米少,筹码结构上 筹码明显比牛来集中得多,这估计也是上一波 火星高度比牛来高,这波比牛来早启动的原因。 哈吉米,牛来,火星这三个标的是值得重点关注的,要知道meme要上币安的合约,现货 很难很难,所以这样的壳子是很值钱的,洗够,充分换筹后,必然是会来一波大的涨幅。 之前的币安人生,龙虾🦞都是如此,洗个半年,洗到没有人提了,就会一步一步开拉,一开始你怀疑,再拉你嫌高想等回调,再拉就是顶,拉个10x都不是问题的,就怕你早期不进,看着别人都赚了,想着进一波喝口汤,最后被套在了顶部。 单纯意义上的全面普涨的山寨季是很难看到了,只能去适应当下,每波都一样,山寨跟着大盘跌,普遍跌倒几千万乃至几百万市值,洗去上一波杠杆泡沫,这个时候所有人都喊着枯。 突然一个两个币开拉,一天拉个几倍,算是早期信号。 然后就是大庄家带头拉个30,50x的妖币,小庄家跟进,明明昨天还在枯,今天好多币都开拉,这个时候盘感和早期玩家会选择相信,进场。 上面这个步骤走稳了,就是板块开始轮动,可能昨天拉中文区,明天拉铭文,后天拉AI,这个过程开始有大批散户进场,泡沫杠杆开始叠加。 随后早期的大户离场,散户看着别人的盈利,开始后悔为什么早点不进去,我明明都看到了,想着吃点鱼尾,高杠杆进场,被套。 又开始下跌,新一轮的循环......",
-      "zh": ""
-    },
-    {
-      "key": "kw:2128319562609250783",
-      "ca": "",
-      "symbol": "Larry 🍀 Orbi",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:接入 高:agent 高:agent · 入口：GitHub xuliang2024/wechat-notify-agent",
-      "source_url": "https://x.com/i/status/2128319562609250783",
-      "time": "12-03 10:45",
-      "author": "xqliu",
-      "author_name": "Larry 🍀 Orbi",
-      "text": "README 里有企业微信的开通步骤、Claude Code Hook 的接入写法和 Docker 自部署的命令 https://github.com/xuliang2024/wechat-notify-agent",
       "zh": ""
     }
   ],
@@ -2567,7 +2567,7 @@
     "kw:2128205037440807125": {
       "score": 69,
       "verdict": "观察",
-      "comment": "只看不买——等它落地了再动手。"
+      "comment": "只看不买——等代币合约上链再动手。"
     },
     "ca:0xc6f9055c9fd7f36e298ba3bfe13fc9450c5227b3": {
       "score": 42,
