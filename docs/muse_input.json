@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 05:17:21",
+  "generated": "2026-12-04 05:32:21",
   "ca_list": [
     {
       "key": "ca:76t3j57hjgon1ehnkqk56cnwuwrmmdd6527mute7oshi",
@@ -74,9 +74,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 27791.9415,
+      "liq": 25015.611,
       "price": 0.0003,
-      "holders": 2486,
+      "holders": 2483,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -107,6 +107,44 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128601137607778722",
+      "ca": "",
+      "symbol": "Joey",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:agent 高:agent · 入口：官网 slime-mold-maze.tumor.workers.dev",
+      "source_url": "https://x.com/i/status/2128601137607778722",
+      "time": "12-04 05:23",
+      "author": "aijoey",
+      "author_name": "Joey",
+      "text": "Qwen 4 Max built this 3D slime mold maze solver. It runs 2 million Physarum agents at 60 fps, crawling only on the floor and walls of the maze. There's no pathfinding code in the sim. Each agent just samples the chemical trail ahead, steers toward the stronger scent, and leaves more behind as it moves. In the clip (7x time lapse so it fits in 24s), the mold spreads across the maze and settles into a route between the two food spots. The white line that fades in is a separate BFS shortest path overlaid on top so you can compare it against what the mold found on its own. When the food gets dragged to another corner, the old vein dies off and a new one forms to the new spot. In the live demo you can click anywhere on the maze to drop food, drag it around to rewire the network, or crank it up to 4M agents. https://slime-mold-maze.tumor.workers.dev",
+      "zh": "Qwen 4 Max 制作了这个 3D 粘液霉菌迷宫求解器。\n\n它以 60 帧/秒的速度运行 200 万个粘菌体，它们只在迷宫的地面和墙壁上爬行。模拟器中没有寻路代码。每个粘菌体只是对前方的化学痕迹进行采样，朝着气味更浓的方向移动，并在移动过程中留下更多痕迹。\n\n在视频片段中（7倍延时拍摄，时长24秒），霉菌蔓延至迷宫各处，并在两个食物点之间形成一条路径。逐渐显现的白线是叠加在视频上的BFS最短路径，方便与霉菌自身形成的路径进行比较。当食物被拖到另一个角落时，原有的霉菌脉枯萎，新的霉菌脉则在新位置形成。\n\n在实时演示中，您可以点击迷宫中的任意位置来投放食物，拖动迷宫来重新连接网络，或者将其扩展到 400 万个代理。\n\nhttps://slime-mold-maze.tumor.workers.dev"
+    },
+    {
+      "key": "kw:2128600212159529347",
+      "ca": "",
+      "symbol": "emad",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:mint · 入口：官网 transient.xyz",
+      "source_url": "https://x.com/i/status/2128600212159529347",
+      "time": "12-04 05:20",
+      "author": "sidonkulous",
+      "author_name": "emad",
+      "text": "I just minted \"WΞ\" by @pixeljunkie which is now live on @TransientLabs. Minting now! https://www.transient.xyz/mint/we-raffle",
+      "zh": "我刚刚铸造了 @pixeljunkie 的作品“WΞ”，现在已在 @TransientLabs 上线。立即开始铸造！https://www.transient.xyz/mint/we-raffle"
+    },
     {
       "key": "kw:2128593258318332233",
       "ca": "",
@@ -3080,6 +3118,16 @@
       "score": 35,
       "verdict": "不碰",
       "comment": "现在买等于给大户接盘，不碰。"
+    },
+    "kw:2128593258318332233": {
+      "score": 69,
+      "verdict": "观察",
+      "comment": "只看不买：销毁速度只是自述，对不上独立数据。"
+    },
+    "kw:2128593004743266428": {
+      "score": 38,
+      "verdict": "不碰",
+      "comment": "不碰——窗口已过，无从下手。"
     }
   }
 }
