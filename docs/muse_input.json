@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 10:56:30",
+  "generated": "2026-12-03 10:58:25",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -271,25 +271,6 @@
       "time": "",
       "author": "",
       "author_name": "LucidityFNF",
-      "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:0xbb91a61e741ffc1c34fc89cda423df4803064a48",
-      "ca": "0xbb91a61e741ffc1c34fc89cda423df4803064a48",
-      "symbol": "KORE",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0xbb91a61e741ffc1c34fc89cda423df4803064a48",
-      "mcap": 43704.82599999996,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · GDC",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "GDC",
       "text": "",
       "zh": ""
     }
@@ -2772,6 +2753,11 @@
       "score": 38,
       "verdict": "不碰",
       "comment": "不碰：好工具，不是标的。"
+    },
+    "ca:qq6nsgwzxbfg8ksth8y8sxsjc4uubcveqndqgneppuy": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "不碰——毕业即见顶，量已死、池子太薄，买入即被套。"
     }
   }
 }
