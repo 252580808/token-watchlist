@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-03 22:30:08",
+  "generated": "2026-12-03 22:34:53",
   "ca_list": [
     {
       "key": "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd",
@@ -2892,6 +2892,11 @@
       "score": 42,
       "verdict": "不碰",
       "comment": "不碰——现在买就是接一个没人要的盘。"
+    },
+    "kw:tg88829": {
+      "score": 8,
+      "verdict": "不碰",
+      "comment": "标的：无可买标的——松鼠/奥迪只是群友晒单的两枚老 Meme（奥迪 5 月 8 日上线，老项目），无官网、无团队、无新玩法；不碰。"
     }
   }
 }
