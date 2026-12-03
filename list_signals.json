@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-03T17:18:41.758589Z",
+  "generated_at": "2026-12-03T17:28:00.795469Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
   "stats_note": "signals_total/with_ca 来自主库 signals(只存命中规则的推文)；list_posts_total/unique_cas 来自独立新库(全量带CA推文)，两者口径不同。筛选层按 CA 去重：dedup_merged_posts 是被合并的重复帖子数，原始帖子全保留在 posts 供计票。verdict_cached=本轮照抄历史结论、零接口请求的 CA 数；pending_retry=网络/接口异常、下轮会继续查的 CA 数；tags_refreshed=本轮刷新了聪明钱/KOL 活数的入选币数；dev_rechecked=本轮复查了 dev 的入选币数；dev_recheck_blocked=本轮因 dev 涨过 3 新被屏蔽的币数；dev_blocked_live=当前处于屏蔽状态(dev_blocked=true)的币数。池龄与首筛结论记一次不复查，dev 会定期复查(涨过 3 就屏蔽)，入选币会一直保留到 7 天推文窗口把它滚出去",
   "stats": {
-    "signals_total": 1078,
-    "with_ca": 128,
-    "list_posts_total": 3661,
+    "signals_total": 1086,
+    "with_ca": 129,
+    "list_posts_total": 3659,
     "unique_cas": 1429,
-    "dedup_merged_posts": 2232,
-    "passed": 7,
+    "dedup_merged_posts": 2230,
+    "passed": 6,
     "dropped_dev": 57,
     "dropped_old": 222,
     "dropped_no_time": 263,
@@ -26,8 +26,8 @@
     "site_recheck_blocked": 0,
     "site_blocked_live": 5,
     "dead_blocked_live": 113,
-    "pool_too_old_live": 8,
-    "v9_rechecked": 0,
+    "pool_too_old_live": 9,
+    "v9_rechecked": 6,
     "v9_ready": 0,
     "v9_not_ready": 10,
     "security_unknown": 0,
@@ -344,129 +344,6 @@
           "post_time": "2026-11-30T19:44:43Z",
           "text_clean": "WE ARE LIVE. | | Latens is open: live GPU rates across 8 providers, a private desk where your budget stays hidden from suppliers, and an AI broker grounded in real offers. | | $LTNS CA: 0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9 | Power without exposure. | | latens.trade x.com/LatensCompute/status/2127489017981911421/video/1",
           "tweet_url": "https://x.com/LatensCompute/status/2127489017981911421"
-        }
-      ]
-    },
-    {
-      "ca": "0x21436b58f67724025A53c396f796DCd50C6D4f44",
-      "chain": "elysium",
-      "symbol": "PORTED",
-      "dev_count": 2,
-      "dev_blocked": false,
-      "dev_blocked_at": "",
-      "dev_check_at": "2026-12-03T06:40:53.047177Z",
-      "smart_degen_count": 2,
-      "renowned_count": 1,
-      "ready_to_push": true,
-      "net_buy_count": 2,
-      "net_buy_pass": true,
-      "net_buy_source": "web_free_holding",
-      "social_ok": true,
-      "v9_reasons": [],
-      "v9_check_at": "2026-11-30T22:26:01.694688Z",
-      "pair_created_at": "2026-11-30T17:20:36Z",
-      "freshness": "24h",
-      "first_seen_at": "2026-11-30T17:47:50Z",
-      "post_count": 14,
-      "unique_authors": 3,
-      "posts": [
-        {
-          "author": "Wayne_D_Hell",
-          "author_name": "Wayne_D_Hell",
-          "post_time": "2026-11-30T17:47:50Z",
-          "text_clean": "APED $PORTED | | CA: 0x21436b58f67724025a53c396f796dcd50c6d4f44 | MC: 300K | | Imagine launching a memecoin paired with gold, Nvidia or the S&P 500 instead of $HYPE | | That's what @portedfi is building on Elysium | | The protocol aims to turn 358 Hyperliquid markets into ERC-20 tokens, each backed by a fully collateralized 1x long position | | • Tokenized exposure to stocks, commodities, indices, forex and crypto | • Delta-neutral vaults designed to earn funding fees | • Hedged liquidity pools currently in development | • New possibilities for launchpads, lending protocols and DeFi | | What about $PORTED itself? | | • 50% of its creator fees on Montra allocated to automatic buybacks | • Repurchased tokens accumulated for future vault incentives | • Planned staking utility to reduce fees and increase minting limits | | pGOLD and basis vaults are already live at test scale | | Still extremely early, but the idea goes far beyond launching another coin | | Bringing Hyperliquid's financial markets into Elysium's DeFi ecosystem | | t.co/Y1WknpQhuT",
-          "tweet_url": "https://x.com/Wayne_D_Hell/status/2127459605114392762"
-        },
-        {
-          "author": "OhMyJack",
-          "author_name": "OhMyJack",
-          "post_time": "2026-11-30T17:48:08Z",
-          "text_clean": "PORTED: Hyperliquid's markets, ported to Elysium | | Elysium's founder @0xOmnia laid out what only Elysium makes possible: vaults running the basis trade, tokenized perp positions, funding you can hold, V4 hooks running Hyperliquid strategies. | @PortedFi builds exactly that. | | • pTokens: any Hyperliquid market as an ERC-20 on Elysium. Gold, stocks, indices, FX, pre-IPO names. Backed by a real 1x long on Hyperliquid: no exchange account, no margin, no liquidation. | • Basis vaults: deposit USDC, the vault holds the asset and shorts its perp. Price moves cancel out, you keep the funding leveraged traders pay every hour. HYPE, BTC, ETH and SOL vaults are running. | • Built for Elysium's precompile: pTokens minted and redeemed inside V4 swaps at Hyperliquid's price, and mark pools where LPs earn fees without betting on the asset. | | $PORTED sits at the center: creator fees buy it back every 30 minutes, the protocol keeps what it buys to reward the capital behind the vaults, and staking will cut costs on every market. | | CA | | 0x21436b58f67724025A53c396f796DCd50C6D4f44",
-          "tweet_url": "https://x.com/OhMyJack/status/2127459680888983649"
-        },
-        {
-          "author": "OhMyJack",
-          "author_name": "OhMyJack",
-          "post_time": "2026-11-30T19:44:35Z",
-          "text_clean": "$PORTED x @fomo team tags | | 0x21436b58f67724025a53c396f796dcd50c6d4f44 x.com/OhMyJack/status/2127488984624546153/photo/1",
-          "tweet_url": "https://x.com/OhMyJack/status/2127488984624546153"
-        },
-        {
-          "author": "MRossticsknk",
-          "author_name": "MRossticsknk",
-          "post_time": "2026-11-30T23:42:09Z",
-          "text_clean": "$PORTED basis vaults are built to capture perp funding fees on-chain and turn it into yield. | Ethena did it off-chain. PORTED is doing it natively on Hyperliquid via Elysium. | ported.finance | | C.a | | 0x21436b58f67724025A53c396f796DCd50C6D4f44",
-          "tweet_url": "https://x.com/MRossticsknk/status/2127548772414550223"
-        },
-        {
-          "author": "MRossticsknk",
-          "author_name": "MRossticsknk",
-          "post_time": "2026-12-01T04:47:26Z",
-          "text_clean": "$PORTED turns Hyperliquid perps into pTokens any dApp can use. | No oracle, no CEX, just pure on-chain exposure via Elysium. | ported.finance | | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44",
-          "tweet_url": "https://x.com/MRossticsknk/status/2127625599703298513"
-        },
-        {
-          "author": "MRossticsknk",
-          "author_name": "MRossticsknk",
-          "post_time": "2026-12-01T04:49:06Z",
-          "text_clean": "@WutianBuddha $PORTED turns Hyperliquid perps into pTokens any dApp can use. | No oracle, no CEX, just pure on-chain exposure via Elysium. | ported.finance | | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44",
-          "tweet_url": "https://x.com/MRossticsknk/status/2127626015698800860"
-        },
-        {
-          "author": "MRossticsknk",
-          "author_name": "MRossticsknk",
-          "post_time": "2026-12-01T04:49:28Z",
-          "text_clean": "@EinsteinYipie @Enter_Elysium @AscendLaunch @CryptoTomYT $PORTED turns Hyperliquid perps into pTokens any dApp can use. | No oracle, no CEX, just pure on-chain exposure via Elysium. | ported.finance | | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44",
-          "tweet_url": "https://x.com/MRossticsknk/status/2127626110074601767"
-        },
-        {
-          "author": "MRossticsknk",
-          "author_name": "MRossticsknk",
-          "post_time": "2026-12-01T10:29:11Z",
-          "text_clean": "$PORTED is turning Hyperliquid into usable infra. | pTokens = perp markets any dApp can plug in. No oracle, no CEX. | Built on Elysium. | | ported.finance | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44",
-          "tweet_url": "https://x.com/MRossticsknk/status/2127711603877458412"
-        },
-        {
-          "author": "MRossticsknk",
-          "author_name": "MRossticsknk",
-          "post_time": "2026-12-01T17:30:27Z",
-          "text_clean": "Builders need markets. Markets need speed. | $PORTED on Elysium gives you both with pTokens. | Hyperliquid, finally composable. | | ported.finance | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44",
-          "tweet_url": "https://x.com/MRossticsknk/status/2127817618174128526"
-        },
-        {
-          "author": "MRossticsknk",
-          "author_name": "MRossticsknk",
-          "post_time": "2026-12-01T21:59:20Z",
-          "text_clean": "@ChillTRD $PORTED = composable pTokens for Hyperliquid | $VOLTA = launchpad fees -&gt; buyback + burn | | Two plays, one chain. Early on both. | | $PORTED: ported.finance | | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44 | | $VOLTA CA: 0x0f79931689af199e7cf868ed1107bba2c83c68f7",
-          "tweet_url": "https://x.com/MRossticsknk/status/2127885285140627506"
-        },
-        {
-          "author": "MRossticsknk",
-          "author_name": "MRossticsknk",
-          "post_time": "2026-12-01T22:00:02Z",
-          "text_clean": "@EzMoneyGems @unseendotmoney $PORTED = composable pTokens for Hyperliquid | $VOLTA = launchpad fees -&gt; buyback + burn | | Two plays, one chain. Early on both. | | $PORTED: ported.finance | | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44 | | $VOLTA CA: 0x0f79931689af199e7cf868ed1107bba2c83c68f7",
-          "tweet_url": "https://x.com/MRossticsknk/status/2127885459325923388"
-        },
-        {
-          "author": "MRossticsknk",
-          "author_name": "MRossticsknk",
-          "post_time": "2026-12-01T22:02:18Z",
-          "text_clean": "@gem_insider $PORTED = composable pTokens for Hyperliquid | $VOLTA = launchpad fees -&gt; buyback + burn | | Two plays, one chain. Early on both. | | $PORTED: ported.finance | | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44 | | $VOLTA CA: 0x0f79931689af199e7cf868ed1107bba2c83c68f7",
-          "tweet_url": "https://x.com/MRossticsknk/status/2127886029772230667"
-        },
-        {
-          "author": "MRossticsknk",
-          "author_name": "MRossticsknk",
-          "post_time": "2026-12-01T22:03:02Z",
-          "text_clean": "@Aurelius0121 @bsc_daily @Stoxesfun @BNBCHAIN $PORTED = composable pTokens for Hyperliquid | $VOLTA = launchpad fees -&gt; buyback + burn | | Two plays, one chain. Early on both. | | $PORTED: ported.finance | | CA: 0x21436b58f67724025A53c396f796DCd50C6D4f44 | | $VOLTA CA: 0x0f79931689af199e7cf868ed1107bba2c83c68f7",
-          "tweet_url": "https://x.com/MRossticsknk/status/2127886213507912138"
-        },
-        {
-          "author": "MRossticsknk",
-          "author_name": "MRossticsknk",
-          "post_time": "2026-12-03T14:28:31Z",
-          "text_clean": "Time to add more this Tokens On Elysium | | @VoidCashio At $50k mc | C.a | 0xD31B21Cb80E431AC996269deC31A40fCf048B77f | | @voltafamily at $371k mc | C.a | 0x0f79931689Af199e7CF868ed1107bBA2C83c68f7 | | @PortedFi at $389k mc | C.a | 0x21436b58f67724025A53c396f796DCd50C6D4f44 | | You will Thanks me Late❤ x.com/MRossticsknk/status/2128496609138716747/photo/1",
-          "tweet_url": "https://x.com/MRossticsknk/status/2128496609138716747"
         }
       ]
     }
