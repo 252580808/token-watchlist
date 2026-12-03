@@ -27,25 +27,25 @@
       }
     }
   },
-  "generated": "2026-12-03 20:21:44",
+  "generated": "2026-12-03 20:40:15",
   "ca_list": [
     {
-      "key": "ca:c4dy8jstkh6mpqftszqpfnj7cwbrtfmqfsywbcfcpts6",
-      "ca": "c4dy8jstkh6mpqftszqpfnj7cwbrtfmqfsywbcfcpts6",
-      "symbol": "PQI",
+      "key": "ca:6btodjpi4bafpeccpkfxvsiwxltsh4pmljkugqsycvi3",
+      "ca": "6btodjpi4bafpeccpkfxvsiwxltsh4pmljkugqsycvi3",
+      "symbol": "QI",
       "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/C4dY8JSTkH6mpQFtSZQpFnJ7cwBrTFmqFSYwbcfCPTs6",
-      "mcap": 36437.724,
+      "gmgn": "https://gmgn.ai/sol/token/6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3",
+      "mcap": 319860.64,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-03 17:23",
+      "time": "12-03 19:55",
       "author": "",
       "author_name": "",
-      "text": "没有PvP。这是另一个独立的故事线，而且它更受欢迎",
+      "text": "这里有三个大人物。可能会非常巨大！",
       "zh": ""
     },
     {
@@ -83,7 +83,7 @@
       "time": "12-03 11:46",
       "author": "",
       "author_name": "",
-      "text": "适合的入门符合叙事",
+      "text": "几乎有3000名持有者，这将一飞冲天。",
       "zh": ""
     },
     {
@@ -155,11 +155,11 @@
       "holders": 304,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/niuniu0988/status/2128212043920724032",
+      "source_url": "",
       "time": "12-03 08:51",
-      "author": "niuniu0988",
+      "author": "",
       "author_name": "",
-      "text": "$SPLPerp FUU45D2zEkGznGkr7bhP2ReiyeLgiHTwTi1YMmjwperp | | 想给meme代币做合约的平台不少，这个提出用meme代币的手续费来做资金，且不说meme代币长期是看跌的，dev也不愿意拿出一半手续费来做这个事 | | 没有什么价值，但是看起来市场活跃起来，开始找角度发盘了",
+      "text": "",
       "zh": ""
     },
     {
@@ -212,11 +212,11 @@
       "holders": 387,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/AminTabaFuriju/status/2128188651188507115",
+      "source_url": "",
       "time": "12-03 07:15",
-      "author": "AminTabaFuriju",
+      "author": "",
       "author_name": "",
-      "text": "Holyshito | | 0x41560d89c7dbf3acdcae24230b5248b0bc7b9789 x.com/AminTabaFuriju/status/2128188651188507115/photo/1",
+      "text": "",
       "zh": ""
     },
     {
