@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-03 22:02:34",
+  "generated": "2026-12-03 22:20:40",
   "ca_list": [
     {
       "key": "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd",
@@ -36,9 +36,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 38760.4908,
+      "liq": 47592.5832,
       "price": 0.0003,
-      "holders": 2828,
+      "holders": 2878,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -2840,9 +2840,9 @@
       "comment": "只看不买：没人托底的散户接力，等它证明自己再说。"
     },
     "ca:6btodjpi4bafpeccpkfxvsiwxltsh4pmljkugqsycvi3": {
-      "score": 43,
-      "verdict": "不碰",
-      "comment": "Elon 推文挂钩的 Inu 翻新梗，筹码攥在一个未核实钱包手里——不碰。"
+      "score": 52,
+      "verdict": "观察",
+      "comment": "市值约 $295K，已上 Bitget，喊单人核过名字和配对，不是空气池；但流动性、持有人、dev 记录全缺，池深和筹码集中度无从核，先观察等数据补齐。"
     },
     "kw:394895987983103": {
       "score": 35,
@@ -2858,6 +2858,21 @@
       "score": 50,
       "verdict": "不碰",
       "comment": "不碰——消息是真的，涨是真的，但托底的人都走了，只剩散户在接。"
+    },
+    "ca:6euimba4axulsgb8jdwhyqrd3uxqne9kua6fectkv9zk": {
+      "score": 46,
+      "verdict": "不碰",
+      "comment": "概念新、证据空，不碰。"
+    },
+    "ca:fqftuudngyabxmsnf4eabxpfieprhzkrzycqvaub8c5m": {
+      "score": 52,
+      "verdict": "不碰",
+      "comment": "不碰：DEV 自己先跑了，底下没人托底。"
+    },
+    "kw:2128485374842319117": {
+      "score": 42,
+      "verdict": "不碰",
+      "comment": "不碰——现在买就是接一个没人要的盘。"
     }
   }
 }
