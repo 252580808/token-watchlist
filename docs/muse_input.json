@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 08:04:13",
+  "generated": "2026-12-03 08:08:13",
   "ca_list": [
     {
       "key": "ca:0x41560d89c7dbf3acdcae24230b5248b0bc7b9789",
@@ -318,8 +318,8 @@
       "symbol": "NORTHSTAR",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0x77c2443929c325d34d917fbfec64168362058565",
-      "mcap": 5224,
-      "liq": 4848.47,
+      "mcap": 5001,
+      "liq": 4681.23,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -2766,9 +2766,9 @@
       "comment": "不碰——1小时跌六成，已经崩了。"
     },
     "ca:9w223meofk8mgtuxmw9tyvzhxxgjmtnriqxdpirvmzs8": {
-      "score": 54,
-      "verdict": "不碰",
-      "comment": "不碰：人都走光了，现在买就是接盘。"
+      "score": 64,
+      "verdict": "观察",
+      "comment": "观察：异动抬进 60+，但托底的人走光了——只看不追。"
     },
     "ca:bhyqz2xwuc8kasdh2zi33amyzmyzw55yjaoxjtoxphju": {
       "score": 42,
