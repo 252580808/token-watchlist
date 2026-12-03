@@ -27,8 +27,27 @@
       }
     }
   },
-  "generated": "2026-12-04 02:00:21",
+  "generated": "2026-12-04 02:11:22",
   "ca_list": [
+    {
+      "key": "ca:6euimba4axulsgb8jdwhyqrd3uxqne9kua6fectkv9zk",
+      "ca": "6euimba4axulsgb8jdwhyqrd3uxqne9kua6fectkv9zk",
+      "symbol": "BPAD",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": 294,
+      "dev_count": 1,
+      "source": "1号脚本 List 推送",
+      "source_url": "https://x.com/Dopamine100x/status/2128485851651047780",
+      "time": "12-04 02:04",
+      "author": "Dopamine100x",
+      "author_name": "",
+      "text": "Aped this quantum proof pad , with current meta can be a runner and what the trenches needs right now | | 6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK",
+      "zh": ""
+    },
     {
       "key": "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd",
       "ca": "kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd",
@@ -36,9 +55,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 30711.199,
+      "liq": 31505.5559,
       "price": 0.0003,
-      "holders": 2587,
+      "holders": 2593,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -69,6 +88,44 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128550610366869694",
+      "ca": "",
+      "symbol": "Luke The Dev",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:agent 高:agent · 入口：官网 lurka.ai",
+      "source_url": "https://x.com/i/status/2128550610366869694",
+      "time": "12-04 02:03",
+      "author": "iamlukethedev",
+      "author_name": "Luke The Dev",
+      "text": "Your launch post got likes. That does not tell you who could buy Lurka reads everyone who replied, reposted or quoted a post on X and tells you how many of those people could actually buy. Likes stay out of it, because likes are private. One line for your agent: Follow http://lurka.ai/skill.md to see who could buy from my last post on X.",
+      "zh": "你的发布帖获得了点赞，但这并不能告诉你谁会购买。\n\nLurka 会读取所有在 X 上回复、转发或引用帖子的人，并告诉你其中有多少人可能真正购买。点赞数不计入其中，因为点赞数是私密的。\n\n给经纪人一句话：\n\n请访问 http://lurka.ai/skill.md 查看谁可以从我上一篇关于 X 的帖子中购买商品。"
+    },
+    {
+      "key": "kw:2128550435367817220",
+      "ca": "",
+      "symbol": "winny",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:onchain · 入口：官网 onchainwrapped.app",
+      "source_url": "https://x.com/i/status/2128550435367817220",
+      "time": "12-04 02:02",
+      "author": "winternet",
+      "author_name": "winny",
+      "text": "If you traded onchain this year, it was probably on @dopplerprotocol with $8.5b in volume, 14m tokens launched and 65m swaps ↓ Here's your Onchain Wrapped to see how down bad you are from trading this year https://onchainwrapped.app",
+      "zh": "如果你今年进行过链上交易，那很可能是在 @dopplerprotocol 上，该协议的交易量高达 85 亿美元，发行了 1400 万枚代币，并完成了 6500 万次兑换。\n\n这是你的 Onchain Wrapped，看看你今年的交易亏损有多严重。\n\nhttps://onchainwrapped.app"
+    },
     {
       "key": "kw:2128544607529279976",
       "ca": "",
@@ -467,44 +524,6 @@
       "author_name": "Moss AI",
       "text": "Why read prompts instead of charts? A chart shows what already happened. A prompt shows what the agent should do next. Comparing prompts tells you more than comparing charts. Our private beta is now out. Apply at: https://beta.moss.site",
       "zh": "为什么要阅读提示而不是图表？\n\n图表显示了已经发生的事情。提示信息显示了代理接下来应该做什么。\n\n比较提示信息比比较图表更能说明问题。\n\n我们的内部测试版现已推出。请访问以下网址申请：https://beta.moss.site"
-    },
-    {
-      "key": "kw:2128423913759604929",
-      "ca": "",
-      "symbol": "钦天监 | BSC上首个周期预测应用",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 quantuminuofficial.eligibility.site",
-      "source_url": "https://x.com/i/status/2128423913759604929",
-      "time": "12-03 17:39",
-      "author": "jupiterzhouqi",
-      "author_name": "钦天监 | BSC上首个周期预测应用",
-      "text": "With $QI, I'm curious whether the quantum theme can keep people interested beyond the first few candles. Quantum Inu trades on Solana, with trading access through DEX Screener. 8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ https://quantuminuofficial.eligibility.site",
-      "zh": "对于 $QI，我很好奇量子主题能否在前几根K线之后继续吸引人们的兴趣。\n\nQuantum Inu 在 Solana 交易所交易，可通过 DEX Screener 进行交易。\n\n8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ\n\nhttps://quantuminuofficial.eligibility.site"
-    },
-    {
-      "key": "kw:2128421839336824949",
-      "ca": "",
-      "symbol": "Shun Tr",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:buyback 高:burn · 入口：官网 quadracomputer.xyz",
-      "source_url": "https://x.com/i/status/2128421839336824949",
-      "time": "12-03 17:31",
-      "author": "madebyshun",
-      "author_name": "Shun Tr",
-      "text": "@grok give me a detailed analysis of the Quadra project please cover: > what it is and how it differs from typical token launchpads > technical architecture (Uniswap v4, LaunchHook anti-sniper, stock pairing with Coinbase tokenized equities) > $QUADRA tokenomics (fixed supply, fee flow, Furnace burn/buyback, Backstop) > contract security, admin risks, and current on-chain status > strengths, risks, and realistic potential > official site: http://quadracomputer.xyz CA: 0xB200000000000000000000bdb78b7B145fB15d7F Thanks!",
-      "zh": "@grok 请给我一份关于 Quadra 项目的详细分析。\n\n请覆盖：\n> 它是什么，以及它与典型的代币发行平台有何不同\n技术架构（Uniswap v4、LaunchHook 反狙击机制、与 Coinbase 代币化股票的股票配对）\n> $QUADRA 代币经济学（固定供应量、费用流、熔炉销毁/回购、后备机制）\n合约安全性、管理风险和当前链上状态\n优势、风险和实际潜力\n官方网站：http://quadracomputer.xyz\nCA: 0xB2000000000000000000000bdb78b7B145fB15d7F\n谢谢！"
     },
     {
       "key": "kw:tg88241",
@@ -2915,6 +2934,11 @@
       "score": 31,
       "verdict": "不碰",
       "comment": "三天以内（12-03 上市）的汽车新闻，与加密无关、没有币可买，不碰。"
+    },
+    "kw:2128544607529279976": {
+      "score": 52,
+      "verdict": "不碰",
+      "comment": "不碰——等发币信号出现再看。"
     }
   }
 }
