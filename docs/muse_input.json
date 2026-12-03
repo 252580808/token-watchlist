@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 07:02:21",
+  "generated": "2026-12-04 07:21:21",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -112,9 +112,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 23362.9455,
+      "liq": 21365.7817,
       "price": 0.0003,
-      "holders": 2405,
+      "holders": 2384,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -122,25 +122,6 @@
       "author": "sol_jingou",
       "author_name": "",
       "text": "#sol #bsc 链上热点叙事 12.3 | | 背景补刀：Solana 官宣目标 2027.3.31 主网资产后量子保护、年底抗量子共识，今天量子题材直接引爆链上叙事潮 | | 1、#q/acc｜$260K | 叙事：蹭 Solana 后量子官宣，量子+加密加速主义，社区探索 | CA：HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump | | 2、#PQC｜$430K | 后量子猫咪 meme！交易费回购一篮子代币化股票（AMZN/MSFT/GOOGL）返还持有者 | CA：kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD | | 3、#TERMINUS｜$150K | 阿西莫夫《基地》Terminus 行星叙事，人类知识库、超越火星的太空文明 | CA：6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR | | 4、#小蚂蚁｜$380K | 中文原生！蚁群协作，3% 交易税：80% LP 分红，20% 销毁 | CA：0x398e28cb1af85cf8f0af2735502c222a71267777 | | 5、#QI｜$1M | 后量子密码证明柴犬 Inu，本轮量子题材龙头体量选手 | CA：8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ | | 主线双杀： | ✅ 量子后量子（今天最大风口，踩中 Solana 官宣热点） | ✅ 科幻太空 + 中文社区新梗 | | 红警筛查清单（GMGN 必查）： | | - 合约权限、是否可 Mint | - Dev 持仓占比、是否锁仓 | - 流动性深浅、有没有池子跑路风险 | - 市值只是瞬时，热度退潮暴跌极快",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x41560d89c7dbf3acdcae24230b5248b0bc7b9789",
-      "ca": "0x41560d89c7dbf3acdcae24230b5248b0bc7b9789",
-      "symbol": "FLASET",
-      "chain": "robinhood",
-      "gmgn": "https://gmgn.ai/robinhood/token/0x41560d89c7dbf3acdcae24230b5248b0bc7b9789",
-      "mcap": null,
-      "liq": 16952.1492,
-      "price": null,
-      "holders": 405,
-      "dev_count": 1,
-      "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/AminTabaFuriju/status/2128519631371673773",
-      "time": "12-03 07:15",
-      "author": "AminTabaFuriju",
-      "author_name": "",
-      "text": "Rug moment? | | 0x41560d89c7dbf3acdcae24230b5248b0bc7b9789 x.com/AminTabaFuriju/status/2128519631371673773/photo/1",
       "zh": ""
     }
   ],
@@ -638,25 +619,6 @@
       "author_name": "CryptoLord",
       "text": "First $SQLANA launched with post-quantum cryptographic proofs via https://PQC.market https://x.com/solana/status/2128527046787871168?a=UbmCm9Sh1y9eW1Nv4UY&s=46 9FBxTdRECcUZws9RUkYRxd7vWEc98NrJuKwhNVWkhkMT",
       "zh": "$SQLANA 首次推出，采用后量子加密证明，网址为 https://PQC.market\n\nhttps://x.com/solana/status/2128527046787871168?a=UbmCm9Sh1y9eW1Nv4UY&s=46\n\n\n\n9FBxTdRECcUZws9RUkYRxd7vWEc98NrJuKwhNVWkhkMT"
-    },
-    {
-      "key": "kw:2128527176534196727",
-      "ca": "",
-      "symbol": "NASA's Johnson Space Center",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 go.nasa.gov",
-      "source_url": "https://x.com/i/status/2128527176534196727",
-      "time": "12-04 00:29",
-      "author": "NASAJohnson",
-      "author_name": "NASA's Johnson Space Center",
-      "text": "Your next career move could be out of this world. First, a little paperwork: NASA's astronaut application window closes TODAY, Dec. 3! We’ve put together a checklist with a rundown of some qualifications. Review the full requirements and apply: https://go.nasa.gov/astro2026",
-      "zh": "你的下一个职业选择可能非同凡响。首先，需要准备一些文件：NASA宇航员申请窗口今天（12月3日）关闭！\n\n我们整理了一份清单，列出了一些资格要求。请查看完整要求并申请：https://go.nasa.gov/astro2026"
     },
     {
       "key": "kw:2128523655990907353",
@@ -3268,6 +3230,11 @@
       "score": 42,
       "verdict": "不碰",
       "comment": "标的：没有币——政府网站不发币，连等的标的都没有，不碰。"
+    },
+    "kw:2128621208803701002": {
+      "score": 61,
+      "verdict": "观察",
+      "comment": "hooks 玩法有真差异，但团队化名、无人背书——只看不买。"
     }
   }
 }
