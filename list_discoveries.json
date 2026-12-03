@@ -1,21 +1,56 @@
 {
-  "generated_at": "2026-12-03T11:55:03.325872Z",
+  "generated_at": "2026-12-03T12:04:33.130224Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 493,
-    "blocked": 107,
-    "no_entry": 372,
+    "posts_total": 502,
+    "blocked": 110,
+    "no_entry": 377,
     "no_action": 12,
-    "events": 2,
+    "events": 3,
     "merged_posts": 0,
     "terms_failed": 0,
-    "today_events": 2,
+    "today_events": 3,
     "today_pushed": 2
   },
   "events": [
+    {
+      "event_id": "domain:b.ai",
+      "identity": "domain:b.ai",
+      "identity_type": "domain_bare",
+      "first_seen_at": "2026-12-03T11:54:21Z",
+      "last_seen_at": "2026-12-03T11:54:21Z",
+      "window_bucket": 83161,
+      "post_count": 1,
+      "representative_text": "GLM-5.4上线 B.AI 📢 GLM-5.4 现已登陆 t.co/mTw8ldBplF，调用享专属 8.5 折优惠 | | GLM-5.4 是 @Zai_org 首款采用 Loop Transformer 架构的旗舰模型。通过极致的 Scaling Loop 机制，在参数量基本不变的情况下实现更深推理，智能水平可对标 2T–3T 参数级模型。 | | 该模型支持 1M 超长上下文与最高 128K 输出，新增视觉理解能力，可将编程应用于视频制作、游戏开发、3D 建模、机械设计等更多场景，实现泛 Coding 与长程任务能力的全面升级。 | | t.co/mTw8ldBplF API 与 Ch",
+      "keywords": "[]",
+      "tweet_url": "https://x.com/sunyuchentron/status/2128457808928719083",
+      "author": "sunyuchentron",
+      "author_name": "孙宇晨（去过太空版）🧑‍🚀",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "3",
+      "ent_level": "none",
+      "reason": "未三者同现（缺：关键词、入口）",
+      "kw_strong": "[\"上线\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[]",
+      "followers": 717691,
+      "blue_verified": true,
+      "listed_count": 1435,
+      "reg_at": "Tue Jan 28 15:41:01 +0000 2020",
+      "views": "1801",
+      "samples": [
+        {
+          "text": "GLM-5.4上线 B.AI 📢 GLM-5.4 现已登陆 t.co/mTw8ldBplF，调用享专属 8.5 折优惠 | | GLM-5.4 是 @Zai_org 首款采用 Loop Transformer 架构的旗舰模型。通过极致的 Scaling Loop 机制，在参数量基本不变的情况下实现更深推理，智能水平可对标 2T–3T 参数级模型。 | | 该模型支持 1M 超长上下文与最高 128",
+          "url": "https://x.com/sunyuchentron/status/2128457808928719083",
+          "post_time": "2026-12-03T11:54:21+00:00"
+        }
+      ]
+    },
     {
       "event_id": "domain:pump.fun",
       "identity": "domain:pump.fun",
