@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 02:23:20",
+  "generated": "2026-12-04 02:34:19",
   "ca_list": [
     {
       "key": "ca:6euimba4axulsgb8jdwhyqrd3uxqne9kua6fectkv9zk",
@@ -55,7 +55,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 26175.0129,
+      "liq": 26595.5267,
       "price": 0.0003,
       "holders": 2571,
       "dev_count": 2,
@@ -2897,9 +2897,9 @@
       "comment": "重点跟踪：老龙头亲自下场做借贷，值得等，但别指望短期推高币价"
     },
     "kw:2128534735299526754": {
-      "score": 67,
+      "score": 69,
       "verdict": "观察",
-      "comment": "只看不买，扩链不等于新机会。"
+      "comment": "只看不买，扩链加应用仍不等于新机会。"
     },
     "kw:2128534377282089406": {
       "score": 42,
