@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-03 23:25:35",
+  "generated": "2026-12-03 23:50:45",
   "ca_list": [
     {
       "key": "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd",
@@ -36,9 +36,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 33839.5246,
+      "liq": 31648.0767,
       "price": 0.0003,
-      "holders": 2787,
+      "holders": 2742,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -2653,9 +2653,9 @@
       "comment": "不碰：老币轮动复读，没有新东西可等。"
     },
     "kw:2128326898157535489": {
-      "score": 69,
-      "verdict": "观察",
-      "comment": "只看不买：架子搭好了，场子还是空的——等首发。"
+      "score": 72,
+      "verdict": "重点跟踪",
+      "comment": "重点跟踪：架子搭好了，场子还是空的——等首发。"
     },
     "kw:2128328019433373990": {
       "score": 59,
@@ -2678,9 +2678,9 @@
       "comment": "不碰：游戏新、币已冷——纸面游戏撑不起一个没讲清用途的官币。"
     },
     "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd": {
-      "score": 65,
-      "verdict": "观察",
-      "comment": "涨幅回吐、底子未变——只看不买，等硬事实。"
+      "score": 59,
+      "verdict": "不碰",
+      "comment": "不碰——没底的东西不进观察。"
     },
     "kw:2128356157895090501": {
       "score": 37,
@@ -2836,6 +2836,11 @@
       "score": 53,
       "verdict": "不碰",
       "comment": "不碰：开盘的筹码正在往外走。"
+    },
+    "ca:3gpmttwugwacrxsl3ag8wt8nforpehsmnrzr1u92ggdr": {
+      "score": 47,
+      "verdict": "不碰",
+      "comment": "不碰：自己人已经离场，剩下的只是散户接力——没人托底。"
     }
   }
 }
