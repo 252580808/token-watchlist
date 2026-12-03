@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 11:26:44",
+  "generated": "2026-12-03 11:32:29",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -93,8 +93,8 @@
       "mcap": null,
       "liq": null,
       "price": null,
-      "holders": 170,
-      "dev_count": 1,
+      "holders": 100,
+      "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sharkapescall/status/2128129070219264182",
       "time": "12-03 03:27",
@@ -207,7 +207,7 @@
       "mcap": 137992363.95,
       "liq": 176392.6906,
       "price": 0.1776,
-      "holders": 131,
+      "holders": 116,
       "dev_count": 0,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/0xWhy_26/status/2127956836246814891",
@@ -598,25 +598,6 @@
       "author_name": "ADIN",
       "text": "on December 1, Legion launched its Utah AI renewals pilot. it can renew existing, non-controlled prescriptions for stable patients. it cannot diagnose, start a medication or change a dose. a clinician reviews the first 250 requests before any completes. https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/",
       "zh": "12月1日，Legion启动了犹他州人工智能续药试点项目。该项目可以为病情稳定的患者续开现有非管制类处方，但不能进行诊断、开始用药或更改剂量。所有申请均需由临床医生审核，审核通过后方可生效。https://commerce.utah.gov/ai/regulatory-relief-4/authorized-pilots/ai-legion-health/"
-    },
-    {
-      "key": "kw:2128179198267474254",
-      "ca": "",
-      "symbol": "nostalgicgareth",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 veilpad.space",
-      "source_url": "https://x.com/i/status/2128179198267474254",
-      "time": "12-03 01:27",
-      "author": "Nostalgicgareth",
-      "author_name": "nostalgicgareth",
-      "text": "made veilpad: a sealed-bid launchpad for elysium. you commit a hidden bid, nobody can see anyone else's, then every bid is revealed at once and everyone pays the same price. no sniping, no front-running. unaudited and not live yet. the privacy launchapd for elysium, through solana. http://veilpad.space",
-      "zh": "制作了 veilpad：一个以密封投标方式启动极乐世界的平台。\n\n你提交一个隐藏的出价，其他人都看不到你的出价，然后所有出价同时显示，每个人都支付相同的价格。\n\n不搞狙击，不抢先。\n未经审计，尚未上线。\n\n通过 Solana 为 Elysium 提供隐私保护。\n\nhttp://veilpad.space"
     },
     {
       "key": "kw:tg88184",
@@ -2725,7 +2706,7 @@
       "comment": "诚实的好工具，但我们的板子只等能买的东西——不碰。"
     },
     "kw:2128281671053255086": {
-      "score": 66,
+      "score": 69,
       "verdict": "观察",
       "comment": "观察：只看不买——币价回升不等于发射台落地，等真实量再说。"
     },
@@ -2735,9 +2716,9 @@
       "comment": "只看产品，不碰——这东西跟币没关系。"
     },
     "ca:dvebmukyxjqjaeluacwulh78kutn4hgggjmeyvk2subs": {
-      "score": 62,
-      "verdict": "观察",
-      "comment": "观察：先别动手，等它拿出真东西再说。"
+      "score": 42,
+      "verdict": "不碰",
+      "comment": "不碰：现在进去就是接最后一棒。"
     },
     "ca:fdot2woyj73v5kdz9xd2uusedowwk59vfkkoopjdvufp": {
       "score": 38,
