@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 16:27:00",
+  "generated": "2026-12-03 16:35:41",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -2795,6 +2795,11 @@
       "score": 40,
       "verdict": "不碰",
       "comment": "不碰：产品再新也不跟，与看板无关。"
+    },
+    "kw:tg88241": {
+      "score": 28,
+      "verdict": "不碰",
+      "comment": "标的：没有币可买；玩法：只剩看热闹，没有可推的早期机会——不碰。"
     }
   }
 }
