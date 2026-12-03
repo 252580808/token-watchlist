@@ -25,7 +25,7 @@
       }
     }
   },
-  "generated": "2026-12-03 15:04:20",
+  "generated": "2026-12-03 15:09:46",
   "ca_list": [
     {
       "key": "ca:fuu45d2zekgzngkr7bhp2reiyelgihtwti1ymmjwperp",
@@ -216,28 +216,47 @@
       "author_name": "",
       "text": "真实小岛背书，@LQDmanzana | 0x62da71e8e2bd84dc718bdf570f56e077fbb9c502 x.com/0xWhy_26/status/2127956836246814891/photo/1",
       "zh": ""
-    },
+    }
+  ],
+  "keyword_list": [
     {
-      "key": "ca:71cou7pbatvvgzngcdyn7cbmnem6juvovodpehmuc1qd",
-      "ca": "71cou7pbatvvgzngcdyn7cbmnem6juvovodpehmuc1qd",
-      "symbol": "GTECH",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/71CoU7PbaTVvgznGCdyN7CBmneM6JUVoVodpehMUc1QD",
-      "mcap": 112476.0,
+      "key": "kw:2128384853036941571",
+      "ca": "",
+      "symbol": "Manchurius Hao — Greeks.live 首席赌狗",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-02 15:12",
-      "author": "",
-      "author_name": "",
-      "text": "嘿咻！Genny tech、山羊开发者和ddd在$rugriot上发布了？我要加入进来了！！",
+      "source": "关键词：高:接入 高:agent 高:ai agent 高:agent 高:ai agent · 入口：官网 coinbase.com",
+      "source_url": "https://x.com/i/status/2128384853036941571",
+      "time": "12-03 15:04",
+      "author": "AntonLaVay",
+      "author_name": "Manchurius Hao — Greeks.live 首席赌狗",
+      "text": "Coinbase的AI Agent非常的好用 很多人不敢让 AI Agent 碰自己的实盘资金，怕的其实就两件事：一是 AI 抽风胡乱下单，二是底层交易所本身是治理黑箱、规则不透明。 如果只是拿 AI 去高频打野、冲土狗，那确实是放大风险。但对真正有体量的资金来说，AI Agent 的正确用法其实是低频、跨资产的纪律化执行——而前提是，平台必须把“安全笼子”先造好。 这也是为什么我最近在重点看 Coinbase for Agents（Coinbase MCP） 的落地方式。它不是简单塞个聊天机器人，而是把上市公司级合规和服务端硬风控绑在了一起： 1. 权限锁死在平台端，AI 改不了规则：通过刚上线的 Agent Controls，你可以在 Coinbase 账户里给 AI 设死单笔上限、24 小时交易上限和回撤自动熔断，一旦组合跌破阈值直接停机，必须本人通过 2FA 手动恢复。且底层工具默认无外部提币权限，把失控风险锁死在笼子里。 2. 打通“研究 → 跨资产配置”的闭环：支持直接接入你常用的 AI 工具，在一个合规账户里统筹现货、美股以及全球衍生品（永续与期货）。 你还可以授权它做周期性再平衡、结合期权/衍生品做低频对冲，甚至通过 x402 协议按需付费调取专业数据来辅助决策。 行业乱象越多，透明的规则和物理级的安全边界就越值钱。自动化交易的第一步，是先把平台风险和失控风险关进笼子。 欢迎大家前来咨询：https://coinbase.com/aff/antonlavay?s=x",
       "zh": ""
-    }
-  ],
-  "keyword_list": [
+    },
+    {
+      "key": "kw:2128383760727155138",
+      "ca": "",
+      "symbol": "DogeSwap",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:链上 · 入口：官网 safetrade.com",
+      "source_url": "https://x.com/i/status/2128383760727155138",
+      "time": "12-03 15:00",
+      "author": "swap_doge",
+      "author_name": "DogeSwap",
+      "text": "Quantus（QTC）正在做一件比特币没做完的事：从创世块就构建量子安全的加密货币。 ✅ NIST ML-DSA 后量子签名（FIPS 204） ✅ 2100万硬顶 + PoW挖矿 ✅ 隐私转账 + ZK扩展 ✅ 不是智能合约链，就是钱 主网已上线。现在 SafeTrade 可交易 QUANTUS/USDT。 量子计算机来之前，先把钱放进不会被破解的链上。 https://safetrade.com/exchange/QUANTUS-USDT #Quantus #QTC #PostQuantum",
+      "zh": ""
+    },
     {
       "key": "kw:2128372420364939636",
       "ca": "",
@@ -579,25 +598,6 @@
       "author_name": "zerohedge",
       "text": "Scramble For Liquidity: Dealers Flood Treasury With Record $76BN In Buyback Offers As Funding Squeeze Spreads https://www.zerohedge.com/markets/scramble-liquidity-dealers-flood-treasury-record-76bn-buyback-offers-funding-squeeze",
       "zh": "流动性争夺战：随着融资紧缩加剧，交易商向美国财政部抛出创纪录的760亿美元回购要约 https://www.zerohedge.com/markets/scramble-liquidity-dealers-flood-treasury-record-76bn-buyback-offers-funding-squeeze"
-    },
-    {
-      "key": "kw:2128205255372382583",
-      "ca": "",
-      "symbol": "Ksenia Moskalenko",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:founder · 入口：官网 edc.nyc",
-      "source_url": "https://x.com/i/status/2128205255372382583",
-      "time": "12-03 03:10",
-      "author": "kseniam0s",
-      "author_name": "Ksenia Moskalenko",
-      "text": "NYC FOUNDERS‼️: one application gets you considered for four city-backed accelerators at once. This is the @NYCEDC Founder Fellowship 2027, part of the city's Venture Access NYC push. One central application and you rank the programs you want. What you get: - @ChloeCapital: for founders actively raising seed to Series A, commits at least $300K across 3+ companies from the cohort - @Newlab: critical tech, 12-month Brooklyn Navy Yard membership with lab access, a shot at up to $150K investment - @Company: $250K in direct investment, zero-equity, mentor-led, built around helping you fundraise - @visiblehandsvc: pre-seed firm backing overlooked founders, comes with $10K in non-dilutive capital - program runs March to June 2027 Who qualifies: - at least 1 founder lives in the five boroughs - tech or tech-enabled startup - underrepresented backgrounds - no incorporation needed to apply The catch: you can't do another accelerator during the program, and each cohort is about 15 companies. Deadline: Wed Dec 16, 2026 🖇️ Apply → https://edc.nyc/founder-fellowship",
-      "zh": "纽约市创业者们‼️：只需提交一份申请，即可同时获得四个市政府支持的加速器的考虑。\n\n这是纽约市经济发展公司 (NYCEDC) 2027 年创始人奖学金计划，是纽约市“创业准入计划”(Venture Access NYC) 的一部分。只需提交一份申请，即可对感兴趣的项目进行排序。\n\n您将获得：\n- @ChloeCapital：针对积极进行种子轮至A轮融资的创始人，承诺向该批企业中的3家以上公司至少投资30万美元。\n- @Newlab：关键技术，12个月的布鲁克林海军造船厂会员资格（含实验室使用权），以及高达15万美元的投资机会\n- @公司：25万美元直接投资，零股权，导师指导，旨在帮助您筹集资金\n- @visiblehandsvc：一家种子轮前投资公司，支持被忽视的创始人，并提供 1 万美元的非稀释性资金。\n- 该项目运行时间为2027年3月至6月\n\n符合资格的人员：\n- 至少有一位创始人居住在纽约五大区。\n- 科技或科技型初创企业\n- 代表性不足的背景\n无需公司注册即可申请\n\n需要注意的是：在项目进行期间，你不能参加另一个加速器项目，而且每个批次大约有 15 家公司。\n\n截止日期：2026年12月16日，星期三\n\n🖇️ 申请 → https://edc.nyc/founder-fellowship"
     }
   ],
   "_已有评分对照": {
@@ -2752,9 +2752,9 @@
       "comment": "不碰：游戏新、币已冷——纸面游戏撑不起一个没讲清用途的官币。"
     },
     "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd": {
-      "score": 53,
-      "verdict": "不碰",
-      "comment": "不碰：半小时腰斩过半，没人托底——不能买。"
+      "score": 69,
+      "verdict": "观察",
+      "comment": "只看不买：反弹是散户接力，没有托底的人——先观察。"
     },
     "kw:2128356157895090501": {
       "score": 37,
