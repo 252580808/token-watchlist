@@ -1,21 +1,56 @@
 {
-  "generated_at": "2026-12-04T13:27:46.424449Z",
+  "generated_at": "2026-12-04T13:37:07.980660Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 1398,
-    "blocked": 325,
-    "no_entry": 1004,
+    "posts_total": 1406,
+    "blocked": 327,
+    "no_entry": 1009,
     "no_action": 28,
-    "events": 35,
+    "events": 36,
     "merged_posts": 6,
     "terms_failed": 0,
-    "today_events": 23,
+    "today_events": 24,
     "today_pushed": 24
   },
   "events": [
+    {
+      "event_id": "domain:wheelx.fi",
+      "identity": "domain:wheelx.fi",
+      "identity_type": "domain_bare",
+      "first_seen_at": "2026-12-04T13:29:30Z",
+      "last_seen_at": "2026-12-04T13:29:30Z",
+      "window_bucket": 83166,
+      "post_count": 1,
+      "representative_text": "非官方的 $INK 和 #BASE 空投估算器👇 | | 🔗wheelx.fi/ink-checker/ | | 1. 粘贴 EVM 钱包 | 2. 点击估算 | 3. 查看空投数量 x.com/ETH116688/status/2128844144634425510/photo/1 WheelX keeps building more Airdrop Estimator tools. 🛠️ | | We already have estimators for @inkonchain and @base.Already live: | 🔵 Base Airdrop Estimator → t.",
+      "keywords": "[]",
+      "tweet_url": "https://x.com/ETH116688/status/2128844144634425510",
+      "author": "ETH116688",
+      "author_name": "LiuXing",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "3",
+      "ent_level": "B",
+      "reason": "未三者同现（缺：关键词）",
+      "kw_strong": "[\"live\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[\"X\"]",
+      "followers": 16948,
+      "blue_verified": true,
+      "listed_count": 35,
+      "reg_at": "Sun Nov 07 13:46:51 +0000 2021",
+      "views": "82",
+      "samples": [
+        {
+          "text": "非官方的 $INK 和 #BASE 空投估算器👇 | | 🔗wheelx.fi/ink-checker/ | | 1. 粘贴 EVM 钱包 | 2. 点击估算 | 3. 查看空投数量 x.com/ETH116688/status/2128844144634425510/photo/1 WheelX keeps building more Airdrop Estimator tools. 🛠️ | ",
+          "url": "https://x.com/ETH116688/status/2128844144634425510",
+          "post_time": "2026-12-04T13:29:30+00:00"
+        }
+      ]
+    },
     {
       "event_id": "domain:bnbchain.org",
       "identity": "domain:bnbchain.org",
