@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 15:44:40",
+  "generated": "2026-12-04 15:49:38",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -93,9 +93,9 @@
       "chain": "robinhood",
       "gmgn": "https://gmgn.ai/robinhood/token/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "mcap": 139889.6205,
-      "liq": 60989.3142,
+      "liq": 63405.8996,
       "price": 0.0001,
-      "holders": 875,
+      "holders": 878,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Dwen_Exchange/status/2128675137692336178",
