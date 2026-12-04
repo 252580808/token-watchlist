@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 11:00:28",
+  "generated": "2026-12-04 11:05:26",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -93,9 +93,9 @@
       "chain": "robinhood",
       "gmgn": "https://gmgn.ai/robinhood/token/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "mcap": 139889.6205,
-      "liq": 55712.5255,
+      "liq": 53674.7585,
       "price": 0.0001,
-      "holders": 730,
+      "holders": 731,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Dwen_Exchange/status/2128675137692336178",
@@ -131,9 +131,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 19901.4242,
+      "liq": 19572.3528,
       "price": 0.0003,
-      "holders": 2200,
+      "holders": 2189,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -141,25 +141,6 @@
       "author": "sol_jingou",
       "author_name": "",
       "text": "#sol #bsc 链上热点叙事 12.3 | | 背景补刀：Solana 官宣目标 2027.3.31 主网资产后量子保护、年底抗量子共识，今天量子题材直接引爆链上叙事潮 | | 1、#q/acc｜$260K | 叙事：蹭 Solana 后量子官宣，量子+加密加速主义，社区探索 | CA：HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump | | 2、#PQC｜$430K | 后量子猫咪 meme！交易费回购一篮子代币化股票（AMZN/MSFT/GOOGL）返还持有者 | CA：kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD | | 3、#TERMINUS｜$150K | 阿西莫夫《基地》Terminus 行星叙事，人类知识库、超越火星的太空文明 | CA：6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR | | 4、#小蚂蚁｜$380K | 中文原生！蚁群协作，3% 交易税：80% LP 分红，20% 销毁 | CA：0x398e28cb1af85cf8f0af2735502c222a71267777 | | 5、#QI｜$1M | 后量子密码证明柴犬 Inu，本轮量子题材龙头体量选手 | CA：8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ | | 主线双杀： | ✅ 量子后量子（今天最大风口，踩中 Solana 官宣热点） | ✅ 科幻太空 + 中文社区新梗 | | 红警筛查清单（GMGN 必查）： | | - 合约权限、是否可 Mint | - Dev 持仓占比、是否锁仓 | - 流动性深浅、有没有池子跑路风险 | - 市值只是瞬时，热度退潮暴跌极快",
-      "zh": ""
-    },
-    {
-      "key": "ca:0x6e50368e79439d13decc03206736feb89f4436c9",
-      "ca": "0x6e50368e79439d13decc03206736feb89f4436c9",
-      "symbol": "OMBR",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0x6e50368e79439d13decc03206736feb89f4436c9",
-      "mcap": 8401.572199999991,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "战队通过 · LucidityFNF",
-      "source_url": "",
-      "time": "",
-      "author": "",
-      "author_name": "LucidityFNF",
-      "text": "",
       "zh": ""
     }
   ],
