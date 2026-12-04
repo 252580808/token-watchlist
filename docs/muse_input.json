@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 01:04:33",
+  "generated": "2026-12-05 01:09:42",
   "ca_list": [
     {
       "key": "ca:6tbgy7ejpus1hofbnzhffgyvbchhduy7xsk4krzmev1y",
@@ -46,25 +46,6 @@
       "author": "",
       "author_name": "",
       "text": "每个人都在问什么是CA。这是由同一团队重新推出的牛市时期的经典梗。值得竞标。这是x账户 https://x.com/contractaddress?s=11&t=negJym6QqUYV8d",
-      "zh": ""
-    },
-    {
-      "key": "ca:gwgkw2nggtxnhsymsndhhacsxnaxwrpogv4fs7gcgkem",
-      "ca": "gwgkw2nggtxnhsymsndhhacsxnaxwrpogv4fs7gcgkem",
-      "symbol": "KEM",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/GWgkW2nggtxnhSyMSNdhHaCSXNAXwrPogv4fS7GcgKEM",
-      "mcap": 22009.91,
-      "liq": 18499.25,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "链上监控",
-      "source_url": "https://ml-kem.vip/",
-      "time": "2026-12-04 15:10",
-      "author": "",
-      "author_name": "",
-      "text": "新潜力币信号（Dev≤2 + 安全检查 + KOL/聪明钱实际买入 + 流动性达标） ｜ 硬标签: 社媒被抄0次 / 图片被抄0次 / dev状态未知",
       "zh": ""
     },
     {
@@ -92,7 +73,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 84902.88,
+      "mcap": 82018.165,
       "liq": null,
       "price": null,
       "holders": null,
@@ -102,7 +83,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "https://x.com/bschizojew/status/2128892799873646940?a=U_kb9nBmGxx9rNP23VA&s=46",
+      "text": "我已经听了开发者讲话大约40分钟了。这位兄弟在施展魔法。不是普通的开发者。我们将会享受到一场盛宴。",
       "zh": ""
     },
     {
@@ -169,7 +150,7 @@
       "chain": "bsc",
       "gmgn": "https://gmgn.ai/bsc/token/0x7633393bb53e6f7918ade85d0211a4cf1149665d",
       "mcap": 182864.76,
-      "liq": 28769.41,
+      "liq": 27086.46,
       "price": null,
       "holders": null,
       "dev_count": null,
