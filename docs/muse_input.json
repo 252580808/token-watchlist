@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 22:59:35",
+  "generated": "2026-12-04 23:04:35",
   "ca_list": [
     {
       "key": "ca:0xdeebba359cfa371f181db9ac5d8ec1f4cafc922f",
@@ -49,6 +49,25 @@
       "zh": ""
     },
     {
+      "key": "ca:7zxujmkusj9yzbe8rqtwx7eua5x5aidqtm7aqh877lou",
+      "ca": "7zxujmkusj9yzbe8rqtwx7eua5x5aidqtm7aqh877lou",
+      "symbol": "wANON",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
+      "mcap": 30588.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-04 21:33",
+      "author": "",
+      "author_name": "",
+      "text": "来自TG上开发者的消息：我在说，这是一个你真的不能只看图表就决定其未来的项目。这只是一个流动性来源，没有其他方法",
+      "zh": ""
+    },
+    {
       "key": "ca:gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray",
       "ca": "gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray",
       "symbol": "AEQUOR",
@@ -64,7 +83,7 @@
       "time": "12-04 21:32",
       "author": "",
       "author_name": "",
-      "text": "没有套餐 = 没有骗局，那是chad（指真正的、不骗人的）",
+      "text": "加密货币有两个敌人：今天的内部人士和明天的量子计算机。AEQUOR旨在对抗两者",
       "zh": ""
     },
     {
@@ -3301,6 +3320,11 @@
       "score": 68,
       "verdict": "观察",
       "comment": "值得跟踪、不值得买：形式验证是真本事，但 lSOL 池子太薄、验证者还没出块。"
+    },
+    "ca:0xdeebba359cfa371f181db9ac5d8ec1f4cafc922f": {
+      "score": 44,
+      "verdict": "不碰",
+      "comment": "三天以内｜矿机未买、收益未见的老项目翻新，不碰。"
     }
   }
 }
