@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 01:54:51",
+  "generated": "2026-12-05 02:00:26",
   "ca_list": [
     {
       "key": "ca:6tbgy7ejpus1hofbnzhffgyvbchhduy7xsk4krzmev1y",
@@ -54,7 +54,7 @@
       "symbol": "TENDIES",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
-      "mcap": 52811.0,
+      "mcap": 72328.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -64,7 +64,7 @@
       "time": "12-04 23:03",
       "author": "",
       "author_name": "",
-      "text": "Genny tek gamba",
+      "text": "game.com的CEO发布了这个",
       "zh": ""
     },
     {
@@ -221,6 +221,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128910838996033881",
+      "ca": "",
+      "symbol": "Jarett Dunn \"Longshanks\" of Nova Scotia",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:burn · 入口：GitHub staccdotsol/qwencoin",
+      "source_url": "https://x.com/i/status/2128910838996033881",
+      "time": "12-05 01:54",
+      "author": "STACCoverflow",
+      "author_name": "Jarett Dunn \"Longshanks\" of Nova Scotia",
+      "text": "\"other ppls\" = bitcoin's pre-AI devs, not you: the protocol was capped by what a handful of people could build and review. that cap's gone; one person can now ship what used to take 100. may we live in interesting times. and no recursion needed. no chain verifies signatures in its script: OP_CHECKSIG is libsecp256k1 in C++, and ethereum ships ecrecover and BLS12-381 as precompiles because bytecode is too slow for crypto. a PQ verify (ML-DSA, SLH-DSA, Falcon) is one new tapscript opcode in an OP_SUCCESS slot: a soft fork, which is what inquisition exists to test. qwencoin is that fork. CTV, CSFS, OP_CAT, APO and INTERNALKEY are live from block 1, and the bonds are a covenant state machine (bond, unbond, withdraw or burn) whose scripts check equivocation and false-hash proofs in consensus with CSFS + CAT + SHA256 + CTV. 11.24 QWC sits in them now. bitcoin's loop is one step per tx; ethereum bounds its loops with gas anyway. your PKE never touches consensus: it's graph/e2ee.py. http://github.com/staccDOTsol/qwencoin/blob/main/graph/covenant.py",
+      "zh": "“其他人”指的是比特币人工智能出现之前的开发者，而不是你：协议的功能曾经受限于少数人能够构建和审查的内容。现在这个限制已经解除；一个人就能完成以前需要100个人才能完成的工作。我们生活在一个有趣的时代。\n\n而且无需递归。没有链会在其脚本中验证签名：OP_CHECKSIG 是 C++ 中的 libsecp256k1，以太坊则使用 ecrecover 和 BLS12-381 作为预编译版本，因为字节码对于加密来说速度太慢。PQ 验证（ML-DSA、SLH-DSA、Falcon）是在 OP_SUCCESS 槽位中添加一个新的 tapscript 操作码：这是一个软分叉，而这正是 inquisition 存在的目的。\n\nQwencoin 就是那个分叉。CTV、CSFS、OP_CAT、APO 和 INTERNALKEY 从区块 1 开始生效，债券是一个契约状态机（绑定、解绑、提取或销毁），其脚本会使用 CSFS + CAT + SHA256 + CTV 共识机制来检查歧义证明和伪哈希证明。11.24 版本的 QWC 目前就位于其中。比特币的循环是每笔交易执行一步；以太坊无论如何都会通过 gas 来限制其循环次数。\n\n你的 PKE 从不触及共识：它是 graph/e2ee.py。\nhttp://github.com/staccDOTsol/qwencoin/blob/main/graph/covenant.py"
+    },
     {
       "key": "kw:2128893616001036717",
       "ca": "",
