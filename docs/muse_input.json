@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 05:04:25",
+  "generated": "2026-12-05 05:09:22",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -35,7 +35,7 @@
       "symbol": "TFEX",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7hFaGT6tHknPktJhe16SCUGMWzkiZ1Dm6wntfxKr3icP",
-      "mcap": 152972.92,
+      "mcap": 109338.5,
       "liq": null,
       "price": null,
       "holders": null,
@@ -149,7 +149,7 @@
       "symbol": "OPCAT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-      "mcap": 381166.95285478485,
+      "mcap": 395973.13344812265,
       "liq": null,
       "price": null,
       "holders": null,
@@ -159,7 +159,7 @@
       "time": "12-04 19:32",
       "author": "",
       "author_name": "",
-      "text": "OPCAT将在比特币的比特币垫上拯救比特币，比特币季节，OPCAT季节，ETCHY季节",
+      "text": "looks OP",
       "zh": ""
     },
     {
@@ -188,7 +188,7 @@
       "chain": "bsc",
       "gmgn": "https://gmgn.ai/bsc/token/0x7633393bb53e6f7918ade85d0211a4cf1149665d",
       "mcap": 182864.76,
-      "liq": 22582.43,
+      "liq": 22347.49,
       "price": null,
       "holders": null,
       "dev_count": null,
