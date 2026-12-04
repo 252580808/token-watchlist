@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 22:24:40",
+  "generated": "2026-12-04 22:29:30",
   "ca_list": [
     {
       "key": "ca:gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray",
@@ -54,7 +54,7 @@
       "symbol": "OPCAT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-      "mcap": 58798.74582574881,
+      "mcap": 69681.94747757465,
       "liq": null,
       "price": null,
       "holders": null,
@@ -64,7 +64,7 @@
       "time": "12-04 19:32",
       "author": "",
       "author_name": "",
-      "text": "10/10 币，发送它",
+      "text": "今天心情如何？",
       "zh": ""
     },
     {
@@ -112,9 +112,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK",
       "mcap": 46566.356,
-      "liq": 14058.8748,
+      "liq": 14558.1294,
       "price": 0.0,
-      "holders": 307,
+      "holders": 306,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Dopamine100x/status/2128485851651047780",
