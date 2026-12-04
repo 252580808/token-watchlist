@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 06:44:35",
+  "generated": "2026-12-05 06:49:34",
   "ca_list": [
     {
       "key": "ca:gqzcjf7cgnezjdkm7sqym4nvnpdffq8mppnk352smv2v",
@@ -144,6 +144,25 @@
       "zh": ""
     },
     {
+      "key": "ca:7zxujmkusj9yzbe8rqtwx7eua5x5aidqtm7aqh877lou",
+      "ca": "7zxujmkusj9yzbe8rqtwx7eua5x5aidqtm7aqh877lou",
+      "symbol": "wANON",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
+      "mcap": 30065.272820915532,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-04 21:33",
+      "author": "",
+      "author_name": "",
+      "text": "我基本上是在早期买了比特币",
+      "zh": ""
+    },
+    {
       "key": "ca:gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray",
       "ca": "gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray",
       "symbol": "AEQUOR",
@@ -168,17 +187,17 @@
       "symbol": "OPCAT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-      "mcap": 524772.8656753806,
-      "liq": null,
+      "mcap": null,
+      "liq": 60728.8931,
       "price": null,
-      "holders": null,
-      "dev_count": null,
+      "holders": 1176,
+      "dev_count": 2,
       "source": "1号脚本 List 推送",
-      "source_url": "",
-      "time": "12-04 23:47",
-      "author": "",
+      "source_url": "https://x.com/CC4238/status/2128964023605657917",
+      "time": "12-05 06:42",
+      "author": "CC4238",
       "author_name": "",
-      "text": "🐱⚡",
+      "text": "81sN5BCk2PC7HGZ2MtajbPyuUBZSASnnSMxAqyuRETCH | btc上第一个带智能代理的rune，能不能拉到几百k，刚才BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | etchy | GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH | 上的opcat已经拉到快700k了 | dyor",
       "zh": ""
     },
     {
@@ -334,25 +353,6 @@
       "author_name": "The Times and Sunday Times",
       "text": "Today, fashion history is in the making, as Jonathan Anderson, the creative director of Dior, brings the brand’s first runway show to Ireland. Watch the Dior Fall 2027 show live from Trinity College in Dublin at 4.15pm here: https://www.thetimes.com/world/ireland-world/article/live-watch-dior-fall-autumn-2027-show-dublin-pf6bpd2rc?utm_medium=Social&utm_source=Twitter#Echobox=1796395717",
       "zh": "今天，时尚史正在被书写，迪奥创意总监乔纳森·安德森将该品牌的首场时装秀带到了爱尔兰。\n\n下午 4:15，您可以在这里观看 Dior 2027 秋冬时装秀在都柏林圣三一学院的现场直播：https://www.thetimes.com/world/ireland-world/article/live-watch-dior-fall-autumn-2027-show-dublin-pf6bpd2rc?utm_medium=Social&utm_source=Twitter#Echobox=1796395717"
-    },
-    {
-      "key": "kw:2128879237746881016",
-      "ca": "",
-      "symbol": "duola_eth",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:第一个 高:打新 · 入口：推特文章 2128498575235551232",
-      "source_url": "https://x.com/duola_eth/status/2128879237746881016",
-      "time": "12-04 23:48",
-      "author": "duola_eth",
-      "author_name": "",
-      "text": "Town Square @TownSquarexyz 在 @legiondotcc 公售详情出来了 | | 这是legion平台上第一个 rwa 项目 | | fdv 9000万，硬顶200万刀 | | tge解锁50%，剩下的50%在6个月内线性释放 | | 之前在Echo上也有一轮打新 | | 当时是1.5亿估值，但是要锁6个月 | | 两轮对比下，@legiondotcc 这轮优势很大 | | 12月8日 19:00 开始申请 | | 申请方式还是和原来一样，按照贡献分配 | | 用eth链的usdc参与 x.com/i/article/2128498575235551232",
-      "zh": ""
     },
     {
       "key": "kw:2128848099707847119",
