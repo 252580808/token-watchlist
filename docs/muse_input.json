@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 05:34:25",
+  "generated": "2026-12-05 05:39:41",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -35,7 +35,7 @@
       "symbol": "TFEX",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7hFaGT6tHknPktJhe16SCUGMWzkiZ1Dm6wntfxKr3icP",
-      "mcap": 131202.6,
+      "mcap": 150640.77,
       "liq": null,
       "price": null,
       "holders": null,
@@ -130,7 +130,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 54970.66492786678,
+      "mcap": 48886.6370733048,
       "liq": null,
       "price": null,
       "holders": null,
@@ -140,7 +140,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "我刚刚注意到这里有几个KOL的侧边钱包 👀",
+      "text": "刚看了这个视频，这个币简直太看涨了 https://x.com/bschizojew/status/2128856878344196436?a=yfPlD9TFI-bXKiIfrKY&s=46",
       "zh": ""
     },
     {
@@ -168,7 +168,7 @@
       "symbol": "OPCAT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-      "mcap": 541914.0,
+      "mcap": 507878.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -178,7 +178,7 @@
       "time": "12-04 19:32",
       "author": "",
       "author_name": "",
-      "text": "Whoa",
+      "text": "1 trillion",
       "zh": ""
     },
     {
@@ -207,7 +207,7 @@
       "chain": "bsc",
       "gmgn": "https://gmgn.ai/bsc/token/0x7633393bb53e6f7918ade85d0211a4cf1149665d",
       "mcap": 182864.76,
-      "liq": 22347.49,
+      "liq": 21027.68,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -3507,9 +3507,9 @@
       "comment": "项目信息模糊，需更多数据验证。"
     },
     "ca:bmx6l8s3teegeqzhhhbymjzyxpblwbpio2mwzvzwrlqc": {
-      "score": 40,
+      "score": 42,
       "verdict": "不碰",
-      "comment": "信息不足，来源不明"
+      "comment": "市值较入板 $55,436 腰斩至约 $27,742、5 分钟跌 37.7%——不能买。"
     }
   }
 }
