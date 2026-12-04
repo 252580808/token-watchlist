@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 05:14:22",
+  "generated": "2026-12-05 05:19:35",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -65,6 +65,25 @@
       "author": "",
       "author_name": "",
       "text": "Nice 👀👀👀👀",
+      "zh": ""
+    },
+    {
+      "key": "ca:bmx6l8s3teegeqzhhhbymjzyxpblwbpio2mwzvzwrlqc",
+      "ca": "bmx6l8s3teegeqzhhhbymjzyxpblwbpio2mwzvzwrlqc",
+      "symbol": "WAGIES",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/BMX6L8s3TEEgEQzhHHByMJzYxpBLwbpio2mWzVzwRLQC",
+      "mcap": 55436.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-05 02:17",
+      "author": "",
+      "author_name": "",
+      "text": "包工应该得到更高的报酬",
       "zh": ""
     },
     {
@@ -149,7 +168,7 @@
       "symbol": "OPCAT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-      "mcap": 445570.01254698145,
+      "mcap": 446512.0999231289,
       "liq": null,
       "price": null,
       "holders": null,
@@ -159,7 +178,7 @@
       "time": "12-04 19:32",
       "author": "",
       "author_name": "",
-      "text": "Proper.",
+      "text": "Fly 🦅",
       "zh": ""
     },
     {
