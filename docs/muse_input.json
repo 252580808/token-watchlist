@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 11:34:35",
+  "generated": "2026-12-04 11:39:22",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -93,7 +93,7 @@
       "chain": "robinhood",
       "gmgn": "https://gmgn.ai/robinhood/token/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "mcap": 139889.6205,
-      "liq": 54547.0341,
+      "liq": 54937.6898,
       "price": 0.0001,
       "holders": 734,
       "dev_count": 1,
@@ -131,7 +131,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 18215.7982,
+      "liq": 18483.1269,
       "price": 0.0003,
       "holders": 2164,
       "dev_count": 2,
@@ -2973,7 +2973,7 @@
       "comment": "只看不买：没人托底的散户接力，等它证明自己再说。"
     },
     "ca:6btodjpi4bafpeccpkfxvsiwxltsh4pmljkugqsycvi3": {
-      "score": 52,
+      "score": 59,
       "verdict": "不碰",
       "comment": "涨是涨了，命门一个没动——不碰。"
     },
