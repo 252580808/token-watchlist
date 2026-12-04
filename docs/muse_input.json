@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 11:54:23",
+  "generated": "2026-12-04 11:59:26",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -93,9 +93,9 @@
       "chain": "robinhood",
       "gmgn": "https://gmgn.ai/robinhood/token/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "mcap": 139889.6205,
-      "liq": 54167.7084,
+      "liq": 54677.7784,
       "price": 0.0001,
-      "holders": 737,
+      "holders": 735,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Dwen_Exchange/status/2128675137692336178",
@@ -131,9 +131,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 18745.6498,
+      "liq": 18530.2811,
       "price": 0.0003,
-      "holders": 2162,
+      "holders": 2157,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -572,7 +572,7 @@
       "comment": "游戏根本不存在，只是借 GTA VI 的名字讲故事，没有 Rockstar 任何背书。"
     },
     "ca:0x5bc7c1f1afc2d1c51a0bdfc241cb525bc4b02fc9": {
-      "score": 55,
+      "score": 50,
       "verdict": "不碰",
       "comment": "不碰：涨是倒手撑起来的，站不住。"
     },
@@ -1922,12 +1922,12 @@
       "comment": "不碰：验不了底的盘，跌着接就是赌运气。"
     },
     "ca:8if22botncd4cfoz4ugtixfdtkqpgmdspqwnz1qgcrow": {
-      "score": 52,
+      "score": 50,
       "verdict": "不碰",
       "comment": "三天以内、市值跌掉约 2.3 万、只剩 1.2 万，不碰——上线即崩，没人托底。"
     },
     "ca:2cga3cpy8jjmpnuohdzcmkunfgq99hisdap3jktcmkdj": {
-      "score": 56,
+      "score": 50,
       "verdict": "不碰",
       "comment": "早期资金已出清、只剩散户接力，不碰。"
     },
@@ -1972,7 +1972,7 @@
       "comment": "不碰：喊单还在、币已崩盘，没法碰。"
     },
     "kw:2127816584437883306": {
-      "score": 54,
+      "score": 48,
       "verdict": "不碰",
       "comment": "买盘只是象征动作——现在追就是接盘，不碰。"
     },
@@ -2007,7 +2007,7 @@
       "comment": "池子空转、合约安全全未核实——不碰。"
     },
     "ca:6wo72vbxfybzwkcve7jbbeqxljksnmf8riwexwt3byte": {
-      "score": 53,
+      "score": 50,
       "verdict": "不碰",
       "comment": "不碰：托底的人全走了。"
     },
@@ -2062,7 +2062,7 @@
       "comment": "玩法：模式是真东西，BNCB 搭上币安 bStocks 顺风；团队：完全匿名；隐藏点：STX 只是社区币，持有人拿不到平台手续费、无分红无回购；标的：有币可买。只看不买。"
     },
     "ca:cjnilifzig6kwwvcfcbddjujddzjqzwex9u4d2bmxupp": {
-      "score": 51,
+      "score": 50,
       "verdict": "不碰",
       "comment": "新闻热度已过、里面没人托底——不碰。"
     },
@@ -2267,7 +2267,7 @@
       "comment": "标的：无币可买——纯政治新闻，与加密/代币毫无关系。"
     },
     "ca:0x77c2443929c325d34d917fbfec64168362058565": {
-      "score": 53,
+      "score": 50,
       "verdict": "不碰",
       "comment": "不碰——拉升派发已走完，进去就是接最后一棒。"
     },
@@ -2392,7 +2392,7 @@
       "comment": "不碰：开盘即崩，没人接盘。"
     },
     "ca:29kwvq2rtikpu4onn575hsm9uufieenweeqbkoeavamp": {
-      "score": 55,
+      "score": 50,
       "verdict": "不碰",
       "comment": "不碰：涨不动了，等它自己站稳再说。"
     },
@@ -2617,7 +2617,7 @@
       "comment": "不碰——开盘收割盘，进去就是接盘。"
     },
     "ca:12wcpy9sbaszwasgt3cxku8bhhbzktzcphd3zgwejjsu": {
-      "score": 54,
+      "score": 50,
       "verdict": "不碰",
       "comment": "不碰：涨势断了，托底的人也在走。"
     },
@@ -2697,7 +2697,7 @@
       "comment": "不碰：游戏新、币已冷——纸面游戏撑不起一个没讲清用途的官币。"
     },
     "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd": {
-      "score": 59,
+      "score": 50,
       "verdict": "不碰",
       "comment": "不碰——没底的东西不进观察。"
     },
@@ -2777,7 +2777,7 @@
       "comment": "官方币未定、三天零进展，不碰。"
     },
     "kw:2128423913759604929": {
-      "score": 57,
+      "score": 44,
       "verdict": "不碰",
       "comment": "不碰——老东西没有新玩法可推。"
     },
@@ -2797,7 +2797,7 @@
       "comment": "标的：没有币可买；玩法：老项目（三个月以上），没有新东西——不碰。"
     },
     "ca:c4dy8jstkh6mpqftszqpfnj7cwbrtfmqfsywbcfcpts6": {
-      "score": 58,
+      "score": 50,
       "verdict": "不碰",
       "comment": "只看不买：没人托底的散户接力，等它证明自己再说。"
     },
@@ -2827,7 +2827,7 @@
       "comment": "概念新、证据空，不碰。"
     },
     "ca:fqftuudngyabxmsnf4eabxpfieprhzkrzycqvaub8c5m": {
-      "score": 52,
+      "score": 50,
       "verdict": "不碰",
       "comment": "不碰：DEV 自己先跑了，底下没人托底。"
     },
@@ -3022,7 +3022,7 @@
       "comment": "不碰——量子证明无法验证，买的只是叙事，没有底。"
     },
     "ca:bjl6ugrcegfc5jvtx7eprvqdcbertqntyvdafwyhetch": {
-      "score": 59,
+      "score": 50,
       "verdict": "不碰",
       "comment": "不碰：涨得快、底子散，里面没人托底——站不住。"
     },
