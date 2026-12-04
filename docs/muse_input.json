@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 02:14:35",
+  "generated": "2026-12-05 02:19:25",
   "ca_list": [
     {
       "key": "ca:6tbgy7ejpus1hofbnzhffgyvbchhduy7xsk4krzmev1y",
@@ -190,7 +190,7 @@
       "mcap": null,
       "liq": null,
       "price": null,
-      "holders": 249,
+      "holders": 272,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Crypto_Nerrd2/status/2128549051474030725",
@@ -3462,14 +3462,19 @@
       "comment": "只看不买，等它先证明有人真用它发币再说。"
     },
     "ca:gurdk6ek4ctufeqwaw1dxkc2ldruw2vynmpz1w9ximgn": {
-      "score": 40,
+      "score": 43,
       "verdict": "不碰",
-      "comment": "信息缺失，来源不可靠"
+      "comment": "刚上线的 MMO 游戏币，税两处对不上、早期买家基本跑光，不碰。"
     },
     "ca:7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5": {
-      "score": 40,
+      "score": 45,
       "verdict": "不碰",
-      "comment": "信息缺失，来源不可靠"
+      "comment": "纯梗币，内幕团伙的货还没出完，不碰。"
+    },
+    "kw:2128910838996033881": {
+      "score": 65,
+      "verdict": "观察",
+      "comment": "比特币分叉实验链，玩法真新、作者实名，先观察。"
     }
   }
 }
