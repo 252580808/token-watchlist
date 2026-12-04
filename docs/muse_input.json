@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 00:54:43",
+  "generated": "2026-12-05 00:59:41",
   "ca_list": [
     {
       "key": "ca:6tbgy7ejpus1hofbnzhffgyvbchhduy7xsk4krzmev1y",
@@ -92,7 +92,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 91684.63,
+      "mcap": 86655.225,
       "liq": null,
       "price": null,
       "holders": null,
@@ -102,7 +102,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "买买买，天哪，别错过这个 https://x.com/bschizojew/status/2128892799873646940 创始人称之为Zcash的狗狗币，我的天哪",
+      "text": "https://x.com/bschizojew/status/2128856878344196436?a=j1lL5-utdIr-dRBZH88&s=46",
       "zh": ""
     },
     {
@@ -221,6 +221,63 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128893616001036717",
+      "ca": "",
+      "symbol": "bond.credit",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 arxiv.org",
+      "source_url": "https://x.com/i/status/2128893616001036717",
+      "time": "12-05 00:46",
+      "author": "bondoncredit",
+      "author_name": "bond.credit",
+      "text": "The authors propose an auditor that reads records it cannot change. As a first test they suggest a live arena, where it would check the reasons the agents published against the trades they made onchain. Link: https://arxiv.org/abs/2611.40358",
+      "zh": "作者提出了一种能够读取且无法更改记录的审计器。他们建议首先在一个实时环境中进行测试，该审计器将核对代理商发布的理由与其在链上进行的交易是否相符。\n\n链接：https://arxiv.org/abs/2611.40358"
+    },
+    {
+      "key": "kw:2128892651558862983",
+      "ca": "",
+      "symbol": "ErikVoorhees",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:new token · 入口：官网 venice.ai",
+      "source_url": "https://x.com/ErikVoorhees/status/2128892651558862983",
+      "time": "12-05 00:42",
+      "author": "ErikVoorhees",
+      "author_name": "",
+      "text": "New Qwen 4 35B, hosted privately on Venice, lower price than anywhere else | | venice.ai/api | qwen-4-35b-a3b Qwen 4 35B A3B is live on the Venice API. | | Code that's ready before you've finished asking. It's nearly 9x faster than Qwen 3.6 at the same price per token. | | Available privately. x.com",
+      "zh": ""
+    },
+    {
+      "key": "kw:2128892371811127356",
+      "ca": "",
+      "symbol": "nostalgicgareth",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 zecpad.wtf",
+      "source_url": "https://x.com/i/status/2128892371811127356",
+      "time": "12-05 00:41",
+      "author": "Nostalgicgareth",
+      "author_name": "nostalgicgareth",
+      "text": "fuck it, i am launching Zatoshi on Zecpad - the privacy ;aunchpad I made, and I am making Zatoshi the main currency of the launchpad. I created an anonomyous launchpad that lets u claim fees from the anon dev wallet, sell the anon dev wallet dev buy as well as send all sol back to your main wallet - privately THERE IS ALSO A PRIVATE AI CHATBOT ON WEB THAT HELPS U WITH WHATEVER U NEED (shade) zecpad is live. you can make a coin on PumpFun. connect your wallet. type a name and a ticker. add a picture. pay with sol. a new wallet makes the coin. your wallet only pays. anonymous launches. (LAUNCHES ARE LIVE AND WORKING) http://zecpad.wtf",
+      "zh": "去他妈的，我要在 Zecpad（我创建的隐私启动平台）上推出 Zatoshi，并且我要让 Zatoshi 成为该启动平台的主要货币。\n\n我创建了一个匿名启动平台，允许你从匿名开发者钱包中领取手续费、出售匿名开发者钱包中的代币（开发者购买），以及将所有代币私下发送回你的主钱包。\n\n网上还有一个私人人工智能聊天机器人，可以帮助你解决任何你需要的问题（讽刺）。\n\nzecpad 已上线。\n\n你可以在 PumpFun 上赚钱。\n\n连接您的钱包。\n输入名称和股票代码。\n添加图片。\n用sol支付。\n\n一个新钱包就能创造硬币。\n你的钱包才会付款。\n匿名发布。\n\n（已上线并正常运行）\n\nhttp://zecpad.wtf"
+    },
     {
       "key": "kw:2128882600534012362",
       "ca": "",
