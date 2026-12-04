@@ -17420,6 +17420,40 @@
       ],
       "unverified": "官网、团队实名、代币分配集中度、净买入（Dexscreener 只给买卖笔数，无金额分拆）、聪明钱/巨鲸、LP 锁定状态、持有人变化、老鼠仓、创始人 handle",
       "verdict": "不碰"
+    },
+    "kw:2128634429979722086": {
+      "analysis": "Net（netprotocol.app）：人机与 AI 代理的链上消息/数据层，$ALPHA 是其社区 Meme 币；代币 2025-07-20 上线，老项目（三个月以上）。\n好的：官网真实可用，产品已上线；核心贡献者 Aspyn Palatnick 实名可查（bankrbot 工程师、前 OpenSea/Meta）；$ALPHA 合约干净（0 税、不可增发、无 owner、创建者 0 持仓）。\n问题：$ALPHA 市值约 $7.4 万，24h 成交仅 $31，1h 只有 1 笔买入，量已死；推文只是提醒，没有新催化。\n标的：有币但没量，无币可买。\n\nMuse短评：不碰：币凉透了，进去就是站岗。",
+      "combined": {
+        "ca": "0x3d01fe5a38ddbd307fdd635b4cb0e29681226d6f",
+        "ca_score": 42,
+        "date": "2026-12-04",
+        "method": "项目×40%+官币×60%",
+        "project_score": 52,
+        "weights": "40:60"
+      },
+      "comment": "不碰：币凉透了，进去就是站岗。",
+      "date": "2026-12-04",
+      "items": [
+        {
+          "max": 40,
+          "name": "项目",
+          "score": 21
+        },
+        {
+          "max": 60,
+          "name": "官币",
+          "score": 25
+        }
+      ],
+      "score": 46,
+      "tags": [
+        "纯Meme",
+        "综合分",
+        "结论:不碰",
+        "量死"
+      ],
+      "unverified": "持有人变化趋势、LP 锁定状态、NetBid 实际销毁量、团队除 Aspyn 外的其他成员均未核实；$ALPHA 有无大户或聪明钱进出未核实。",
+      "verdict": "不碰"
     }
   }
 }
