@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 23:04:35",
+  "generated": "2026-12-04 23:09:43",
   "ca_list": [
     {
       "key": "ca:0xdeebba359cfa371f181db9ac5d8ec1f4cafc922f",
@@ -54,7 +54,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 30588.0,
+      "mcap": 40005.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -64,7 +64,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "来自TG上开发者的消息：我在说，这是一个你真的不能只看图表就决定其未来的项目。这只是一个流动性来源，没有其他方法",
+      "text": "真正的第一个抗量子加密货币，历史性",
       "zh": ""
     },
     {
@@ -83,7 +83,7 @@
       "time": "12-04 21:32",
       "author": "",
       "author_name": "",
-      "text": "加密货币有两个敌人：今天的内部人士和明天的量子计算机。AEQUOR旨在对抗两者",
+      "text": "如果是LARP项目，这种项目将归零，但如果不是，它将价值数百万",
       "zh": ""
     },
     {
@@ -112,7 +112,7 @@
       "chain": "bsc",
       "gmgn": "https://gmgn.ai/bsc/token/0x7633393bb53e6f7918ade85d0211a4cf1149665d",
       "mcap": 182864.76,
-      "liq": 33438.11,
+      "liq": 34477.44,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -3325,6 +3325,11 @@
       "score": 44,
       "verdict": "不碰",
       "comment": "三天以内｜矿机未买、收益未见的老项目翻新，不碰。"
+    },
+    "ca:7zxujmkusj9yzbe8rqtwx7eua5x5aidqtm7aqh877lou": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "信息不足，风险高"
     }
   }
 }
