@@ -27,25 +27,25 @@
       }
     }
   },
-  "generated": "2026-12-05 04:14:36",
+  "generated": "2026-12-05 04:19:24",
   "ca_list": [
     {
-      "key": "ca:g8wbcmrskfxsdy5hsjz2ipyexjf382grsjjvsypetrrn",
-      "ca": "g8wbcmrskfxsdy5hsjz2ipyexjf382grsjjvsypetrrn",
-      "symbol": "Terrainia",
+      "key": "ca:2u43djrkvinnathu3ktqmwqspbi3w37usk6ysmpuhhyr",
+      "ca": "2u43djrkvinnathu3ktqmwqspbi3w37usk6ysmpuhhyr",
+      "symbol": "MRR",
       "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn",
-      "mcap": 35036.268,
+      "gmgn": "https://gmgn.ai/sol/token/2U43DjrKviNnAthu3KtqMwqSPbi3w37usk6YSMPUhhYr",
+      "mcap": 31728.0,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-05 02:42",
+      "time": "12-05 03:32",
       "author": "",
       "author_name": "",
-      "text": "我不确定是不是主要的kintara账号，还有一个账号有1.5万粉丝",
+      "text": "隐私交易真是太酷了！",
       "zh": ""
     },
     {
@@ -168,7 +168,7 @@
       "symbol": "OPCAT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-      "mcap": 224984.0,
+      "mcap": 251008.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -178,7 +178,7 @@
       "time": "12-04 19:32",
       "author": "",
       "author_name": "",
-      "text": "魔鬼无处不在...我不同意每次在这个领域都是战争...但你必须做一个智商测试...我坐在另一枚硬币上24小时，从未收到比特币",
+      "text": "看看那些被吞噬的蜡烛！！！",
       "zh": ""
     },
     {
@@ -3453,9 +3453,9 @@
       "comment": "纯梗币，内幕团伙的货还没出完，不碰。"
     },
     "kw:2128910838996033881": {
-      "score": 65,
-      "verdict": "观察",
-      "comment": "比特币分叉实验链，玩法真新、作者实名，先观察。"
+      "score": 53,
+      "verdict": "不碰",
+      "comment": "不碰——作者是 Pump.fun 盗窃案已定罪当事人，玩法再新也先不碰。"
     },
     "ca:vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme": {
       "score": 40,
