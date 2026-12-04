@@ -27,8 +27,27 @@
       }
     }
   },
-  "generated": "2026-12-04 21:41:35",
+  "generated": "2026-12-04 21:49:33",
   "ca_list": [
+    {
+      "key": "ca:gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray",
+      "ca": "gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray",
+      "symbol": "AEQUOR",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/Gxye6BKMQT8ijUoN3ZafMZeCnbvM8VP646XtjtHFTray",
+      "mcap": 39647.15,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-04 21:32",
+      "author": "",
+      "author_name": "",
+      "text": "这不是捆绑的，哈哈。",
+      "zh": ""
+    },
     {
       "key": "ca:0x7633393bb53e6f7918ade85d0211a4cf1149665d",
       "ca": "0x7633393bb53e6f7918ade85d0211a4cf1149665d",
@@ -74,9 +93,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK",
       "mcap": 46566.356,
-      "liq": 15543.267,
+      "liq": 15835.1859,
       "price": 0.0,
-      "holders": 326,
+      "holders": 327,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Dopamine100x/status/2128485851651047780",
@@ -3283,14 +3302,14 @@
       "comment": "三天以内，不碰——量子发射台扎堆，产品能看、币开局太弱，先等一枚经它发出来的币再说。"
     },
     "kw:tg89680": {
-      "score": 45,
-      "verdict": "观察",
-      "comment": "公平铸造，但无具体数据支持，需谨慎。"
+      "score": 36,
+      "verdict": "不碰",
+      "comment": "不碰：推文税率与官网对不上，同名玩法三周前已跑过一轮。"
     },
     "kw:2128834837889110061": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "项目信息不足，风险高"
+      "score": 63,
+      "verdict": "观察",
+      "comment": "三天以内，观察——发射台是真的在跑，先看不买。"
     }
   }
 }
