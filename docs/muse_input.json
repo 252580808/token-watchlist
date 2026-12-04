@@ -27,27 +27,8 @@
       }
     }
   },
-  "generated": "2026-12-05 03:44:39",
+  "generated": "2026-12-05 03:49:36",
   "ca_list": [
-    {
-      "key": "ca:g8wbcmrskfxsdy5hsjz2ipyexjf382grsjjvsypetrrn",
-      "ca": "g8wbcmrskfxsdy5hsjz2ipyexjf382grsjjvsypetrrn",
-      "symbol": "Terrainia",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn",
-      "mcap": 37612.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-05 02:42",
-      "author": "",
-      "author_name": "",
-      "text": "刚刚买进，现在涨得厉害",
-      "zh": ""
-    },
     {
       "key": "ca:vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme",
       "ca": "vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme",
@@ -130,7 +111,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 99529.85582430346,
+      "mcap": 73320.19008590323,
       "liq": null,
       "price": null,
       "holders": null,
@@ -140,7 +121,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "价格正在上涨",
+      "text": "你是不是在像阿佐一样交易？",
       "zh": ""
     },
     {
@@ -3480,6 +3461,11 @@
       "score": 40,
       "verdict": "不碰",
       "comment": "MEMEHUB：匿名团队的发射台新币，成交量大但净买入近零、无人建仓，不碰。"
+    },
+    "ca:g8wbcmrskfxsdy5hsjz2ipyexjf382grsjjvsypetrrn": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "信息不足，来源不明"
     }
   }
 }
