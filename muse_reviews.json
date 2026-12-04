@@ -19005,8 +19005,8 @@
       ]
     },
     "kw:2128910838996033881": {
-      "analysis": "比特币分叉链 qwencoin：CTV/CSFS/OP_CAT/APO 从区块 1 生效，债券是契约状态机，PQ 验证走新 tapscript opcode；仓库 2026-11-13 创建，一个月年龄段。\n玩法首创：PoW 是 LLM 权重算 SHA-256，债券+抗量子验证是真新东西；代码仍在更新，12-04 19:56–19:58 UTC 又有三笔新提交。\n问题：无币可买——QWC 是自家链原生币，无交易所、无真实成交，README 自认无已结算交易；PQ opcode 只是软分叉提案，未落地。\n团队实名 Jarett Dunn，认证账号 4.2 万粉，单向关注 toly、rajgokal 等，互关未核实。\n65→65：分数不变，事实更新。\n正反辩论（12-05）：无争议，辩论未执行，维持盲评。\n\nMuse短评：比特币分叉实验链，玩法真新、作者实名，先观察。\n距70还差：QWC 出现独立第三方验证的真实交易，或 PQ opcode 进入 inquisition 实测，或代码审计完成。",
-      "comment": "比特币分叉实验链，玩法真新、作者实名，先观察。",
+      "analysis": "比特币分叉链 qwencoin：CTV/CSFS/OP_CAT/APO 从区块 1 生效，债券是契约状态机，PQ 验证走新 tapscript opcode；仓库 2026-11-13 创建，一个月年龄段。\n玩法首创：PoW 是 LLM 权重算 SHA-256，债券+抗量子验证是真新东西；代码仍在更新，12-04 19:56–19:58 UTC 又有三笔新提交。\n问题：作者 Jarett Dunn（STACCoverflow）2025-12-18 在伦敦被判两项六年监禁（Pump.fun 盗取约 200 万美元 SOL，认罪），现仍在狱中，账号由他人代管；QWC 无交易所、无真实成交，PQ opcode 只是提案。\n65→53：团队 20→8——实名但有欺诈定罪，跌破 60 退出观察（同人 toroSOL 的团队分同样打在底档；本次为 04:06 复评竞态覆盖后的重新修正）。\n\nMuse短评：不碰——作者是 Pump.fun 盗窃案已定罪当事人，玩法再新也先不碰。",
+      "comment": "不碰——作者是 Pump.fun 盗窃案已定罪当事人，玩法再新也先不碰。",
       "date": "2026-12-05",
       "items": [
         {
@@ -19022,10 +19022,10 @@
         {
           "max": 25,
           "name": "团队",
-          "score": 20
+          "score": 8
         }
       ],
-      "score": 65,
+      "score": 53,
       "tags": [
         "产品型",
         "比特币分叉",
@@ -19039,34 +19039,32 @@
         "本轮（2026-12-05 约 02:40 CST）：源推文（STACCoverflow）仍存活；@STACCoverflow 最新帖为 12-04 17:57 UTC 'covenant state machine'（3赞/636浏览），无新硬事实；GitHub staccDOTsol/qwencoin 最新提交 2026-12-04T18:34:33Z 06fb2da（receipts 建模说明），18:03 UTC 亦有新提交，仍在更新；网页搜索见 bitcointalk PQ 帖（作者 jwlcore，未核实是否同一项目）与 HF 模型页（21 天前更新），均不计入评分；QWC 真实交易、PQ 落地仍无新证据；to70 未兑现。",
         "本轮（2026-12-05 约 03:25 CST）：源推文（STACCoverflow）仍存活；@STACCoverflow 最新帖仍为 12-04 17:57 UTC 'covenant state machine'（3赞/805浏览），无新帖；GitHub staccDOTsol/qwencoin 新增两笔提交 2026-12-04T18:53:46Z 2f4ab7a 与 18:55:00Z 869d67a（上轮最新 18:34:33Z 06fb2da），仍在更新；QWC 真实交易、PQ 落地仍无新证据；to70 未兑现。",
         "本轮（2026-12-05 约 03:52 CST）：源推文（STACCoverflow）仍存活；@STACCoverflow 最新帖仍为 12-04 17:57 UTC 'covenant state machine'，无新帖；GitHub staccDOTsol/qwencoin 新增三笔提交 2026-12-04T19:19:00Z 40fa270、19:42:25Z df4a2a4、19:42:40Z 6a25608（上轮最新 18:55:00Z 869d67a），仍在更新；网页搜索未见 qwencoin 项目新消息（StarkWare OP_CAT 表态、Fireblocks PQB、Espresso PQSB 为行业新闻，与本项目无直接关联，不计入评分）；QWC 真实交易、PQ 落地仍无新证据；to70 未兑现。",
-        "本轮（2026-12-05 约 04:35 CST）：源推文（STACCoverflow）仍存活；@STACCoverflow 本轮新帖 12-04 20:07 UTC 'how it is going'（0赞/264浏览），无硬事实；GitHub staccDOTsol/qwencoin 新增三笔提交 2026-12-04T19:56:03Z 03c958e、19:58:32Z 4df6956、19:58:36Z f32db90（上轮最新 19:42:40Z 6a25608），仍在更新；网页搜索未见 qwencoin 项目新消息（HF 模型页为 21 天前旧页，Fireblocks PQB 与 StarkWare PQ 提案为行业新闻，与本项目无直接关联，不计入评分）；QWC 真实交易、PQ 落地仍无新证据；to70 未兑现。"
+        "本轮（2026-12-05 约 04:35 CST）：源推文（STACCoverflow）仍存活；@STACCoverflow 本轮新帖 12-04 20:07 UTC 'how it is going'（0赞/264浏览），无硬事实；GitHub staccDOTsol/qwencoin 新增三笔提交 2026-12-04T19:56:03Z 03c958e、19:58:32Z 4df6956、19:58:36Z f32db90（上轮最新 19:42:40Z 6a25608），仍在更新；网页搜索未见 qwencoin 项目新消息（HF 模型页为 21 天前旧页，Fireblocks PQB 与 StarkWare PQ 提案为行业新闻，与本项目无直接关联，不计入评分）；QWC 真实交易、PQ 落地仍无新证据；to70 未兑现。",
+        "本次修正（2026-12-05 约 04:10 CST，05:05 CST 重新修正）：作者欺诈史已核实——Jarett Dunn 即 STACCoverflow（itokenly 标明其 handle），2024-05-16 从 Pump.fun 盗取约 12,300 SOL（约 200 万美元），认罪欺诈罪与转移犯罪所得，2025-12-18 在伦敦 Wood Green 刑事法院被判两项六年监禁（并行执行），现仍在狱中；板上 torosol 组合条目（41 分）与 toroSOL 条目（55 分，团队 8 分）所载一致。账号由他人代管（torosol 条目称实习生代管；ainvest 称朋友代管，具体代管人未核实）；近期 GitHub 提交是否出自 Dunn 本人之手未核实。04:10 修正（commit a8f79c83）曾被 04:06 复评轮的迟到推送（commit 990c45dc）覆盖回 65 分，本次重新修正。"
       ],
-      "verdict": "观察",
+      "verdict": "不碰",
       "key": "kw:2128910838996033881",
       "debate": {
         "draft": {
-          "score": 65,
-          "verdict": "观察",
-          "conclusion": "比特币分叉实验链，玩法真新、作者实名，先观察。",
+          "score": 53,
+          "verdict": "不碰",
+          "conclusion": "不碰——作者是 Pump.fun 盗窃案已定罪当事人，玩法再新也先不碰。",
           "premises": [
-            "qwencoin 是比特币分叉链，CTV/CSFS/OP_CAT/APO 从区块 1 生效，债券是契约状态机，PQ 验证走新 tapscript opcode；仓库 2026-11-13 创建，一个月年龄段。来源：基线 + GitHub",
-            "PoW 是 LLM 权重算 SHA-256，债券+抗量子验证是真新东西；代码仍在更新，新增三笔提交 2026-12-04T19:56:03Z/19:58:32Z/19:58:36Z（上轮最新 19:42:40Z）。来源：GitHub API，本轮约 04:35 CST",
-            "QWC 是自家链原生币，无交易所、无真实成交，README 自认无已结算交易；PQ opcode 只是软分叉提案，未落地。来源：基线",
-            "@STACCoverflow 本轮新帖 12-04 20:07 UTC 'how it is going'（0赞/264浏览），无硬事实；团队实名 Jarett Dunn，认证账号 4.2 万粉，单向关注 toly、rajgokal 等，互关未核实。来源：x-post-reader，本轮约 04:35 CST",
-            "to70 三项均未兑现；玩法 27、官网 18、团队 20，总分 65"
+            "作者 Jarett Dunn 即 STACCoverflow（itokenly 标明 handle）；2024-05-16 从 Pump.fun 盗取约 12,300 SOL（约 200 万美元），认罪欺诈罪与转移犯罪所得；2025-12-18 在伦敦被判两项六年监禁（并行执行），现仍在狱中，账号由他人代管。来源：Decrypt/itokenly/Shib Daily + 板上 torosol 组合条目与 toroSOL 条目",
+            "团队分档：实名但有欺诈定罪，无成功记录可言；同人 toroSOL 条目团队 8/25 为锚，团队 20→8。来源：SKILL.md 分档打分 + 板上同人先例",
+            "玩法 27、官网 18 不变：仓库 2026-11-13 创建，代码 12-04 19:56–19:58 UTC 仍有新提交；QWC 无交易所、无真实成交，PQ opcode 只是提案；作者 12-04 20:07 UTC 新帖无硬事实。来源：04:36 复评事实",
+            "04:10 修正（commit a8f79c83）被 04:06 复评轮迟到推送（commit 990c45dc）覆盖回 65 分，本次重新修正。来源：主 agent 提交记录核查"
           ]
         },
-        "pro": "未执行：无争议，未执行正方辩论。",
-        "con": "未执行：无争议，未执行反方辩论。",
-        "final": 65,
-        "moved_by": "65→65：维持盲评分数。辩论未执行（无争议：代码仍在更新、作者新帖无硬事实、QWC 仍无真实交易、PQ 仍未落地；to70 未兑现）。分项维持 27/18/20。",
+        "pro": "未执行：本次为团队分纠错（复评漏掉的实质事实）的重新修正，非争议复评，不开辩论。",
+        "con": "未执行：本次为团队分纠错（复评漏掉的实质事实）的重新修正，非争议复评，不开辩论。",
+        "final": 53,
+        "moved_by": "65→53：团队 20→8——作者欺诈定罪是复评盲评漏掉的实质事实（同人 toroSOL 团队 8 分为锚）；玩法 27、官网 18 不变。本次为 04:06 复评竞态覆盖 commit a8f79c83 后的重新修正。",
         "date": "2026-12-05"
       },
-      "checks": "本轮评论检查（2026-12-05 约 04:40 CST）：正确性 jimena 链 AI-RUNG-FAIL: gemini:gemini-3.5-flash-lite 空回、AI-RUNG-FAIL: gemini:gemini-2.5-flash 空回后落档 AI-RUNG: gemini:gemini-3.5-flash，通过，无错误；重复 qak 链 AI-RUNG-FAIL: groq:openai/gpt-oss-120b 空回后落档 AI-RUNG: groq:qwen/qwen3.8-27b，通过，无重复、无叙事。定稿。",
-      "reason": "分数未动（65→65），本轮事实更新：GitHub 新增三笔提交 19:56–19:58 UTC，代码仍在更新；作者新帖 12-04 20:07 UTC 'how it is going'，无硬事实；QWC 真实交易、PQ 落地仍无新证据；to70 未兑现。",
-      "push_reason": "分数未动（65→65），本轮事实更新：GitHub 新增三笔提交 19:56–19:58 UTC，代码仍在更新；作者新帖 12-04 20:07 UTC 'how it is going'，无硬事实；QWC 真实交易、PQ 落地仍无新证据；to70 未兑现。",
-      "bear_case": "如果三个月内 QWC 始终无交易所或场外真实成交，链只是自家实验网，玩法分无从兑现；如果 PQ opcode 长期停留在提案、比特币社区无共识，抗量子叙事熄火；如果 Jarett 一人维护停滞或曝出安全问题，单点团队直接停摆。",
-      "to70": "QWC 出现独立第三方验证的真实交易；PQ 验证 opcode 进入 inquisition 实测；代码审计完成。"
+      "checks": "本次重新修正评论检查（2026-12-05 约 05:05 CST）：正确性 jimena 链 AI-RUNG: gemini:gemini-3.5-flash（3.5-flash-lite、2.5-flash 空回落档），通过，无事实错误；重复 qak 链 AI-RUNG: groq:openai/gpt-oss-120b，规则一通过（无重复数字/事实），规则二通过（未出现核查过程描述）。定稿。",
+      "reason": "团队分纠错（重新修正）：作者 Jarett Dunn 欺诈定罪（Pump.fun 盗窃案，2025-12-18 伦敦判两项六年监禁）是复评漏掉的实质事实；团队 20→8（同人 toroSOL 团队 8 分为锚），总分 65→53，跌破 60 退出观察；玩法 27、官网 18 不变。04:10 修正曾被 04:06 复评轮迟到推送覆盖，本次重新修正。",
+      "push_reason": "团队分纠错（重新修正）：作者 Jarett Dunn 欺诈定罪（Pump.fun 盗窃案，2025-12-18 伦敦判两项六年监禁）是复评漏掉的实质事实；团队 20→8（同人 toroSOL 团队 8 分为锚），总分 65→53，跌破 60 退出观察；玩法 27、官网 18 不变。04:10 修正曾被 04:06 复评轮迟到推送覆盖，本次重新修正。"
     },
     "ca:vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme": {
       "score": 40,
