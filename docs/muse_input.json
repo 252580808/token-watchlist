@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 18:40:19",
+  "generated": "2026-12-04 18:49:40",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -126,6 +126,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128799725138608489",
+      "ca": "",
+      "symbol": "Laura Shin",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:founder · 入口：官网 unchainedcrypto.com",
+      "source_url": "https://x.com/i/status/2128799725138608489",
+      "time": "12-04 18:33",
+      "author": "laurashin",
+      "author_name": "Laura Shin",
+      "text": "MakerDAO co-founder Rune Christensen quit the Sky Frontier Foundation's board of directors Thursday, trading his seat for an advisory post. He called it \"the best thing I could do for Sky and its next phase.\" https://unchainedcrypto.com/rune-christensen-exits-the-sky-frontier-foundations-board-but-will-keep-advising-it/",
+      "zh": "MakerDAO联合创始人Rune Christensen周四辞去了Sky Frontier基金会董事会的职务，转而担任顾问。他称这是“我能为Sky及其下一阶段做的最好的事情”。\n\nhttps://unchainedcrypto.com/rune-christensen-exits-the-sky-frontier-foundations-board-but-will-keep-advising-it/"
+    },
     {
       "key": "kw:2128778861949403580",
       "ca": "",
@@ -505,25 +524,6 @@
       "author_name": "nostalgicgareth",
       "text": "First kinda tech on Starknet? starkfun is live. launch a pump.vun coin priced in strk, not sol. your wallet signs once, and the coin's name, ticker, ca and creator get written to a registry on starknet mainnet so anyone can check it. starkfun takes no fee. http://starkfun.bond",
       "zh": "Starknet 上的第一种技术是什么？\n\nstarkfun 已上线。\n\n推出以 strk 而非 sol 定价的 pump.vun 代币。\n\n您的钱包只需签名一次，该代币的名称、代码、CA 和创建者就会被写入 starknet 主网上的注册表，以便任何人都可以查看。\n\nstarkfun不收取任何费用。\n\nhttp://starkfun.bond"
-    },
-    {
-      "key": "kw:2128564344313221356",
-      "ca": "",
-      "symbol": "/B/ || Osmo",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 pump.fun",
-      "source_url": "https://x.com/i/status/2128564344313221356",
-      "time": "12-04 02:57",
-      "author": "bschizojew",
-      "author_name": "/B/ || Osmo",
-      "text": "simplifying the idea for degenerates: i am building a product that is an autonomous \"machine\" that scans http://pump.fun for abandoned tokens (zero external holders, supply fully sold back into the curve) that route creator fees to holders, has an AI judge the survivors, then buys a 10% supply position into one treasury wallet. That position is cut into 100 slices, and $EASYMONEY holders burn tokens to claim slices. Shared bundling — the scooter model. Once community grows we can increase that amount from 10%, to 20%, to 50%, to 90%, and allow the bundling to be reserved for our community members, turning this coin into the biggest coin cabal in the market de-facto. Meaning that if you don't hold this token, you don't be able to make \"easy money\". the only way to become a part of the bundle and to get early entires for coins is by joining the narrative. $easymoney Live on TG @bschizojew",
-      "zh": "简化退化物的概念：\n\n我正在开发一款产品，它是一个自主运行的“机器”，会扫描 http://pump.fun 上的无人认领代币（零外部持有者，全部售罄回流到代币市场），并将创建者费用分配给持有者。产品会利用人工智能判断哪些代币仍然有效，然后从某个金库钱包中购买 10% 的供应量。这部分供应量会被分割成 100 份，$EASYMONEY 的持有者可以通过销毁代币来认领相应的份额。这是一种共享打包模式——类似于滑板车模式。\n\n随着社区发展壮大，我们可以将比例从 10% 提高到 20%，再到 50%，直至 90%，并允许社区成员优先获得捆绑销售权，从而将这种代币实际上变成市场上最大的代币联盟。这意味着，如果你不持有这种代币，你就无法“轻松赚钱”。加入社区的唯一途径就是参与社区活动，抢先获得代币。\n\n轻松赚钱\n\nTG直播 @bschizojew"
     },
     {
       "key": "kw:tg89152",
