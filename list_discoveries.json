@@ -1,21 +1,56 @@
 {
-  "generated_at": "2026-12-04T02:19:05.553897Z",
+  "generated_at": "2026-12-04T02:28:09.019787Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 1121,
-    "blocked": 277,
-    "no_entry": 794,
+    "posts_total": 1132,
+    "blocked": 280,
+    "no_entry": 801,
     "no_action": 21,
-    "events": 24,
+    "events": 25,
     "merged_posts": 5,
     "terms_failed": 0,
-    "today_events": 12,
+    "today_events": 13,
     "today_pushed": 13
   },
   "events": [
+    {
+      "event_id": "domain:claude.com",
+      "identity": "domain:claude.com",
+      "identity_type": "domain_bare",
+      "first_seen_at": "2026-12-04T02:23:32Z",
+      "last_seen_at": "2026-12-04T02:23:32Z",
+      "window_bucket": 83164,
+      "post_count": 1,
+      "representative_text": "来源👇 | 1. Google：Gemini API 支持对话中途更新系统指令和工具（12/3）blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ | 2. Anthropic：Claude 个人理财（只读接入银行，美国付费用户）claude.com/resources/articles/introducing-personal-finance-in-claude | 3. Cloudflare：全面后量子时间表从 2029 提前到 2027（12/3）bl",
+      "keywords": "[\"高:接入\"]",
+      "tweet_url": "https://x.com/dpppps123/status/2128676548110913881",
+      "author": "dpppps123",
+      "author_name": "dpppps｜AI早报鸭🦆",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "3",
+      "ent_level": "none",
+      "reason": "未三者同现（缺：入口）",
+      "kw_strong": "[\"introducing\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[]",
+      "followers": 2962,
+      "blue_verified": true,
+      "listed_count": 23,
+      "reg_at": "Mon Aug 09 12:42:47 +0000 2021",
+      "views": "10",
+      "samples": [
+        {
+          "text": "来源👇 | 1. Google：Gemini API 支持对话中途更新系统指令和工具（12/3）blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ | 2. Anthropic：Claude 个人理财（只读接入银行，美国付费用户）claude.com/resou",
+          "url": "https://x.com/dpppps123/status/2128676548110913881",
+          "post_time": "2026-12-04T02:23:32+00:00"
+        }
+      ]
+    },
     {
       "event_id": "domain:satlings.xyz",
       "identity": "domain:satlings.xyz",
