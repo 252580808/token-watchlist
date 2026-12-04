@@ -1,21 +1,61 @@
 {
-  "generated_at": "2026-12-04T13:18:54.700514Z",
+  "generated_at": "2026-12-04T13:27:46.424449Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 1386,
-    "blocked": 321,
-    "no_entry": 997,
+    "posts_total": 1398,
+    "blocked": 325,
+    "no_entry": 1004,
     "no_action": 28,
     "events": 35,
-    "merged_posts": 5,
+    "merged_posts": 6,
     "terms_failed": 0,
     "today_events": 23,
-    "today_pushed": 23
+    "today_pushed": 24
   },
   "events": [
+    {
+      "event_id": "domain:bnbchain.org",
+      "identity": "domain:bnbchain.org",
+      "identity_type": "domain",
+      "first_seen_at": "2026-12-04T12:35:26Z",
+      "last_seen_at": "2026-12-04T13:16:26Z",
+      "window_bucket": 83166,
+      "post_count": 2,
+      "representative_text": "Build N Build 👷 | | Here are the projects that have recently gone live on BNB Chain 👇 | www.bnbchain.org/en/blog/newest-dapps-on-bnb-chain-dec-2026 | | Note: This post is for informational purposes only and not financial advice. DYOR. x.com/BNBCHAIN/status/2128830536319914359/photo/1",
+      "keywords": "[]",
+      "tweet_url": "https://x.com/BNBCHAIN/status/2128840856304251298",
+      "author": "BNBCHAIN",
+      "author_name": "BNB Chain",
+      "channel_name": "https://x.com/i/lists/1887705374817722550/tweets",
+      "list_id": "1887705374817722550",
+      "list_short": "2550",
+      "sig_level": "3",
+      "ent_level": "B",
+      "reason": "未三者同现（缺：关键词）",
+      "kw_strong": "[\"is live\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[\"X\"]",
+      "followers": 3873538,
+      "blue_verified": true,
+      "listed_count": 11110,
+      "reg_at": "Wed Oct 17 06:59:23 +0000 2018",
+      "views": "2104",
+      "samples": [
+        {
+          "text": "Build N Build 👷 | | Here are the projects that have recently gone live on BNB Chain 👇 | www.bnbchain.org/en/blog/newest-dapps-on-bnb-chain-dec-2026 | | Note: This post is for informational purposes on",
+          "url": "https://x.com/BNBCHAIN/status/2128830536319914359",
+          "post_time": "2026-12-04T12:35:26+00:00"
+        },
+        {
+          "text": "Build N Build 👷 | | Here are the projects that have recently gone live on BNB Chain 👇 | www.bnbchain.org/en/blog/newest-dapps-on-bnb-chain-dec-2026 | | Note: This post is for informational purposes on",
+          "url": "https://x.com/BNBCHAIN/status/2128840856304251298",
+          "post_time": "2026-12-04T13:16:26+00:00"
+        }
+      ]
+    },
     {
       "event_id": "domain:blindbench.xyz",
       "identity": "domain:blindbench.xyz",
@@ -83,41 +123,6 @@
           "text": "Yo, since TheoVon spoke about NIO, I made a NIO Launchpad where you can launch coins all paired with NIO. | | NIOPad - the launchpad for anything NIO. | | niopad.fun x.com/Nostalgicgareth/status/21288",
           "url": "https://x.com/Nostalgicgareth/status/2128834837889110061",
           "post_time": "2026-12-04T12:52:31+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "domain:bnbchain.org",
-      "identity": "domain:bnbchain.org",
-      "identity_type": "domain",
-      "first_seen_at": "2026-12-04T12:35:26Z",
-      "last_seen_at": "2026-12-04T12:35:26Z",
-      "window_bucket": 83166,
-      "post_count": 1,
-      "representative_text": "Build N Build 👷 | | Here are the projects that have recently gone live on BNB Chain 👇 | www.bnbchain.org/en/blog/newest-dapps-on-bnb-chain-dec-2026 | | Note: This post is for informational purposes only and not financial advice. DYOR. x.com/BNBCHAIN/status/2128830536319914359/photo/1",
-      "keywords": "[]",
-      "tweet_url": "https://x.com/BNBCHAIN/status/2128830536319914359",
-      "author": "BNBCHAIN",
-      "author_name": "BNB Chain",
-      "channel_name": "https://x.com/i/lists/1887705374817722550/tweets",
-      "list_id": "1887705374817722550",
-      "list_short": "2550",
-      "sig_level": "3",
-      "ent_level": "B",
-      "reason": "未三者同现（缺：关键词）",
-      "kw_strong": "[\"is live\"]",
-      "kw_weak": "[]",
-      "kw_entry": "[\"X\"]",
-      "followers": 3873526,
-      "blue_verified": true,
-      "listed_count": 11111,
-      "reg_at": "Wed Oct 17 06:59:23 +0000 2018",
-      "views": "10918",
-      "samples": [
-        {
-          "text": "Build N Build 👷 | | Here are the projects that have recently gone live on BNB Chain 👇 | www.bnbchain.org/en/blog/newest-dapps-on-bnb-chain-dec-2026 | | Note: This post is for informational purposes on",
-          "url": "https://x.com/BNBCHAIN/status/2128830536319914359",
-          "post_time": "2026-12-04T12:35:26+00:00"
         }
       ]
     },
