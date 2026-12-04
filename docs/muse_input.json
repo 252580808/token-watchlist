@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 10:09:24",
+  "generated": "2026-12-04 10:14:34",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -164,6 +164,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128671954676658192",
+      "ca": "",
+      "symbol": "Gengar",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 udolph.fun",
+      "source_url": "https://x.com/i/status/2128671954676658192",
+      "time": "12-04 10:05",
+      "author": "codedgengar",
+      "author_name": "Gengar",
+      "text": "The trenches need a holiday meme with a purpose. Meet Wudolph 🦌 All $WUDOLF fees go to Make-A-Wish to help grant wishes for kids with critical illnesses How far can this little reindeer go, and how many wishes can he help grant this Christmas? Not to mention this is the same dev who launched jimothy and his first CTO since https://t.me/wudolphmemes https://wudolph.fun/",
+      "zh": "战壕里需要一个有意义的节日表情包。来认识一下伍德夫🦌\n\nWUDOLF的所有费用都将捐给“愿望成真基金会”，帮助身患重病的儿童实现愿望。\n\n这只小驯鹿能走多远？今年圣诞节，它又能帮助人们实现多少愿望呢？\n\n更何况，这位开发者正是 Jimothy 的创始人，也是他的首任首席技术官。\n\nhttps://t.me/wudolphmemes\n\nhttps://wudolph.fun/"
+    },
     {
       "key": "kw:2128670386057613687",
       "ca": "",
@@ -3251,6 +3270,11 @@
       "score": 22,
       "verdict": "不碰",
       "comment": "不碰——1h 成交只有 $134。"
+    },
+    "kw:2128666052380729575": {
+      "score": 65,
+      "verdict": "观察",
+      "comment": "只看不买——发币消息只见于推文作者私信，拟用 ticker 撞 Base 老 Clanker，等落定再说。"
     }
   }
 }
