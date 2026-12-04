@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 10:04:24",
+  "generated": "2026-12-04 10:09:24",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -76,7 +76,7 @@
       "mcap": null,
       "liq": null,
       "price": null,
-      "holders": 294,
+      "holders": 310,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Dopamine100x/status/2128485851651047780",
@@ -131,9 +131,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 19516.1283,
+      "liq": 21282.2218,
       "price": 0.0003,
-      "holders": 2238,
+      "holders": 2234,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -164,6 +164,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128670386057613687",
+      "ca": "",
+      "symbol": "Rhys",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:agent 高:agent · 入口：GitHub usefulsoftwareco/executor",
+      "source_url": "https://x.com/i/status/2128670386057613687",
+      "time": "12-04 09:59",
+      "author": "RhysSullivan",
+      "author_name": "Rhys",
+      "text": "use executor, have your agent deploy it https://github.com/UsefulSoftwareCo/executor trust me, it is perfect for this use case",
+      "zh": "使用执行器，让你的代理部署它 https://github.com/UsefulSoftwareCo/executor\n\n相信我，它非常适合这种使用场景。"
+    },
     {
       "key": "kw:2128666052380729575",
       "ca": "",
@@ -619,25 +638,6 @@
       "author_name": "Anatoly",
       "text": "PvP chess with onchain stakes. Both players commit, play live, and the contract settles the winner wtitman dev followed by alex svanevik ceo of nansen ai and followed by zefram founder of Foglight privacy dev previous 3.3m IQ token and all his posted ca bonded",
       "zh": ""
-    },
-    {
-      "key": "kw:2128539314485358716",
-      "ca": "",
-      "symbol": "IndiaToday",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 indiatoday.in",
-      "source_url": "https://x.com/i/status/2128539314485358716",
-      "time": "12-04 01:18",
-      "author": "IndiaToday",
-      "author_name": "IndiaToday",
-      "text": "JSW Combat launched at Rs 40.99 lakh as brand's first SUV https://www.indiatoday.in/auto/cars/story/jsw-combat-launched-at-rs-4099-lakh-as-brands-first-suv-3053318-2026-12-03",
-      "zh": "JSW Combat 上市，售价 40.99 万卢比，是该品牌首款 SUV。\n\nhttps://www.indiatoday.in/auto/cars/story/jsw-combat-launched-at-rs-4099-lakh-as-brands-first-suv-3053318-2026-12-03"
     },
     {
       "key": "kw:tg88829",
