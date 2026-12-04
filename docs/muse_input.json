@@ -27,8 +27,27 @@
       }
     }
   },
-  "generated": "2026-12-05 02:54:35",
+  "generated": "2026-12-05 02:59:21",
   "ca_list": [
+    {
+      "key": "ca:vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme",
+      "ca": "vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme",
+      "symbol": "MEMEHUB",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/vQppG5zfyhmYdeLLPvueNMKw5SiVGAp4NJE1sccMEME",
+      "mcap": 72709.68737311043,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-05 02:32",
+      "author": "",
+      "author_name": "",
+      "text": "🥳🥳",
+      "zh": ""
+    },
     {
       "key": "ca:6tbgy7ejpus1hofbnzhffgyvbchhduy7xsk4krzmev1y",
       "ca": "6tbgy7ejpus1hofbnzhffgyvbchhduy7xsk4krzmev1y",
