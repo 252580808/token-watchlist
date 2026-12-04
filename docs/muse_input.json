@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 17:54:27",
+  "generated": "2026-12-04 17:59:32",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -524,25 +524,6 @@
       "author_name": "/B/ || Osmo",
       "text": "simplifying the idea for degenerates: i am building a product that is an autonomous \"machine\" that scans http://pump.fun for abandoned tokens (zero external holders, supply fully sold back into the curve) that route creator fees to holders, has an AI judge the survivors, then buys a 10% supply position into one treasury wallet. That position is cut into 100 slices, and $EASYMONEY holders burn tokens to claim slices. Shared bundling — the scooter model. Once community grows we can increase that amount from 10%, to 20%, to 50%, to 90%, and allow the bundling to be reserved for our community members, turning this coin into the biggest coin cabal in the market de-facto. Meaning that if you don't hold this token, you don't be able to make \"easy money\". the only way to become a part of the bundle and to get early entires for coins is by joining the narrative. $easymoney Live on TG @bschizojew",
       "zh": "简化退化物的概念：\n\n我正在开发一款产品，它是一个自主运行的“机器”，会扫描 http://pump.fun 上的无人认领代币（零外部持有者，全部售罄回流到代币市场），并将创建者费用分配给持有者。产品会利用人工智能判断哪些代币仍然有效，然后从某个金库钱包中购买 10% 的供应量。这部分供应量会被分割成 100 份，$EASYMONEY 的持有者可以通过销毁代币来认领相应的份额。这是一种共享打包模式——类似于滑板车模式。\n\n随着社区发展壮大，我们可以将比例从 10% 提高到 20%，再到 50%，直至 90%，并允许社区成员优先获得捆绑销售权，从而将这种代币实际上变成市场上最大的代币联盟。这意味着，如果你不持有这种代币，你就无法“轻松赚钱”。加入社区的唯一途径就是参与社区活动，抢先获得代币。\n\n轻松赚钱\n\nTG直播 @bschizojew"
-    },
-    {
-      "key": "kw:2128562869591535997",
-      "ca": "",
-      "symbol": "jam",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 arosu.org",
-      "source_url": "https://x.com/i/status/2128562869591535997",
-      "time": "12-04 02:51",
-      "author": "lebombjam",
-      "author_name": "jam",
-      "text": "So the first QUANTUM RESISTANT coin was Haircomb (COMB) on the BTC chain launched by Natasha Otomoski This coin became a HUGE topic on 4chan with people investing early in preparation for quantum computing to destroy crypto! For years people have posted countless memes and worshipped Natasha for saving crypto! Now HAIRCOMB is asking for help to keep the project operational! There is a GITHUB on her website, im sending fees to her! CHECK OUT THE LORE SHOULD BE A RUNNER https://warosu.org/biz/?task=search&ghost=false&search_text=haircomb&offset=0 https://www.haircomb.org/ https://github.com/natasha-otomoski",
-      "zh": "因此，第一个量子抗性代币是 Natasha Otomoski 在比特币链上推出的 Haircomb (COMB)。\n\n这种加密货币在 4chan 上引起了巨大反响，人们早期投资是为了应对量子计算摧毁加密货币的局面！\n\n多年来，人们发布了无数表情包，并崇拜娜塔莎，因为她拯救了加密货币！\n\n现在 HAIRCOMB 正在寻求帮助，以维持项目的正常运转！\n\n她的网站上有 GITHUB，我会给她汇款！\n\n看看背景故事，应该会很精彩\n\nhttps://warosu.org/biz/?task=search&ghost=false&search_text=haircomb&offset=0\n\nhttps://www.haircomb.org/\n\nhttps://github.com/natasha-otomoski"
     },
     {
       "key": "kw:tg89152",
