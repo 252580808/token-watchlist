@@ -17941,6 +17941,32 @@
       ],
       "unverified": "官币 $QPAD 的 CA（官网横幅有币无地址；dexonomics 所给地址 5YNSbXfCPJx2c3M7rgxCmFsw1vcgSajdnU9XQsLFqPad 在 Dexscreener 与 Solscan 均查无此币，不采信）；QPAD 团队身份（官网无团队信息、无 GitHub，GitHub 搜 qpad.network 0 结果，无官方 X 账号）；官网当前实时状态（直接访问返回 402 DEPLOYMENT_DISABLED，疑似部署停用，未核实是永久下线还是访问限制；只能读 11 月 17 日缓存快照）；官网 11 月 17 日之后的使用量变化（当时全站只封印 1 枚币）；推文作者 Nostalgicgareth 与 QPAD 项目方的关系（未证实是团队成员）；入口首次上线日期（只知不晚于 11 月 17 日）。",
       "verdict": "不碰"
+    },
+    "ca:0x7633393bb53e6f7918ade85d0211a4cf1149665d": {
+      "score": 33,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰",
+        "产品型",
+        "量死",
+        "团队匿名"
+      ],
+      "date": "2026-12-04",
+      "items": [
+        {
+          "name": "硬指标",
+          "score": 27,
+          "max": 50
+        },
+        {
+          "name": "软指标",
+          "score": 6,
+          "max": 50
+        }
+      ],
+      "analysis": "QLAB / QLab，BNB 链抗量子发射台，2026-12-04 10:55 上线，三天以内；市值约 $307K，24h 成交仅 $1,259，1h 零交易。\n好的：玩法是真新东西——每次发行带哈希签名（XMSS 超树、65,536 个一次性密钥），浏览器可验；税：买卖税 0/0、无增发、无黑名单。\n问题：团队完全匿名，X @qlabdotsh 昨天才注册，无创始人；官网未公示 CA；QLAB 持有人无手续费分成/回购证据，不算平台币。\n庄家行为：未发现——无回购执行、无集中买入，创建者持仓 0%。\n隐藏点：别与 Hyperliquid 的 qLABS（qONE）搞混，是两个项目；同名 Solana qLAB 也是另一个币。\n\nMuse短评：刚上线就没人交易，团队还是匿名的——不能买。",
+      "unverified": "官网未公示 CA；LP 锁仓（UniV4 集中流动性头寸）未核实；持有人前十、聪明钱/KOL 标签未核实；平台收入与 QLAB 持有人分成未核实；团队实名未核实。",
+      "comment": "刚上线就没人交易，团队还是匿名的——不能买。"
     }
   }
 }
