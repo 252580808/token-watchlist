@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 03:19:24",
+  "generated": "2026-12-05 03:24:14",
   "ca_list": [
     {
       "key": "ca:vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme",
@@ -111,7 +111,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 104919.0,
+      "mcap": 104191.86207546313,
       "liq": null,
       "price": null,
       "holders": null,
@@ -121,7 +121,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "Zcash的一个分叉，Zcash的狗狗币。目前唯一表现良好的替代币",
+      "text": "好的梗组合",
       "zh": ""
     },
     {
@@ -257,7 +257,7 @@
       "author": "ErikVoorhees",
       "author_name": "",
       "text": "New Qwen 4 35B, hosted privately on Venice, lower price than anywhere else | | venice.ai/api | qwen-4-35b-a3b Qwen 4 35B A3B is live on the Venice API. | | Code that's ready before you've finished asking. It's nearly 9x faster than Qwen 3.6 at the same price per token. | | Available privately. x.com",
-      "zh": ""
+      "zh": "新Qwen 4 35B，在威尼斯私密举办，价格低于其他任何地方| | venice.ai/api | qwen-4-35b-a3b Qwen 4 35B A3B已在威尼斯API上线。| | 在你完成询问之前就准备好的代码。它的速度比Qwen 3.6快近9倍，价格相同。| | 可私密获取。x.com"
     },
     {
       "key": "kw:2128892371811127356",
