@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 19:04:38",
+  "generated": "2026-12-04 19:09:41",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -129,7 +129,7 @@
     {
       "key": "kw:2128799725138608489",
       "ca": "",
-      "symbol": "Laura Shin",
+      "symbol": "laurashin",
       "chain": "",
       "gmgn": "",
       "mcap": null,
@@ -138,12 +138,12 @@
       "holders": null,
       "dev_count": null,
       "source": "关键词：高:founder · 入口：官网 unchainedcrypto.com",
-      "source_url": "https://x.com/i/status/2128799725138608489",
+      "source_url": "https://x.com/laurashin/status/2128799725138608489",
       "time": "12-04 18:33",
       "author": "laurashin",
-      "author_name": "Laura Shin",
-      "text": "MakerDAO co-founder Rune Christensen quit the Sky Frontier Foundation's board of directors Thursday, trading his seat for an advisory post. He called it \"the best thing I could do for Sky and its next phase.\" https://unchainedcrypto.com/rune-christensen-exits-the-sky-frontier-foundations-board-but-will-keep-advising-it/",
-      "zh": "MakerDAO联合创始人Rune Christensen周四辞去了Sky Frontier基金会董事会的职务，转而担任顾问。他称这是“我能为Sky及其下一阶段做的最好的事情”。\n\nhttps://unchainedcrypto.com/rune-christensen-exits-the-sky-frontier-foundations-board-but-will-keep-advising-it/"
+      "author_name": "",
+      "text": "MakerDAO co-founder Rune Christensen quit the Sky Frontier Foundation's board of directors Thursday, trading his seat for an advisory post. He called it \"the best thing I could do for Sky and its next phase.\" | | unchainedcrypto.com/rune-christensen-exits-the-sky-frontier-foundations-board-but-will-",
+      "zh": ""
     },
     {
       "key": "kw:2128778861949403580",
@@ -564,286 +564,5 @@
       "zh": ""
     }
   ],
-  "_已有评分对照": {
-    "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "信息不足，来源不明"
-    },
-    "ca:6euimba4axulsgb8jdwhyqrd3uxqne9kua6fectkv9zk": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "项目信息不足，风险高"
-    },
-    "ca:0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880": {
-      "score": 45,
-      "verdict": "观察",
-      "comment": "新项目，市值小，单一开发者，需谨慎观察。"
-    },
-    "ca:0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "信息缺失，风险高"
-    },
-    "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd": {
-      "score": 45,
-      "verdict": "观察",
-      "comment": "后量子概念，需关注热度退潮风险"
-    },
-    "kw:2128778861949403580": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "项目信息不足，风险高"
-    },
-    "kw:2128767748352176140": {
-      "score": 40,
-      "verdict": "观察",
-      "comment": "活动性质需谨慎，风险提示明显。"
-    },
-    "kw:2128761643819557353": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "项目描述模糊，缺乏详细信息"
-    },
-    "kw:2128746714605539397": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "匿名启动平台，风险高，无详细信息。"
-    },
-    "kw:2128730636332798009": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "缺乏具体项目信息，风险高"
-    },
-    "kw:2128679347921793312": {
-      "score": 55,
-      "verdict": "观察",
-      "comment": "技术新颖，但市场验证不足"
-    },
-    "kw:2128671954676658192": {
-      "score": 45,
-      "verdict": "观察",
-      "comment": "慈善项目，但信息不足，需观察后续发展。"
-    },
-    "kw:2128666052380729575": {
-      "score": 45,
-      "verdict": "观察",
-      "comment": "技术潜力大，但资金和团队稳定性存疑。"
-    },
-    "kw:2128621208803701002": {
-      "score": 45,
-      "verdict": "观察",
-      "comment": "新平台，风险高，需观察表现。"
-    },
-    "kw:tg89204": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "项目信息不足，风险高"
-    },
-    "kw:2128617819696746565": {
-      "score": 40,
-      "verdict": "观察",
-      "comment": "新项目，信息有限"
-    },
-    "kw:2128610639685824970": {
-      "score": 0,
-      "verdict": "不碰",
-      "comment": "与加密无关，无项目信息"
-    },
-    "kw:2128607991507108074": {
-      "score": 45,
-      "verdict": "观察",
-      "comment": "量子技术复杂，风险未充分评估。"
-    },
-    "kw:2128593258318332233": {
-      "score": 69,
-      "verdict": "观察",
-      "comment": "只看不买：销毁速度只是自述，对不上独立数据。"
-    },
-    "kw:2128593004743266428": {
-      "score": 65,
-      "verdict": "观察",
-      "comment": "量子安全设计，但需关注后续发展。"
-    },
-    "kw:2128582444748030055": {
-      "score": 40,
-      "verdict": "观察",
-      "comment": "新闻事件，无具体项目信息"
-    },
-    "kw:2128581213711692053": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "项目描述模糊，缺乏具体信息。"
-    },
-    "kw:2128573475954577850": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "测试网上线，未审计，来源未验证"
-    },
-    "kw:2128570474590576668": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "项目信息不足，风险高"
-    },
-    "kw:2128564344313221356": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "概念模糊，风险高"
-    },
-    "kw:tg89152": {
-      "score": 45,
-      "verdict": "观察",
-      "comment": "项目背景复杂，团队背景需核实。"
-    },
-    "kw:tg88706": {
-      "score": 45,
-      "verdict": "观察",
-      "comment": "项目处于回调期，但基本面尚可。"
-    },
-    "ca:0x23a3141de742a54a397a0cac3083bd2c8f437735": {
-      "score": 45,
-      "verdict": "观察",
-      "comment": "新项目，市值小，单一开发者，需谨慎观察。"
-    },
-    "ca:0x62da71e8e2bd84dc718bdf570f56e077fbb9c502": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "流动性低，无团队信息"
-    },
-    "kw:tg89467": {
-      "score": 45,
-      "verdict": "观察",
-      "comment": "公平铸造，但销毁机制和流动性注入存疑。"
-    },
-    "ca:gv4mksgnqxphwe7vtyqxrjysb29vzgjqbjavqj5uzgc8": {
-      "score": 40,
-      "verdict": "观察",
-      "comment": "新项目，信息不足"
-    },
-    "ca:3w8ykejm2pngbyzuncpcc6jkmfvxfbbusthadpbpostq": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "信息不足，无实质内容"
-    },
-    "ca:0x7633393bb53e6f7918ade85d0211a4cf1149665d": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "信息不足，风险高"
-    },
-    "ca:fbv1pfkatqcqtma3f7gtgynyicnuaugcn8zmvogproof": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "信息不足，风险高"
-    },
-    "ca:0x7853a66ea89897338919f5edbd5932b7aa884bff": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "项目信息不足，社区负面反馈明显"
-    },
-    "ca:31wqmxil41skayhjopgop5es1rmqfpynvns8jhzcvlak": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "信息不足，来源不明"
-    },
-    "ca:fqftuudngyabxmsnf4eabxpfieprhzkrzycqvaub8c5m": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "信息不足，风险高"
-    },
-    "ca:c4dy8jstkh6mpqftszqpfnj7cwbrtfmqfsywbcfcpts6": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "信息缺失，风险高"
-    },
-    "ca:2cza996zn3kgdrdfjvfnm7wzsv212ggsp8m5ptsrtxfh": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "信息模糊，来源不可靠"
-    },
-    "ca:6btodjpi4bafpeccpkfxvsiwxltsh4pmljkugqsycvi3": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "信息缺失，来源不可靠"
-    },
-    "kw:2128689275441193313": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "项目信息模糊，风险高"
-    },
-    "kw:2128685730725810673": {
-      "score": 45,
-      "verdict": "观察",
-      "comment": "开源项目，需关注社区活跃度和资金流向。"
-    },
-    "kw:2128670386057613687": {
-      "score": 40,
-      "verdict": "观察",
-      "comment": "项目信息有限，需进一步跟踪。"
-    },
-    "kw:2128658107916300456": {
-      "score": 45,
-      "verdict": "观察",
-      "comment": "社区活跃，但缺乏市场数据支持。"
-    },
-    "kw:2128634429979722086": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "无路线图，信息不足"
-    },
-    "kw:2128601137607778722": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "项目缺乏详细信息，风险高"
-    },
-    "kw:2128600212159529347": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "项目信息不足，风险高"
-    },
-    "kw:2128562869591535997": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "项目信息模糊，风险高"
-    },
-    "kw:2128562409090756948": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "项目描述模糊，缺乏详细信息，风险高。"
-    },
-    "kw:2128559468317430081": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "项目信息不完整，风险高"
-    },
-    "kw:tg88829": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "信息模糊，风险高"
-    },
-    "ca:0x9c747113a7cfd9d2661edee78a026a05e562c0c5": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "流动性低，市值小，无价格信息"
-    },
-    "kw:2127802074582945848": {
-      "score": 67,
-      "verdict": "观察",
-      "comment": "只看不买——发射台还没证明有人愿意来。"
-    },
-    "kw:2128199777766748316": {
-      "score": 67,
-      "verdict": "观察",
-      "comment": "观察：产品可用，等币再动手。"
-    },
-    "kw:2128383760727155138": {
-      "score": 67,
-      "verdict": "观察",
-      "comment": "真项目、实团队，但筹码结构不适合现在追高，只看不买。"
-    },
-    "kw:2128359529327083978": {
-      "score": 66,
-      "verdict": "观察",
-      "comment": "只看不买：东西是真的，但一周几乎没人付费、币也没发——等它跑出量再说。"
-    }
-  }
+  "_已有评分对照": {}
 }
