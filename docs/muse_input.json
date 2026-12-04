@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 19:44:18",
+  "generated": "2026-12-04 19:49:58",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -126,6 +126,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128817802534674803",
+      "ca": "",
+      "symbol": "GoPlus Security 🚦",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 deepscan.gopluslabs.io",
+      "source_url": "https://x.com/i/status/2128817802534674803",
+      "time": "12-04 19:44",
+      "author": "GoPlusSecurity",
+      "author_name": "GoPlus Security 🚦",
+      "text": "Could BTC go to zero? Are my other crypto assets still safe ❓ As a project team, should we upgrade to quantum-resistant cryptography ❓ As a user, should I move my funds ❓ First, keep these points in mind: 1️⃣ #BTC has not been broken by a quantum computer, but it has at most a three-year window to prepare. 2️⃣ None of the top 100 public blockchains has completed a full-stack post-quantum (PQ) upgrade covering **accounts, validators, data availability, bridges and proof systems, and ecosystem tools**. Around 30 have announced related plans; the other 70+ have made no such announcements. 🔥 The GoPlus Security Intelligence platform is now live. It tracks AI risks, quantum threats, and crypto theft operations to help you assess your exposure and stay ahead of risks. Now available to try ⬇️ https://deepscan.gopluslabs.io/security-intelligence",
+      "zh": "比特币会跌到零吗？我的其他加密资产还安全吗？❓\n作为项目团队，我们是否应该升级到抗量子密码技术❓\n作为用户，我应该转移我的资金吗？❓\n\n首先，请记住以下几点：\n\n1️⃣ #BTC 还没有被量子计算机破解，但它最多只有三年的准备时间。\n\n2️⃣ 在排名前 100 的公链中，没有一个完成了涵盖**账户、验证者、数据可用性、桥接和证明系统以及生态系统工具**的全栈后量子时代 (PQ) 升级。约有 30 个区块链宣布了相关计划；其余 70 多个区块链尚未发布此类公告。\n\n🔥 GoPlus 安全智能平台现已上线。它可追踪人工智能风险、量子威胁和加密货币盗窃活动，帮助您评估风险敞口并提前防范风险。立即体验 ⬇️\nhttps://deepscan.gopluslabs.io/security-intelligence"
+    },
     {
       "key": "kw:tg89573",
       "ca": "",
@@ -524,25 +543,6 @@
       "author_name": "Daily Mail US",
       "text": "At home with the Sussexes! Meghan teases fans with what could be first glimpse inside Cotswolds mansion as she pours red wine in front of fire for launch of As Ever Pinot Noir https://trib.al/E4C9vdI",
       "zh": "与苏塞克斯夫妇在家！梅根在科茨沃尔德豪宅的壁炉前倒红酒，为As Ever黑皮诺葡萄酒的发布造势，并疑似首次向粉丝展示了豪宅内部景象，引发热议。https://trib.al/E4C9vdI"
-    },
-    {
-      "key": "kw:2128581213711692053",
-      "ca": "",
-      "symbol": "Jarett Dunn \"Longshanks\" of Nova Scotia",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 torosol.fun",
-      "source_url": "https://x.com/i/status/2128581213711692053",
-      "time": "12-04 04:04",
-      "author": "STACCoverflow",
-      "author_name": "Jarett Dunn \"Longshanks\" of Nova Scotia",
-      "text": "nah @SBF_FTX just found ppl to give him monye to do them, lol. inter-CEX arbs were aplenty for anyone to do; the trick is convincing olddumbmoney to let u play w it. That's also categorically not what http://torosol.fun is: CEX arbs are not atomic by design and any centralized party can limit/slow down your deposits unilaterally and for no reason, whereas torosol can only ever go up sol for sol over time and anything launched on https://torosol.fun/create the launchpad can only ever go up and to the right vs whatever coin u paired it with you're very welcome maths.",
-      "zh": "哈哈，@SBF_FTX 只是找到了愿意给他钱让他做这些交易的人。CEX 之间的套利机会很多，任何人都可以做；关键是要说服老钱让你参与。\n这绝对不是 http://torosol.fun 的真正含义：\nCEX套利并非原子操作，任何中心化机构都可以单方面无理由限制/减缓您的存款速度。而Torosol的价格只能随着时间的推移以相同的Sol单位上涨，任何在https://torosol.fun/create 启动平台上推出的项目，其价格都只能相对于您配对的币种上涨。\n不客气\n数学。"
     },
     {
       "key": "kw:tg89152",
