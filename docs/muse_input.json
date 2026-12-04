@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 18:14:30",
+  "generated": "2026-12-04 18:19:23",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -564,5 +564,161 @@
       "zh": ""
     }
   ],
-  "_已有评分对照": {}
+  "_已有评分对照": {
+    "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "信息不足，来源不明"
+    },
+    "ca:6euimba4axulsgb8jdwhyqrd3uxqne9kua6fectkv9zk": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "项目信息不足，风险高"
+    },
+    "ca:0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880": {
+      "score": 45,
+      "verdict": "观察",
+      "comment": "新项目，市值小，单一开发者，需谨慎观察。"
+    },
+    "ca:0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "信息缺失，风险高"
+    },
+    "ca:kq7vlohayf8pmdby92uzmdnhyiod9khpj66hjgz9cbd": {
+      "score": 45,
+      "verdict": "观察",
+      "comment": "后量子概念，需关注热度退潮风险"
+    },
+    "kw:2128778861949403580": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "项目信息不足，风险高"
+    },
+    "kw:2128767748352176140": {
+      "score": 40,
+      "verdict": "观察",
+      "comment": "活动性质需谨慎，风险提示明显。"
+    },
+    "kw:2128761643819557353": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "项目描述模糊，缺乏详细信息"
+    },
+    "kw:2128746714605539397": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "匿名启动平台，风险高，无详细信息。"
+    },
+    "kw:2128730636332798009": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "缺乏具体项目信息，风险高"
+    },
+    "kw:2128679347921793312": {
+      "score": 55,
+      "verdict": "观察",
+      "comment": "技术新颖，但市场验证不足"
+    },
+    "kw:2128671954676658192": {
+      "score": 45,
+      "verdict": "观察",
+      "comment": "慈善项目，但信息不足，需观察后续发展。"
+    },
+    "kw:2128666052380729575": {
+      "score": 45,
+      "verdict": "观察",
+      "comment": "技术潜力大，但资金和团队稳定性存疑。"
+    },
+    "kw:2128621208803701002": {
+      "score": 45,
+      "verdict": "观察",
+      "comment": "新平台，风险高，需观察表现。"
+    },
+    "kw:tg89204": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "项目信息不足，风险高"
+    },
+    "kw:2128617819696746565": {
+      "score": 40,
+      "verdict": "观察",
+      "comment": "新项目，信息有限"
+    },
+    "kw:2128610639685824970": {
+      "score": 0,
+      "verdict": "不碰",
+      "comment": "与加密无关，无项目信息"
+    },
+    "kw:2128607991507108074": {
+      "score": 45,
+      "verdict": "观察",
+      "comment": "量子技术复杂，风险未充分评估。"
+    },
+    "kw:2128593258318332233": {
+      "score": 65,
+      "verdict": "值得跟踪",
+      "comment": "项目表现强劲，但需关注后续发展。"
+    },
+    "kw:2128593004743266428": {
+      "score": 65,
+      "verdict": "观察",
+      "comment": "量子安全设计，但需关注后续发展。"
+    },
+    "kw:2128582444748030055": {
+      "score": 40,
+      "verdict": "观察",
+      "comment": "新闻事件，无具体项目信息"
+    },
+    "kw:2128581213711692053": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "项目描述模糊，缺乏具体信息。"
+    },
+    "kw:2128573475954577850": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "测试网上线，未审计，来源未验证"
+    },
+    "kw:2128570474590576668": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "项目信息不足，风险高"
+    },
+    "kw:2128564344313221356": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "概念模糊，风险高"
+    },
+    "kw:tg89152": {
+      "score": 45,
+      "verdict": "观察",
+      "comment": "项目背景复杂，团队背景需核实。"
+    },
+    "kw:tg88706": {
+      "score": 45,
+      "verdict": "观察",
+      "comment": "项目处于回调期，但基本面尚可。"
+    },
+    "ca:0x23a3141de742a54a397a0cac3083bd2c8f437735": {
+      "score": 45,
+      "verdict": "观察",
+      "comment": "新项目，市值小，单一开发者，需谨慎观察。"
+    },
+    "ca:0x62da71e8e2bd84dc718bdf570f56e077fbb9c502": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "流动性低，无团队信息"
+    },
+    "kw:tg89467": {
+      "score": 45,
+      "verdict": "观察",
+      "comment": "公平铸造，但销毁机制和流动性注入存疑。"
+    },
+    "ca:gv4mksgnqxphwe7vtyqxrjysb29vzgjqbjavqj5uzgc8": {
+      "score": 40,
+      "verdict": "观察",
+      "comment": "新项目，信息不足"
+    }
+  }
 }
