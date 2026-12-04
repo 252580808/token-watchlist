@@ -27,34 +27,15 @@
       }
     }
   },
-  "generated": "2026-12-05 05:54:37",
+  "generated": "2026-12-05 05:59:33",
   "ca_list": [
-    {
-      "key": "ca:gqzcjf7cgnezjdkm7sqym4nvnpdffq8mppnk352smv2v",
-      "ca": "gqzcjf7cgnezjdkm7sqym4nvnpdffq8mppnk352smv2v",
-      "symbol": "qCAT",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/GQZcjf7CGnEZJdkM7SqyM4NvnpDFfQ8MPPnK352SmV2v",
-      "mcap": 30773.337,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-05 05:44",
-      "author": "",
-      "author_name": "",
-      "text": "Gg",
-      "zh": ""
-    },
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
       "ca": "7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
       "symbol": "TFEX",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7hFaGT6tHknPktJhe16SCUGMWzkiZ1Dm6wntfxKr3icP",
-      "mcap": 146321.78,
+      "mcap": 142911.37,
       "liq": null,
       "price": null,
       "holders": null,
