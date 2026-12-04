@@ -18025,11 +18025,33 @@
     },
     "kw:2128799725138608489": {
       "score": 40,
-      "verdict": "观察",
+      "verdict": "不碰",
       "tags": [
-        "观察"
+        "产品型"
       ],
-      "comment": "项目信息不足，需更多数据评估。"
+      "comment": "Sky 的人事新闻，无新玩法——不碰。",
+      "analysis": "标的：SKY 不是新币。\n老项目（三个月以上）：Sky 前身 MakerDAO，DAI 2017 年 12 月 18 日上线，2024 年更名 Sky。\n团队：实名创始人 Rune Christensen 12 月 3 日辞去 Sky Frontier Foundation 董事，转任顾问，未说明原因。\n隐藏点：其约 7700 万 USDS 借款曾致 stUSDS 资金池挤兑，Galaxy 牵头约 1.03 亿美元接盘才解套。\n\nMuse短评：Sky 的人事新闻，无新玩法——不碰。",
+      "date": "2026-12-04",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 5
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 20
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 15
+        }
+      ],
+      "key": "kw:2128799725138608489",
+      "unverified": "离任原因未核实（双方均未说明）",
+      "checks": "本轮评论检查（2026-12-04 约 19:52 CST）：正确性 jimena 链 AI-RUNG: gemini:gemini-3.5-flash-lite，通过；重复 qak 链 AI-RUNG: groq:openai/gpt-oss-120b，复查通过。定稿。"
     },
     "kw:2128795195995005339": {
       "score": 40,
@@ -18046,6 +18068,98 @@
         "结论:不碰"
       ],
       "comment": "信息不足，风险高"
+    },
+    "kw:tg89573": {
+      "analysis": "标的：无币可买——这是一条 Telegram 评论，不是项目，没有官网和合约。\n玩法：只对一个未点名的 AI claim 表态谨慎，暂无可参与的新模式。\n团队：发言人 smilemodee 只是 TG 用户名，无实名信息，身份未核实。\n隐藏点：TG 原帖页面无正文可读，AI claim 的主体无从核实；年龄段未明。\n\nMuse短评：一条连项目名都没提到的匿名留言，不碰。",
+      "comment": "一条连项目名都没提到的匿名留言，不碰。",
+      "date": "2026-12-04",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 5
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 0
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 0
+        }
+      ],
+      "key": "kw:tg89573",
+      "score": 5,
+      "tags": [
+        "产品型"
+      ],
+      "unverified": "官网真实性：无官网可核实；团队实名：发言人 smilemodee 只是 TG 用户名，无实名信息；年龄段：无项目、无上线日期可查；AI claim 主体与合约地址：原帖页面无正文，无法核实",
+      "verdict": "不碰",
+      "checks": "本轮评论检查（2026-12-04 约 19:52 CST）：正确性 jimena 链 AI-RUNG: gemini:gemini-3.5-flash-lite，通过；重复 qak 链 AI-RUNG: groq:openai/gpt-oss-120b，复查通过。定稿。"
+    },
+    "kw:2128814651357970477": {
+      "key": "kw:2128814651357970477",
+      "score": 69,
+      "verdict": "观察",
+      "tags": [
+        "产品型"
+      ],
+      "date": "2026-12-04",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 34
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 20
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 15
+        }
+      ],
+      "analysis": "Lean 4 形式化证明发射台：币的结合曲线规则写成定理，币页实时读链上数据对照定理；三天以内（GitHub 仓库建于 2026-12-01）。\n玩法源自 toly 本人帖子，他已关注作者；9 定理 0 sorry 属实，网站真实可用。\n证明只针对数学模型，不覆盖已部署的 pump.fun 程序；赏金金库未部署。\n标的：leanpad 本身不发币，只能等上面发出的币；README 另称 $LeanPad 官方币已上线但 CA 为空，未核实。\n隐藏点：证明代码改编自 lean-svm 仓库并已署名，模型与链上程序的落差作者自己写明了。\n\nMuse短评：toly 关注的新玩法是真的，但至今零币发出——观察，等首币落地。\n距70还差：有币经该平台发出并跑通链上核查，且官方币的合约地址有交代（补上或删去该行）。",
+      "comment": "toly 关注的新玩法是真的，但至今零币发出——观察，等首币落地。",
+      "unverified": "README 称 $LeanPad 官方币已在 pump.fun 上线，但 CA 为空，无法核实；推文称 toly 在 GitHub 上有互动，未核实；作者是否回关 toly 未核实（前 200 following 里没有 toly）",
+      "to70": "有币经该平台发出并跑通链上核查，且官方币的合约地址有交代（补上或删去该行）。",
+      "bear_case": "README 的 $LeanPad 官方币若无可查 CA 且官方迟迟不交代，触发：下一轮复评仍为空白 CA——产品诚信存疑，官网分下调。；首枚币迟迟发不出或发币后链上核查失灵，触发：两周内仍 0 币或核查报错——玩法分打回低档。；toly 的关注只是路过互动、无后续实质支持，触发：toly 再无公开互动且作者无新进展——团队背书失效。",
+      "checks": "本轮评论检查（2026-12-04 约 19:52 CST）：正确性 jimena 链 AI-RUNG: gemini:gemini-3.5-flash-lite，通过；重复 qak 链 AI-RUNG: groq:openai/gpt-oss-120b，复查通过。定稿。"
+    },
+    "kw:2128814495275364693": {
+      "key": "kw:2128814495275364693",
+      "score": 55,
+      "verdict": "不碰",
+      "tags": [
+        "产品型"
+      ],
+      "date": "2026-12-04",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 5
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 25
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 25
+        }
+      ],
+      "analysis": "标的：无币可买，Qwen4-Max 是阿里云 AI 模型宣传，无代币、无发币计划。\n玩法：多步骤智能体实时交付，从游戏创意生成可玩原型，模型本身是新旗舰，但与链上无关。\n团队：阿里云官方账号，大厂实名；官网 QwenCloud 页面已核实可用。\n隐藏点：半个月项目，2026 年 11 月 16 日正式发布，产品已上线。\n\nMuse短评：阿里云新旗舰是真的，但与币无关，不碰。",
+      "comment": "阿里云新旗舰是真的，但与币无关，不碰。",
+      "unverified": "发币计划：推文、官网 QwenCloud 页面及公开报道中均无代币或发币信号，记为无币（非未核实，是核实后确认无）。",
+      "checks": "本轮评论检查（2026-12-04 约 19:52 CST）：正确性 jimena 链 AI-RUNG: gemini:gemini-3.5-flash-lite，复查通过（日期补年份）；重复 qak 链 AI-RUNG: groq:openai/gpt-oss-120b，通过。定稿。"
     }
   }
 }
