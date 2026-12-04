@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 23:45:31",
+  "generated": "2026-12-04 23:50:34",
   "ca_list": [
     {
       "key": "ca:gwgkw2nggtxnhsymsndhhacsxnaxwrpogv4fs7gcgkem",
@@ -35,7 +35,7 @@
       "symbol": "KEM",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GWgkW2nggtxnhSyMSNdhHaCSXNAXwrPogv4fS7GcgKEM",
-      "mcap": 38136.0,
+      "mcap": 40327.031,
       "liq": null,
       "price": null,
       "holders": null,
@@ -45,7 +45,7 @@
       "time": "12-04 20:10",
       "author": "",
       "author_name": "",
-      "text": "后量子时代的好技术",
+      "text": "飞轮科技也如此 https://x.com/ml_kem_dbc/status/2128875396695216504?a=eiTZMVWb9NYj06U3vuY&s=46",
       "zh": ""
     },
     {
@@ -73,7 +73,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 60974.91,
+      "mcap": 108533.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -83,7 +83,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "Zcash的狗狗币已从其原生链桥接到SOL",
+      "text": "基本上就是ZEC（分叉）的狗狗币，尽管市场状况不佳仍在飙升",
       "zh": ""
     },
     {
