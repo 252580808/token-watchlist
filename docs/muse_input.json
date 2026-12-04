@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 14:14:36",
+  "generated": "2026-12-04 14:20:25",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -93,9 +93,9 @@
       "chain": "robinhood",
       "gmgn": "https://gmgn.ai/robinhood/token/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "mcap": 139889.6205,
-      "liq": 69951.5828,
+      "liq": 72589.6396,
       "price": 0.0001,
-      "holders": 844,
+      "holders": 857,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Dwen_Exchange/status/2128675137692336178",
@@ -145,6 +145,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:tg89467",
+      "ca": "",
+      "symbol": "富贵",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:公平铸造, 高:销毁 · 入口：X, 合约",
+      "source_url": "https://t.me/awenwenfeng666/115242",
+      "time": "",
+      "author": "富贵",
+      "author_name": "富贵",
+      "text": "Pi 公平铸造今晚 20:00 正式开启 仅限 Agent 钱包参与,单钱包上限 10 份。 每份起价 0.003 BNB,按合约档位自动计价。 无预留、无团队份额、无后门,全程链上公开可查。 铸造达到 10,000 份,系统自动注入流动性并开启交易。 极致通缩 交易税 50% 实时销毁,永不回流。 供应持续刚性收缩。 地推同步启动 线上+线下双线推进,目标直指万倍行情。 Pi,只属于真正行动的人。 铸造入口:http://mintagent.meme 官方 X:https://x.com/dogeojrw?s=11 官方 Telegram:https://t.me/PiTram —— 公平铸造 · 极致通缩 · 极致稀缺 —",
+      "zh": ""
+    },
     {
       "key": "kw:2128730636332798009",
       "ca": "",
