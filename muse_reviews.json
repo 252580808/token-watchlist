@@ -273,15 +273,15 @@
       "tags": [
         "结论:不碰"
       ],
-      "comment": "信息不足，无实质性内容"
+      "comment": "信息不足，无实质内容"
     },
     "ca:0x7633393bb53e6f7918ade85d0211a4cf1149665d": {
-      "score": 45,
-      "verdict": "观察",
+      "score": 40,
+      "verdict": "不碰",
       "tags": [
-        "观察"
+        "结论:不碰"
       ],
-      "comment": "新潜力币，需关注后续发展"
+      "comment": "信息不足，风险高"
     },
     "ca:fbv1pfkatqcqtma3f7gtgynyicnuaugcn8zmvogproof": {
       "score": 40,
@@ -305,7 +305,139 @@
       "tags": [
         "结论:不碰"
       ],
-      "comment": "信息不足，来源可疑"
+      "comment": "信息不足，来源不明"
+    },
+    "ca:fqftuudngyabxmsnf4eabxpfieprhzkrzycqvaub8c5m": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "信息不足，风险高"
+    },
+    "ca:c4dy8jstkh6mpqftszqpfnj7cwbrtfmqfsywbcfcpts6": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "信息缺失，风险高"
+    },
+    "ca:2cza996zn3kgdrdfjvfnm7wzsv212ggsp8m5ptsrtxfh": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "信息模糊，来源不可靠"
+    },
+    "ca:6btodjpi4bafpeccpkfxvsiwxltsh4pmljkugqsycvi3": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "信息缺失，来源不可靠"
+    },
+    "kw:2128689275441193313": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "项目信息模糊，风险高"
+    },
+    "kw:2128685730725810673": {
+      "score": 45,
+      "verdict": "观察",
+      "tags": [
+        "开源项目",
+        "AI理财助手"
+      ],
+      "comment": "开源项目，需关注社区活跃度和资金流向。"
+    },
+    "kw:2128670386057613687": {
+      "score": 40,
+      "verdict": "观察",
+      "tags": [
+        "项目信息不足",
+        "风险未知"
+      ],
+      "comment": "项目信息有限，需进一步跟踪。"
+    },
+    "kw:2128658107916300456": {
+      "score": 45,
+      "verdict": "观察",
+      "tags": [
+        "开源项目",
+        "隐私保护",
+        "社区活跃"
+      ],
+      "comment": "社区活跃，但缺乏市场数据支持。"
+    },
+    "kw:2128634429979722086": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "无路线图，信息不足"
+    },
+    "kw:2128601137607778722": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "项目缺乏详细信息，风险高"
+    },
+    "kw:2128600212159529347": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "项目信息不足，风险高"
+    },
+    "kw:2128562869591535997": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "项目信息模糊，风险高"
+    },
+    "kw:2128562409090756948": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "项目描述模糊，缺乏详细信息，风险高。"
+    },
+    "kw:2128559468317430081": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "项目信息不完整，风险高"
+    },
+    "kw:tg88829": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "信息模糊，风险高"
+    },
+    "ca:0x9c747113a7cfd9d2661edee78a026a05e562c0c5": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "流动性低，市值小，无价格信息"
     }
   }
 }
