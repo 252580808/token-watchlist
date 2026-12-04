@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 02:19:25",
+  "generated": "2026-12-05 02:24:34",
   "ca_list": [
     {
       "key": "ca:6tbgy7ejpus1hofbnzhffgyvbchhduy7xsk4krzmev1y",
@@ -54,7 +54,7 @@
       "symbol": "TENDIES",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
-      "mcap": 40710.35672992995,
+      "mcap": 31352.77001798784,
       "liq": null,
       "price": null,
       "holders": null,
@@ -64,7 +64,7 @@
       "time": "12-04 23:03",
       "author": "",
       "author_name": "",
-      "text": "比特币对冲",
+      "text": "Raydium 开发者表示他们可能有 Raydium 支持",
       "zh": ""
     },
     {
@@ -2142,9 +2142,9 @@
       "comment": "不碰：底没看到，等企稳再说。"
     },
     "kw:2127802074582945848": {
-      "score": 67,
+      "score": 69,
       "verdict": "观察",
-      "comment": "只看不买——发射台还没证明有人愿意来。"
+      "comment": "只看不买——终于有币毕业了，但发射台还没证明能持续出币。"
     },
     "kw:2127804219256410502": {
       "score": 39,
