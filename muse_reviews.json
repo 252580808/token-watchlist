@@ -248,6 +248,24 @@
         "结论:不碰"
       ],
       "comment": "流动性低，无团队信息"
+    },
+    "kw:tg89467": {
+      "score": 45,
+      "verdict": "观察",
+      "tags": [
+        "公平铸造",
+        "销毁机制",
+        "风险高"
+      ],
+      "comment": "公平铸造，但销毁机制和流动性注入存疑。"
+    },
+    "ca:gv4mksgnqxphwe7vtyqxrjysb29vzgjqbjavqj5uzgc8": {
+      "score": 40,
+      "verdict": "观察",
+      "tags": [
+        "观察"
+      ],
+      "comment": "新项目，信息不足"
     }
   }
 }
