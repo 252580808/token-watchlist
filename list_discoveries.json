@@ -1,21 +1,56 @@
 {
-  "generated_at": "2026-12-04T10:47:50.434884Z",
+  "generated_at": "2026-12-04T10:54:41.991432Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 1227,
-    "blocked": 295,
-    "no_entry": 874,
+    "posts_total": 1238,
+    "blocked": 296,
+    "no_entry": 883,
     "no_action": 27,
-    "events": 26,
+    "events": 27,
     "merged_posts": 5,
     "terms_failed": 0,
-    "today_events": 14,
+    "today_events": 15,
     "today_pushed": 15
   },
   "events": [
+    {
+      "event_id": "article:2128722330176385024",
+      "identity": "article:2128722330176385024",
+      "identity_type": "tweet_article",
+      "first_seen_at": "2026-12-04T09:58:17Z",
+      "last_seen_at": "2026-12-04T09:58:17Z",
+      "window_bucket": 83165,
+      "post_count": 1,
+      "representative_text": "AI 算力现在这么火，租个 GPU 据说还挺麻烦。 | | 不同型号、不同地区、不同机器，价格和性能都不一样。 | | 想买算力，先研究一堆参数；想把算力拿出来交易，又很难直接比较。 | | 算力这么重要的东西，应该做到像买卖普通商品一样简单。 | | @RaxFinance 给算力设计了一个统一单位：cT。 | | 所有机器使用同一个单位，每个 GPU 小时铸造的 cT 数量取决于 GPU 型号、所在地区和容量，每个 cT 背后都是真实的机器。 | | 不同 GPU 就像不同型号的汽车，性能不一样，不能光看它们都“车就直接比较。 | | RAX 是先把不同机器的算力换算成统一单位，再通过 R",
+      "keywords": "[]",
+      "tweet_url": "https://x.com/quschdnjs/status/2128790990119133620",
+      "author": "quschdnjs",
+      "author_name": "Michael 宝塔镇河妖🧙🏿‍♀️",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "3",
+      "ent_level": "B",
+      "reason": "未三者同现（缺：关键词）",
+      "kw_strong": "[\"铸造\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[\"X\"]",
+      "followers": 31262,
+      "blue_verified": true,
+      "listed_count": 106,
+      "reg_at": "Sat Feb 18 09:34:59 +0000 2012",
+      "views": "1237",
+      "samples": [
+        {
+          "text": "AI 算力现在这么火，租个 GPU 据说还挺麻烦。 | | 不同型号、不同地区、不同机器，价格和性能都不一样。 | | 想买算力，先研究一堆参数；想把算力拿出来交易，又很难直接比较。 | | 算力这么重要的东西，应该做到像买卖普通商品一样简单。 | | @RaxFinance 给算力设计了一个统一单位：cT。 | | 所有机器使用同一个单位，每个 GPU 小时铸造的 cT 数量取决于 GPU 型号",
+          "url": "https://x.com/quschdnjs/status/2128790990119133620",
+          "post_time": "2026-12-04T09:58:17+00:00"
+        }
+      ]
+    },
     {
       "event_id": "github:open-net-worth-ai/open-net-worth",
       "identity": "github:open-net-worth-ai/open-net-worth",
