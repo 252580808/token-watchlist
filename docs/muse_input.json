@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 06:54:35",
+  "generated": "2026-12-05 06:59:33",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -171,7 +171,7 @@
       "mcap": null,
       "liq": 53180.7325,
       "price": null,
-      "holders": 1162,
+      "holders": 1160,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/CC4238/status/2128964023605657917",
