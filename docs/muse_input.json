@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 02:59:21",
+  "generated": "2026-12-05 03:04:40",
   "ca_list": [
     {
       "key": "ca:vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme",
@@ -95,7 +95,7 @@
       "mcap": null,
       "liq": null,
       "price": null,
-      "holders": 135,
+      "holders": 148,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/kang1_wei/status/2128178162572165561",
@@ -111,7 +111,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 115516.79613439964,
+      "mcap": 86232.56301846232,
       "liq": null,
       "price": null,
       "holders": null,
@@ -121,7 +121,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "哎呀，J曲线来了",
+      "text": "如开发者所说，这以前从未做过。Zcash的狗狗币，这次时机恰到好处。这位开发者看起来很投入，愿意把这件事继续推进。耐心和信念。",
       "zh": ""
     },
     {
@@ -149,7 +149,7 @@
       "symbol": "OPCAT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-      "mcap": 264716.0,
+      "mcap": 194911.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -159,7 +159,7 @@
       "time": "12-04 19:32",
       "author": "",
       "author_name": "",
-      "text": "注意到那只将在比特币平台上拯救比特币的猫，一旦实施量子计划，比特币将再次显得极具吸引力",
+      "text": "这只猫将拯救比特币数百万 https://x.com/op_catsol/status/2128744944021995862?a=oyTpGwKlo7Kkv48jQPg&s=46",
       "zh": ""
     },
     {
@@ -3456,6 +3456,11 @@
       "score": 65,
       "verdict": "观察",
       "comment": "比特币分叉实验链，玩法真新、作者实名，先观察。"
+    },
+    "ca:vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "信息缺失，风险高"
     }
   }
 }
