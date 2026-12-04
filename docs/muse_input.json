@@ -27,8 +27,27 @@
       }
     }
   },
-  "generated": "2026-12-05 03:39:23",
+  "generated": "2026-12-05 03:44:39",
   "ca_list": [
+    {
+      "key": "ca:g8wbcmrskfxsdy5hsjz2ipyexjf382grsjjvsypetrrn",
+      "ca": "g8wbcmrskfxsdy5hsjz2ipyexjf382grsjjvsypetrrn",
+      "symbol": "Terrainia",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn",
+      "mcap": 37612.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-05 02:42",
+      "author": "",
+      "author_name": "",
+      "text": "刚刚买进，现在涨得厉害",
+      "zh": ""
+    },
     {
       "key": "ca:vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme",
       "ca": "vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme",
