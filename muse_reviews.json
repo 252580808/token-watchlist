@@ -18772,6 +18772,14 @@
         "结论:不碰"
       ],
       "comment": "非加密项目，无投资价值"
+    },
+    "ca:6tbgy7ejpus1hofbnzhffgyvbchhduy7xsk4krzmev1y": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "信息不足，来源不明"
     }
   }
 }
