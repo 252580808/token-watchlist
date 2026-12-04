@@ -16280,7 +16280,7 @@
       "unverified": "官网/社交链接未核实（Dexscreener 无官网与社交）；税：GMGN 显示 1.25%/1.25%，代币合约无转账费配置，两处对不上；QTC 报价币本身的流动性与价格未核实"
     },
     "ca:6btodjpi4bafpeccpkfxvsiwxltsh4pmljkugqsycvi3": {
-      "score": 59,
+      "score": 50,
       "verdict": "不碰",
       "tags": [
         "纯Meme",
@@ -16296,10 +16296,10 @@
         {
           "max": 50,
           "name": "软指标",
-          "score": 32
+          "score": 23
         }
       ],
-      "analysis": "Quantum Inu（QI），Inu Meme，三天以内，2026-12-03 19:39 建池。\n税：链上无转账费配置，买卖税 0%；增发/冻结权限已弃，LP 已锁 Raydium locker。\n庄家行为：未发现——无回购/销毁/分红执行，无集中建仓证据。\n问题：单一钱包持 46.9% 筹码、身份未核实；无官网，社媒只有 TG 群和一条 Elon 推文链接；主池以 ANTHROPIC 代币化股票计价，非常规 SOL 池。\n52→59：h1 +114% 异动确认，幅度公式 +20，纯 Meme 封顶 59。\n\nMuse短评：涨是涨了，命门一个没动——不碰。",
+      "analysis": "Quantum Inu（QI），Inu Meme，三天以内，2026-12-03 19:39 建池。\n税：链上无转账费配置，买卖税 0%；增发/冻结权限已弃，LP 已锁 Raydium locker。\n庄家行为：未发现——无回购/销毁/分红执行，无集中建仓证据。\n问题：单一钱包持 46.9% 筹码、身份未核实；无官网，社媒只有 TG 群和一条 Elon 推文链接；主池以 ANTHROPIC 代币化股票计价，非常规 SOL 池。\n59→50：纯 Meme 封顶 50（12-04 新规，取代 59）；h1 +114% 异动确认公式 +20 已算，封顶后 50。\n\nMuse短评：涨是涨了，命门一个没动——不碰。",
       "comment": "涨是涨了，命门一个没动——不碰。",
       "unverified": "46.9% 大钱包身份；净买入金额（只有买卖笔数，无金额分拆）；聪明钱包/老鼠仓/专家在场；团队实名；官网；税未在 GMGN 二次核对；LP 锁仓细节未在 GMGN 二次核实。",
       "key": "ca:6btodjpi4bafpeccpkfxvsiwxltsh4pmljkugqsycvi3"
