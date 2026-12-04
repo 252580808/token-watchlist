@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 21:49:33",
+  "generated": "2026-12-04 21:54:30",
   "ca_list": [
     {
       "key": "ca:gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray",
@@ -45,7 +45,7 @@
       "time": "12-04 21:32",
       "author": "",
       "author_name": "",
-      "text": "这不是捆绑的，哈哈。",
+      "text": "拥有自己链的启动平台，如果技术可行，那么将会有数百万用户加入",
       "zh": ""
     },
     {
@@ -3310,6 +3310,11 @@
       "score": 63,
       "verdict": "观察",
       "comment": "三天以内，观察——发射台是真的在跑，先看不买。"
+    },
+    "ca:gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "信息不足，风险高"
     }
   }
 }
