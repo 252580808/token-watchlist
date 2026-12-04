@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 21:29:41",
+  "generated": "2026-12-04 21:34:42",
   "ca_list": [
     {
       "key": "ca:0x7633393bb53e6f7918ade85d0211a4cf1149665d",
@@ -74,9 +74,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK",
       "mcap": 46566.356,
-      "liq": 15286.352,
+      "liq": 15543.267,
       "price": 0.0,
-      "holders": 325,
+      "holders": 326,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Dopamine100x/status/2128485851651047780",
