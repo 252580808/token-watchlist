@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 07:19:00",
+  "generated": "2026-12-05 07:24:20",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -202,25 +202,6 @@
     }
   ],
   "keyword_list": [
-    {
-      "key": "kw:2128985496164405357",
-      "ca": "",
-      "symbol": "realarmaansidhu",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:fair launch 高:first · 入口：官网 muse.ai",
-      "source_url": "https://x.com/realarmaansidhu/status/2128985496164405357",
-      "time": "12-05 06:51",
-      "author": "realarmaansidhu",
-      "author_name": "",
-      "text": "The launch post for the Muse agent arriving in Brazil, mostly Portuguese replies and local excitement, is a reminder that the agent rollout is now a geography story. | | The agent did not launch everywhere. It is being allocated. | | The sequencing is the interesting part. A consumer agent rolls out",
-      "zh": ""
-    },
     {
       "key": "kw:2128952169420280092",
       "ca": "",
@@ -3460,9 +3441,9 @@
       "comment": "信息缺失，来源不可靠"
     },
     "kw:2128985496164405357": {
-      "score": 40,
-      "verdict": "观察",
-      "comment": "项目信息不足，需进一步了解"
+      "score": 43,
+      "verdict": "不碰",
+      "comment": "标的：无币可买——纯 Web2 消费级助手，不碰。"
     }
   }
 }
