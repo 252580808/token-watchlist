@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 09:39:25",
+  "generated": "2026-12-04 09:44:22",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -93,9 +93,9 @@
       "chain": "robinhood",
       "gmgn": "https://gmgn.ai/robinhood/token/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "mcap": 139889.6205,
-      "liq": 55797.6019,
+      "liq": 55696.3259,
       "price": 0.0001,
-      "holders": 733,
+      "holders": 731,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Dwen_Exchange/status/2128653757638676903",
@@ -131,9 +131,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 20397.9378,
+      "liq": 19714.7132,
       "price": 0.0003,
-      "holders": 2250,
+      "holders": 2248,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -3255,6 +3255,16 @@
       "score": 37,
       "verdict": "不碰",
       "comment": "标的：团队停运退款，项目已死——不碰。"
+    },
+    "kw:2128658107916300456": {
+      "score": 46,
+      "verdict": "不碰",
+      "comment": "标的：没有币；老项目介绍帖，不是新玩法，不碰。"
+    },
+    "ca:0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "不碰：池子随时能抽——现在买等于裸奔。"
     }
   }
 }
