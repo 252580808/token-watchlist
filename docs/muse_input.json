@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 21:34:42",
+  "generated": "2026-12-04 21:41:35",
   "ca_list": [
     {
       "key": "ca:0x7633393bb53e6f7918ade85d0211a4cf1149665d",
@@ -36,7 +36,7 @@
       "chain": "bsc",
       "gmgn": "https://gmgn.ai/bsc/token/0x7633393bb53e6f7918ade85d0211a4cf1149665d",
       "mcap": 182864.76,
-      "liq": 43224.43,
+      "liq": 40723.48,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -3281,6 +3281,16 @@
       "score": 52,
       "verdict": "不碰",
       "comment": "三天以内，不碰——量子发射台扎堆，产品能看、币开局太弱，先等一枚经它发出来的币再说。"
+    },
+    "kw:tg89680": {
+      "score": 45,
+      "verdict": "观察",
+      "comment": "公平铸造，但无具体数据支持，需谨慎。"
+    },
+    "kw:2128834837889110061": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "项目信息不足，风险高"
     }
   }
 }
