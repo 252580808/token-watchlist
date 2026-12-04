@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 20:49:46",
+  "generated": "2026-12-04 20:54:30",
   "ca_list": [
     {
       "key": "ca:0x7633393bb53e6f7918ade85d0211a4cf1149665d",
@@ -145,6 +145,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128832036194374072",
+      "ca": "",
+      "symbol": "nostalgicgareth",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first 高:launchpad · 入口：官网 quantumpad.space",
+      "source_url": "https://x.com/i/status/2128832036194374072",
+      "time": "12-04 20:41",
+      "author": "Nostalgicgareth",
+      "author_name": "nostalgicgareth",
+      "text": "I finally made it boys, craziest quantum tech launchpad on solana. give your token a working origin. from hardware experiments and classical simulations to software releases and hybrid applications. quantumpad lets you launch a solana coin on pumpfun around a quantum computing project. publish the genesis record first, then launch from your own wallet. http://quantumpad.space",
+      "zh": "我终于成功了，伙计们，这是索拉纳上最疯狂的量子技术发射台。\n\n请为您的令牌指定一个有效的来源。\n从硬件实验和经典模拟到软件发布和混合应用程序。\n\nquantumpad 允许您在 PumpFun 上围绕量子计算项目发行 Solana 代币。\n\n首先发布创世记录，然后从你自己的钱包启动。\n\nhttp://quantumpad.space"
+    },
     {
       "key": "kw:2128829971573727639",
       "ca": "",
@@ -3252,6 +3271,11 @@
       "score": 5,
       "verdict": "不碰",
       "comment": "不碰：非加密新闻，不在看板范围内。"
+    },
+    "kw:2128829971573727639": {
+      "score": 70,
+      "verdict": "重点跟踪",
+      "comment": "重点跟踪：产品和团队都是真的，等销售细则出来再定值不值得抢。"
     }
   }
 }
