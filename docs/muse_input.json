@@ -27,27 +27,8 @@
       }
     }
   },
-  "generated": "2026-12-05 06:49:34",
+  "generated": "2026-12-05 06:54:35",
   "ca_list": [
-    {
-      "key": "ca:gqzcjf7cgnezjdkm7sqym4nvnpdffq8mppnk352smv2v",
-      "ca": "gqzcjf7cgnezjdkm7sqym4nvnpdffq8mppnk352smv2v",
-      "symbol": "qCAT",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/GQZcjf7CGnEZJdkM7SqyM4NvnpDFfQ8MPPnK352SmV2v",
-      "mcap": 34790.864,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-05 05:44",
-      "author": "",
-      "author_name": "",
-      "text": "作为之前的PQC市场投资者，我可以确认他们确实非常努力，Bunker Mode是真实的。只需持有qCAT篮子，就可以直接获得量子股票份额。",
-      "zh": ""
-    },
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
       "ca": "7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -188,9 +169,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 60728.8931,
+      "liq": 53180.7325,
       "price": null,
-      "holders": 1176,
+      "holders": 1162,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/CC4238/status/2128964023605657917",
