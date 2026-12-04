@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 02:34:33",
+  "generated": "2026-12-05 02:39:36",
   "ca_list": [
     {
       "key": "ca:6tbgy7ejpus1hofbnzhffgyvbchhduy7xsk4krzmev1y",
@@ -92,7 +92,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 59616.312751200756,
+      "mcap": 58801.528271834686,
       "liq": null,
       "price": null,
       "holders": null,
@@ -102,7 +102,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "J曲线流入",
+      "text": "狗币的想法以及将其应用于Zcash，拥有自己的可挖矿区块链隐私技术，似乎正在积极构建生态系统并形成一个社区",
       "zh": ""
     },
     {
@@ -169,7 +169,7 @@
       "chain": "bsc",
       "gmgn": "https://gmgn.ai/bsc/token/0x7633393bb53e6f7918ade85d0211a4cf1149665d",
       "mcap": 182864.76,
-      "liq": 22132.88,
+      "liq": 24580.52,
       "price": null,
       "holders": null,
       "dev_count": null,
