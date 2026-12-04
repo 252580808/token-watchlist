@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 03:49:36",
+  "generated": "2026-12-05 03:54:22",
   "ca_list": [
     {
       "key": "ca:vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme",
@@ -111,7 +111,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 73320.19008590323,
+      "mcap": 82787.40840353606,
       "liq": null,
       "price": null,
       "holders": null,
@@ -121,7 +121,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "你是不是在像阿佐一样交易？",
+      "text": "如果是真的，独立创建的没有启动平台可能会非常巨大",
       "zh": ""
     },
     {
