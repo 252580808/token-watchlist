@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 05:29:25",
+  "generated": "2026-12-05 05:34:25",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -73,17 +73,17 @@
       "symbol": "WAGIES",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BMX6L8s3TEEgEQzhHHByMJzYxpBLwbpio2mWzVzwRLQC",
-      "mcap": 42036.14699999996,
+      "mcap": 63786.0,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
-      "source": "喊单 @",
+      "source": "加仓 @",
       "source_url": "",
-      "time": "12-05 02:17",
+      "time": "12-05 02:37",
       "author": "",
       "author_name": "",
-      "text": "被支付来打包工作，代码化泵",
+      "text": "几乎就是Jobcoin，但你实际上会为打包工作得到报酬。我们想看到更多这样的例子！",
       "zh": ""
     },
     {
@@ -130,7 +130,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 47509.951995980955,
+      "mcap": 54970.66492786678,
       "liq": null,
       "price": null,
       "holders": null,
@@ -140,7 +140,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "为什么我的平均入场价一直在变？我之前是7.7万，现在变成了11万？",
+      "text": "我刚刚注意到这里有几个KOL的侧边钱包 👀",
       "zh": ""
     },
     {
