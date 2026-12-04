@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 08:59:21",
+  "generated": "2026-12-04 09:14:38",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -93,16 +93,35 @@
       "chain": "robinhood",
       "gmgn": "https://gmgn.ai/robinhood/token/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "mcap": 139889.6205,
-      "liq": 58699.7253,
+      "liq": 59902.2267,
       "price": 0.0001,
-      "holders": 734,
+      "holders": 748,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/bajieChina/status/2128616428047839653",
+      "source_url": "https://x.com/Dwen_Exchange/status/2128653757638676903",
       "time": "12-04 00:16",
-      "author": "bajieChina",
+      "author": "Dwen_Exchange",
       "author_name": "",
-      "text": "好的交易就是这么流畅，一天7倍 $mrv | | ca：0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880 x.com/bajieChina/status/2128616428047839653/photo/1",
+      "text": "RBH | | Minerva $MRV ，第 1 层后量子区块链，$MRV 目前在 Robinhood Chain 上运行，并计划迁移到 Minerva 的独立主网，概念很好，强庄，之前做了20M，ape a big bag, 🟢🔥 | | 👇👇👇👇👇👇👇👇👇 | CA: | 0xBCc08d83dEFafd003ec20dBAB1De2bf9E9E5E880 | | • 具有自己共识的独立Layer 1 | • 可开采的原生代币 | • 后量子交易签名 | • 智能合约执行 | • $MRV 作为原生天然气和采矿奖励资产 | • 70% 的基本交易费用被烧毁 | | 推特：t.co/DfVIwdcGak | | 网站：t.co/8QcRISEnFc | | 电报：t.co/XGErO6Ot8a | | 文档：t.co/RV7joQT2to | | 代币经济学：t.co/rVY3AETMDn‌‌",
+      "zh": ""
+    },
+    {
+      "key": "ca:0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263",
+      "ca": "0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263",
+      "symbol": "ANTS",
+      "chain": "base",
+      "gmgn": "https://gmgn.ai/base/token/0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263",
+      "mcap": 38317497.725522146,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · Exclusive",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "Exclusive",
+      "text": "",
       "zh": ""
     },
     {
@@ -112,9 +131,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 21776.63,
+      "liq": 21273.133,
       "price": 0.0003,
-      "holders": 2289,
+      "holders": 2275,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -3212,6 +3231,11 @@
       "score": 46,
       "verdict": "不碰",
       "comment": "不碰：币凉透了，进去就是站岗。"
+    },
+    "kw:2128642341565276187": {
+      "score": 37,
+      "verdict": "不碰",
+      "comment": "标的：团队停运退款，项目已死——不碰。"
     }
   }
 }
