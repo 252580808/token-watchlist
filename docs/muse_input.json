@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 11:19:35",
+  "generated": "2026-12-04 11:24:38",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -145,6 +145,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128689275441193313",
+      "ca": "",
+      "symbol": "Josh Cincinnati",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:mint · 入口：官网 bitbanter.com",
+      "source_url": "https://x.com/i/status/2128689275441193313",
+      "time": "12-04 11:14",
+      "author": "bitbanter",
+      "author_name": "Josh Cincinnati",
+      "text": "permalink: https://bitbanter.com/posts/2026-12-03/is-vagueposting-securities-fraud/ \"support\" bitbanter by minting a worthless tulip: https://bitbanter.com/mint/",
+      "zh": "永久链接：https://bitbanter.com/posts/2026-12-03/is-vagueposting-securities-fraud/\n通过铸造一枚毫无价值的郁金香来“支持”Bitbanter：https://bitbanter.com/mint/"
+    },
     {
       "key": "kw:2128685730725810673",
       "ca": "",
@@ -619,44 +638,6 @@
       "author_name": "Luke The Dev",
       "text": "Your launch post got likes. That does not tell you who could buy Lurka reads everyone who replied, reposted or quoted a post on X and tells you how many of those people could actually buy. Likes stay out of it, because likes are private. One line for your agent: Follow http://lurka.ai/skill.md to see who could buy from my last post on X.",
       "zh": "你的发布帖获得了点赞，但这并不能告诉你谁会购买。\n\nLurka 会读取所有在 X 上回复、转发或引用帖子的人，并告诉你其中有多少人可能真正购买。点赞数不计入其中，因为点赞数是私密的。\n\n给经纪人一句话：\n\n请访问 http://lurka.ai/skill.md 查看谁可以从我上一篇关于 X 的帖子中购买商品。"
-    },
-    {
-      "key": "kw:2128550435367817220",
-      "ca": "",
-      "symbol": "winny",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:onchain · 入口：官网 onchainwrapped.app",
-      "source_url": "https://x.com/i/status/2128550435367817220",
-      "time": "12-04 02:02",
-      "author": "winternet",
-      "author_name": "winny",
-      "text": "If you traded onchain this year, it was probably on @dopplerprotocol with $8.5b in volume, 14m tokens launched and 65m swaps ↓ Here's your Onchain Wrapped to see how down bad you are from trading this year https://onchainwrapped.app",
-      "zh": "如果你今年进行过链上交易，那很可能是在 @dopplerprotocol 上，该协议的交易量高达 85 亿美元，发行了 1400 万枚代币，并完成了 6500 万次兑换。\n\n这是你的 Onchain Wrapped，看看你今年的交易亏损有多严重。\n\nhttps://onchainwrapped.app"
-    },
-    {
-      "key": "kw:2128544607529279976",
-      "ca": "",
-      "symbol": "Onur Solmaz",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:open source 高:ai agent 高:ai agent · 入口：GitHub osolmaz/f-office",
-      "source_url": "https://x.com/i/status/2128544607529279976",
-      "time": "12-04 01:39",
-      "author": "onusoz",
-      "author_name": "Onur Solmaz",
-      "text": "Introducing *F-Office*, a drop-in replacement for *MICROSOFT WORD* for AI agents https://github.com/osolmaz/f-office Until now, AI agents could not edit a DOCX file with an open source tool, without risking messing up page layout (as well as humans) LibreOffice for example, very often…",
-      "zh": "隆重推出 *F-Office*，一款可直接替代 *MICROSOFT WORD* 的 AI 代理办公软件 https://github.com/osolmaz/f-office\n\n此前，人工智能代理无法使用开源工具编辑 DOCX 文件，否则可能会破坏页面布局（也会对人类造成影响）。\n\n例如，LibreOffice 经常会以不同的方式显示页面，并且在您更改任何内容时会打乱布局。\n\n想象一下，为了让智能体学会避免布局偏移，你不得不把专有的微软 Office 嵌入到你的 RL 环境的 Docker 镜像中💀\n\n今天情况有所改变。F-Office 的设计目标是在像素级精度上与 MS Word 呈现完全相同的页面效果，同时又极其轻巧（只有几兆字节，可以在浏览器中运行！）\n\n在我的数千份文档测试集中，它已经实现了对 DOCX 文件非常高的保真度渲染，其中绝大多数文档在相同字体下都能达到像素级完美。\n\nF-Office 是通过黑盒实现方式开发的，我的目标是在接下来的几周/几个月内实现 100% 的覆盖率，也就是说，完全复现 MS Word 的渲染行为。\n\n为了配合 F-Office，我开发了 Compatifont，这是一个用于创建开源替代字体的工具包，可以替换 Arial、Times New Roman、Calibri 等专有字体。这些字体基于已有的开源字体构建，其中许多字体出自才华横溢的 Steve Matteson 之手，例如 Arial 的 Arimo 字体。\n\n这些字体在视觉上已经与其对应的字体兼容，我只是调整了它们的宽度，这样当你用其开放的替代字体替换现有字体时，页面布局就不会有任何变化。\n\n最终成果是一个用 Rust 编写的文字处理器，它可以与字体一起嵌入到任何地方，完全没有版权风险。页面布局保证一致，而且 99% 的人无法区分字体，因此页面最终看起来几乎完全相同。\n\n试试这个（网页版 DOCX 查看器）：https://f-office.org/docs\nGitHub 代码库：https://github.com/osolmaz/f-office\n了解更多信息（网站有更多解释说明）：https://f-office.org\nCompatifont：https://compatifont.com\n\n注意：本项目仍在开发中。未来几周，我将全力重构引擎和界面。但就实际使用而言，它已经远胜其他同类产品。请访问 https://f-office.org/docs 进行试用，并与您的 MS Word 安装进行比较。\n\n此外，我目前只有供人类使用的查看器（而代理可以通过 CLI/MCP 服务器进行编辑）。一旦完成全面复制，我将专注于开发真正的编辑器用户界面。\n\n现在还处于早期阶段，你可能会遇到一些问题。欢迎随时在 GitHub 上提交 bug 报告/PR。"
     },
     {
       "key": "kw:tg89152",
@@ -3290,6 +3271,11 @@
       "score": 45,
       "verdict": "不碰",
       "comment": "三天以内，只看不买——先等发射台自证一枚币再说。"
+    },
+    "kw:2128685730725810673": {
+      "score": 37,
+      "verdict": "不碰",
+      "comment": "不碰：老项目复推，且没币可买。"
     }
   }
 }
