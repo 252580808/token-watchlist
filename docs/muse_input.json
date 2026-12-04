@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 00:34:32",
+  "generated": "2026-12-05 00:39:31",
   "ca_list": [
     {
       "key": "ca:gwgkw2nggtxnhsymsndhhacsxnaxwrpogv4fs7gcgkem",
@@ -36,7 +36,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GWgkW2nggtxnhSyMSNdhHaCSXNAXwrPogv4fS7GcgKEM",
       "mcap": 22009.91,
-      "liq": 22431.17,
+      "liq": 18499.25,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -73,7 +73,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 110273.125,
+      "mcap": 103504.205,
       "liq": null,
       "price": null,
       "holders": null,
@@ -83,7 +83,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "了解氛围，没有人被震出（市场）",
+      "text": "我们就不能直接发送给数十亿人吗？",
       "zh": ""
     },
     {
@@ -150,7 +150,7 @@
       "chain": "bsc",
       "gmgn": "https://gmgn.ai/bsc/token/0x7633393bb53e6f7918ade85d0211a4cf1149665d",
       "mcap": 182864.76,
-      "liq": 27936.91,
+      "liq": 28769.41,
       "price": null,
       "holders": null,
       "dev_count": null,
