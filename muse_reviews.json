@@ -17722,6 +17722,36 @@
         "官币买卖税（RugCheck 未给税率）"
       ],
       "verdict": "不碰"
+    },
+    "kw:2128685730725810673": {
+      "score": 37,
+      "verdict": "不碰",
+      "tags": [
+        "产品型",
+        "结论:不碰",
+        "老项目"
+      ],
+      "date": "2026-12-04",
+      "items": [
+        {
+          "name": "玩法",
+          "score": 8,
+          "max": 50
+        },
+        {
+          "name": "官网真实性",
+          "score": 22,
+          "max": 25
+        },
+        {
+          "name": "团队",
+          "score": 7,
+          "max": 25
+        }
+      ],
+      "analysis": "Open Net Worth：开源 AI 理财助手（GitHub open-net-worth-ai/open-net-worth），账本、预算、投资、持仓、下单都能操作，桌面版可下载、有在线 demo，仓库 836 stars、仍在每日发版。\n标的：没有币可买，也没有发币信号——README 全文无 crypto/Bitcoin 字样，纯 Web2 个人理财工具。\n玩法：AI 直接操作账本而不是只会聊天，比 Claude/ChatGPT 个人理财新半步；但项目 2026-10-15 已上线约 50 天，本条只是复推。\n团队：主开发 imbaggaarm（GitHub 化名），无实名信息。\n年龄段：一个月。\n\nMuse短评：不碰：老项目复推，且没币可买。",
+      "unverified": "团队实名、主开发真实身份未核实；发币计划未核实（README 无任何发币信号）。",
+      "comment": "不碰：老项目复推，且没币可买。"
     }
   }
 }
