@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 22:14:20",
+  "generated": "2026-12-04 22:19:31",
   "ca_list": [
     {
       "key": "ca:gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray",
@@ -45,7 +45,7 @@
       "time": "12-04 21:32",
       "author": "",
       "author_name": "",
-      "text": "伟大的技术。应该能让我们达到数百万用户",
+      "text": "技术不错，但仍然便宜",
       "zh": ""
     },
     {
@@ -93,9 +93,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK",
       "mcap": 46566.356,
-      "liq": 14869.9679,
+      "liq": 14058.8748,
       "price": 0.0,
-      "holders": 309,
+      "holders": 307,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Dopamine100x/status/2128485851651047780",
