@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 13:44:36",
+  "generated": "2026-12-04 13:49:33",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -57,7 +57,7 @@
       "mcap": null,
       "liq": null,
       "price": null,
-      "holders": 104,
+      "holders": 140,
       "dev_count": 0,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/nofamnocap/status/2128541491954102690",
