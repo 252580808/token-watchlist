@@ -19208,6 +19208,14 @@
         "聪明钱包/KOL 持仓标签（未走 GMGN 页面）",
         "GoPlus（接口两次返回 system error）"
       ]
+    },
+    "ca:gqzcjf7cgnezjdkm7sqym4nvnpdffq8mppnk352smv2v": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "信息缺失，来源不可靠"
     }
   }
 }
