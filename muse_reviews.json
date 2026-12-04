@@ -18192,6 +18192,36 @@
       "unverified": "免费试用实际可用性未核实（页面显示 Syncing，需注册）；新平台与 DeepScan 旧监控功能的实质差异未核实；GPS 是否用于结算本平台未核实；推文“三年窗口”说法未核实。",
       "verdict": "观察",
       "checks": "本轮评论检查（2026-12-04 约 19:55 CST）：正确性 jimena 链 AI-RUNG: gemini:gemini-3.5-flash-lite，通过；重复 qak 链 AI-RUNG: groq:qwen/qwen3.8-27b（首档 gpt-oss-120b 空回兜底），通过。协调员修正一处日期（Anthropic 论文为 11-30，删去 analysis 里的“12 月 1 日”），正确性 jimena 链 AI-RUNG: gemini:gemini-3.5-flash-lite 复查通过（“入口三天以内”一项系检查员误读：平台 12-04 当天宣布上线，来源事实有推文时间）。定稿。"
+    },
+    "kw:tg89599": {
+      "score": 13,
+      "verdict": "不碰",
+      "tags": [
+        "不碰",
+        "纯Meme"
+      ],
+      "date": "2026-12-04",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 5
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 5
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 3
+        }
+      ],
+      "analysis": "SmileMode（TG 帖，今日 12-04 19:55，三天以内）：发帖人只吐槽了一句“又一个 AI memecoin”。\n玩法：泛称而已，老套路，无新模式、无新资产发行。\n团队：发帖账号 SmileMode，无实名、无可验证记录。\n\nMuse短评：不碰——无官网、无合约、无玩法，只有一句吐槽，没东西可跟。",
+      "comment": "不碰——无官网、无合约、无玩法，只有一句吐槽，没东西可跟。",
+      "unverified": "官网链接与合约地址均未在帖内出现，未核实；发帖人身份未核实。",
+      "team_status": "checked_none"
     }
   }
 }
