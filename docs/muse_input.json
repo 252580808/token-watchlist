@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 14:49:38",
+  "generated": "2026-12-04 14:54:35",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -93,7 +93,7 @@
       "chain": "robinhood",
       "gmgn": "https://gmgn.ai/robinhood/token/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "mcap": 139889.6205,
-      "liq": 63317.6021,
+      "liq": 60473.2663,
       "price": 0.0001,
       "holders": 866,
       "dev_count": 1,
