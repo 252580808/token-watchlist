@@ -1,21 +1,56 @@
 {
-  "generated_at": "2026-12-04T22:33:10.584241Z",
+  "generated_at": "2026-12-04T22:42:15.635276Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 1816,
-    "blocked": 413,
-    "no_entry": 1323,
+    "posts_total": 1824,
+    "blocked": 415,
+    "no_entry": 1328,
     "no_action": 31,
-    "events": 41,
+    "events": 42,
     "merged_posts": 8,
     "terms_failed": 0,
-    "today_events": 4,
+    "today_events": 5,
     "today_pushed": 4
   },
   "events": [
+    {
+      "event_id": "article:2128162067652001799",
+      "identity": "article:2128162067652001799",
+      "identity_type": "tweet_article",
+      "first_seen_at": "2026-12-04T22:34:07Z",
+      "last_seen_at": "2026-12-04T22:34:07Z",
+      "window_bucket": 83167,
+      "post_count": 1,
+      "representative_text": "It’s galactic, which requires more resources of galaxy to launch it. x.com/i/article/2128162067652001799",
+      "keywords": "[]",
+      "tweet_url": "https://x.com/yq_acc/status/2128981200551489772",
+      "author": "yq_acc",
+      "author_name": "YQ",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "3",
+      "ent_level": "B",
+      "reason": "未三者同现（缺：关键词）",
+      "kw_strong": "[\"launch\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[\"X\"]",
+      "followers": 87931,
+      "blue_verified": true,
+      "listed_count": 534,
+      "reg_at": "Mon Mar 14 03:09:10 +0000 2011",
+      "views": "162",
+      "samples": [
+        {
+          "text": "It’s galactic, which requires more resources of galaxy to launch it. x.com/i/article/2128162067652001799",
+          "url": "https://x.com/yq_acc/status/2128981200551489772",
+          "post_time": "2026-12-04T22:34:07+00:00"
+        }
+      ]
+    },
     {
       "event_id": "domain:undeadordinals.fun",
       "identity": "domain:undeadordinals.fun",
