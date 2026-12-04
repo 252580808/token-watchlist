@@ -18680,12 +18680,29 @@
       "unverified": "净买入金额、Top10 持仓、DEV 持仓、聪明钱/KOL/老鼠仓/捆绑标签、LP 锁定与销毁（GMGN 页面未读：子代理无 live browser，文本抓取只返回通用介绍）；部署合约与 GitHub 源码是否一致未核实（Elysium 浏览器被 Vercel 安全检查拦截）；官网称已销毁 14,936,550 枚未链上核实；前身 $RIG 在 RH 链 70 天历史为项目方自述，未独立核实；团队实名。"
     },
     "ca:7zxujmkusj9yzbe8rqtwx7eua5x5aidqtm7aqh877lou": {
-      "score": 40,
+      "score": 50,
       "verdict": "不碰",
       "tags": [
+        "纯Meme",
         "结论:不碰"
       ],
-      "comment": "信息不足，风险高"
+      "comment": "不碰：只看不买，涨起来也没底。",
+      "analysis": "Wrapped ANON，Solana 上的 ANON 包装币，官网自称“Zcash 的狗狗币”，池子今日 21:18 创建，三天以内。\n好的：h1 +672%、1h 成交 $91.6K、5m 成交 $57.3K，量价齐升，Telegram 社群在。\n问题：无产品、无团队；税、增发权限、LP 锁定、Top 持仓均未核实，RugCheck 无报告；净买入金额未核实。\n庄家行为：未发现——无回购/分红执行、无集中建仓证据，早期买家与聪明钱标签未核实。\n40→50：异动确认，幅度公式 +20，纯 Meme 封顶 50。\n\nMuse短评：不碰：只看不买，涨起来也没底。",
+      "date": "2026-12-04",
+      "items": [
+        {
+          "max": 50,
+          "name": "硬指标",
+          "score": 25
+        },
+        {
+          "max": 50,
+          "name": "软指标",
+          "score": 25
+        }
+      ],
+      "unverified": "税、增发权限、LP 锁定与销毁、Top 持仓；净买入金额（Dexscreener 只给买卖笔数，不给金额分拆）；聪明钱/巨鲸/老鼠仓/捆绑标签；早期买家持仓；团队实名；官网是否公示本 CA。",
+      "checks": "本轮评论检查（2026-12-04 约23:42-23:46 CST）：正确性 jimena gemini-3.5-flash-lite 通过（数字更新 +297%→+672% 后复查亦通过）；重复检查 qak groq:openai/gpt-oss-120b 称“未发现/未核实”是过程词，已驳回：这两词是用户定式的结论标签（庄家行为二值结论“未发现”、未核实标注），草稿无叙述核查过程的动词，见 2026-12-03 PQC/ICE 驳回先例。"
     },
     "ca:gwgkw2nggtxnhsymsndhhacsxnaxwrpogv4fs7gcgkem": {
       "score": 60,
