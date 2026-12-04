@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 16:39:51",
+  "generated": "2026-12-04 16:47:25",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -93,9 +93,9 @@
       "chain": "robinhood",
       "gmgn": "https://gmgn.ai/robinhood/token/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "mcap": 139889.6205,
-      "liq": 57765.6715,
+      "liq": 57758.8824,
       "price": 0.0001,
-      "holders": 875,
+      "holders": 871,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Dwen_Exchange/status/2128675137692336178",
@@ -3197,6 +3197,11 @@
       "score": 33,
       "verdict": "不碰",
       "comment": "刚上线就没人交易，团队还是匿名的——不能买。"
+    },
+    "kw:2128767748352176140": {
+      "score": 53,
+      "verdict": "不碰",
+      "comment": "不碰：老所交易打卡活动，奖励只是小额返现。"
     }
   }
 }
