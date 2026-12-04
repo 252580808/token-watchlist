@@ -18905,20 +18905,63 @@
       "verdict": "不碰"
     },
     "ca:gurdk6ek4ctufeqwaw1dxkc2ldruw2vynmpz1w9ximgn": {
-      "score": 40,
+      "score": 43,
       "verdict": "不碰",
       "tags": [
-        "结论:不碰"
+        "产品型"
       ],
-      "comment": "信息缺失，来源不可靠"
+      "comment": "刚上线的 MMO 游戏币，税两处对不上、早期买家基本跑光，不碰。",
+      "date": "2026-12-05",
+      "items": [
+        {
+          "max": 50,
+          "name": "硬指标",
+          "score": 30
+        },
+        {
+          "max": 50,
+          "name": "软指标",
+          "score": 13
+        }
+      ],
+      "analysis": "Arcadia（ARC）幻想 MMO 游戏币，三天以内——代币 01:04 创建、池子 01:42 上线；官网即游戏本体，官方推特简介公示本 CA。\n好在合约无增发/黑名单、LP 100% 烧毁；1h 成交 $95K、24h 净买入 +$6K。\n问题在税两处对不上：链上无转账费，GMGN 显示买卖税均为 1.2%；早期买家前 25 名仅 4 人还在、其余持仓为 0；捆绑 22.8%、钓鱼 6.3%。\n庄家行为：未发现——无回购/销毁/分红执行，唯一 KOL 与唯一聪明钱钱包均已清仓，5m 净卖出 $505、跌 12.66%。\n团队只有工作室名、无实名真人；持有人 223。\n\nMuse短评：刚上线的 MMO 游戏币，税两处对不上、早期买家基本跑光，不碰。",
+      "unverified": [
+        "GoPlus 交叉核查（接口两次 system error，未返回数据）",
+        "官网公示 CA（官网 HTML 未见 CA；官方推特简介已公示 CA）",
+        "游戏实际用户与收入（上线仅约 1 小时）",
+        "持有人数：Dexscreener 显示 561，GMGN 页面 02:01 显示 223，两处不一致"
+      ]
     },
     "ca:7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5": {
-      "score": 40,
+      "score": 45,
       "verdict": "不碰",
       "tags": [
-        "结论:不碰"
+        "纯Meme"
       ],
-      "comment": "信息缺失，来源不可靠"
+      "comment": "纯梗币，内幕团伙的货还没出完，不碰。",
+      "date": "2026-12-05",
+      "items": [
+        {
+          "max": 50,
+          "name": "硬指标",
+          "score": 31
+        },
+        {
+          "max": 50,
+          "name": "软指标",
+          "score": 14
+        }
+      ],
+      "analysis": "TENDIES（Solana 梗币），三天以内——代币 12-04 22:57 创建、池子 23:09 上线，来源为匿名喊单“Genny tek gamba”。\n好在合约无增发/黑名单、LP 100% 烧毁；1h 成交 $103K、24h 净买入 +$11K，早期买家 22 个钱包里 10 个还在。\n问题在 6 个早期钱包被标“疑似内幕”（同批创建、同资金来源、同转账时间），合计约 12%；捆绑 21.3%、Bot 占 42.6%。\n庄家行为：未发现——无回购/销毁/分红执行，无聪明钱钱包；唯一 KOL（@theonomix）仅持 0.76%，5m 净买入仅 +$84、跌 42.82%。\n无官网、无社媒、无团队，自称发射台未核实；税两处对不上（RugCheck 链上无转账费，GMGN 显示买卖税均为 1.55%）。\n\nMuse短评：纯梗币，内幕团伙的货还没出完，不碰。",
+      "unverified": [
+        "官网（Dexscreener 无 info、无官网/社媒链接）",
+        "团队实名（无创始人信息）",
+        "项目方自称带可编程 LaunchLab 的发射台（GMGN 转帖 @Tendiestoday，无官网可查）",
+        "LP 状态：RugCheck 显示进 Raydium 锁仓（解锁时间未核实），GMGN 显示 Burnt 100%，两处口径不一致",
+        "持有人数：Dexscreener 显示 642，GMGN 页面显示约 231，两处不一致",
+        "净买入 5m/1h 金额为 GMGN 页面 02:04 快照，波动极快",
+        "GoPlus 交叉核查（接口两次 system error，未返回数据）"
+      ]
     },
     "kw:2128910838996033881": {
       "analysis": "比特币分叉链 qwencoin：CTV/CSFS/OP_CAT/APO 从区块 1 生效，债券是契约状态机，PQ 验证走新 tapscript opcode；仓库 2026-11-13 创建，一个月年龄段。\n玩法首创：PoW 是 LLM 权重算 SHA-256，债券+抗量子验证是真新东西；代码真实，164 次提交、12 月 4 日仍在更新。\n问题：无币可买——QWC 是自家链原生币，无交易所、无真实成交，README 自认无已结算交易；PQ opcode 只是软分叉提案，未落地。\n团队实名 Jarett Dunn，认证账号 4.2 万粉，单向关注 toly、rajgokal 等，互关未核实。\n\nMuse短评：比特币分叉实验链，玩法真新、作者实名，先观察。\n距70还差：QWC 出现独立可验的真实交易，或 PQ opcode 进入 inquisition 实测。",
