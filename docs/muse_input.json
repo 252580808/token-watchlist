@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 21:54:30",
+  "generated": "2026-12-04 21:59:45",
   "ca_list": [
     {
       "key": "ca:gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray",
@@ -45,7 +45,7 @@
       "time": "12-04 21:32",
       "author": "",
       "author_name": "",
-      "text": "拥有自己链的启动平台，如果技术可行，那么将会有数百万用户加入",
+      "text": "开发者不仅建立了启动平台，还建立了一条链，太他妈看涨了。",
       "zh": ""
     },
     {
@@ -145,6 +145,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128848099707847119",
+      "ca": "",
+      "symbol": "Bollish",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 explorer.solana.com",
+      "source_url": "https://x.com/i/status/2128848099707847119",
+      "time": "12-04 21:45",
+      "author": "Bollish",
+      "author_name": "Bollish",
+      "text": "Followed the SOL behind @MidTermDev post, and the funding checks out. The same wallet deposited 200 SOL into the lSOL stake pool, received 200 lSOL, then paired those tokens with another 200 SOL on @LeanClient AMM. Both transactions finalized. Staking deposit: https://explorer.solana.com/tx/2X8kNLsra1qBScxY3tNKxrEafty56PaXnxd2iZMWLhdFGzFvkFGAZ2HHW4RLZnHbLqCRKayd5w2xwchcsC6HiPak⁠ Liquidity deposit: https://explorer.solana.com/tx/55FxQCJuGQvrtUBAsMtp5F36CtXpUbYnZNfJkwVBP5LeopHKnpUKct9LJzPWxqEquSzxjNGykDFqcn8vBbMZQnvZ⁠ That’s 400 SOL deployed across staking and liquidity. The 200 lSOL comes from the first deposit, so counting it again would inflate the number. For anyone new to this, lSOL is basically a receipt for your share of the staking pool. Having a SOL/lSOL market gives people another way to get SOL back without waiting through the underlying unstaking process. The price they get depends on the pool. solana:B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
+      "zh": "我查看了 @MidTermDev 帖子背后的 SOL，资金情况属实。\n\n同一个钱包向 lSOL 质押池存入了 200 个 SOL，收到了 200 个 lSOL，然后将这些代币与 @LeanClient AMM 上的另外 200 个 SOL 进行了配对。两笔交易均已完成。\n\n质押存款：\n\nhttps://explorer.solana.com/tx/2X8kNLsra1qBScxY3tNKxrEafty56PaXnxd2iZMWLhdFGzFvkFGAZ2HHW4RLZnHbLqCRKayd5w2xwchcsC6HiPak\n\n流动性存款：\n\nhttps://explorer.solana.com/tx/55FxQCJuGQvrtUBAsMtp5F36CtXpUbYnZNfJkwVBP5LeopHKnpUKct9LJzPWxqEquSzxjNGykDFqcn8vBbMZQnvZ⁠\n\n这相当于在质押和流动性方面部署了 400 个 SOL。其中 200 个 SOL 来自首次存款，因此如果再次计算，总数会偏高。\n\n对于新手来说，lSOL 本质上是您在质押池中所占份额的凭证。SOL/lSOL 交易市场为用户提供了一种无需等待底层解除质押流程即可取回 SOL 的途径。他们获得的价格取决于质押池。\n\nsolana:B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111"
+    },
     {
       "key": "kw:tg89680",
       "ca": "",
@@ -600,25 +619,6 @@
       "author_name": "#TuckFrump",
       "text": "Watch live: Trump, first lady host National Christmas Tree lighting ceremony #TheHill https://twp.ai/9OdzEc",
       "zh": "直播：特朗普和第一夫人主持国家圣诞树点灯仪式 #TheHill https://twp.ai/9OdzEc"
-    },
-    {
-      "key": "kw:2128607991507108074",
-      "ca": "",
-      "symbol": "50cent",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 pqc.market",
-      "source_url": "https://x.com/i/status/2128607991507108074",
-      "time": "12-04 05:51",
-      "author": "fivezeroooo",
-      "author_name": "50cent",
-      "text": "I have created a quantum-generated coin using IBM Cloud Qiskit and post-quantum cryptography. (a long read, but please read.) everyone keeps calling these new coins \"quantum-proof.\" they aren't. and it's worth explaining why. there's been a lot of attention around post-quantum launchpads recently, especially http://pqc.market. http://pqc.market lets you launch tokens on pumpfun with post-quantum cryptographic signatures, but those signatures don't make the coins themselves quantum-proof. here's the problem: Solana wallets still rely on Ed25519 cryptography, which sufficiently powerful quantum computers could eventually break. that means even if a token has a quantum-resistant signature attached to it, someone with a powerful enough quantum computer could theoretically steal it from an ordinary wallet. instead of only signing a coin with post-quantum cryptography, what if the cryptographic keys themselves came from real quantum hardware? that's where IBM Cloud Qiskit comes in. using IBM's quantum processors, qubits can be placed into superposition using Hadamard gates and measured to generate random bits. those bits come from quantum measurements rather than relying entirely on a conventional computer's random number generator. the quantum-generated entropy can then be used to derive post-quantum cryptographic keys through two different algorithms: → SLH-DSA: hash-based signatures that rely on cryptographic hash functions rather than elliptic curves or lattices. → ML-DSA: lattice-based signatures that provide a separate mathematical foundation. but generating the keys is only one part of it. the entire process needs to be verifiable. → IBM Quantum job records and the measurement results used to generate the entropy. → a cryptographic commitment linking those results to the launch. → post-quantum public keys derived from the entropy. → valid signatures connecting those keys to the coin's identity. quantum hardware → quantum entropy → post-quantum keys → signatures → coin. there have been a ton of fake coins circulating since i posted my first video showcasing the Qiskit tech. the following files have been published for inspection: proof: https://ivory-efficient-cow-107.mypinata.cloud/ipfs/bafybeiapxcc526kbcyipxogfzyrenbc5ldlixshng65weoyjpqefc67hc4 signature: https://ivory-efficient-cow-107.mypinata.cloud/ipfs/bafkreia46j3ik52rhvtb5l6rfakirv4i4ph6anszeoqj5z7ylruonq5k24 the wallet address can also be compared against the token's on-chain dev address to verify its pq-attested. ca will be in the replies.",
-      "zh": "我利用 IBM Cloud Qiskit 和后量子密码技术创建了一种量子生成的硬币。\n\n（篇幅较长，但请务必阅读。）\n\n大家都称这些新硬币为“量子安全币”。\n\n并非如此。这值得解释一下原因。\n\n最近，后量子发射平台受到了很多关注，尤其是 http://pqc.market。\n\nhttp://pqc.market 允许您使用后量子加密签名在 pumpfun 上发行代币，但这些签名并不能使代币本身具有量子防护能力。\n\n问题在于：\n\nSolana 钱包仍然依赖于 Ed25519 加密技术，而功能足够强大的量子计算机最终可能会破解该技术。\n\n这意味着即使代币附有抗量子签名，拥有足够强大的量子计算机的人理论上也可以从普通钱包中窃取它。\n\n如果加密密钥本身来自真正的量子硬件，而不是仅仅使用后量子密码技术对硬币进行签名，那会怎么样呢？\n\n这时 IBM Cloud Qiskit 就派上用场了。\n\n利用 IBM 的量子处理器，可以使用 Hadamard 门将量子比特置于叠加态，并通过测量生成随机比特。\n\n这些比特来自量子测量，而不是完全依赖传统计算机的随机数生成器。\n\n然后，可以利用量子生成的熵，通过两种不同的算法导出后量子加密密钥：\n\n→ SLH-DSA：基于哈希的签名，它依赖于密码哈希函数而不是椭圆曲线或格。\n\n→ ML-DSA：基于格的签名，提供独立的数学基础。\n\n但生成密钥只是其中的一部分。\n\n整个过程需要是可验证的。\n\n→ IBM Quantum 作业记录和用于生成熵的测量结果。\n\n→ 将这些结果与发射联系起来的加密承诺。\n\n→ 由熵导出的后量子公钥。\n\n→ 将这些密钥与硬币的身份联系起来的有效签名。\n\n量子硬件 → 量子熵 → 后量子密钥 → 签名 → 硬币。\n\n自从我发布了第一个展示 Qiskit 技术的视频以来，市面上已经出现了大量的假币。\n\n以下文件已公布供查阅：\n\n证明：https://ivory-efficient-cow-107.mypinata.cloud/ipfs/bafybeiapxcc526kbcyipxogfzyrenbc5ldlixshng65weoyjpqefc67hc4\n\n签名：https://ivory-efficient-cow-107.mypinata.cloud/ipfs/bafkreia46j3ik52rhvtb5l6rfakirv4i4ph6anszeoqj5z7ylruonq5k24\n\n还可以将钱包地址与代币的链上开发地址进行比较，以验证其是否经过 PQ 认证。\n\nca 将在回复中。"
     },
     {
       "key": "kw:tg89152",
