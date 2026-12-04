@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 03:09:22",
+  "generated": "2026-12-05 03:14:39",
   "ca_list": [
     {
       "key": "ca:vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme",
@@ -111,7 +111,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 77489.3477375679,
+      "mcap": 61298.80926075076,
       "liq": null,
       "price": null,
       "holders": null,
@@ -121,7 +121,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "👀",
+      "text": "你应该看涨的原因 1. 开发者已经完成了一些大型项目，其中一个是4chan。他享有声誉，以大型项目而闻名 2. 开发者不持有任何代币",
       "zh": ""
     },
     {
@@ -3460,7 +3460,7 @@
     "ca:vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme": {
       "score": 40,
       "verdict": "不碰",
-      "comment": "信息缺失，风险高"
+      "comment": "MEMEHUB：匿名团队的发射台新币，成交量大但净买入近零、无人建仓，不碰。"
     }
   }
 }
