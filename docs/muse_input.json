@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 16:29:35",
+  "generated": "2026-12-04 16:34:23",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -93,7 +93,7 @@
       "chain": "robinhood",
       "gmgn": "https://gmgn.ai/robinhood/token/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "mcap": 139889.6205,
-      "liq": 59936.2875,
+      "liq": 57765.6715,
       "price": 0.0001,
       "holders": 875,
       "dev_count": 1,
@@ -3192,6 +3192,11 @@
       "score": 31,
       "verdict": "不碰",
       "comment": "不碰——旧入口重推，产品、团队、标的三样全无可买的理由。"
+    },
+    "ca:0x7633393bb53e6f7918ade85d0211a4cf1149665d": {
+      "score": 33,
+      "verdict": "不碰",
+      "comment": "刚上线就没人交易，团队还是匿名的——不能买。"
     }
   }
 }
