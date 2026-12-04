@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 16:34:23",
+  "generated": "2026-12-04 16:39:51",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -145,6 +145,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128767748352176140",
+      "ca": "",
+      "symbol": "Gate Trenches",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 gate.com",
+      "source_url": "https://x.com/i/status/2128767748352176140",
+      "time": "12-04 16:25",
+      "author": "GateTrenches",
+      "author_name": "Gate Trenches",
+      "text": "📅 Trenches 7-Day Check-in Sprint Phase 5 is live ⚡ Trade Base chain tokens, claim 3 rewards together, share 20,000 USDT 🎁 Returning users trade 100 USDT, claim 10 USDT 💰 Trade 400 USDT daily, claim 2 USDT 🔁 No streak required, claim every day you hit the target 📈 Trade 2,000 USDT in total to unlock GT airdrops worth up to 75 USDT ⏰ Ends Dec 11, 08:00 (UTC) 👉 Register first, then trade https://www.gate.com/campaigns/7314Trenches",
+      "zh": "📅 战壕7天签到冲刺第五阶段现已上线\n\n⚡交易 Base 链代币，同时领取 3 项奖励，共享 20,000 USDT\n🎁 老用户交易 100 USDT，即可领取 10 USDT 奖励\n💰 每日交易 400 USDT，即可领取 2 USDT\n🔁 无需连续获奖，每天达到目标即可领取奖励\n📈 累计交易 2,000 USDT 即可解锁价值高达 75 USDT 的 GT 空投\n⏰ 活动截止时间：12月11日 08:00 (UTC)\n\n👉 先注册，再进行交易\nhttps://www.gate.com/campaigns/7314Trenches"
+    },
     {
       "key": "kw:2128761643819557353",
       "ca": "",
@@ -543,25 +562,6 @@
       "author_name": "/B/ || Osmo",
       "text": "prompt introducing shared bundling I am building a product called easymoney. We don't need more launchpads in crypto, we definitely don't. What I had in mind was a game that is an entity, that buys a random http://pump.fun token assuming it stands by the requirements. one of the main requirements would be that the fees go towards the holders so, there's a machine, that scans the market for tokens. If the tokens have 0 buyers (0 holders, all tokens got sold) and it has fees allocated towards holders, we can put a buy of let's say 20% of the supply, and then holders of our coin can be a part of the bundle of that coin. kind of like shared riding in a city where people rent scooters and everyone share the same scooters, here we are doing shared bundling of coins, and the ones who are eligible to participate and become a part of that bundle are the ones who hold our coin. they have an option to buy into that bundle if they can prove holding of our coin. then, they need to burn some of our token in order to access that bundle and become a part of the bundle. now, let me be clear, that bundle is not a \"bundle\" in sense of multiple wallets sharing the same supply, it can be just 1 wallet holding that. let's decide that in the beginning, that bundle is going to be 10%. the 10% are available for people to buy into, using their $easymoney coins, if they want to claim 1% of that bundle, they can, if they burn some tokens to get access to it. now, those tokens that our system chooses to buy, they can't be compltely random, they need to make sense and we need an AI to pick which ones seem reasonable and might have a chance at running and turning into something real if we need to use a website for this please deploy on netlify and if we need a server and a database please use http://fly.io and the credentials that are associated with this account please make me a .env file so i can put my helius api key since its faster CqM9iHKXGtKH82pwLr8mqt1HGv73xcYdf8L7vWqrpump",
       "zh": "迅速的\n\n引入共享捆绑\n\n我正在开发一款名为easymoney的产品。\n我们不需要更多的加密货币孵化器，绝对不需要。\n我设想的是一款游戏，它本身就是一个实体，会随机购买一个 http://pump.fun 代币，前提是它符合相关要求。其中一个主要要求是，手续费必须归代币持有者所有。\n\n所以，有一台机器会扫描市场上的代币。如果代币的买家为0（持有者为0，所有代币都已售出），并且有费用分配给持有者，我们可以购买比如说20%的供应量，这样我们代币的持有者就可以成为这批代币的一部分。\n\n这有点像城市里的共享出行，人们租用共享滑板车，大家共用同一辆滑板车。在这里，我们做的是代币的共享打包，只有持有我们代币的人才有资格参与并成为打包的一部分。如果他们能够证明自己持有我们的代币，就可以选择购买打包权。然后，他们需要销毁一部分我们的代币才能获得打包权并成为打包的一部分。\n\n现在，我要澄清一下，这个“捆绑包”并不是多个钱包共享同一供应量的“捆绑包”，它可能只是一个钱包持有的。\n\n我们先决定，一开始这个礼包的份额是 10%。这 10% 的份额供人们使用他们的 $easymoney 代币购买。如果他们只想获得该礼包的 1%，他们可以通过销毁一些代币来获得访问权限。\n\n现在，我们系统选择购买的那些代币不能完全随机，它们必须有意义，我们需要一个人工智能来挑选哪些代币看起来合理，并且有可能运行并最终变成现实。\n\n如果需要使用网站，请部署在 Netlify 上；如果需要服务器和数据库，请使用 http://fly.io 以及与此帐户关联的凭据。\n\n请帮我创建一个 .env 文件，这样我就可以把我的 Helius API 密钥放进去，因为这样速度更快。\n\nCqM9iHKXGtKH82pwLr8mqt1HGv73xcYdf8L7vWqr泵"
-    },
-    {
-      "key": "kw:2128559468317430081",
-      "ca": "",
-      "symbol": "Ryan Wyatt",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:burn · 入口：官网 mintscan.io",
-      "source_url": "https://x.com/i/status/2128559468317430081",
-      "time": "12-04 02:38",
-      "author": "Fwiz",
-      "author_name": "Ryan Wyatt",
-      "text": "Wanna burn 50B $CRO out of the supply and remove the minting ability? Go vote on it now - https://www.mintscan.io/crypto-org/proposals/38",
-      "zh": "想从流通中的 500 亿美元 CRO 中销毁并取消其增发能力吗？\n\n现在就去投票吧 - https://www.mintscan.io/crypto-org/proposals/38"
     },
     {
       "key": "kw:tg89152",
