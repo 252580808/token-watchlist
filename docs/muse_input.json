@@ -27,8 +27,27 @@
       }
     }
   },
-  "generated": "2026-12-05 01:44:39",
+  "generated": "2026-12-05 01:49:41",
   "ca_list": [
+    {
+      "key": "ca:gurdk6ek4ctufeqwaw1dxkc2ldruw2vynmpz1w9ximgn",
+      "ca": "gurdk6ek4ctufeqwaw1dxkc2ldruw2vynmpz1w9ximgn",
+      "symbol": "ARC",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn",
+      "mcap": 33643.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-05 01:17",
+      "author": "",
+      "author_name": "",
+      "text": "Let’s see",
+      "zh": ""
+    },
     {
       "key": "ca:6tbgy7ejpus1hofbnzhffgyvbchhduy7xsk4krzmev1y",
       "ca": "6tbgy7ejpus1hofbnzhffgyvbchhduy7xsk4krzmev1y",
@@ -46,6 +65,25 @@
       "author": "",
       "author_name": "",
       "text": "每个人都在问什么是CA。这是由同一团队重新推出的牛市时期的经典梗。值得竞标。这是x账户 https://x.com/contractaddress?s=11&t=negJym6QqUYV8d",
+      "zh": ""
+    },
+    {
+      "key": "ca:7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5",
+      "ca": "7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5",
+      "symbol": "TENDIES",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+      "mcap": 52811.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-04 23:03",
+      "author": "",
+      "author_name": "",
+      "text": "Genny tek gamba",
       "zh": ""
     },
     {
@@ -73,7 +111,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 84310.26912189717,
+      "mcap": 80632.33299280868,
       "liq": null,
       "price": null,
       "holders": null,
@@ -83,7 +121,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "用一些信念来投资。",
+      "text": "有耐心",
       "zh": ""
     },
     {
