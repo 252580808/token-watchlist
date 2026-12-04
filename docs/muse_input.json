@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 09:44:22",
+  "generated": "2026-12-04 09:49:23",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -165,6 +165,25 @@
   ],
   "keyword_list": [
     {
+      "key": "kw:2128666052380729575",
+      "ca": "",
+      "symbol": "Polina",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:agent 高:agent 高:founder · 入口：官网 clankercloud.ai",
+      "source_url": "https://x.com/i/status/2128666052380729575",
+      "time": "12-04 09:41",
+      "author": "Polinkaii",
+      "author_name": "Polina",
+      "text": "Dev just gave me permission in dms. The moral of today is that people want to replace Cloudflare after what the founder did, what if we send a crypto AI version of cloudflare with a stacked dev. Told me ticker shall be Clanker. His X: https://x.com/tekbog Github: https://github.com/bgdnvk/clanker Website: https://clankercloud.ai/ Dev is online rn on X and actively looking for donations. Very well known dev in the github space and X. Followed by every gigachad and never made a coin or someone made a coin for him so this is the perfect opportunity to help him. What's ClankerCloud? clanker cloud is an agentic infrastructure control plane: a live, multi-agent workforce that observes real-time telemetry, plans changes, visualizes outcomes, and executes ops against your cloud from semantic goals — faster and safer than clicking consoles. TLDR: Clanker itslef it's a meme but this dude is a gigachad and built probably the most futuristic project on github and have 0 funds to evolve it. Live vs static: Terraform describes intent; clanker agents reason about what the system is doing now and how proposed changes will behave in production. Plan-as-visualization: agents produce interactive 2D/3D previews of post-change topology, traffic flows, and cost projections before any modification is applied — not just a text diff. Human + agent workflow: plans are shown, explained, and optionally gated by approval policies so humans sign off on the exact visual change they will get. Closed-loop ops: after deployment, agents monitor actual effects, reconcile drift, and surface divergences with the original visual plan. The dev loves memes and even made a website with clanker and memes: https://clankercloud.ai/clanker-comics Trailer: https://www.youtube.com/shorts/9GFRA-W3az0https://www.youtube.com/watch?v=kGzREATqqgI",
+      "zh": "开发者刚刚在私信里给了我权限。\n\n今天的寓意是，在创始人做出那些事之后，人们想要取代 Cloudflare。如果我们推出一个加密人工智能版本的 Cloudflare，并配备一个技术精湛的开发人员，会怎么样呢？有人告诉我，它的股票代码应该是 Clanker。\n\n他的 X：https://x.com/tekbog\nGithub：https://github.com/bgdnvk/clanker\n网站：https://clankercloud.ai/\n\n这位开发者目前在X平台上在线，正在积极寻求捐赠。他在GitHub和X平台上都非常有名，拥有众多大佬级粉丝，但他从未发行过代币，也没有人替他发行过代币，所以这是帮助他的绝佳机会。\n\nClankerCloud是什么？\n\nclanker cloud 是一个代理基础设施控制平面：一个实时、多代理的工作团队，可以观察实时遥测数据、规划变更、可视化结果，并根据语义目标对云执行操作——比点击控制台更快、更安全。\n\nTLDR：Clanker 本身就是一个梗，但这个人是个超级大佬，他在 GitHub 上构建了可能是最具未来感的项目，却没有任何资金来发展它。\n实时与静态：Terraform 描述意图；clanker 代理推理系统当前正在做什么以及拟议的更改在生产环境中将如何运行。\n以可视化方式进行规划：代理在应用任何修改之前，生成更改后拓扑结构、交通流和成本预测的交互式 2D/3D 预览，而不仅仅是文本差异。\n人机协作工作流程：展示、解释方案，并可选择性地通过审批策略进行限制，以便人们能够确认他们将获得的具体视觉变化。\n闭环操作：部署后，代理会监控实际效果，协调漂移，并调整表面与原始视觉计划的偏差。\n\n这位开发者热爱表情包，甚至还专门制作了一个包含 clanker 和表情包的网站：\nhttps://clankercloud.ai/clanker-comics\n\n拖车：\nhttps://www.youtube.com/shorts/9GFRA-W3az0https://www.youtube.com/watch?v=kGzREATqqgI"
+    },
+    {
       "key": "kw:2128658107916300456",
       "ca": "",
       "symbol": "Pei",
@@ -181,25 +200,6 @@
       "author": "XiaotiaoWang",
       "author_name": "Pei",
       "text": "每年交着越来越贵的 iCloud 和 Google Photos 会员费，手机相册一满就被弹窗催着升级容量——其实开源社区早就把终极平替做到极致了。 GitHub 上已经狂揽 12 万 Star 的开源相册 Immich，体验几乎 1:1 复刻谷歌相册，甚至把数据主权完全还给了你： 手机端后台无感自动备份全家照片和原画质视频，自带本地 AI 人脸识别、按地图足迹翻回忆、直接搜“去年海边穿白衣服的照片”秒出结果，多端深色界面质感比不少商业软件还顺眼。 家里随便拿台旧电脑、NAS 或迷你主机，冲着 Claude Code 或 Codex 说一句“帮我用 Docker Compose 部署 Immich”，十分钟就能拥有一套永久免费、不限容量的私有云相册。 项目地址：http://github.com/immich-app/immich",
-      "zh": ""
-    },
-    {
-      "key": "kw:2128642341565276187",
-      "ca": "",
-      "symbol": "melo₿oy｜甜瓜男孩🕊️",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:铸造 高:链上 · 入口：推特文章 2128512726410702848",
-      "source_url": "https://x.com/_mlnbro/status/2128642341565276187",
-      "time": "12-04 08:07",
-      "author": "_mlnbro",
-      "author_name": "melo₿oy｜甜瓜男孩🕊️",
-      "text": "Less than two months ago, $STANDARD was being sold as the onchain central bank of Robinhood Chain. | | If you didn't have your own charter, you weren't gonna make it. | | Today they just announced development is already coming to a close. x.com/i/article/2128512726410702848",
       "zh": ""
     },
     {
@@ -638,25 +638,6 @@
       "author_name": "IndiaToday",
       "text": "JSW Combat launched at Rs 40.99 lakh as brand's first SUV https://www.indiatoday.in/auto/cars/story/jsw-combat-launched-at-rs-4099-lakh-as-brands-first-suv-3053318-2026-12-03",
       "zh": "JSW Combat 上市，售价 40.99 万卢比，是该品牌首款 SUV。\n\nhttps://www.indiatoday.in/auto/cars/story/jsw-combat-launched-at-rs-4099-lakh-as-brands-first-suv-3053318-2026-12-03"
-    },
-    {
-      "key": "kw:2128536159001452607",
-      "ca": "",
-      "symbol": "Hasan Toor",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 talp.ai",
-      "source_url": "https://x.com/i/status/2128536159001452607",
-      "time": "12-04 01:05",
-      "author": "hasantoxr",
-      "author_name": "Hasan Toor",
-      "text": "Think about how most big decisions get made today A meeting. A gut feeling. Maybe a survey nobody fully trusts Then you launch and hope Talp flips that. Explore the possible outcomes first, see the reasoning behind each one, then decide And they publish the research behind it all through The Lab at http://talp.ai Decision making is about to look very different",
-      "zh": "想想如今大多数重大决策是如何做出的。\n\n一次会议。一种直觉。或许是一份没人完全信任的调查问卷。\n\n然后你发射，并寄希望于……\n\nTalp 的做法恰恰相反。它先探讨所有可能的结果，了解每种结果背后的原因，然后再做决定。\n\n他们通过其实验室网站 http://talp.ai 发布所有相关的研究成果。\n\n决策方式即将发生巨大变化"
     },
     {
       "key": "kw:tg88829",
