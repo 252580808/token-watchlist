@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 23:39:46",
+  "generated": "2026-12-04 23:45:31",
   "ca_list": [
     {
       "key": "ca:gwgkw2nggtxnhsymsndhhacsxnaxwrpogv4fs7gcgkem",
@@ -35,7 +35,7 @@
       "symbol": "KEM",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/GWgkW2nggtxnhSyMSNdhHaCSXNAXwrPogv4fS7GcgKEM",
-      "mcap": 49958.0,
+      "mcap": 38136.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -45,7 +45,7 @@
       "time": "12-04 20:10",
       "author": "",
       "author_name": "",
-      "text": "Watching",
+      "text": "后量子时代的好技术",
       "zh": ""
     },
     {
@@ -73,7 +73,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 39461.0,
+      "mcap": 60974.91,
       "liq": null,
       "price": null,
       "holders": null,
@@ -83,7 +83,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "我今天的最后一条呼吁，因为我正在一条救赎之路上，不想发垃圾信息，但想找到高质量的信息。你知道狗狗币是如何做到十亿美元的嘛？它是一个BTC的分叉，它是...",
+      "text": "Zcash的狗狗币已从其原生链桥接到SOL",
       "zh": ""
     },
     {
@@ -102,7 +102,7 @@
       "time": "12-04 21:32",
       "author": "",
       "author_name": "",
-      "text": "公平今天启动，明天量子抗性。AEQUOR",
+      "text": "现在我们可以超速运行它了吗？",
       "zh": ""
     },
     {
@@ -111,7 +111,7 @@
       "symbol": "OPCAT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-      "mcap": 148639.0,
+      "mcap": 125039.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -121,7 +121,7 @@
       "time": "12-04 19:32",
       "author": "",
       "author_name": "",
-      "text": "我看到这个愿景就像一枚刻在比特币上的硬币",
+      "text": "OG比特币传说及其在新发射台上的烙印。其中还有影子（Shadow）和DLN，他们一直推动比特币主题代币，这对7位数来说应该不错。",
       "zh": ""
     },
     {
@@ -3346,9 +3346,9 @@
       "comment": "三天以内｜矿机未买、收益未见的老项目翻新，不碰。"
     },
     "ca:7zxujmkusj9yzbe8rqtwx7eua5x5aidqtm7aqh877lou": {
-      "score": 40,
+      "score": 50,
       "verdict": "不碰",
-      "comment": "信息不足，风险高"
+      "comment": "不碰：只看不买，涨起来也没底。"
     },
     "ca:gwgkw2nggtxnhsymsndhhacsxnaxwrpogv4fs7gcgkem": {
       "score": 60,
