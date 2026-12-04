@@ -19098,6 +19098,15 @@
         "结论:不碰"
       ],
       "comment": "信息不足，来源不明"
+    },
+    "ca:2u43djrkvinnathu3ktqmwqspbi3w37usk6ysmpuhhyr": {
+      "score": 40,
+      "verdict": "观察",
+      "tags": [
+        "信息不足",
+        "风险高"
+      ],
+      "comment": "信息缺失，风险较高"
     }
   }
 }
