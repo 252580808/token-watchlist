@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 16:04:36",
+  "generated": "2026-12-04 16:09:40",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -93,9 +93,9 @@
       "chain": "robinhood",
       "gmgn": "https://gmgn.ai/robinhood/token/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "mcap": 139889.6205,
-      "liq": 64127.1284,
+      "liq": 61998.0574,
       "price": 0.0001,
-      "holders": 879,
+      "holders": 877,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Dwen_Exchange/status/2128675137692336178",
@@ -145,6 +145,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128761643819557353",
+      "ca": "",
+      "symbol": "nostalgicgareth",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 qpad.network",
+      "source_url": "https://x.com/i/status/2128761643819557353",
+      "time": "12-04 16:01",
+      "author": "Nostalgicgareth",
+      "author_name": "nostalgicgareth",
+      "text": "Quantum Experiment Here - INSANE tech. QPAD is live the quantum-sealed launchpad for Solana → launch on pumpfun or Meteora → already launched? paste your mint and seal it → every coin gets a post-quantum creator proof anyone can verify live 0% platform fee. you keep the creator fees. http://qpad.network",
+      "zh": "这里有一个量子实验——疯狂的技术。\n\nQPAD 已上线\n\n索拉纳的量子密封发射台\n\n→ 在 PumpFun 或 Meteora 上发布\n→ 已经上市了吗？贴上薄荷糖并密封。\n→ 每种加密货币都拥有后量子创造者证明，任何人都可以实时验证。\n\n平台费用为0%。您保留创作者收入。\n\nhttp://qpad.network"
+    },
     {
       "key": "kw:2128746714605539397",
       "ca": "",
