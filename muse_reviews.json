@@ -18447,6 +18447,14 @@
         "站内其余 13 个 NIO 对子的真实性（仅核对 SMOOVE/NIO 与 Dexscreener 相符）",
         "TheoVon 谈及 NIO 的原始出处（推文未附链接）"
       ]
+    },
+    "ca:gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "信息不足，风险高"
     }
   }
 }
