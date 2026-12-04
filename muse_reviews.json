@@ -19112,6 +19112,14 @@
         "风险高"
       ],
       "comment": "信息缺失，风险较高"
+    },
+    "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "信息不足，来源不明"
     }
   }
 }
