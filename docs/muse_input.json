@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 01:34:19",
+  "generated": "2026-12-05 01:39:24",
   "ca_list": [
     {
       "key": "ca:6tbgy7ejpus1hofbnzhffgyvbchhduy7xsk4krzmev1y",
@@ -73,7 +73,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 74221.735,
+      "mcap": 87309.1339954625,
       "liq": null,
       "price": null,
       "holders": null,
@@ -83,7 +83,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "你们真可怜 🤣 它很想跑。",
+      "text": "higher",
       "zh": ""
     },
     {
@@ -150,7 +150,7 @@
       "chain": "bsc",
       "gmgn": "https://gmgn.ai/bsc/token/0x7633393bb53e6f7918ade85d0211a4cf1149665d",
       "mcap": 182864.76,
-      "liq": 27086.46,
+      "liq": 23928.03,
       "price": null,
       "holders": null,
       "dev_count": null,
