@@ -27,8 +27,27 @@
       }
     }
   },
-  "generated": "2026-12-05 05:49:35",
+  "generated": "2026-12-05 05:54:37",
   "ca_list": [
+    {
+      "key": "ca:gqzcjf7cgnezjdkm7sqym4nvnpdffq8mppnk352smv2v",
+      "ca": "gqzcjf7cgnezjdkm7sqym4nvnpdffq8mppnk352smv2v",
+      "symbol": "qCAT",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/GQZcjf7CGnEZJdkM7SqyM4NvnpDFfQ8MPPnK352SmV2v",
+      "mcap": 30773.337,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-05 05:44",
+      "author": "",
+      "author_name": "",
+      "text": "Gg",
+      "zh": ""
+    },
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
       "ca": "7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -122,25 +141,6 @@
       "author": "kang1_wei",
       "author_name": "",
       "text": "0xdeebba359cfa371f181db9ac5d8ec1f4cafc922f | | 在RH高点470k的项目迁移到了Elysium",
-      "zh": ""
-    },
-    {
-      "key": "ca:7zxujmkusj9yzbe8rqtwx7eua5x5aidqtm7aqh877lou",
-      "ca": "7zxujmkusj9yzbe8rqtwx7eua5x5aidqtm7aqh877lou",
-      "symbol": "wANON",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 48886.6370733048,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-04 21:33",
-      "author": "",
-      "author_name": "",
-      "text": "刚看了这个视频，这个币简直太看涨了 https://x.com/bschizojew/status/2128856878344196436?a=yfPlD9TFI-bXKiIfrKY&s=46",
       "zh": ""
     },
     {
