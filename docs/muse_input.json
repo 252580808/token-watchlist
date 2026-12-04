@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 01:29:46",
+  "generated": "2026-12-05 01:34:19",
   "ca_list": [
     {
       "key": "ca:6tbgy7ejpus1hofbnzhffgyvbchhduy7xsk4krzmev1y",
@@ -130,7 +130,7 @@
       "symbol": "PROOF",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/FBV1PFkaTQCqTMA3F7GtgYNYicnuAuGCN8ZMVoGproof",
-      "mcap": 33503.54112114878,
+      "mcap": 35421.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -140,7 +140,7 @@
       "time": "12-04 22:52",
       "author": "",
       "author_name": "",
-      "text": "Jeets在这里就是证据",
+      "text": "我不会假装完全理解这究竟是什么，但我看涨。",
       "zh": ""
     },
     {
@@ -713,25 +713,6 @@
       "author": "TechMelonElonMusk",
       "author_name": "TechMelonElonMusk",
       "text": "🔄 转推 👤 Elon Musk @elonmusk · 239.3M 粉丝 🔄 转推了 America.gov @americagov · 11.2K 粉丝 💬 原推: Getting things done with your government is harder than it should be. You don't know where to start. You end up on a dozen different websites. And somehow, you always need to find a printer that you probably don’t have. http://America.gov was built to change that. It started with a simpler way to get answers directly from official government sources. Next week, the first of many government services will launch on http://America.gov. For the first time, you'll be able to go through the entire p... [⬇️ 原推过长已截断] 🕒 推文时间: 2026-12-04 06:38:38 🔗 查看原文",
-      "zh": ""
-    },
-    {
-      "key": "kw:tg89152",
-      "ca": "",
-      "symbol": "Anatoly",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:founder, 高:onchain · 入口：contract, CA",
-      "source_url": "https://t.me/mewudi669/492402",
-      "time": "",
-      "author": "Anatoly",
-      "author_name": "Anatoly",
-      "text": "PvP chess with onchain stakes. Both players commit, play live, and the contract settles the winner wtitman dev followed by alex svanevik ceo of nansen ai and followed by zefram founder of Foglight privacy dev previous 3.3m IQ token and all his posted ca bonded",
       "zh": ""
     }
   ],
