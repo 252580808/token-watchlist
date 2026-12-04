@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 23:19:54",
+  "generated": "2026-12-04 23:27:31",
   "ca_list": [
     {
       "key": "ca:0xdeebba359cfa371f181db9ac5d8ec1f4cafc922f",
@@ -83,7 +83,7 @@
       "time": "12-04 21:32",
       "author": "",
       "author_name": "",
-      "text": "这些水平上的神奇入场",
+      "text": "公平今天启动，明天量子抗性。AEQUOR",
       "zh": ""
     },
     {
@@ -92,7 +92,7 @@
       "symbol": "OPCAT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-      "mcap": 116006.0,
+      "mcap": 148639.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -102,7 +102,7 @@
       "time": "12-04 19:32",
       "author": "",
       "author_name": "",
-      "text": "真诚地说，DLN的论文很酷。如果这个走出了，就寻找入场机会。可能成为etchy的顶级猫。也关注@[ily](e77e7b24-34ee-4a1e-9966-3fa8c27f46e8) DYOR",
+      "text": "我看到这个愿景就像一枚刻在比特币上的硬币",
       "zh": ""
     },
     {
@@ -3312,9 +3312,9 @@
       "comment": "三天以内，观察——发射台是真的在跑，先看不买。"
     },
     "ca:gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray": {
-      "score": 60,
-      "verdict": "观察",
-      "comment": "只看不买——单节点匿名团队的链，先看它做出第一单再说。"
+      "score": 52,
+      "verdict": "不碰",
+      "comment": "不碰——现在买就是接上一轮的出货。"
     },
     "kw:2128848099707847119": {
       "score": 68,
@@ -3330,6 +3330,11 @@
       "score": 40,
       "verdict": "不碰",
       "comment": "信息不足，风险高"
+    },
+    "ca:gwgkw2nggtxnhsymsndhhacsxnaxwrpogv4fs7gcgkem": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "信息不足，来源不明"
     }
   }
 }
