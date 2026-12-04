@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:36:12.321010Z",
+  "generated_at": "2026-12-04T06:44:02.700657Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
@@ -7,10 +7,10 @@
   "stats": {
     "signals_total": 1390,
     "with_ca": 160,
-    "list_posts_total": 3693,
+    "list_posts_total": 3695,
     "unique_cas": 1472,
-    "dedup_merged_posts": 2221,
-    "passed": 8,
+    "dedup_merged_posts": 2223,
+    "passed": 7,
     "dropped_dev": 61,
     "dropped_old": 229,
     "dropped_no_time": 298,
@@ -19,15 +19,15 @@
     "pending_retry": 0,
     "verdict_cached": 801,
     "tags_refreshed": 20,
-    "dev_rechecked": 1,
+    "dev_rechecked": 0,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 2,
     "site_rechecked": 0,
     "site_recheck_blocked": 0,
     "site_blocked_live": 5,
-    "dead_blocked_live": 111,
+    "dead_blocked_live": 112,
     "pool_too_old_live": 7,
-    "v9_rechecked": 5,
+    "v9_rechecked": 3,
     "v9_ready": 0,
     "v9_not_ready": 7,
     "security_unknown": 0,
@@ -292,52 +292,6 @@
           "post_time": "2026-12-03T12:56:26Z",
           "text_clean": "#sol #bsc 链上热点叙事 12.3 | | 背景补刀：Solana 官宣目标 2027.3.31 主网资产后量子保护、年底抗量子共识，今天量子题材直接引爆链上叙事潮 | | 1、#q/acc｜$260K | 叙事：蹭 Solana 后量子官宣，量子+加密加速主义，社区探索 | CA：HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump | | 2、#PQC｜$430K | 后量子猫咪 meme！交易费回购一篮子代币化股票（AMZN/MSFT/GOOGL）返还持有者 | CA：kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD | | 3、#TERMINUS｜$150K | 阿西莫夫《基地》Terminus 行星叙事，人类知识库、超越火星的太空文明 | CA：6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR | | 4、#小蚂蚁｜$380K | 中文原生！蚁群协作，3% 交易税：80% LP 分红，20% 销毁 | CA：0x398e28cb1af85cf8f0af2735502c222a71267777 | | 5、#QI｜$1M | 后量子密码证明柴犬 Inu，本轮量子题材龙头体量选手 | CA：8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ | | 主线双杀： | ✅ 量子后量子（今天最大风口，踩中 Solana 官宣热点） | ✅ 科幻太空 + 中文社区新梗 | | 红警筛查清单（GMGN 必查）： | | - 合约权限、是否可 Mint | - Dev 持仓占比、是否锁仓 | - 流动性深浅、有没有池子跑路风险 | - 市值只是瞬时，热度退潮暴跌极快",
           "tweet_url": "https://x.com/sol_jingou/status/2128473435672043881"
-        }
-      ]
-    },
-    {
-      "ca": "0x41560d89c7dbf3acdcae24230b5248b0bc7b9789",
-      "chain": "robinhood",
-      "symbol": "FLASET",
-      "dev_count": 1,
-      "dev_blocked": false,
-      "dev_blocked_at": "",
-      "dev_check_at": "2026-12-03T19:24:09.322736Z",
-      "smart_degen_count": 60,
-      "renowned_count": 1,
-      "ready_to_push": true,
-      "net_buy_count": 50,
-      "net_buy_pass": true,
-      "net_buy_source": "web_free_holding",
-      "social_ok": true,
-      "v9_reasons": [],
-      "v9_check_at": "2026-12-02T23:14:29.353169Z",
-      "pair_created_at": "2026-12-02T17:00:05Z",
-      "freshness": "24h",
-      "first_seen_at": "2026-12-02T18:00:45Z",
-      "post_count": 3,
-      "unique_authors": 1,
-      "posts": [
-        {
-          "author": "AminTabaFuriju",
-          "author_name": "AminTabaFuriju",
-          "post_time": "2026-12-02T18:00:45Z",
-          "text_clean": "@Larpcheckbot @Flasetai 0x41560d89c7dbf3acdcae24230b5248b0bc7b9789 x.com/AminTabaFuriju/status/2128187630311649539/photo/1",
-          "tweet_url": "https://x.com/AminTabaFuriju/status/2128187630311649539"
-        },
-        {
-          "author": "AminTabaFuriju",
-          "author_name": "AminTabaFuriju",
-          "post_time": "2026-12-02T18:04:48Z",
-          "text_clean": "Holyshito | | 0x41560d89c7dbf3acdcae24230b5248b0bc7b9789 x.com/AminTabaFuriju/status/2128188651188507115/photo/1",
-          "tweet_url": "https://x.com/AminTabaFuriju/status/2128188651188507115"
-        },
-        {
-          "author": "AminTabaFuriju",
-          "author_name": "AminTabaFuriju",
-          "post_time": "2026-12-03T16:00:00Z",
-          "text_clean": "Rug moment? | | 0x41560d89c7dbf3acdcae24230b5248b0bc7b9789 x.com/AminTabaFuriju/status/2128519631371673773/photo/1",
-          "tweet_url": "https://x.com/AminTabaFuriju/status/2128519631371673773"
         }
       ]
     },
