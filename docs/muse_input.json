@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 00:14:43",
+  "generated": "2026-12-05 00:19:31",
   "ca_list": [
     {
       "key": "ca:gwgkw2nggtxnhsymsndhhacsxnaxwrpogv4fs7gcgkem",
@@ -73,7 +73,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 233628.0,
+      "mcap": 106794.76,
       "liq": null,
       "price": null,
       "holders": null,
@@ -83,7 +83,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "Zcash的Dodge很酷",
+      "text": "请耐心等待",
       "zh": ""
     },
     {
@@ -130,7 +130,7 @@
       "symbol": "PROOF",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/FBV1PFkaTQCqTMA3F7GtgYNYicnuAuGCN8ZMVoGproof",
-      "mcap": 59767.3706403057,
+      "mcap": 55164.74840238909,
       "liq": null,
       "price": null,
       "holders": null,
@@ -140,7 +140,7 @@
       "time": "12-04 22:52",
       "author": "",
       "author_name": "",
-      "text": "108个代理商，哇",
+      "text": "https://x.com/Proof_miner/status/2128884505503011136",
       "zh": ""
     },
     {
@@ -198,25 +198,6 @@
       "author": "Dopamine100x",
       "author_name": "",
       "text": "Aped this quantum proof pad , with current meta can be a runner and what the trenches needs right now | | 6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK",
-      "zh": ""
-    },
-    {
-      "key": "ca:0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
-      "ca": "0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
-      "symbol": "MRV",
-      "chain": "robinhood",
-      "gmgn": "https://gmgn.ai/robinhood/token/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
-      "mcap": 139889.6205,
-      "liq": 60107.0318,
-      "price": 0.0001,
-      "holders": 889,
-      "dev_count": 1,
-      "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/MaxelRowan/status/2128841326066290970",
-      "time": "12-04 00:16",
-      "author": "MaxelRowan",
-      "author_name": "",
-      "text": "Been checking out $MRV and Minerva, and this is actually an interesting project. | | They’re working on a Layer 1 blockchain built around Proof of Work and post-quantum security. | | What caught my attention is the use of ML-DSA-65 signatures instead of traditional ECDSA accounts. | | The idea is to build a network that takes future security challenges seriously while keeping the familiar EVM environment. | | Minerva mainnet has now launched, so it’ll be interesting to watch how the ecosystem develops from here. | | Definitely one I’ll be keeping an eye on. | | CA: 0xBCc08d83dEFafd003ec20dBAB1De2bf9E9E5E880 | | Chart: t.co/cbF0mniTtS | | Website: t.co/HZNGa3JOiD | | DYOR & NFA.",
       "zh": ""
     }
   ],
