@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 09:24:34",
+  "generated": "2026-12-04 09:29:36",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -93,9 +93,9 @@
       "chain": "robinhood",
       "gmgn": "https://gmgn.ai/robinhood/token/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "mcap": 139889.6205,
-      "liq": 59902.2267,
+      "liq": 55797.6019,
       "price": 0.0001,
-      "holders": 748,
+      "holders": 733,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Dwen_Exchange/status/2128653757638676903",
@@ -131,9 +131,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 21273.133,
+      "liq": 20397.9378,
       "price": 0.0003,
-      "holders": 2275,
+      "holders": 2250,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -164,6 +164,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128658107916300456",
+      "ca": "",
+      "symbol": "Pei",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:开源 · 入口：GitHub immich-app/immich",
+      "source_url": "https://x.com/i/status/2128658107916300456",
+      "time": "12-04 09:10",
+      "author": "XiaotiaoWang",
+      "author_name": "Pei",
+      "text": "每年交着越来越贵的 iCloud 和 Google Photos 会员费，手机相册一满就被弹窗催着升级容量——其实开源社区早就把终极平替做到极致了。 GitHub 上已经狂揽 12 万 Star 的开源相册 Immich，体验几乎 1:1 复刻谷歌相册，甚至把数据主权完全还给了你： 手机端后台无感自动备份全家照片和原画质视频，自带本地 AI 人脸识别、按地图足迹翻回忆、直接搜“去年海边穿白衣服的照片”秒出结果，多端深色界面质感比不少商业软件还顺眼。 家里随便拿台旧电脑、NAS 或迷你主机，冲着 Claude Code 或 Codex 说一句“帮我用 Docker Compose 部署 Immich”，十分钟就能拥有一套永久免费、不限容量的私有云相册。 项目地址：http://github.com/immich-app/immich",
+      "zh": ""
+    },
     {
       "key": "kw:2128642341565276187",
       "ca": "",
@@ -638,25 +657,6 @@
       "author_name": "Hasan Toor",
       "text": "Think about how most big decisions get made today A meeting. A gut feeling. Maybe a survey nobody fully trusts Then you launch and hope Talp flips that. Explore the possible outcomes first, see the reasoning behind each one, then decide And they publish the research behind it all through The Lab at http://talp.ai Decision making is about to look very different",
       "zh": "想想如今大多数重大决策是如何做出的。\n\n一次会议。一种直觉。或许是一份没人完全信任的调查问卷。\n\n然后你发射，并寄希望于……\n\nTalp 的做法恰恰相反。它先探讨所有可能的结果，了解每种结果背后的原因，然后再做决定。\n\n他们通过其实验室网站 http://talp.ai 发布所有相关的研究成果。\n\n决策方式即将发生巨大变化"
-    },
-    {
-      "key": "kw:2128535581512589567",
-      "ca": "",
-      "symbol": "Konstantin Lomashuk cyber/acc",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 lend.lido.fi",
-      "source_url": "https://x.com/i/status/2128535581512589567",
-      "time": "12-04 01:03",
-      "author": "Lomashuk",
-      "author_name": "Konstantin Lomashuk cyber/acc",
-      "text": "Security-first lending is live now at https://lend.lido.fi.",
-      "zh": "以安全为先的贷款服务现已在 https://lend.lido.fi 上线。"
     },
     {
       "key": "kw:tg88829",
