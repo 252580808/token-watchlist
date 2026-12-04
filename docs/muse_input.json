@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 04:49:22",
+  "generated": "2026-12-05 04:54:35",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -111,7 +111,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 73987.63504876799,
+      "mcap": 77346.52020029246,
       "liq": null,
       "price": null,
       "holders": null,
@@ -121,7 +121,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "10分钟内100k mc",
+      "text": "https://x.com/deltaxtc/status/2128952627257892958?a=I0aWQOdwe-u7pHSUHX0&s=46",
       "zh": ""
     },
     {
@@ -149,7 +149,7 @@
       "symbol": "OPCAT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-      "mcap": 297503.0,
+      "mcap": 401622.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -159,7 +159,7 @@
       "time": "12-04 19:32",
       "author": "",
       "author_name": "",
-      "text": "Let’s good",
+      "text": "那只拯救比特币的猫",
       "zh": ""
     },
     {
@@ -202,6 +202,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128952169420280092",
+      "ca": "",
+      "symbol": "Jham",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 livescience.com",
+      "source_url": "https://x.com/i/status/2128952169420280092",
+      "time": "12-05 04:38",
+      "author": "jambucke",
+      "author_name": "Jham",
+      "text": "This is good just deployed wrong First quantum animal is a tardigrade Literally Quantum Retard Deploying on PQC https://www.livescience.com/tardigrade-quantum-entangled-experiment",
+      "zh": "这东西本身不错，只是部署错了。\n\n第一种量子动物是缓步动物。\n\n简直就是量子迟钝\n\n在 PQC 上部署\nhttps://www.livescience.com/tardigrade-quantum-entangled-experiment\n\n"
+    },
     {
       "key": "kw:2128949540271321089",
       "ca": "",
