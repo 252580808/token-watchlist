@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-04T12:52:20.925492Z",
+  "generated_at": "2026-12-04T13:01:07.464544Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
   "stats_note": "signals_total/with_ca 来自主库 signals(只存命中规则的推文)；list_posts_total/unique_cas 来自独立新库(全量带CA推文)，两者口径不同。筛选层按 CA 去重：dedup_merged_posts 是被合并的重复帖子数，原始帖子全保留在 posts 供计票。verdict_cached=本轮照抄历史结论、零接口请求的 CA 数；pending_retry=网络/接口异常、下轮会继续查的 CA 数；tags_refreshed=本轮刷新了聪明钱/KOL 活数的入选币数；dev_rechecked=本轮复查了 dev 的入选币数；dev_recheck_blocked=本轮因 dev 涨过 3 新被屏蔽的币数；dev_blocked_live=当前处于屏蔽状态(dev_blocked=true)的币数。池龄与首筛结论记一次不复查，dev 会定期复查(涨过 3 就屏蔽)，入选币会一直保留到 7 天推文窗口把它滚出去",
   "stats": {
-    "signals_total": 1524,
-    "with_ca": 173,
-    "list_posts_total": 3677,
-    "unique_cas": 1473,
-    "dedup_merged_posts": 2204,
+    "signals_total": 1540,
+    "with_ca": 175,
+    "list_posts_total": 3703,
+    "unique_cas": 1479,
+    "dedup_merged_posts": 2224,
     "passed": 7,
     "dropped_dev": 64,
-    "dropped_old": 227,
+    "dropped_old": 228,
     "dropped_no_time": 318,
-    "dropped_dev_unknown": 64,
+    "dropped_dev_unknown": 65,
     "dropped_fake_site": 8,
     "pending_retry": 0,
-    "verdict_cached": 816,
+    "verdict_cached": 815,
     "tags_refreshed": 20,
-    "dev_rechecked": 4,
+    "dev_rechecked": 0,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 2,
-    "site_rechecked": 0,
+    "site_rechecked": 1,
     "site_recheck_blocked": 0,
     "site_blocked_live": 5,
     "dead_blocked_live": 105,
     "pool_too_old_live": 7,
-    "v9_rechecked": 4,
+    "v9_rechecked": 3,
     "v9_ready": 0,
     "v9_not_ready": 11,
     "security_unknown": 0,
     "dropped_detail": {
-      "old": 227,
-      "holders_low": 41,
       "dev_blacklist": 11,
+      "old": 228,
       "dev_over": 64,
-      "l2_suffix": 657,
+      "l2_suffix": 660,
       "no_pool": 312,
-      "mcap_liq_high": 8,
+      "holders_low": 40,
+      "mcap_liq_high": 10,
       "fake_website:solana.com": 1,
       "no_created_at": 6,
       "liq_mcap_high": 3,
@@ -48,7 +48,7 @@
     },
     "today_new": 12,
     "today_pushed": 6,
-    "v9_ready_dropped": 1
+    "v9_new_protected": 1
   },
   "items": [
     {
@@ -209,7 +209,7 @@
       "pair_created_at": "2026-12-03T06:27:07Z",
       "freshness": "24h",
       "first_seen_at": "2026-12-03T11:48:27Z",
-      "post_count": 7,
+      "post_count": 8,
       "unique_authors": 3,
       "posts": [
         {
@@ -260,6 +260,13 @@
           "post_time": "2026-12-04T09:54:52Z",
           "text_clean": "robinhood:0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880 printed 5X to my community | | and most are still sleeping on it | | quantum will always be a relevant topic, but unfortunately most ppl don't realize how huge it is | | when it happens, everyone will rush to protect their assets from quantum hacks | | robinhood:0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880 is building a solution to this problem: | | - post quantum account security using ML DSA | - its own Proof of Work L1 | - permissionless mining | - EVM compatibility, allowing existing Ethereum apps to run on Minerva | | having an entire L1 built with quantum security in mind from day one is a pretty big deal imo | | 0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
           "tweet_url": "https://x.com/rutradebtc/status/2128790128152006989"
+        },
+        {
+          "author": "Dwen_Exchange",
+          "author_name": "Dwen_Exchange",
+          "post_time": "2026-12-04T12:55:37Z",
+          "text_clean": "【meme晚热点】 | | 1️⃣ #QI（Quantum Inu）：续昨日官方后量子（PQC）迁移声明，以及市场对量子计算的恐慌。今日主盘是 ETH 新开盘（市值约785万）；SOL 此前已有同名盘（市值约139万），另有同名新仿盘（市值约7万），BSC 还有跟风盘 #七（市值约1万），都不是同一合约。 | ETH #QI（市值约785万） | `0xfa8632fa6ceb936f327daf77bc12b9aaf08ce1b4` | SOL #QI（市值约139万） | `8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ` | SOL 同名新仿盘（市值约7万） | `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3` | BSC #七（市值约1万） | `0x63d0d276cfa1f7a4c8a432a2913e53122c1a7777` | | 2️⃣ #QI（Quantum Intelligence）：同名但不同项目，今日 ETH（市值约191万）、SOL（市值约183万）都有盘，不要和上面的 Quantum Inu 搞混。 | ETH #QI（市值约191万） | `0x5a2bedda220075f35e7b0080c25c69172a58b077` | SOL #QI（市值约183万） | `9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump` | | 3️⃣ #PQC、#OPCAT、#MRV：同属后量子叙事，但不是同一批币，均非官方发行。 | SOL #PQC（t.co/YsEQPiS45F，市值约38万） | `7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh` | SOL #PQC（Post-Quantum Cat，昨日新开，市值约3万） | `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD` | SOL #OPCAT（今日新盘，市值约16万）：取自比特币操作码 OP_CAT，社区账号 @opcodecat 自称“救比特币于量子的猫”，与 10 月同名旧盘不是同一合约 | `9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh` | SOL 同名旧盘 | `BHtb53TLXzYcYgXkSmuyqFwegfejXYg2KXzALFCCT7nb` | Robinhood #MRV（Minerva，市值约72万）：项目账号 @minervaquantum 自称做后量子密码与 PoW 公链，需自行核实 | `0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880` | | 4️⃣ #NIO：续此前的 “It's Over” 行情梗。SOL 为原盘（市值约102万）；今日 ETH 出现同名新盘（市值约630万），不是同一合约。 | ETH #NIO（市值约630万） | `0x55ef2fb044bd6cd3778091e92c0a03b46e7cd5bf` | SOL #NIO（市值约102万） | `7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump` | | 5️⃣ #Jesus（So Did Jesus，市值约50万）：来自近日走红的网络梗——有人嘲“你只有12个粉丝”，对方回 “so did Jesus”。代币不是宗教或任何官方发行。 | `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump` | | 6️⃣ 续此前 | SOL #CLAUDIA（市值约935万）：与 @anabology 的 AI 角色 Claudia 相关 | `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM` | ETH #WOJACK（市值约2431万）：经典 Wojak 盘 | `0x1d71ffe68520ea660bf7ef453d02345dffd9775a` | #JOB（市值约534万）：“dog wif hat” 的上班狗二创 | `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump` | #mihao（市值约345万） | `4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump` | BSC #哈基米（市值约1263万） | `0x82ec31d69b3c289e541b50e30681fd1acad24444` | #奶蛙（市值约325万） | `0xa184d5ad47c9e756117c6590371bee0d0d477777` | #鲸来（市值约508万） | `0xc8b1a55cb8ae9df203605b00529c9685f3be7777` | #小蚂蚁（市值约39万） | `0x398e28cb1af85cf8f0af2735502c222a71267777` | Robinhood #PONS（市值约1.04亿） | `0x39dbed3a2bd333467115de45665cc57f813c4571` | #CASHCAT（市值约4935万） | `0x020bfc650a365f8bb26819deaabf3e21291018b4` | | 只作观察，不构成买卖建议。仿盘多，名称相近也不要当同一币。以上代币均非 Anthropic、相关科技公司、NIST、比特币官方或宗教机构发行。",
+          "tweet_url": "https://x.com/Dwen_Exchange/status/2128835614967738446"
         }
       ]
     },
@@ -283,7 +290,7 @@
       "pair_created_at": "2026-12-03T03:42:05Z",
       "freshness": "24h",
       "first_seen_at": "2026-12-03T08:26:52Z",
-      "post_count": 8,
+      "post_count": 9,
       "unique_authors": 7,
       "posts": [
         {
@@ -341,6 +348,13 @@
           "post_time": "2026-12-03T12:56:26Z",
           "text_clean": "#sol #bsc 链上热点叙事 12.3 | | 背景补刀：Solana 官宣目标 2027.3.31 主网资产后量子保护、年底抗量子共识，今天量子题材直接引爆链上叙事潮 | | 1、#q/acc｜$260K | 叙事：蹭 Solana 后量子官宣，量子+加密加速主义，社区探索 | CA：HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump | | 2、#PQC｜$430K | 后量子猫咪 meme！交易费回购一篮子代币化股票（AMZN/MSFT/GOOGL）返还持有者 | CA：kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD | | 3、#TERMINUS｜$150K | 阿西莫夫《基地》Terminus 行星叙事，人类知识库、超越火星的太空文明 | CA：6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR | | 4、#小蚂蚁｜$380K | 中文原生！蚁群协作，3% 交易税：80% LP 分红，20% 销毁 | CA：0x398e28cb1af85cf8f0af2735502c222a71267777 | | 5、#QI｜$1M | 后量子密码证明柴犬 Inu，本轮量子题材龙头体量选手 | CA：8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ | | 主线双杀： | ✅ 量子后量子（今天最大风口，踩中 Solana 官宣热点） | ✅ 科幻太空 + 中文社区新梗 | | 红警筛查清单（GMGN 必查）： | | - 合约权限、是否可 Mint | - Dev 持仓占比、是否锁仓 | - 流动性深浅、有没有池子跑路风险 | - 市值只是瞬时，热度退潮暴跌极快",
           "tweet_url": "https://x.com/sol_jingou/status/2128473435672043881"
+        },
+        {
+          "author": "Dwen_Exchange",
+          "author_name": "Dwen_Exchange",
+          "post_time": "2026-12-04T12:55:37Z",
+          "text_clean": "【meme晚热点】 | | 1️⃣ #QI（Quantum Inu）：续昨日官方后量子（PQC）迁移声明，以及市场对量子计算的恐慌。今日主盘是 ETH 新开盘（市值约785万）；SOL 此前已有同名盘（市值约139万），另有同名新仿盘（市值约7万），BSC 还有跟风盘 #七（市值约1万），都不是同一合约。 | ETH #QI（市值约785万） | `0xfa8632fa6ceb936f327daf77bc12b9aaf08ce1b4` | SOL #QI（市值约139万） | `8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ` | SOL 同名新仿盘（市值约7万） | `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3` | BSC #七（市值约1万） | `0x63d0d276cfa1f7a4c8a432a2913e53122c1a7777` | | 2️⃣ #QI（Quantum Intelligence）：同名但不同项目，今日 ETH（市值约191万）、SOL（市值约183万）都有盘，不要和上面的 Quantum Inu 搞混。 | ETH #QI（市值约191万） | `0x5a2bedda220075f35e7b0080c25c69172a58b077` | SOL #QI（市值约183万） | `9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump` | | 3️⃣ #PQC、#OPCAT、#MRV：同属后量子叙事，但不是同一批币，均非官方发行。 | SOL #PQC（t.co/YsEQPiS45F，市值约38万） | `7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh` | SOL #PQC（Post-Quantum Cat，昨日新开，市值约3万） | `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD` | SOL #OPCAT（今日新盘，市值约16万）：取自比特币操作码 OP_CAT，社区账号 @opcodecat 自称“救比特币于量子的猫”，与 10 月同名旧盘不是同一合约 | `9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh` | SOL 同名旧盘 | `BHtb53TLXzYcYgXkSmuyqFwegfejXYg2KXzALFCCT7nb` | Robinhood #MRV（Minerva，市值约72万）：项目账号 @minervaquantum 自称做后量子密码与 PoW 公链，需自行核实 | `0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880` | | 4️⃣ #NIO：续此前的 “It's Over” 行情梗。SOL 为原盘（市值约102万）；今日 ETH 出现同名新盘（市值约630万），不是同一合约。 | ETH #NIO（市值约630万） | `0x55ef2fb044bd6cd3778091e92c0a03b46e7cd5bf` | SOL #NIO（市值约102万） | `7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump` | | 5️⃣ #Jesus（So Did Jesus，市值约50万）：来自近日走红的网络梗——有人嘲“你只有12个粉丝”，对方回 “so did Jesus”。代币不是宗教或任何官方发行。 | `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump` | | 6️⃣ 续此前 | SOL #CLAUDIA（市值约935万）：与 @anabology 的 AI 角色 Claudia 相关 | `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM` | ETH #WOJACK（市值约2431万）：经典 Wojak 盘 | `0x1d71ffe68520ea660bf7ef453d02345dffd9775a` | #JOB（市值约534万）：“dog wif hat” 的上班狗二创 | `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump` | #mihao（市值约345万） | `4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump` | BSC #哈基米（市值约1263万） | `0x82ec31d69b3c289e541b50e30681fd1acad24444` | #奶蛙（市值约325万） | `0xa184d5ad47c9e756117c6590371bee0d0d477777` | #鲸来（市值约508万） | `0xc8b1a55cb8ae9df203605b00529c9685f3be7777` | #小蚂蚁（市值约39万） | `0x398e28cb1af85cf8f0af2735502c222a71267777` | Robinhood #PONS（市值约1.04亿） | `0x39dbed3a2bd333467115de45665cc57f813c4571` | #CASHCAT（市值约4935万） | `0x020bfc650a365f8bb26819deaabf3e21291018b4` | | 只作观察，不构成买卖建议。仿盘多，名称相近也不要当同一币。以上代币均非 Anthropic、相关科技公司、NIST、比特币官方或宗教机构发行。",
+          "tweet_url": "https://x.com/Dwen_Exchange/status/2128835614967738446"
         }
       ]
     },
