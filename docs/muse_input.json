@@ -27,27 +27,8 @@
       }
     }
   },
-  "generated": "2026-12-05 01:49:41",
+  "generated": "2026-12-05 01:54:51",
   "ca_list": [
-    {
-      "key": "ca:gurdk6ek4ctufeqwaw1dxkc2ldruw2vynmpz1w9ximgn",
-      "ca": "gurdk6ek4ctufeqwaw1dxkc2ldruw2vynmpz1w9ximgn",
-      "symbol": "ARC",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn",
-      "mcap": 33643.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-05 01:17",
-      "author": "",
-      "author_name": "",
-      "text": "Let’s see",
-      "zh": ""
-    },
     {
       "key": "ca:6tbgy7ejpus1hofbnzhffgyvbchhduy7xsk4krzmev1y",
       "ca": "6tbgy7ejpus1hofbnzhffgyvbchhduy7xsk4krzmev1y",
@@ -111,7 +92,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 80632.33299280868,
+      "mcap": 75473.84668429662,
       "liq": null,
       "price": null,
       "holders": null,
@@ -121,7 +102,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "有耐心",
+      "text": "底部，4小时图表已准备就绪",
       "zh": ""
     },
     {
@@ -3479,6 +3460,16 @@
       "score": 57,
       "verdict": "不碰",
       "comment": "只看不买，等它先证明有人真用它发币再说。"
+    },
+    "ca:gurdk6ek4ctufeqwaw1dxkc2ldruw2vynmpz1w9ximgn": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "信息缺失，来源不可靠"
+    },
+    "ca:7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "信息缺失，来源不可靠"
     }
   }
 }
