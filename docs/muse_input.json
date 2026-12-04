@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 04:44:27",
+  "generated": "2026-12-05 04:49:22",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -84,25 +84,6 @@
       "author": "",
       "author_name": "",
       "text": "每个人都在问什么是CA。这是由同一团队重新推出的牛市时期的经典梗。值得竞标。这是x账户 https://x.com/contractaddress?s=11&t=negJym6QqUYV8d",
-      "zh": ""
-    },
-    {
-      "key": "ca:7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5",
-      "ca": "7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5",
-      "symbol": "TENDIES",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
-      "mcap": 31352.77001798784,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-04 23:03",
-      "author": "",
-      "author_name": "",
-      "text": "Raydium 开发者表示他们可能有 Raydium 支持",
       "zh": ""
     },
     {
@@ -3476,6 +3457,11 @@
       "score": 40,
       "verdict": "不碰",
       "comment": "信息不足，来源不明"
+    },
+    "kw:2128949540271321089": {
+      "score": 32,
+      "verdict": "不碰",
+      "comment": "标的：无币可买——PANgram 只是恶搞 Pangram 的面包梗网站，无 CA、无发币信号，纯玩笑，不碰。"
     }
   }
 }
