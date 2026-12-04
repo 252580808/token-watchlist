@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 13:39:37",
+  "generated": "2026-12-04 13:44:36",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -93,9 +93,9 @@
       "chain": "robinhood",
       "gmgn": "https://gmgn.ai/robinhood/token/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "mcap": 139889.6205,
-      "liq": 69702.861,
+      "liq": 66828.5652,
       "price": 0.0001,
-      "holders": 833,
+      "holders": 832,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Dwen_Exchange/status/2128675137692336178",
@@ -3110,6 +3110,11 @@
       "score": 52,
       "verdict": "不碰",
       "comment": "不碰：买它等于给作者捐款，换一张作者自己都说不值钱的郁金香。"
+    },
+    "ca:3w8ykejm2pngbyzuncpcc6jkmfvxfbbusthadpbpostq": {
+      "score": 40,
+      "verdict": "观察",
+      "comment": "信息有限，需进一步跟踪"
     }
   }
 }
