@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 00:24:42",
+  "generated": "2026-12-05 00:29:28",
   "ca_list": [
     {
       "key": "ca:gwgkw2nggtxnhsymsndhhacsxnaxwrpogv4fs7gcgkem",
@@ -73,7 +73,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 127923.985,
+      "mcap": 148265.94,
       "liq": null,
       "price": null,
       "holders": null,
@@ -83,7 +83,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "我认为这很好，挖取代币并创建自己的矿池",
+      "text": "提高你的上限，它会更高",
       "zh": ""
     },
     {
