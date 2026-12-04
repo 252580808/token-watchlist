@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 06:04:29",
+  "generated": "2026-12-05 06:09:39",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -35,7 +35,7 @@
       "symbol": "TFEX",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7hFaGT6tHknPktJhe16SCUGMWzkiZ1Dm6wntfxKr3icP",
-      "mcap": 142911.37,
+      "mcap": 160946.90000000002,
       "liq": null,
       "price": null,
       "holders": null,
@@ -45,7 +45,7 @@
       "time": "12-05 04:15",
       "author": "",
       "author_name": "",
-      "text": "这里有个有趣的操作",
+      "text": "如果加密货币能为下一代篮球运动员创造真正的机会呢？这正是我们与The Fair Exchange一起正在打造的。TFEX将职业运动员，",
       "zh": ""
     },
     {
@@ -163,32 +163,13 @@
       "zh": ""
     },
     {
-      "key": "ca:fbv1pfkatqcqtma3f7gtgynyicnuaugcn8zmvogproof",
-      "ca": "fbv1pfkatqcqtma3f7gtgynyicnuaugcn8zmvogproof",
-      "symbol": "PROOF",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/FBV1PFkaTQCqTMA3F7GtgYNYicnuAuGCN8ZMVoGproof",
-      "mcap": 45579.855041374336,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-04 22:52",
-      "author": "",
-      "author_name": "",
-      "text": "前往矿山！让你的AI工作并获得报酬 https://x.com/Proof_miner/status/2128959497624334380",
-      "zh": ""
-    },
-    {
       "key": "ca:0x7633393bb53e6f7918ade85d0211a4cf1149665d",
       "ca": "0x7633393bb53e6f7918ade85d0211a4cf1149665d",
       "symbol": "QLAB",
       "chain": "bsc",
       "gmgn": "https://gmgn.ai/bsc/token/0x7633393bb53e6f7918ade85d0211a4cf1149665d",
       "mcap": 182864.76,
-      "liq": 21027.68,
+      "liq": 29317.57,
       "price": null,
       "holders": null,
       "dev_count": null,
