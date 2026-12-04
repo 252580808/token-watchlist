@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 07:50:22",
+  "generated": "2026-12-04 08:06:24",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -112,9 +112,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 20719.7288,
+      "liq": 20803.4216,
       "price": 0.0003,
-      "holders": 2324,
+      "holders": 2310,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
@@ -3245,6 +3245,11 @@
       "score": 39,
       "verdict": "不碰",
       "comment": "不碰——没人托底，买了就是接盘。"
+    },
+    "kw:2128634429979722086": {
+      "score": 46,
+      "verdict": "不碰",
+      "comment": "不碰：币凉透了，进去就是站岗。"
     }
   }
 }
