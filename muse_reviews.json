@@ -19180,12 +19180,34 @@
       "comment": "项目信息模糊，需更多数据验证。"
     },
     "ca:bmx6l8s3teegeqzhhhbymjzyxpblwbpio2mwzvzwrlqc": {
-      "score": 40,
+      "score": 42,
       "verdict": "不碰",
       "tags": [
-        "结论:不碰"
+        "产品型"
       ],
-      "comment": "信息不足，来源不明"
+      "comment": "市值较入板 $55,436 腰斩至约 $27,742、5 分钟跌 37.7%——不能买。",
+      "key": "ca:bmx6l8s3teegeqzhhhbymjzyxpblwbpio2mwzvzwrlqc",
+      "date": "2026-12-05",
+      "items": [
+        {
+          "name": "硬指标",
+          "max": 50,
+          "score": 26
+        },
+        {
+          "name": "软指标",
+          "max": 50,
+          "score": 16
+        }
+      ],
+      "analysis": "wagies.fun（WAGIES），三天以内（12-05 02:05 上线，币龄约 3 小时）：打工人梗外壳，官网 wagies.fun/app 宣称一个玩法——发币的创作者费每 2 小时分给在 X 上发其 CA 的账号。\n好的地方：合约干净，mint/freeze 权限已弃、无转账税、LP 锁定 100%，RugCheck 零风险项；玩法新颖。\n问题：产品只停留在网站文案，没验证过真发过一笔钱、没有用户与收入证据；团队完全匿名，找不到实名创始人。\n庄家行为：未发现——无回购/分红执行、无上线建仓证据，净买入金额未核实。\n\nMuse短评：市值较入板 $55,436 腰斩至约 $27,742、5 分钟跌 37.7%——不能买。",
+      "unverified": [
+        "净买入金额（Dexscreener 无买卖金额分拆；API 分 42 未达浏览器线，未读 GMGN 页面）",
+        "产品实际分钱功能与用户/收入（官网仅有文案，SPA 应用未验证）",
+        "团队实名与创始人身份（推特 @WagieDotFun 存在，无实名创始人可查）",
+        "聪明钱包/KOL 持仓标签（未走 GMGN 页面）",
+        "GoPlus（接口两次返回 system error）"
+      ]
     }
   }
 }
