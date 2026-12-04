@@ -19177,6 +19177,14 @@
         "项目风险"
       ],
       "comment": "项目信息模糊，需更多数据验证。"
+    },
+    "ca:bmx6l8s3teegeqzhhhbymjzyxpblwbpio2mwzvzwrlqc": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "信息不足，来源不明"
     }
   }
 }
