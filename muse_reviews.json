@@ -17805,6 +17805,15 @@
       ],
       "unverified": "合约当前 raffleSpot 未直接读取，已 mint 人数按 Etherscan 交易数估算；金郁金香归属未核实。",
       "verdict": "不碰"
+    },
+    "ca:3w8ykejm2pngbyzuncpcc6jkmfvxfbbusthadpbpostq": {
+      "score": 40,
+      "verdict": "观察",
+      "tags": [
+        "信息不足",
+        "风险未知"
+      ],
+      "comment": "信息有限，需进一步跟踪"
     }
   }
 }
