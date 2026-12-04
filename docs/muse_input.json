@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 02:49:35",
+  "generated": "2026-12-05 02:54:35",
   "ca_list": [
     {
       "key": "ca:6tbgy7ejpus1hofbnzhffgyvbchhduy7xsk4krzmev1y",
@@ -92,7 +92,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 89611.0,
+      "mcap": 115516.79613439964,
       "liq": null,
       "price": null,
       "holders": null,
@@ -102,7 +102,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "显然这是一个Zcash分叉，类似于Dogecoin/BTC，我并不完全确定它是否合法，但我会收集所有与ZEC相关的投资，因为它是市场上最强的资产，并声称它是一个量子计划",
+      "text": "哎呀，J曲线来了",
       "zh": ""
     },
     {
@@ -179,25 +179,6 @@
       "author": "",
       "author_name": "",
       "text": "新潜力币信号（Dev≤2 + 安全检查 + KOL/聪明钱实际买入 + 流动性达标） ｜ 硬标签: 社媒被抄0次 / 图片被抄0次 / dev状态未知",
-      "zh": ""
-    },
-    {
-      "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
-      "ca": "0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
-      "symbol": "LUMI",
-      "chain": "elysium",
-      "gmgn": "https://gmgn.ai/elysium/token/0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": 272,
-      "dev_count": 1,
-      "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/Crypto_Nerrd2/status/2128549051474030725",
-      "time": "12-04 06:16",
-      "author": "Crypto_Nerrd2",
-      "author_name": "",
-      "text": "Is this true?. | | $Lumi | | 0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
       "zh": ""
     }
   ],
@@ -695,25 +676,6 @@
       "author_name": "Gengar",
       "text": "The trenches need a holiday meme with a purpose. Meet Wudolph 🦌 All $WUDOLF fees go to Make-A-Wish to help grant wishes for kids with critical illnesses How far can this little reindeer go, and how many wishes can he help grant this Christmas? Not to mention this is the same dev who launched jimothy and his first CTO since https://t.me/wudolphmemes https://wudolph.fun/",
       "zh": "战壕里需要一个有意义的节日表情包。来认识一下伍德夫🦌\n\nWUDOLF的所有费用都将捐给“愿望成真基金会”，帮助身患重病的儿童实现愿望。\n\n这只小驯鹿能走多远？今年圣诞节，它又能帮助人们实现多少愿望呢？\n\n更何况，这位开发者正是 Jimothy 的创始人，也是他的首任首席技术官。\n\nhttps://t.me/wudolphmemes\n\nhttps://wudolph.fun/"
-    },
-    {
-      "key": "kw:2128666052380729575",
-      "ca": "",
-      "symbol": "Polina",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:agent 高:agent 高:founder · 入口：官网 clankercloud.ai",
-      "source_url": "https://x.com/i/status/2128666052380729575",
-      "time": "12-04 09:41",
-      "author": "Polinkaii",
-      "author_name": "Polina",
-      "text": "Dev just gave me permission in dms. The moral of today is that people want to replace Cloudflare after what the founder did, what if we send a crypto AI version of cloudflare with a stacked dev. Told me ticker shall be Clanker. His X: https://x.com/tekbog Github: https://github.com/bgdnvk/clanker Website: https://clankercloud.ai/ Dev is online rn on X and actively looking for donations. Very well known dev in the github space and X. Followed by every gigachad and never made a coin or someone made a coin for him so this is the perfect opportunity to help him. What's ClankerCloud? clanker cloud is an agentic infrastructure control plane: a live, multi-agent workforce that observes real-time telemetry, plans changes, visualizes outcomes, and executes ops against your cloud from semantic goals — faster and safer than clicking consoles. TLDR: Clanker itslef it's a meme but this dude is a gigachad and built probably the most futuristic project on github and have 0 funds to evolve it. Live vs static: Terraform describes intent; clanker agents reason about what the system is doing now and how proposed changes will behave in production. Plan-as-visualization: agents produce interactive 2D/3D previews of post-change topology, traffic flows, and cost projections before any modification is applied — not just a text diff. Human + agent workflow: plans are shown, explained, and optionally gated by approval policies so humans sign off on the exact visual change they will get. Closed-loop ops: after deployment, agents monitor actual effects, reconcile drift, and surface divergences with the original visual plan. The dev loves memes and even made a website with clanker and memes: https://clankercloud.ai/clanker-comics Trailer: https://www.youtube.com/shorts/9GFRA-W3az0https://www.youtube.com/watch?v=kGzREATqqgI",
-      "zh": "开发者刚刚在私信里给了我权限。\n\n今天的寓意是，在创始人做出那些事之后，人们想要取代 Cloudflare。如果我们推出一个加密人工智能版本的 Cloudflare，并配备一个技术精湛的开发人员，会怎么样呢？有人告诉我，它的股票代码应该是 Clanker。\n\n他的 X：https://x.com/tekbog\nGithub：https://github.com/bgdnvk/clanker\n网站：https://clankercloud.ai/\n\n这位开发者目前在X平台上在线，正在积极寻求捐赠。他在GitHub和X平台上都非常有名，拥有众多大佬级粉丝，但他从未发行过代币，也没有人替他发行过代币，所以这是帮助他的绝佳机会。\n\nClankerCloud是什么？\n\nclanker cloud 是一个代理基础设施控制平面：一个实时、多代理的工作团队，可以观察实时遥测数据、规划变更、可视化结果，并根据语义目标对云执行操作——比点击控制台更快、更安全。\n\nTLDR：Clanker 本身就是一个梗，但这个人是个超级大佬，他在 GitHub 上构建了可能是最具未来感的项目，却没有任何资金来发展它。\n实时与静态：Terraform 描述意图；clanker 代理推理系统当前正在做什么以及拟议的更改在生产环境中将如何运行。\n以可视化方式进行规划：代理在应用任何修改之前，生成更改后拓扑结构、交通流和成本预测的交互式 2D/3D 预览，而不仅仅是文本差异。\n人机协作工作流程：展示、解释方案，并可选择性地通过审批策略进行限制，以便人们能够确认他们将获得的具体视觉变化。\n闭环操作：部署后，代理会监控实际效果，协调漂移，并调整表面与原始视觉计划的偏差。\n\n这位开发者热爱表情包，甚至还专门制作了一个包含 clanker 和表情包的网站：\nhttps://clankercloud.ai/clanker-comics\n\n拖车：\nhttps://www.youtube.com/shorts/9GFRA-W3az0https://www.youtube.com/watch?v=kGzREATqqgI"
     },
     {
       "key": "kw:tg89204",
