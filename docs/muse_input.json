@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 04:24:34",
+  "generated": "2026-12-05 04:29:24",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -35,7 +35,7 @@
       "symbol": "TFEX",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7hFaGT6tHknPktJhe16SCUGMWzkiZ1Dm6wntfxKr3icP",
-      "mcap": 158323.61,
+      "mcap": 152972.92,
       "liq": null,
       "price": null,
       "holders": null,
@@ -168,7 +168,7 @@
       "symbol": "OPCAT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-      "mcap": 251008.0,
+      "mcap": 253080.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -178,7 +178,7 @@
       "time": "12-04 19:32",
       "author": "",
       "author_name": "",
-      "text": "看看那些被吞噬的蜡烛！！！",
+      "text": "最近买了很多OP_CAT，但这个看起来像是那个，因为它存活了下来并且做得相当不错。一个必须得跑，这是不可避免的。",
       "zh": ""
     },
     {
@@ -3453,9 +3453,9 @@
       "comment": "纯梗币，内幕团伙的货还没出完，不碰。"
     },
     "kw:2128910838996033881": {
-      "score": 53,
-      "verdict": "不碰",
-      "comment": "不碰——作者是 Pump.fun 盗窃案已定罪当事人，玩法再新也先不碰。"
+      "score": 65,
+      "verdict": "观察",
+      "comment": "比特币分叉实验链，玩法真新、作者实名，先观察。"
     },
     "ca:vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme": {
       "score": 40,
@@ -3466,6 +3466,11 @@
       "score": 40,
       "verdict": "不碰",
       "comment": "信息不足，来源不明"
+    },
+    "ca:2u43djrkvinnathu3ktqmwqspbi3w37usk6ysmpuhhyr": {
+      "score": 40,
+      "verdict": "观察",
+      "comment": "信息缺失，风险较高"
     }
   }
 }
