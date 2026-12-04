@@ -17466,7 +17466,7 @@
       }
     },
     "ca:fbv1pfkatqcqtma3f7gtgynyicnuaugcn8zmvogproof": {
-      "score": 47,
+      "score": 50,
       "verdict": "不碰",
       "tags": [
         "纯Meme",
@@ -17481,13 +17481,13 @@
         },
         {
           "name": "软指标",
-          "score": 17,
+          "score": 20,
           "max": 50
         }
       ],
-      "analysis": "PROOF（Proof Miner），上线约1.5小时的喊单Meme，三天以内；无官网、无团队、无产品，创始人无处可查。\n合约本身干净：增发与冻结权限已弃权、零税、RugCheck零风险项。\n庄家行为：未发现——无回购执行、无集中建仓证据，净买入未核实。\n上板后价格较高点腰斩，只剩喊单接力。\n\nMuse短评：不碰——无底可托，追高就是接盘。",
+      "analysis": "PROOF（Proof Miner），上线约17小时的喊单Meme，三天以内；官网未核实、无团队、无产品，创始人无处可查。\n合约本身干净：增发与冻结权限已弃权、零税、RugCheck零风险项。\n庄家行为：未发现——无回购执行、无集中建仓证据，净买入未核实。\n47→50：纯 Meme 封顶 50；h1 +122% 异动确认公式 +20 已算，封顶后 50。\n\nMuse短评：不碰——无底可托，追高就是接盘。",
       "comment": "不碰——无底可托，追高就是接盘。",
-      "unverified": "官网未核实（Dexscreener 无官网/社媒链接，全网搜索无本 CA 的官网；同名 PROOF 至少三个不同 CA：5arMjUvJU5LnLEstzMin22g7ZNdCZc6ifR1zCoLm8CKi、3ufcFCuAgmiM2thzBY4QNAXVk6GRv1BsctTqb6esKqLX、oaBXM2rCnWFeQc9ufdTSSpASwSrMBPrSmg8xtiepooL，均与本 CA 无关，易买错）；团队实名/创始人 handle 未核实（仅知喊单者 @Romario_Zuev，非创始人，未做 x-post-reader 核查）；净买入金额未核实（Dexscreener 只给买卖笔数，不可代用）；聪明钱包/巨鲸/老鼠仓标签、早期买家留存未核实（须 GMGN 页面）；LP 锁定/销毁未核实（Meteora DAMM v2，RugCheck lockers 为空）；小写 CA 在 RugCheck 与 Solana RPC 报地址长度错误，校验和大小写地址 FBV1PFkaTQCqTMA3F7GtgYNYicnuAuGCN8ZMVoGproof 可查。本轮 API 实测（2026-12-04 07:37 CST）：Dexscreener 主池 Meteora DAMM v2 H9RqUX4GASTr7wdf5rJAEjYuUnk5Fx5pt6wReRV2zejz，价 $0.00003149、市值 $31,499（上板时看板约 $68,696）、流动性 $12,634、1h 成交 $115,083、h1 +13.81%、m5 -10.15%、5m 成交 $1,537、持有人 393；主池建池 06:37 CST，DBC 曲线池建池 06:04 CST；RugCheck：增发/冻结权限已弃权、转账税 0%、元数据不可改、零风险项、评分 1；创建者 2e3EjUXrUbGstTJkXUuNc9o2HRbXaMPt8eZ1V1p8DfzP 持 1.42%；前十 46.6%（最大 19.87% 为主池仓位账户）。评分说明：API 分 47，低于 50 分浏览器门槛，直接定论，未开浏览器；超新（<1h）强制浏览器例外不适用；纯Meme 封顶 59 未触发。"
+      "unverified": "官网未核实（Dexscreener 无官网/社媒链接，全网搜索无本 CA 的官网；同名 PROOF 至少三个不同 CA：5arMjUvJU5LnLEstzMin22g7ZNdCZc6ifR1zCoLm8CKi、3ufcFCuAgmiM2thzBY4QNAXVk6GRv1BsctTqb6esKqLX、oaBXM2rCnWFeQc9ufdTSSpASwSrMBPrSmg8xtiepooL，均与本 CA 无关，易买错）；团队实名/创始人 handle 未核实（仅知喊单者 @Romario_Zuev，非创始人，未做 x-post-reader 核查）；净买入金额未核实（Dexscreener 只给买卖笔数，不可代用）；聪明钱包/巨鲸/老鼠仓标签、早期买家留存未核实（须 GMGN 页面）；LP 锁定/销毁未核实（Meteora DAMM v2，RugCheck lockers 为空）；小写 CA 在 RugCheck 与 Solana RPC 报地址长度错误，校验和大小写地址 FBV1PFkaTQCqTMA3F7GtgYNYicnuAuGCN8ZMVoGproof 可查。本轮 API 实测（2026-12-04 07:37 CST）：Dexscreener 主池 Meteora DAMM v2 H9RqUX4GASTr7wdf5rJAEjYuUnk5Fx5pt6wReRV2zejz，价 $0.00003149、市值 $31,499（上板时看板约 $68,696）、流动性 $12,634、1h 成交 $115,083、h1 +13.81%、m5 -10.15%、5m 成交 $1,537、持有人 393；主池建池 06:37 CST，DBC 曲线池建池 06:04 CST；RugCheck：增发/冻结权限已弃权、转账税 0%、元数据不可改、零风险项、评分 1；创建者 2e3EjUXrUbGstTJkXUuNc9o2HRbXaMPt8eZ1V1p8DfzP 持 1.42%；前十 46.6%（最大 19.87% 为主池仓位账户）。评分说明：API 分 47，低于 50 分浏览器门槛，直接定论，未开浏览器；超新（<1h）强制浏览器例外不适用；纯Meme 封顶 50（12-04 新规）；23:23 异动确认：主池 Meteora H9RqUX4GASTr7wdf5rJAEjYuUnk5Fx5pt6wReRV2zejz h1 +122%（Dexscreener 实测，流动性 $18,751），公式 round(122×0.3)=37 封顶 +20，47+20=67 再封顶 50；Dexscreener 本轮新增官网 proofminer.org 与 X @Proof_miner 链接，未核实是否本 CA 官方。"
     },
     "ca:2cza996zn3kgdrdfjvfnm7wzsv212ggsp8m5ptsrtxfh": {
       "analysis": "“This is fine”老梗 Meme 币，三天以内（12-03 20:01 上板，约 11.5 小时）。\n增发权限已注销、冻结权限为空，卖出能成交，不是貔貅盘。\n无官网、无团队、无产品，纯靠喊单推上来的老梗翻新，主池 1h 跌 15.78%。\n庄家行为：未发现——无回购/销毁执行、无集中买入证据，净买入无金额数据。\n\nMuse短评：不碰——没人托底，买了就是接盘。",
