@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 15:04:34",
+  "generated": "2026-12-04 15:09:37",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -145,6 +145,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128746714605539397",
+      "ca": "",
+      "symbol": "nostalgicgareth",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 zecpac.wtf",
+      "source_url": "https://x.com/i/status/2128746714605539397",
+      "time": "12-04 15:02",
+      "author": "Nostalgicgareth",
+      "author_name": "nostalgicgareth",
+      "text": "I created an anonomyous launchpad that lets u claim fees from the anon dev wallet, sell the anon dev wallet dev buy as well as send all sol back to your main wallet - privately THERE IS ALSO A PRIVATE AI CHATBOT ON WEB THAT HELPS U WITH WHATEVER U NEED (shade) zecpad is live. you can make a coin on PumpFun. connect your wallet. type a name and a ticker. add a picture. pay with sol. a new wallet makes the coin. your wallet only pays. anonymous launches. http://zecpac.wtf",
+      "zh": "我创建了一个匿名启动平台，允许你从匿名开发者钱包中领取手续费、出售匿名开发者钱包中的代币（开发者购买），以及将所有代币私下发送回你的主钱包。\n\n网上还有一个私人人工智能聊天机器人，可以帮助你解决任何你需要的问题（讽刺）。\n\nzecpad 已上线。\n\n你可以在 PumpFun 上赚钱。\n\n连接您的钱包。\n输入名称和股票代码。\n添加图片。\n用sol支付。\n\n一个新钱包就能创造硬币。\n你的钱包才会付款。\n匿名发布。\n\nhttp://zecpac.wtf"
+    },
     {
       "key": "kw:tg89467",
       "ca": "",
