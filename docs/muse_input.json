@@ -27,25 +27,25 @@
       }
     }
   },
-  "generated": "2026-12-05 04:19:24",
+  "generated": "2026-12-05 04:24:34",
   "ca_list": [
     {
-      "key": "ca:2u43djrkvinnathu3ktqmwqspbi3w37usk6ysmpuhhyr",
-      "ca": "2u43djrkvinnathu3ktqmwqspbi3w37usk6ysmpuhhyr",
-      "symbol": "MRR",
+      "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
+      "ca": "7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
+      "symbol": "TFEX",
       "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/2U43DjrKviNnAthu3KtqMwqSPbi3w37usk6YSMPUhhYr",
-      "mcap": 31728.0,
+      "gmgn": "https://gmgn.ai/sol/token/7hFaGT6tHknPktJhe16SCUGMWzkiZ1Dm6wntfxKr3icP",
+      "mcap": 158323.61,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-05 03:32",
+      "time": "12-05 04:15",
       "author": "",
       "author_name": "",
-      "text": "隐私交易真是太酷了！",
+      "text": "这里有个有趣的操作",
       "zh": ""
     },
     {
@@ -130,7 +130,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 78035.27169100443,
+      "mcap": 69519.15853117808,
       "liq": null,
       "price": null,
       "holders": null,
@@ -140,7 +140,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "让开发者来做吧",
+      "text": "开发者在Telegram上忙活着👀",
       "zh": ""
     },
     {
