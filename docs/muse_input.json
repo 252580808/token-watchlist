@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 10:43:23",
+  "generated": "2026-12-04 10:49:35",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -164,6 +164,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2128679347921793312",
+      "ca": "",
+      "symbol": "50cent",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first 高:launchpad · 入口：官网 qubits.markets",
+      "source_url": "https://x.com/i/status/2128679347921793312",
+      "time": "12-04 10:34",
+      "author": "fivezeroooo",
+      "author_name": "50cent",
+      "text": "THE FIRST QUANTUM-HARDWARE POWERED LAUNCHPAD IS HERE. introducing https://qubits.markets there have been countless coins claiming to be \"quantum-proof\", but almost none of them are actually using quantum processors. no hate towards https://pqc.market, but their coins…",
+      "zh": "首款搭载量子硬件的 Launchpad 诞生了。\n\n介绍 https://qubits.markets\n\n市面上已经出现了无数号称“防量子”的硬币，但几乎没有一种硬币真正使用了量子处理器。\n\n并非针对 http://pqc.market，但他们的代币并非量子安全，仅仅因为它们附加了后量子签名。\n\n后量子密码学和实际使用量子计算机之间存在巨大差异。\n\nhttp://qubits.markets 使用 Qiskit 提供的 IBM 量子硬件来生成用于创建后量子加密密钥的熵。\n\n它的运作方式如下：\n\n→ **IBM Quantum：**将真实的量子比特置于叠加态并进行测量，以生成量子随机性。\n\n→ **SLH-DSA：**基于哈希的后量子签名，使用从该熵导出的密钥。\n\n→ **ML-DSA：**基于格的签名，提供独立的加密层。\n\n→ **ML-KEM：**后量子密钥封装，用于密封量子测量记录。\n\n通过量子硬件支持流程发行的每一枚硬币都有记录，将 IBM Quantum 执行与其加密身份联系起来。\n\n您可以查看量子作业、测量结果、公钥和签名，以了解令牌是如何创建的。\n\n量子硬件 → 量子熵 → 后量子密钥 → 签名 → 令牌。\n\n生成密钥需要进行真实的量子测量，并通过加密记录将这些测量结果与令牌连接起来。\n\n现在任何人都可以使用真正的量子硬件和后量子密码技术发行加密货币，并通过可验证的证明将两者联系起来。\n\nhttps://qubits.markets"
+    },
     {
       "key": "kw:2128671954676658192",
       "ca": "",
