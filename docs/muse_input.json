@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 04:29:24",
+  "generated": "2026-12-05 04:34:24",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -130,7 +130,7 @@
       "symbol": "wANON",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU",
-      "mcap": 69519.15853117808,
+      "mcap": 43785.43551789723,
       "liq": null,
       "price": null,
       "holders": null,
@@ -140,7 +140,7 @@
       "time": "12-04 21:33",
       "author": "",
       "author_name": "",
-      "text": "开发者在Telegram上忙活着👀",
+      "text": "以亏损价出售 💀",
       "zh": ""
     },
     {
@@ -168,7 +168,7 @@
       "symbol": "OPCAT",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-      "mcap": 253080.0,
+      "mcap": 287361.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -178,7 +178,7 @@
       "time": "12-04 19:32",
       "author": "",
       "author_name": "",
-      "text": "最近买了很多OP_CAT，但这个看起来像是那个，因为它存活了下来并且做得相当不错。一个必须得跑，这是不可避免的。",
+      "text": "Opcat",
       "zh": ""
     },
     {
@@ -3471,6 +3471,11 @@
       "score": 40,
       "verdict": "观察",
       "comment": "信息缺失，风险较高"
+    },
+    "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "信息不足，来源不明"
     }
   }
 }
