@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 19:57:30",
+  "generated": "2026-12-04 20:02:28",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -126,6 +126,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:tg89599",
+      "ca": "",
+      "symbol": "SmileMode",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：website, contract",
+      "source_url": "https://t.me/jujishou9527/56265",
+      "time": "",
+      "author": "SmileMode",
+      "author_name": "SmileMode",
+      "text": "Bro, another AI memecoin? I'd check liquidity, holder distribution and contract activity first. Website looking good doesn't guarantee a good token.",
+      "zh": ""
+    },
     {
       "key": "kw:2128817802534674803",
       "ca": "",
@@ -3199,6 +3218,11 @@
       "score": 55,
       "verdict": "不碰",
       "comment": "阿里云新旗舰是真的，但与币无关，不碰。"
+    },
+    "kw:2128817802534674803": {
+      "score": 68,
+      "verdict": "观察",
+      "comment": "老牌安全厂商借量子热度推新平台，产品真实可用、团队实名，但无新币催化、只是旧产品的升级包装，68 分观察。"
     }
   }
 }
