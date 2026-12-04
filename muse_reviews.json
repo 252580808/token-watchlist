@@ -18898,6 +18898,22 @@
       ],
       "unverified": "Zatoshi 手续费归属未核实（是否分给持币者、是否回购销毁均无证据，故不标平台币）；推文所称匿名领开发费、私人 AI 聊天机器人功能在站上未见；zecpad.wtf 是否已有真实发币未核实；同名 ZECpad 项目（9 月底论坛、app.zecpad.io 的 $ZPAD）与本条目的关联未核实；Zatoshi 上线时间、CA 均未公布。",
       "verdict": "不碰"
+    },
+    "ca:gurdk6ek4ctufeqwaw1dxkc2ldruw2vynmpz1w9ximgn": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "信息缺失，来源不可靠"
+    },
+    "ca:7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "信息缺失，来源不可靠"
     }
   }
 }
