@@ -18635,6 +18635,14 @@
         "结论:不碰"
       ],
       "comment": "信息不足，风险高"
+    },
+    "ca:gwgkw2nggtxnhsymsndhhacsxnaxwrpogv4fs7gcgkem": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "信息不足，来源不明"
     }
   }
 }
