@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 22:04:42",
+  "generated": "2026-12-04 22:09:28",
   "ca_list": [
     {
       "key": "ca:gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray",
@@ -35,7 +35,7 @@
       "symbol": "AEQUOR",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/Gxye6BKMQT8ijUoN3ZafMZeCnbvM8VP646XtjtHFTray",
-      "mcap": 39647.15,
+      "mcap": 88717.609,
       "liq": null,
       "price": null,
       "holders": null,
@@ -45,7 +45,7 @@
       "time": "12-04 21:32",
       "author": "",
       "author_name": "",
-      "text": "没有打包器的战壕是我的梦想",
+      "text": "科技真是太棒了！在这个糟糕的加密货币世界中，我们真的需要它！",
       "zh": ""
     },
     {
@@ -55,7 +55,7 @@
       "chain": "bsc",
       "gmgn": "https://gmgn.ai/bsc/token/0x7633393bb53e6f7918ade85d0211a4cf1149665d",
       "mcap": 182864.76,
-      "liq": 40723.48,
+      "liq": 30748.49,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -93,9 +93,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK",
       "mcap": 46566.356,
-      "liq": 15835.1859,
+      "liq": 14869.9679,
       "price": 0.0,
-      "holders": 327,
+      "holders": 318,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Dopamine100x/status/2128485851651047780",
@@ -3118,7 +3118,7 @@
       "comment": "标的：没有币——政府网站不发币，连等的标的都没有，不碰。"
     },
     "kw:2128621208803701002": {
-      "score": 61,
+      "score": 62,
       "verdict": "观察",
       "comment": "hooks 玩法有真差异，但团队化名、无人背书——只看不买。"
     },
