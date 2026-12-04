@@ -19072,6 +19072,14 @@
         "手续费归属（无回购/分红/分成证据，未标平台币）",
         "老鼠仓占比（GMGN 未显示 Rat Trader 单项）"
       ]
+    },
+    "ca:g8wbcmrskfxsdy5hsjz2ipyexjf382grsjjvsypetrrn": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "信息不足，来源不明"
     }
   }
 }
