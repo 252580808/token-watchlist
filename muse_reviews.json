@@ -18604,6 +18604,14 @@
       ],
       "to70": "400 SOL 钱包归属核实为独立用户；验证者开始出块且质押放大；lSOL 池规模与赎回顺畅度核实。",
       "unverified": "400 SOL 部署钱包 FPgQsNzM…9h37F 的归属未核实（团队自有还是独立用户）；MidTermDev 真实身份未核实（化名，仅有可验证作品）；与 gakonst 等专家的互关未核实（仅单向关注）；lSOL 池规模与赎回顺畅度未核实（市值仅约 $35k，无 Dexscreener 交易对）；Lean Launch（leanonstonk.xyz，65% 手续费回购销毁 $LEAN）是否同属 LeanClient 未核实，本条不作平台币认定。"
+    },
+    "ca:0xdeebba359cfa371f181db9ac5d8ec1f4cafc922f": {
+      "score": 40,
+      "verdict": "观察",
+      "tags": [
+        "观察"
+      ],
+      "comment": "新链迁移项目，需关注流动性及社区活跃度。"
     }
   }
 }
