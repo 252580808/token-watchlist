@@ -27,8 +27,27 @@
       }
     }
   },
-  "generated": "2026-12-05 04:09:23",
+  "generated": "2026-12-05 04:14:36",
   "ca_list": [
+    {
+      "key": "ca:g8wbcmrskfxsdy5hsjz2ipyexjf382grsjjvsypetrrn",
+      "ca": "g8wbcmrskfxsdy5hsjz2ipyexjf382grsjjvsypetrrn",
+      "symbol": "Terrainia",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn",
+      "mcap": 35036.268,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-05 02:42",
+      "author": "",
+      "author_name": "",
+      "text": "我不确定是不是主要的kintara账号，还有一个账号有1.5万粉丝",
+      "zh": ""
+    },
     {
       "key": "ca:vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme",
       "ca": "vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme",
@@ -676,25 +695,6 @@
       "author_name": "50cent",
       "text": "THE FIRST QUANTUM-HARDWARE POWERED LAUNCHPAD IS HERE. introducing https://qubits.markets there have been countless coins claiming to be \"quantum-proof\", but almost none of them are actually using quantum processors. no hate towards https://pqc.market, but their coins…",
       "zh": "首款搭载量子硬件的 Launchpad 诞生了。\n\n介绍 https://qubits.markets\n\n市面上已经出现了无数号称“防量子”的硬币，但几乎没有一种硬币真正使用了量子处理器。\n\n并非针对 http://pqc.market，但他们的代币并非量子安全，仅仅因为它们附加了后量子签名。\n\n后量子密码学和实际使用量子计算机之间存在巨大差异。\n\nhttp://qubits.markets 使用 Qiskit 提供的 IBM 量子硬件来生成用于创建后量子加密密钥的熵。\n\n它的运作方式如下：\n\n→ **IBM Quantum：**将真实的量子比特置于叠加态并进行测量，以生成量子随机性。\n\n→ **SLH-DSA：**基于哈希的后量子签名，使用从该熵导出的密钥。\n\n→ **ML-DSA：**基于格的签名，提供独立的加密层。\n\n→ **ML-KEM：**后量子密钥封装，用于密封量子测量记录。\n\n通过量子硬件支持流程发行的每一枚硬币都有记录，将 IBM Quantum 执行与其加密身份联系起来。\n\n您可以查看量子作业、测量结果、公钥和签名，以了解令牌是如何创建的。\n\n量子硬件 → 量子熵 → 后量子密钥 → 签名 → 令牌。\n\n生成密钥需要进行真实的量子测量，并通过加密记录将这些测量结果与令牌连接起来。\n\n现在任何人都可以使用真正的量子硬件和后量子密码技术发行加密货币，并通过可验证的证明将两者联系起来。\n\nhttps://qubits.markets"
-    },
-    {
-      "key": "kw:2128671954676658192",
-      "ca": "",
-      "symbol": "Gengar",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 udolph.fun",
-      "source_url": "https://x.com/i/status/2128671954676658192",
-      "time": "12-04 10:05",
-      "author": "codedgengar",
-      "author_name": "Gengar",
-      "text": "The trenches need a holiday meme with a purpose. Meet Wudolph 🦌 All $WUDOLF fees go to Make-A-Wish to help grant wishes for kids with critical illnesses How far can this little reindeer go, and how many wishes can he help grant this Christmas? Not to mention this is the same dev who launched jimothy and his first CTO since https://t.me/wudolphmemes https://wudolph.fun/",
-      "zh": "战壕里需要一个有意义的节日表情包。来认识一下伍德夫🦌\n\nWUDOLF的所有费用都将捐给“愿望成真基金会”，帮助身患重病的儿童实现愿望。\n\n这只小驯鹿能走多远？今年圣诞节，它又能帮助人们实现多少愿望呢？\n\n更何况，这位开发者正是 Jimothy 的创始人，也是他的首任首席技术官。\n\nhttps://t.me/wudolphmemes\n\nhttps://wudolph.fun/"
     },
     {
       "key": "kw:tg89204",
