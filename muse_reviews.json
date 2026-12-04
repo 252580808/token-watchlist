@@ -17643,6 +17643,38 @@
       "team_status": "作者 RhysSullivan 为实名账号，有可验证的公开作品；过往战绩与专家背书未核实",
       "unverified": "团队过往战绩与专家背书未核实；官网 executor.sh 本人未打开核实（仅以 GitHub API 数据为准）。",
       "verdict": "不碰"
+    },
+    "kw:2128671954676658192": {
+      "analysis": "Wudolph 圣诞慈善 meme，三天以内（12-04 07:36 建池上线）。\n玩法：全部 creator fee 捐 Make-A-Wish；模式与 $WISH 同款，不新。\n官网真实可用，公示 CA 与链上一致；捐款到账金额未核实，官网自声明与 Make-A-Wish 无隶属关系。\n团队：dev 匿名，所谓 jimothy 首任 CTO 无名无号、未核实；喊单者是真实账号但非 dev。\n官币 $WUDOLF 市值 $64K，h1 +138%，1h 净买入 +$4K；综合分：项目与官币各 49，按 4:6 合成。\n\nMuse短评：标的：有币可买但不碰——DEV 已清仓、捆绑钱包占 21.9%。",
+      "combined": {
+        "ca": "AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump",
+        "ca_score": 49,
+        "date": "2026-12-04",
+        "method": "项目×40%+官币×60%",
+        "project_score": 49,
+        "weights": "4:6"
+      },
+      "comment": "标的：有币可买但不碰——DEV 已清仓、捆绑钱包占 21.9%。",
+      "date": "2026-12-04",
+      "items": [
+        {
+          "max": 40,
+          "name": "项目",
+          "score": 20
+        },
+        {
+          "max": 60,
+          "name": "官币",
+          "score": 29
+        }
+      ],
+      "score": 49,
+      "tags": [
+        "纯Meme",
+        "综合分"
+      ],
+      "unverified": "dev 为 jimothy 首任 CTO 之说无名无号、未核实；捐款实际到账金额未核实；Make-A-Wish 未背书（官网自声明无隶属关系）；早期买家剩余金额页面只显示 SOL 数未核实；持有人数 GMGN 与 RugCheck 口径不一（225 / 448）。",
+      "verdict": "不碰"
     }
   }
 }
