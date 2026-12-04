@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 22:19:31",
+  "generated": "2026-12-04 22:24:40",
   "ca_list": [
     {
       "key": "ca:gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray",
@@ -45,7 +45,26 @@
       "time": "12-04 21:32",
       "author": "",
       "author_name": "",
-      "text": "技术不错，但仍然便宜",
+      "text": "没有nyhrox",
+      "zh": ""
+    },
+    {
+      "key": "ca:bjl6ugrcegfc5jvtx7eprvqdcbertqntyvdafwyhetch",
+      "ca": "bjl6ugrcegfc5jvtx7eprvqdcbertqntyvdafwyhetch",
+      "symbol": "OPCAT",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+      "mcap": 58798.74582574881,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-04 19:32",
+      "author": "",
+      "author_name": "",
+      "text": "10/10 币，发送它",
       "zh": ""
     },
     {
@@ -3293,14 +3312,14 @@
       "comment": "三天以内，观察——发射台是真的在跑，先看不买。"
     },
     "ca:gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray": {
-      "score": 40,
-      "verdict": "不碰",
-      "comment": "信息不足，风险高"
+      "score": 60,
+      "verdict": "观察",
+      "comment": "只看不买——单节点匿名团队的链，先看它做出第一单再说。"
     },
     "kw:2128848099707847119": {
-      "score": 45,
+      "score": 68,
       "verdict": "观察",
-      "comment": "资金情况核实，但信息有限"
+      "comment": "值得跟踪、不值得买：形式验证是真本事，但 lSOL 池子太薄、验证者还没出块。"
     }
   }
 }
