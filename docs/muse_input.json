@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-04 09:49:23",
+  "generated": "2026-12-04 09:54:33",
   "ca_list": [
     {
       "key": "ca:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
@@ -93,9 +93,9 @@
       "chain": "robinhood",
       "gmgn": "https://gmgn.ai/robinhood/token/0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "mcap": 139889.6205,
-      "liq": 55696.3259,
+      "liq": 53080.7343,
       "price": 0.0001,
-      "holders": 731,
+      "holders": 724,
       "dev_count": 1,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/Dwen_Exchange/status/2128653757638676903",
@@ -131,9 +131,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
       "mcap": 254374.3757,
-      "liq": 19714.7132,
+      "liq": 19516.1283,
       "price": 0.0003,
-      "holders": 2248,
+      "holders": 2238,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sol_jingou/status/2128473435672043881",
