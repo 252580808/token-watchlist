@@ -1,21 +1,76 @@
 {
-  "generated_at": "2026-12-05T02:09:18.394463Z",
+  "generated_at": "2026-12-05T02:18:16.486016Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 1955,
-    "blocked": 438,
-    "no_entry": 1427,
+    "posts_total": 1959,
+    "blocked": 440,
+    "no_entry": 1428,
     "no_action": 32,
     "events": 47,
-    "merged_posts": 11,
+    "merged_posts": 12,
     "terms_failed": 0,
     "today_events": 10,
     "today_pushed": 10
   },
   "events": [
+    {
+      "event_id": "domain:undeadordinals.fun",
+      "identity": "domain:undeadordinals.fun",
+      "identity_type": "domain_bare",
+      "first_seen_at": "2026-12-04T21:14:45Z",
+      "last_seen_at": "2026-12-05T02:15:43Z",
+      "window_bucket": 83167,
+      "post_count": 5,
+      "representative_text": "I just applied for the @undeadordinals passport x.com/undeadordinals/status/2128897171483132109 The application for the undead ordinals is live ! | | Apply here - undeadordinals.fun/ x.com/UndeadORDINALS/status/2128897171483132109/video/1",
+      "keywords": "[\"高:销毁\"]",
+      "tweet_url": "https://x.com/ETH116688/status/2129036967870603624",
+      "author": "ETH116688",
+      "author_name": "LiuXing",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "1",
+      "ent_level": "A",
+      "reason": "命中关键词 + 动作词 + 入口",
+      "kw_strong": "[\"mint is live\", \"apply\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[\"Mint 入口\", \"X\", \"application\"]",
+      "followers": 16982,
+      "blue_verified": true,
+      "listed_count": 36,
+      "reg_at": "Sun Nov 07 13:46:51 +0000 2021",
+      "views": "40",
+      "samples": [
+        {
+          "text": "I just applied for the @undeadordinals passport x.com/undeadordinals/status/2128897171483132109 The application for the undead ordinals is live ! | | Apply here - undeadordinals.fun/ x.com/UndeadORDIN",
+          "url": "https://x.com/Adefire20/status/2128961226407559193",
+          "post_time": "2026-12-04T21:14:45+00:00"
+        },
+        {
+          "text": "I just applied for the @undeadordinals passport x.com/undeadordinals/status/2128897171483132109 x.com/Adefire20/status/2128962074000957889/photo/1 The application for the undead ordinals is live ! | |",
+          "url": "https://x.com/Adefire20/status/2128962074000957889",
+          "post_time": "2026-12-04T21:18:07+00:00"
+        },
+        {
+          "text": "简单的WL申请，做下任务就行，先占坑再研究 | undeadordinals.fun/ x.com/8x8x8_x/status/2129007446945579053/photo/1 The application for the undead ordinals is live ! | | Apply here - undeadordinals.fun/ x.com/UndeadORDINALS",
+          "url": "https://x.com/8x8x8_x/status/2129007446945579053",
+          "post_time": "2026-12-05T00:18:25+00:00"
+        },
+        {
+          "text": "I just applied for the @undeadordinals passport x.com/undeadordinals/status/2128897171483132109 x.com/PumpVaultBase/status/2129019949746397305/photo/1 The application for the undead ordinals is live !",
+          "url": "https://x.com/PumpVaultBase/status/2129019949746397305",
+          "post_time": "2026-12-05T01:08:05+00:00"
+        },
+        {
+          "text": "Early Alpha： | Undead Ordinals：铭文从未真正死去，只是从坟墓里爬了出来 | | 2023年铭文和 Ordinals 热闹过一阵，后来热度散去，很多人说“已经死了”。 | 但 Bitcoin 上的东西不会真正消失——它们只是在等一个合适的时机重新站起来 | | ** @UndeadORDINALS 就是这个时机 | | 它不是又一个“mint 完就改头像、发合作公告”的",
+          "url": "https://x.com/ETH116688/status/2129036967870603624",
+          "post_time": "2026-12-05T02:15:43+00:00"
+        }
+      ]
+    },
     {
       "event_id": "domain:tapecode.ai",
       "identity": "domain:tapecode.ai",
@@ -48,56 +103,6 @@
           "text": "Describe it. Build it. Launch it. Your idea → live on-chain app in minutes with TapeCode. Let’s #TapeOut ! ✅ Day 113 of TapeOut ⋈ | | Describe it. Build it. Launch it. | Your idea → live on-chain app ",
           "url": "https://x.com/bitcoin2themars/status/2129030981436985539",
           "post_time": "2026-12-05T01:51:56+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "domain:undeadordinals.fun",
-      "identity": "domain:undeadordinals.fun",
-      "identity_type": "domain_bare",
-      "first_seen_at": "2026-12-04T21:14:45Z",
-      "last_seen_at": "2026-12-05T01:08:05Z",
-      "window_bucket": 83167,
-      "post_count": 4,
-      "representative_text": "I just applied for the @undeadordinals passport x.com/undeadordinals/status/2128897171483132109 The application for the undead ordinals is live ! | | Apply here - undeadordinals.fun/ x.com/UndeadORDINALS/status/2128897171483132109/video/1",
-      "keywords": "[]",
-      "tweet_url": "https://x.com/PumpVaultBase/status/2129019949746397305",
-      "author": "PumpVaultBase",
-      "author_name": "枯坐找金狗",
-      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
-      "list_id": "1887729607585173782",
-      "list_short": "3782",
-      "sig_level": "3",
-      "ent_level": "B",
-      "reason": "未三者同现（缺：关键词）",
-      "kw_strong": "[\"is live\", \"apply\"]",
-      "kw_weak": "[]",
-      "kw_entry": "[\"X\", \"application\"]",
-      "followers": 2369,
-      "blue_verified": true,
-      "listed_count": 7,
-      "reg_at": "Thu Aug 19 22:49:53 +0000 2021",
-      "views": "2",
-      "samples": [
-        {
-          "text": "I just applied for the @undeadordinals passport x.com/undeadordinals/status/2128897171483132109 The application for the undead ordinals is live ! | | Apply here - undeadordinals.fun/ x.com/UndeadORDIN",
-          "url": "https://x.com/Adefire20/status/2128961226407559193",
-          "post_time": "2026-12-04T21:14:45+00:00"
-        },
-        {
-          "text": "I just applied for the @undeadordinals passport x.com/undeadordinals/status/2128897171483132109 x.com/Adefire20/status/2128962074000957889/photo/1 The application for the undead ordinals is live ! | |",
-          "url": "https://x.com/Adefire20/status/2128962074000957889",
-          "post_time": "2026-12-04T21:18:07+00:00"
-        },
-        {
-          "text": "简单的WL申请，做下任务就行，先占坑再研究 | undeadordinals.fun/ x.com/8x8x8_x/status/2129007446945579053/photo/1 The application for the undead ordinals is live ! | | Apply here - undeadordinals.fun/ x.com/UndeadORDINALS",
-          "url": "https://x.com/8x8x8_x/status/2129007446945579053",
-          "post_time": "2026-12-05T00:18:25+00:00"
-        },
-        {
-          "text": "I just applied for the @undeadordinals passport x.com/undeadordinals/status/2128897171483132109 x.com/PumpVaultBase/status/2129019949746397305/photo/1 The application for the undead ordinals is live !",
-          "url": "https://x.com/PumpVaultBase/status/2129019949746397305",
-          "post_time": "2026-12-05T01:08:05+00:00"
         }
       ]
     },
