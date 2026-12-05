@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 13:39:35",
+  "generated": "2026-12-05 13:44:46",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -169,7 +169,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 45950.6001,
+      "liq": 48569.2751,
       "price": null,
       "holders": 976,
       "dev_count": 2,
@@ -3514,6 +3514,11 @@
       "score": 59,
       "verdict": "不碰",
       "comment": "不碰——东西能用但还没跑出东西，半个月档，等它有动静再说。"
+    },
+    "kw:2129084396346949745": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "项目信息不足，风险高"
     }
   }
 }
