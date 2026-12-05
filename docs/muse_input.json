@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 19:49:42",
+  "generated": "2026-12-05 19:55:25",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -150,9 +150,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 54920.9777,
+      "liq": 53839.3195,
       "price": null,
-      "holders": 1160,
+      "holders": 1163,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sharkapescall/status/2129111344125497531",
@@ -3542,9 +3542,9 @@
       "comment": "三天以内：值得申白名单蹲一个；只蹲不追，二级不接。"
     },
     "kw:2129173911296430287": {
-      "score": 40,
+      "score": 65,
       "verdict": "观察",
-      "comment": "信息有限，需更多数据验证。"
+      "comment": "只看不买：靓号刚上线还没人用过，代币明确暂无。"
     }
   }
 }
