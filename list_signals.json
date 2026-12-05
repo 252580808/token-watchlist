@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:51:44.530928Z",
+  "generated_at": "2026-12-05T17:00:18.417512Z",
   "window_days": 7,
   "window_basis": "post_time",
   "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
@@ -7,37 +7,37 @@
   "stats": {
     "signals_total": 2619,
     "with_ca": 306,
-    "list_posts_total": 3678,
-    "unique_cas": 1502,
+    "list_posts_total": 3677,
+    "unique_cas": 1501,
     "dedup_merged_posts": 2176,
-    "passed": 4,
-    "dropped_dev": 70,
+    "passed": 5,
+    "dropped_dev": 69,
     "dropped_old": 254,
     "dropped_no_time": 276,
     "dropped_dev_unknown": 65,
     "dropped_fake_site": 7,
     "pending_retry": 0,
-    "verdict_cached": 798,
+    "verdict_cached": 797,
     "tags_refreshed": 20,
-    "dev_rechecked": 4,
+    "dev_rechecked": 0,
     "dev_recheck_blocked": 0,
     "dev_blocked_live": 1,
     "site_rechecked": 0,
     "site_recheck_blocked": 0,
     "site_blocked_live": 3,
-    "dead_blocked_live": 110,
+    "dead_blocked_live": 109,
     "pool_too_old_live": 7,
-    "v9_rechecked": 1,
+    "v9_rechecked": 3,
     "v9_ready": 0,
     "v9_not_ready": 2,
     "security_unknown": 0,
     "dropped_detail": {
-      "dev_over": 70,
       "l2_suffix": 704,
       "old": 254,
       "no_pool": 270,
       "no_created_at": 6,
       "holders_low": 37,
+      "dev_over": 69,
       "dev_blacklist": 15,
       "liq_mcap_high": 2,
       "mcap_liq_high": 10,
@@ -120,6 +120,80 @@
           "post_time": "2026-12-05T07:11:16Z",
           "text_clean": "🚀🚀 $OPCAT hits 36.5x from our call | | if bitcoin had OP_CAT (and P2MR), anyone could independently quantum-proof their coins today, | | CA: BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | | Called $22.71k → $830K (x) | | Chart + trade : gmgn.ai/sol/token/EkzrgkGr_BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | | Bot signal: x.com/sharkapescall/status/2129111344125497531/photo/1",
           "tweet_url": "https://x.com/sharkapescall/status/2129111344125497531"
+        }
+      ]
+    },
+    {
+      "ca": "3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq",
+      "chain": "solana",
+      "symbol": "postq",
+      "dev_count": 2,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "2026-12-05T16:05:26.189836Z",
+      "smart_degen_count": 31,
+      "renowned_count": 0,
+      "ready_to_push": true,
+      "net_buy_count": 22,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-12-04T07:55:53.608772Z",
+      "pair_created_at": "2026-12-03T23:00:26Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-12-04T03:39:42Z",
+      "post_count": 7,
+      "unique_authors": 2,
+      "posts": [
+        {
+          "author": "CryptoExpert101",
+          "author_name": "CryptoExpert101",
+          "post_time": "2026-12-04T03:39:42Z",
+          "text_clean": "Hugeeeee dev achievements and followers + stacked github! | | CA: | | 3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq | | 🐦 t.co/LFt0ub6RoP ♻️ | 🌍 t.co/VDAUySxL6S 🔍 | 🌍 t.co/UddHrRATgf 🔍 | | post-quantum payout layer for solana memecoins. | | ❎ Dev t.co/PRcFK3KdKI | | ❎ git: t.co/kzl8s0VTk6",
+          "tweet_url": "https://x.com/CryptoExpert101/status/2128695715417215152"
+        },
+        {
+          "author": "CryptoExpert101",
+          "author_name": "CryptoExpert101",
+          "post_time": "2026-12-04T03:42:27Z",
+          "text_clean": "Insane followers also including dapprader ceo, zacxbt, founder of | Solana daily | | Null・@Nullxnothing [🧠 122] | Followers: 985 ・ 12 smart | Tweets: 723 ・ 0.9 likes/tweet | Mentions: 6 ・ 6 smart | Ethos: 950 ・ questionable ⚠️ | Joined: 12-12-2025 01:17 UTC | Based in: United States 🇺🇸 | | solo dev on solana. i build things and trade the trenches. | | 🧬 zacxbt⋅0xDaes⋅AlphaSeeker21⋅TheBoggartt⋅SerConnorr | | 3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq",
+          "tweet_url": "https://x.com/CryptoExpert101/status/2128696407284400346"
+        },
+        {
+          "author": "CryptoExpert101",
+          "author_name": "CryptoExpert101",
+          "post_time": "2026-12-04T03:44:22Z",
+          "text_clean": "You guys better buy this asap… 👀 | | Look at devs github AND achievements. | | github.com/nullxnothing/postq-layer | | Also strongly recommend to look at the tweet below⬇️⬇️ | | We got a runner | | 3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq",
+          "tweet_url": "https://x.com/CryptoExpert101/status/2128696889096700335"
+        },
+        {
+          "author": "CryptoExpert101",
+          "author_name": "CryptoExpert101",
+          "post_time": "2026-12-04T03:51:15Z",
+          "text_clean": "@BitmanTW @DegenCapitalLLC @MageArez @King_Memento | | github.com/nullxnothing/postq-layer | | 3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq x.com/CryptoExpert101/status/2128698624045621694/photo/1",
+          "tweet_url": "https://x.com/CryptoExpert101/status/2128698624045621694"
+        },
+        {
+          "author": "CryptoExpert101",
+          "author_name": "CryptoExpert101",
+          "post_time": "2026-12-04T04:46:41Z",
+          "text_clean": "My first call since comming back and already parabolic and ath! | | 3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq",
+          "tweet_url": "https://x.com/CryptoExpert101/status/2128712573478437127"
+        },
+        {
+          "author": "bajieChina",
+          "author_name": "bajieChina",
+          "post_time": "2026-12-04T04:54:32Z",
+          "text_clean": "后量子技术的支付层 $postq | | ca：3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq",
+          "tweet_url": "https://x.com/bajieChina/status/2128714546433134748"
+        },
+        {
+          "author": "CryptoExpert101",
+          "author_name": "CryptoExpert101",
+          "post_time": "2026-12-04T04:59:51Z",
+          "text_clean": "Update on this. | | Top 10 wallet holders are funded by Coinbase, Bybit, Kucoin wallets.👀🤔 | | Keep holding | | 3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq",
+          "tweet_url": "https://x.com/CryptoExpert101/status/2128715888002220142"
         }
       ]
     },
