@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-06 04:49:35",
+  "generated": "2026-12-06 04:54:33",
   "ca_list": [
     {
       "key": "ca:0x616a037cc0fc9b32dc039112d9c8876045abbcd0",
@@ -46,25 +46,6 @@
       "author": "kang1_wei",
       "author_name": "",
       "text": "0x616a037cc0fc9b32dc039112d9c8876045abbcd0 | | @mortisevault 是部署在 Robinhood Chain上的模块化金库，专门给 AI Agent 用。⁠ | | 核心功能： | 💠AI Agent 可以操作资金，但拿不走钱： | Agent 用自己的密钥签名，永远不持有金库所有者的密钥。所有操作必须经过 Mortise Gate（链上策略引擎）检查，不符合所有者设定的限制就会整体失败。⁠ | | 💠模块化设计： | 支持几十个协议模块（Uniswap、Morpho、Pendle、跨链桥、Lighter 保证金、x402 支付等）。所有者可以一键插拔模块，资金始终留在金库里不动。⁠Mortiseagentvault | | 💠后量子安全： | 可以锁定金库，让所有者操作也必须用 NIST 批准的哈希基后量子签名（HSS），防止未来 ECDSA 被破解后被盗。⁠ | | 💠无管理员、不可升级： | 合约已在主网部署并验证，无代理、无升级路径、无管理员钥匙能触及金库。 | 代币 $MORTISE | | 固定供应量 10 亿，无增发、无所有者。存款通过路由有 0.1% 费用，其中： | | ✳️70% 用于每周回购并销毁 | ✳️30% 进入后量子密码研究基金 | ✳️持有者可通过 Snapshot 投票决定后续模块和方向 | | 简单说，它是一个为 AI Agent 设计的安全金库，强调模块化权限控制 + 后量子防护。 | | 团队敢在3k不到的市值付dex 应该是对自己的技术挺有信心的 赌一把 | | PS: 只分享 DYOR",
-      "zh": ""
-    },
-    {
-      "key": "ca:8c62wbm3tiplaha5opcofwfifmvrevoedwazqqhlthic",
-      "ca": "8c62wbm3tiplaha5opcofwfifmvrevoedwazqqhlthic",
-      "symbol": "THICC",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC",
-      "mcap": 37426.515,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-06 03:19",
-      "author": "",
-      "author_name": "",
-      "text": "这项技术太酷了",
       "zh": ""
     },
     {
