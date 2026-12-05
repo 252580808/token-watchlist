@@ -19515,6 +19515,14 @@
         "公开测试网真实节点数（页面显示 0 区块，独立节点未核实）",
         "专家在场（关注列表前 200 人中未见专家/VC 互关）"
       ]
+    },
+    "ca:safepeaha339vjpulpjtzuav8romuqgjsdjac5rzwpf": {
+      "score": 40,
+      "verdict": "不碰",
+      "tags": [
+        "结论:不碰"
+      ],
+      "comment": "信息缺失，来源不可靠"
     }
   }
 }
