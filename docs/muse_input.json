@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-06 06:24:36",
+  "generated": "2026-12-06 06:29:34",
   "ca_list": [
     {
       "key": "ca:0x616a037cc0fc9b32dc039112d9c8876045abbcd0",
@@ -54,7 +54,7 @@
       "symbol": "THICC",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC",
-      "mcap": 39189.268228783905,
+      "mcap": 37538.72933026328,
       "liq": null,
       "price": null,
       "holders": null,
@@ -64,7 +64,7 @@
       "time": "12-06 03:19",
       "author": "",
       "author_name": "",
-      "text": "今天发送5m，伙计们，这个技术太棒了",
+      "text": "全力投入，别无他物",
       "zh": ""
     },
     {
