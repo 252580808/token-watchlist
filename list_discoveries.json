@@ -1,21 +1,56 @@
 {
-  "generated_at": "2026-12-05T10:24:26.118621Z",
+  "generated_at": "2026-12-05T10:33:38.778040Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 2286,
-    "blocked": 510,
-    "no_entry": 1666,
+    "posts_total": 2294,
+    "blocked": 512,
+    "no_entry": 1671,
     "no_action": 37,
-    "events": 52,
+    "events": 53,
     "merged_posts": 21,
     "terms_failed": 0,
-    "today_events": 15,
-    "today_pushed": 14
+    "today_events": 16,
+    "today_pushed": 15
   },
   "events": [
+    {
+      "event_id": "domain:eyes4384.com",
+      "identity": "domain:eyes4384.com",
+      "identity_type": "domain_bare",
+      "first_seen_at": "2026-12-05T10:24:31Z",
+      "last_seen_at": "2026-12-05T10:24:31Z",
+      "window_bucket": 83169,
+      "post_count": 1,
+      "representative_text": "@TheEyesBTC 这个项目可以看看 | | 白名单周一结束，然后周二开始铸造 | | 免费铸造 | | 只需要关注X和DC就行，任务很简单 | | 传送门：eyes4384.com/whitelist/ | | 没有邀请活动 x.com/Balancezer/status/2129159980544929897/photo/1",
+      "keywords": "[]",
+      "tweet_url": "https://x.com/Balancezer/status/2129159980544929897",
+      "author": "Balancezer",
+      "author_name": "Balance257",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "3",
+      "ent_level": "B",
+      "reason": "未三者同现（缺：关键词）",
+      "kw_strong": "[\"开始铸造\", \"铸造\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[\"X\", \"whitelist\", \"白名单\"]",
+      "followers": 4052,
+      "blue_verified": true,
+      "listed_count": 2,
+      "reg_at": "Sat Aug 24 10:41:52 +0000 2024",
+      "views": "1",
+      "samples": [
+        {
+          "text": "@TheEyesBTC 这个项目可以看看 | | 白名单周一结束，然后周二开始铸造 | | 免费铸造 | | 只需要关注X和DC就行，任务很简单 | | 传送门：eyes4384.com/whitelist/ | | 没有邀请活动 x.com/Balancezer/status/2129159980544929897/photo/1",
+          "url": "https://x.com/Balancezer/status/2129159980544929897",
+          "post_time": "2026-12-05T10:24:31+00:00"
+        }
+      ]
+    },
     {
       "event_id": "article:2129129096710074368",
       "identity": "article:2129129096710074368",
