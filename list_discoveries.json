@@ -1,21 +1,96 @@
 {
-  "generated_at": "2026-12-05T05:18:15.455674Z",
+  "generated_at": "2026-12-05T05:27:07.613992Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 2074,
-    "blocked": 468,
-    "no_entry": 1508,
+    "posts_total": 2082,
+    "blocked": 469,
+    "no_entry": 1513,
     "no_action": 35,
-    "events": 48,
-    "merged_posts": 15,
+    "events": 49,
+    "merged_posts": 16,
     "terms_failed": 0,
-    "today_events": 11,
+    "today_events": 12,
     "today_pushed": 11
   },
   "events": [
+    {
+      "event_id": "domain:pump.fun",
+      "identity": "domain:pump.fun",
+      "identity_type": "domain_bare",
+      "first_seen_at": "2026-12-03T11:06:23Z",
+      "last_seen_at": "2026-12-05T05:24:47Z",
+      "window_bucket": 83161,
+      "post_count": 2,
+      "representative_text": "Thank you for tailing! | | I have special feeling about this one. | | $SBTC once graduated, website and X will become live. Endless content and narrative. | | pump.fun/c/f263db77-c25d-4827-88b1-fe4a7d92b6a0/JWynnReal",
+      "keywords": "[]",
+      "tweet_url": "https://x.com/0xBiZzy/status/2129084547476119859",
+      "author": "0xBiZzy",
+      "author_name": "bizzy",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "3",
+      "ent_level": "none",
+      "reason": "未三者同现（缺：关键词、入口）",
+      "kw_strong": "[\"deploy\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[]",
+      "followers": 50114,
+      "blue_verified": true,
+      "listed_count": 753,
+      "reg_at": "Sat Jan 13 02:35:27 +0000 2018",
+      "views": "37",
+      "samples": [
+        {
+          "text": "Thank you for tailing! | | I have special feeling about this one. | | $SBTC once graduated, website and X will become live. Endless content and narrative. | | pump.fun/c/f263db77-c25d-4827-88b1-fe4a7d",
+          "url": "https://x.com/JamesWynnReal/status/2128445739202404530",
+          "post_time": "2026-12-03T11:06:23+00:00"
+        },
+        {
+          "text": "Join me my children, Deploy your $25 Aryan bundles with me! | | (not on 40x tho) | | pump.fun/c/52894b78-7f2a-4291-8434-1473ad32c4fe/bizzy",
+          "url": "https://x.com/0xBiZzy/status/2129084547476119859",
+          "post_time": "2026-12-05T05:24:47+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "domain:bibiagent.xyz",
+      "identity": "domain:bibiagent.xyz",
+      "identity_type": "domain_bare",
+      "first_seen_at": "2026-12-05T05:24:11Z",
+      "last_seen_at": "2026-12-05T05:24:11Z",
+      "window_bucket": 83168,
+      "post_count": 1,
+      "representative_text": "#bibi铸造也结束了！那就看社区了！#ai 成为发射台了，平台币， ＃bibi 成为同胞兄弟！拭目以待！以小博大哈！ The $BIBI mint campaign has ended. | | Thank you to everyone who minted, shared BIBI, and supported the community. | | Follow @BIBIagent_AI for project updates. | | bibiagent.xyz/",
+      "keywords": "[\"高:平台币\"]",
+      "tweet_url": "https://x.com/0xSOL985/status/2129084396346949745",
+      "author": "0xSOL985",
+      "author_name": "陈着冷静",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "3",
+      "ent_level": "none",
+      "reason": "未三者同现（缺：入口）",
+      "kw_strong": "[\"铸造\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[]",
+      "followers": 8046,
+      "blue_verified": true,
+      "listed_count": 19,
+      "reg_at": "Tue May 28 04:39:12 +0000 2024",
+      "views": "7",
+      "samples": [
+        {
+          "text": "#bibi铸造也结束了！那就看社区了！#ai 成为发射台了，平台币， ＃bibi 成为同胞兄弟！拭目以待！以小博大哈！ The $BIBI mint campaign has ended. | | Thank you to everyone who minted, shared BIBI, and supported the community. | | Follow @BIBIagent_AI ",
+          "url": "https://x.com/0xSOL985/status/2129084396346949745",
+          "post_time": "2026-12-05T05:24:11+00:00"
+        }
+      ]
+    },
     {
       "event_id": "article:2125558721539358720",
       "identity": "article:2125558721539358720",
@@ -1698,41 +1773,6 @@
           "text": "GLM-5.4上线 B.AI 📢 GLM-5.4 现已登陆 t.co/mTw8ldBplF，调用享专属 8.5 折优惠 | | GLM-5.4 是 @Zai_org 首款采用 Loop Transformer 架构的旗舰模型。通过极致的 Scaling Loop 机制，在参数量基本不变的情况下实现更深推理，智能水平可对标 2T–3T 参数级模型。 | | 该模型支持 1M 超长上下文与最高 128",
           "url": "https://x.com/sunyuchentron/status/2128457808928719083",
           "post_time": "2026-12-03T11:54:21+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "domain:pump.fun",
-      "identity": "domain:pump.fun",
-      "identity_type": "domain_bare",
-      "first_seen_at": "2026-12-03T11:06:23Z",
-      "last_seen_at": "2026-12-03T11:06:23Z",
-      "window_bucket": 83161,
-      "post_count": 1,
-      "representative_text": "Thank you for tailing! | | I have special feeling about this one. | | $SBTC once graduated, website and X will become live. Endless content and narrative. | | pump.fun/c/f263db77-c25d-4827-88b1-fe4a7d92b6a0/JWynnReal",
-      "keywords": "[]",
-      "tweet_url": "https://x.com/JamesWynnReal/status/2128445739202404530",
-      "author": "JamesWynnReal",
-      "author_name": "James Wynn",
-      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
-      "list_id": "1887729607585173782",
-      "list_short": "3782",
-      "sig_level": "3",
-      "ent_level": "A",
-      "reason": "未三者同现（缺：关键词）",
-      "kw_strong": "[\"live\"]",
-      "kw_weak": "[]",
-      "kw_entry": "[\"website\", \"X\"]",
-      "followers": 460384,
-      "blue_verified": true,
-      "listed_count": 2688,
-      "reg_at": "Fri Apr 14 18:35:29 +0000 2023",
-      "views": "6420",
-      "samples": [
-        {
-          "text": "Thank you for tailing! | | I have special feeling about this one. | | $SBTC once graduated, website and X will become live. Endless content and narrative. | | pump.fun/c/f263db77-c25d-4827-88b1-fe4a7d",
-          "url": "https://x.com/JamesWynnReal/status/2128445739202404530",
-          "post_time": "2026-12-03T11:06:23+00:00"
         }
       ]
     },
