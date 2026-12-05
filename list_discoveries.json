@@ -1,21 +1,56 @@
 {
-  "generated_at": "2026-12-05T10:15:21.860529Z",
+  "generated_at": "2026-12-05T10:24:26.118621Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 2279,
-    "blocked": 508,
-    "no_entry": 1662,
+    "posts_total": 2286,
+    "blocked": 510,
+    "no_entry": 1666,
     "no_action": 37,
-    "events": 51,
+    "events": 52,
     "merged_posts": 21,
     "terms_failed": 0,
-    "today_events": 14,
-    "today_pushed": 13
+    "today_events": 15,
+    "today_pushed": 14
   },
   "events": [
+    {
+      "event_id": "article:2129129096710074368",
+      "identity": "article:2129129096710074368",
+      "identity_type": "tweet_article",
+      "first_seen_at": "2026-12-05T10:18:11Z",
+      "last_seen_at": "2026-12-05T10:18:11Z",
+      "window_bucket": 83169,
+      "post_count": 1,
+      "representative_text": "冷钱包正在分批调整，用户不需要做任何操作。 | | 我们同步启动首期规模不低于1000万美元的开发者扶持计划，支持BTC、ETH等生态建设。 | | 所有资助独立评审、每笔记录公开，每年安排审计。 | | 该安排早已纳入安全路线图，并非临时响应。 x.com/i/article/2129129096710074368",
+      "keywords": "[]",
+      "tweet_url": "https://x.com/Bitcoin188/status/2129158384033431694",
+      "author": "Bitcoin188",
+      "author_name": "比特币道",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "3",
+      "ent_level": "B",
+      "reason": "未三者同现（缺：关键词）",
+      "kw_strong": "[\"启动\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[\"X\"]",
+      "followers": 66107,
+      "blue_verified": true,
+      "listed_count": 160,
+      "reg_at": "Tue Jan 15 13:33:36 +0000 2013",
+      "views": "50",
+      "samples": [
+        {
+          "text": "冷钱包正在分批调整，用户不需要做任何操作。 | | 我们同步启动首期规模不低于1000万美元的开发者扶持计划，支持BTC、ETH等生态建设。 | | 所有资助独立评审、每笔记录公开，每年安排审计。 | | 该安排早已纳入安全路线图，并非临时响应。 x.com/i/article/2129129096710074368",
+          "url": "https://x.com/Bitcoin188/status/2129158384033431694",
+          "post_time": "2026-12-05T10:18:11+00:00"
+        }
+      ]
+    },
     {
       "event_id": "article:2128435744838410240",
       "identity": "article:2128435744838410240",
