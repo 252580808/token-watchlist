@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 12:14:45",
+  "generated": "2026-12-05 12:19:45",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -183,6 +183,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2129066481006559600",
+      "ca": "",
+      "symbol": "crispy",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 explorer.solana.com",
+      "source_url": "https://x.com/i/status/2129066481006559600",
+      "time": "12-05 12:12",
+      "author": "cr15pe",
+      "author_name": "crispy",
+      "text": "I deployed the first bitcat that had the actual cat embedded into the blockchain like on bitcoin 3eXf3HS1y2W62E3A33SkgXURwQUokbxSDyCM4oTT4SkQ https://explorer.solana.com/tx/64qu6N2cVjYPp7tEUcYc215nRp9ydNAG8JFW8CoGW8evY6bDnUfKNrP89XRnzZZLDYiP75ckyjHssUiUonmpzVBv",
+      "zh": "我部署了第一个 Bitcat，它将真正的猫嵌入到区块链中，就像比特币一样。\n\n3eXf3HS1y2W62E3A33SkgXURwQUokbxSDyCM4oTT4SkQ\n\nhttps://explorer.solana.com/tx/64qu6N2cVjYPp7tEUcYc215nRp9ydNAG8JFW8CoGW8evY6bDnUfKNrP89XRnzZZLDYiP75ckyjHssUiUonmpzVBv"
+    },
     {
       "key": "kw:2129065072580321559",
       "ca": "",
@@ -600,25 +619,6 @@
       "author_name": "nostalgicgareth",
       "text": "took this literally and built a launchpad around it. toly follows my on twitter, had engaged with me on github too. leanpad is a pumpfun launchpad where every coin ships with a math proof of its bonding curve, written in lean 4. lean is a proof language. you write the proof and the computer checks every single step. if you get stuck you can write \"sorry\" to skip a step, and lean lets it slide. leanpad has 9 theorems and 0 sorry. nothing skipped. proven: - a buy can't drain the curve's tokens - a sell can't pay out more sol than the curve holds - supply can't pass the cap - the fee can't change after launch every coin page shows the proofs and runs live on-chain checks against the real coin. you sign your own launch, no keys held, no site fee. toly has followed me and interacted with launchpad's I've made recently, regarding tech he wanted. github: http://github.com/nostalgicgarethdev/leanpad web: http://leanpad.click",
       "zh": "完全按照这个思路，并以此为基础建立了一个发射平台。\ntoly 在推特上关注了我，也在 GitHub 上和我互动过。\n\nleanpad 是一个 pumpfun 的发布平台，每个代币都附带一个用 lean 4 编写的其结合曲线的数学证明。\n\nlean 是一种证明语言。\n你编写证明过程，计算机检查每一步。如果遇到困难，你可以写“抱歉”跳过某一步，系统会忽略它。\n\nleanpad 有 9 个定理，0 个错误。没有遗漏。已证明：\n- 一次购买操作不会耗尽曲线的代币数量\n- 卖出所得的收益不能超过曲线的预期收益。\n供应量无法超过上限\n- 上线后费用不能更改\n\n每个币种页面都会显示验证信息，并实时进行链上验证，确保与真实币种一致。您可以自行签署发行协议，无需持有任何密钥，也无需支付任何网站费用。\n\ntoly 一直关注着我，并与我最近创建的 Launchpad 互动，表达了他想要的技术。\n\nGitHub：\nhttp://github.com/nostalgicgarethdev/leanpad\n\n网址：\nhttp://leanpad.click"
-    },
-    {
-      "key": "kw:2128814495275364693",
-      "ca": "",
-      "symbol": "Alibaba Cloud",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 click.qwencloud.com",
-      "source_url": "https://x.com/i/status/2128814495275364693",
-      "time": "12-04 19:31",
-      "author": "alibaba_cloud",
-      "author_name": "Alibaba Cloud",
-      "text": "From a game idea to a playable prototype, see how Qwen4-Max tackles multi-step tasks in the latest AI Spotlight. With Live Delivery, you can review a usable first version and steer the next one while the agent keeps working. Explore Qwen4-Max: · Qwen Cloud: https://click.qwencloud.com/m/20000005170/ · Model Studio: https://click.alibabacloud.com/m/20000005186/ #AISpotlight #Qwen4Max #AlibabaCloud",
-      "zh": "从游戏创意到可玩原型，在最新一期的 AI Spotlight 中了解 Qwen4-Max 如何处理多步骤任务。借助实时交付功能，您可以查看可用的初始版本，并在智能体持续工作的同时指导后续版本的开发。探索 Qwen4-Max：\n· Qwen Cloud：https://click.qwencloud.com/m/20000005170/\n· 模特工作室：https://click.alibabacloud.com/m/20000005186/\n#AIS聚焦 #Qwen4Max #阿里巴巴云"
     },
     {
       "key": "kw:tg89467",
