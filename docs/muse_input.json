@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 13:24:47",
+  "generated": "2026-12-05 13:29:32",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -188,9 +188,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 45883.9469,
+      "liq": 45950.6001,
       "price": null,
-      "holders": 977,
+      "holders": 976,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/CC4238/status/2128964023605657917",
@@ -3499,6 +3499,11 @@
       "score": 40,
       "verdict": "不碰",
       "comment": "信息来源不明，风险高"
+    },
+    "kw:2129078744371319015": {
+      "score": 38,
+      "verdict": "不碰",
+      "comment": "不碰——今天只是重推，等它跑出东西再说。"
     }
   }
 }
