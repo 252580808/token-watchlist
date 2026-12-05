@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 11:14:41",
+  "generated": "2026-12-05 11:19:44",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -103,25 +103,6 @@
       "author": "",
       "author_name": "",
       "text": "几乎就是Jobcoin，但你实际上会为打包工作得到报酬。我们想看到更多这样的例子！",
-      "zh": ""
-    },
-    {
-      "key": "ca:gurdk6ek4ctufeqwaw1dxkc2ldruw2vynmpz1w9ximgn",
-      "ca": "gurdk6ek4ctufeqwaw1dxkc2ldruw2vynmpz1w9ximgn",
-      "symbol": "ARC",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn",
-      "mcap": 30021.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-05 01:17",
-      "author": "",
-      "author_name": "",
-      "text": "真是款糟糕的游戏！",
       "zh": ""
     },
     {
