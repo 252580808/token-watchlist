@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 09:04:36",
+  "generated": "2026-12-05 09:09:25",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -207,7 +207,7 @@
       "chain": "bsc",
       "gmgn": "https://gmgn.ai/bsc/token/0x7633393bb53e6f7918ade85d0211a4cf1149665d",
       "mcap": 182864.76,
-      "liq": 27446.02,
+      "liq": 27359.44,
       "price": null,
       "holders": null,
       "dev_count": null,
@@ -3470,9 +3470,9 @@
       "comment": "老 Web2 隐私生意，团队实名、产品能下单，但无币可买，不碰。"
     },
     "kw:2129014583792672909": {
-      "score": 40,
+      "score": 48,
       "verdict": "不碰",
-      "comment": "项目内容与加密无关，无投资价值。"
+      "comment": "老牌医疗慈善、与币无关，不碰。"
     }
   }
 }
