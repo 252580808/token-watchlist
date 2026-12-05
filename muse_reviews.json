@@ -20288,12 +20288,49 @@
       "comment": "信息不足，来源不明"
     },
     "kw:2129334357663904102": {
-      "score": 40,
+      "score": 54,
       "verdict": "不碰",
       "tags": [
-        "结论:不碰"
+        "产品型",
+        "综合分",
+        "Eidos",
+        "Percolator-Lean"
       ],
-      "comment": "项目信息不足，风险高"
+      "comment": "不碰：产品值得跟踪，币现在不值得碰。",
+      "analysis": "Eidos：Solana 首个把交易者承诺写成 Lean 4 定理的 perp DEX，toly percolator-lean 的加固分叉；推文与官币同在 12-05 21:57 UTC 上线，三天以内。\n好的：官网真实详尽，3,146 条机器核查定理、0 sorry，八个程序与证明名全列出，devnet 交易台已可试玩；官币 RugCheck 0 风险，mint/freeze 权限均无。\n问题：代码仓库未公开，定理数无法独立复核，两处证明缺口未闭合且未审计；官币是标准 pump.fun 发行，无效用、无手续费归属，上线不到半小时，市值 $1.6K、成交 $3,417。\n团队：作者 nostalgicgareth，化名但有可验证作品（@daosdotfun 开发），真名未核实，专家互关未核实。\n隐藏点：toly 的 Lean 版 percolator 前几轮赏金也被领走过，证明只保证程序符合陈述，不保证陈述就是你需要的。\n\nMuse短评：不碰：产品值得跟踪，币现在不值得碰。",
+      "combined": {
+        "ca": "GMNykuVQrtYAWvYXYsnsDTA8AT8oPANjyxveR8PXpump",
+        "ca_score": 37,
+        "date": "2026-12-06",
+        "method": "项目×40%+官币×60%",
+        "project_score": 79,
+        "weights": "40:60"
+      },
+      "date": "2026-12-06",
+      "items": [
+        {
+          "max": 40,
+          "name": "项目",
+          "score": 32
+        },
+        {
+          "max": 60,
+          "name": "官币",
+          "score": 22
+        }
+      ],
+      "team_status": "checked_pseudonymous",
+      "unverified": [
+        "代码仓库 eidos-perp 未公开，3,146 条定理无法独立复核",
+        "两处证明缺口（单人费用钉死、kLong/kShort 结算）未闭合",
+        "未审计",
+        "官币 dev 持仓与持有人分布未核实",
+        "官币净买入未核实（Dexscreener 仅给笔数 47 买/60 卖，笔数不作数）",
+        "作者真名未核实",
+        "专家互关未核实（x-post following/followers 均返回空）",
+        "官币无手续费归属与效用说明"
+      ],
+      "key": "kw:2129334357663904102"
     }
   }
 }
