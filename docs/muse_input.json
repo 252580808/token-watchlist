@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 21:54:28",
+  "generated": "2026-12-05 21:59:30",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -111,7 +111,7 @@
       "symbol": "TENDIES",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
-      "mcap": 31060.644700512687,
+      "mcap": 47006.52746523667,
       "liq": null,
       "price": null,
       "holders": null,
@@ -121,7 +121,7 @@
       "time": "12-04 23:03",
       "author": "",
       "author_name": "",
-      "text": "确实是一个有趣的构建 https://x.com/tendiestoday?s=11",
+      "text": "我能看到tender们正在做大量交易 https://x.com/tendiestoday/status/2129181315237101737?a=U_r8KZ-3Ba-PpRJYHCs&s=46",
       "zh": ""
     },
     {
@@ -3495,9 +3495,9 @@
       "comment": "老东西回锅，无新催化剂，不碰。"
     },
     "kw:2129206759285801417": {
-      "score": 45,
-      "verdict": "观察",
-      "comment": "技术验证初期，需关注社区反馈和后续进展。"
+      "score": 52,
+      "verdict": "不碰",
+      "comment": "旧闻再官宣、第一阶段根本防不住量子，且没有新币可买，不碰。"
     }
   }
 }
