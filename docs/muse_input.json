@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 15:16:33",
+  "generated": "2026-12-05 15:24:43",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -174,11 +174,11 @@
       "holders": 1017,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/Lovefeng87/status/2129099767779377226",
+      "source_url": "https://x.com/sharkapescall/status/2129111344125497531",
       "time": "12-05 06:42",
-      "author": "Lovefeng87",
+      "author": "sharkapescall",
       "author_name": "",
-      "text": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | | 相信toly @elonmusk @toly",
+      "text": "🚀🚀 $OPCAT hits 36.5x from our call | | if bitcoin had OP_CAT (and P2MR), anyone could independently quantum-proof their coins today, | | CA: BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | | Called $22.71k → $830K (x) | | Chart + trade : gmgn.ai/sol/token/EkzrgkGr_BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | | Bot signal: x.com/sharkapescall/status/2129111344125497531/photo/1",
       "zh": ""
     }
   ],
@@ -3515,6 +3515,11 @@
       "score": 69,
       "verdict": "观察",
       "comment": "先观察，等主网上线再说，不追这波预热。"
+    },
+    "kw:2129108213136347375": {
+      "score": 66,
+      "verdict": "观察",
+      "comment": "Solana 首个 Lean MCP 服务器，观察不等买。"
     }
   }
 }
