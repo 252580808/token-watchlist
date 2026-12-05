@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 17:14:40",
+  "generated": "2026-12-05 17:19:41",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -183,6 +183,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2129139711986008365",
+      "ca": "",
+      "symbol": "Eva 树姐👧🏻",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:第一个 高:打新 · 入口：推特文章 2128498575235551232",
+      "source_url": "https://x.com/EvaCmore/status/2129139711986008365",
+      "time": "12-05 17:03",
+      "author": "EvaCmore",
+      "author_name": "Eva 树姐👧🏻",
+      "text": "Town Square @TownSquarexyz 在 @legiondotcc 公售详情出来了 | | 这是legion平台上第一个 rwa 项目 | | fdv 9000万，硬顶200万刀 | | tge解锁50%，剩下的50%在6个月内线性释放 | | 之前在Echo上也有一轮打新 | | 当时是1.5亿估值，但是要锁6个月 | | 两轮对比下，@legiondotcc 这轮优势很大 | | 12月8日 19:00 开始申请 | | 申请方式还是和原来一样，按照贡献分配 | | 用eth链的usdc参与 x.com/i/article/2128498575235551232",
+      "zh": ""
+    },
     {
       "key": "kw:2129125166110364107",
       "ca": "",
