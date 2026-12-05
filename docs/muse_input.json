@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 14:29:45",
+  "generated": "2026-12-05 14:34:33",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -169,16 +169,16 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 55534.5955,
+      "liq": 55168.7638,
       "price": null,
-      "holders": 998,
+      "holders": 1003,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/CC4238/status/2128964023605657917",
+      "source_url": "https://x.com/Lovefeng87/status/2129099767779377226",
       "time": "12-05 06:42",
-      "author": "CC4238",
+      "author": "Lovefeng87",
       "author_name": "",
-      "text": "81sN5BCk2PC7HGZ2MtajbPyuUBZSASnnSMxAqyuRETCH | btc上第一个带智能代理的rune，能不能拉到几百k，刚才BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | etchy | GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH | 上的opcat已经拉到快700k了 | dyor",
+      "text": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | | 相信toly @elonmusk @toly",
       "zh": ""
     }
   ],
