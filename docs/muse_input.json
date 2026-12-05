@@ -27,27 +27,8 @@
       }
     }
   },
-  "generated": "2026-12-06 01:34:26",
+  "generated": "2026-12-06 01:39:40",
   "ca_list": [
-    {
-      "key": "ca:gd6nnjvs5yrd5rfyfggxvp7mxahfnqw9dmjdhqxjetch",
-      "ca": "gd6nnjvs5yrd5rfyfggxvp7mxahfnqw9dmjdhqxjetch",
-      "symbol": "LAURA",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH",
-      "mcap": 38368.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-06 00:58",
-      "author": "",
-      "author_name": "",
-      "text": "可能会很大，WTF？",
-      "zh": ""
-    },
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
       "ca": "0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -112,9 +93,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 57446.4537,
+      "liq": 57591.2839,
       "price": null,
-      "holders": 1304,
+      "holders": 1310,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sharkapescall/status/2129111344125497531",
