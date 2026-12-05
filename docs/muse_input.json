@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-06 04:24:36",
+  "generated": "2026-12-06 04:29:23",
   "ca_list": [
     {
       "key": "ca:0x616a037cc0fc9b32dc039112d9c8876045abbcd0",
@@ -54,7 +54,7 @@
       "symbol": "THICC",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC",
-      "mcap": 36259.32089869629,
+      "mcap": 39920.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -64,7 +64,7 @@
       "time": "12-06 03:19",
       "author": "",
       "author_name": "",
-      "text": "lp一直在增长，总是自动，让我们今天发送数百万个",
+      "text": "雪球技术的流动性池。搞笑的标志。来看看吧，这里也很早了。",
       "zh": ""
     },
     {
@@ -93,7 +93,7 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 51924.9981,
+      "liq": 52750.7322,
       "price": null,
       "holders": 1233,
       "dev_count": 2,
@@ -486,25 +486,6 @@
       "author_name": "Jham",
       "text": "This is good just deployed wrong First quantum animal is a tardigrade Literally Quantum Retard Deploying on PQC https://www.livescience.com/tardigrade-quantum-entangled-experiment",
       "zh": "这东西本身不错，只是部署错了。\n\n第一种量子动物是缓步动物。\n\n简直就是量子迟钝\n\n在 PQC 上部署\nhttps://www.livescience.com/tardigrade-quantum-entangled-experiment\n\n"
-    },
-    {
-      "key": "kw:2128949540271321089",
-      "ca": "",
-      "symbol": "“paula”",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 pangram.lol",
-      "source_url": "https://x.com/i/status/2128949540271321089",
-      "time": "12-05 04:28",
-      "author": "paularambles",
-      "author_name": "“paula”",
-      "text": "introducing PANgram, the world’s first AI detector that tells you what percentage of an image is bread we believe Artificial Gluten Intelligence is achievable in our lifetimes https://pangram.lol",
-      "zh": "隆重推出 PANgram，全球首款 AI 面包检测器，可告诉您图片中面包所占的百分比。\n\n我们相信，在我们有生之年，人工智能是可以实现的。\n\nhttps://pangram.lol"
     }
   ],
   "_已有评分对照": {
