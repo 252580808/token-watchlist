@@ -19276,6 +19276,62 @@
       ],
       "unverified": "创始人 Andrew Burin 的身份仅见于第三方数据站 datingdroid，未见官方渠道证实；运营主体说法不一（startuphub 称 Novi Limited，aidatereviews 称 Lanoto Solutions Inc./Naylalabs），未核实；同名 JOI 币与 joi.com 官方的关系未核实，官网未提及该币；月访约千万为第三方数据站 aidatereviews 的说法，未独立核实。",
       "verdict": "不碰"
+    },
+    "kw:2129033782514577609": {
+      "analysis": "标的：无币可买——SaaStr 12 月 8 日旧金山线下 GTM 活动，推文与官网均无代币、无发币计划，纯 Web2 SaaS。\n年龄段：一个月——入口文章 2026-11-14 发布，内容与之前完全相同。\n玩法：AI 代理做销售是真趋势，SaaStr 自家从约 10 人销售团队改成 1 名 AE 加 20 多个 AI 代理，但与加密无关。\n团队：Jason Lemkin 实名，SaaStr 创始人、SaaStr Fund 管理人，关注列表中有 Elad Gil、Keith Rabois 等知名 VC。\n隐藏点：报名需主办方审批、名额有限，对 B2B 销售有参考价值。\n\nMuse短评：不碰——不在币圈狩猎范围。",
+      "comment": "不碰——不在币圈狩猎范围。",
+      "date": "2026-12-05",
+      "items": [
+        {
+          "name": "玩法",
+          "score": 5,
+          "max": 50
+        },
+        {
+          "name": "官网真实性",
+          "score": 22,
+          "max": 25
+        },
+        {
+          "name": "团队",
+          "score": 22,
+          "max": 25
+        }
+      ],
+      "score": 49,
+      "tags": [
+        "产品型"
+      ],
+      "unverified": "源推文互动量（回复/转发数）未核实",
+      "verdict": "不碰"
+    },
+    "kw:2129033032535580792": {
+      "analysis": "标的：无币可买——Coinbase 是上市公司，无新代币、无发币计划、无链上功能。\n玩法：后量子安全是真议题，但无新模式、无资产发行可跟。\n团队：Armstrong 实名可查，备忘录出自其本人 X 账号；但这不是项目，无可跟进的团队。\n年龄：三天以内（NSA advisory 12月2日，Armstrong 备忘录 12月3日）。\n\nMuse短评：不碰——等后量子叙事出现可买的标的再说。",
+      "comment": "不碰——等后量子叙事出现可买的标的再说。",
+      "date": "2026-12-05",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 5
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 15
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 10
+        }
+      ],
+      "score": 30,
+      "tags": [
+        "产品型"
+      ],
+      "unverified": "Business Insider 文章页本身未直接打开核实（浏览器策略屏蔽 businessinsider.com）；作者全部 309,073 个关注未全量核查，仅查了前 200 个。",
+      "verdict": "不碰"
     }
   }
 }
