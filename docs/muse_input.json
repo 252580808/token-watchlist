@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 11:49:43",
+  "generated": "2026-12-05 11:54:44",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -188,9 +188,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 53578.8088,
+      "liq": 51625.4948,
       "price": null,
-      "holders": 997,
+      "holders": 992,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/CC4238/status/2128964023605657917",
@@ -203,9 +203,9 @@
   ],
   "keyword_list": [
     {
-      "key": "kw:2129036967870603624",
+      "key": "kw:2129058745787498542",
       "ca": "",
-      "symbol": "ETH116688",
+      "symbol": "二姐",
       "chain": "",
       "gmgn": "",
       "mcap": null,
@@ -213,11 +213,11 @@
       "price": null,
       "holders": null,
       "dev_count": null,
-      "source": "关键词：高:销毁 · 入口：官网 undeadordinals.fun",
-      "source_url": "https://x.com/ETH116688/status/2129036967870603624",
-      "time": "12-05 10:15",
-      "author": "ETH116688",
-      "author_name": "",
+      "source": "关键词：高:免费 mint · 入口：官网 undeadordinals.fun",
+      "source_url": "https://x.com/erjie22/status/2129058745787498542",
+      "time": "12-05 11:42",
+      "author": "erjie22",
+      "author_name": "二姐",
       "text": "I just applied for the @undeadordinals passport x.com/undeadordinals/status/2128897171483132109 The application for the undead ordinals is live ! | | Apply here - undeadordinals.fun/ x.com/UndeadORDINALS/status/2128897171483132109/video/1",
       "zh": ""
     },
