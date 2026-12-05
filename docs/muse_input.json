@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 08:59:24",
+  "generated": "2026-12-05 09:04:36",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -188,9 +188,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 55624.3568,
+      "liq": 48626.6807,
       "price": null,
-      "holders": 1084,
+      "holders": 1078,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/CC4238/status/2128964023605657917",
@@ -3468,6 +3468,11 @@
       "score": 47,
       "verdict": "不碰",
       "comment": "老 Web2 隐私生意，团队实名、产品能下单，但无币可买，不碰。"
+    },
+    "kw:2129014583792672909": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "项目内容与加密无关，无投资价值。"
     }
   }
 }
