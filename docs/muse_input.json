@@ -27,27 +27,8 @@
       }
     }
   },
-  "generated": "2026-12-06 07:34:34",
+  "generated": "2026-12-06 07:39:34",
   "ca_list": [
-    {
-      "key": "ca:6juxir5eegjlb7z3aafddasknzvlma73ekbncd1kkrmk",
-      "ca": "6juxir5eegjlb7z3aafddasknzvlma73ekbncd1kkrmk",
-      "symbol": "INU",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/6juxiR5EEgjLB7z3aAFdDaSknzVLMA73ekBNcD1kKrmK",
-      "mcap": 45611.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-06 07:22",
-      "author": "",
-      "author_name": "",
-      "text": "INU在股票市场终于起飞了。我认为它可以涨得更高",
-      "zh": ""
-    },
     {
       "key": "ca:0x616a037cc0fc9b32dc039112d9c8876045abbcd0",
       "ca": "0x616a037cc0fc9b32dc039112d9c8876045abbcd0",
