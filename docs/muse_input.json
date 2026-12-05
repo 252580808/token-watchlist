@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 23:44:38",
+  "generated": "2026-12-05 23:49:43",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -68,25 +68,6 @@
       "zh": ""
     },
     {
-      "key": "ca:vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme",
-      "ca": "vqppg5zfyhmydellpvuenmkw5sivgap4nje1sccmeme",
-      "symbol": "MEMEHUB",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/vQppG5zfyhmYdeLLPvueNMKw5SiVGAp4NJE1sccMEME",
-      "mcap": 91685.0,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-05 02:32",
-      "author": "",
-      "author_name": "",
-      "text": "Nice 👀👀👀👀",
-      "zh": ""
-    },
-    {
       "key": "ca:bmx6l8s3teegeqzhhhbymjzyxpblwbpio2mwzvzwrlqc",
       "ca": "bmx6l8s3teegeqzhhhbymjzyxpblwbpio2mwzvzwrlqc",
       "symbol": "WAGIES",
@@ -112,9 +93,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 67066.904,
+      "liq": 68964.3465,
       "price": null,
-      "holders": 1254,
+      "holders": 1265,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sharkapescall/status/2129111344125497531",
