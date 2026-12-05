@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 08:14:34",
+  "generated": "2026-12-05 08:19:24",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -3446,7 +3446,7 @@
     },
     "kw:2128952169420280092": {
       "score": 40,
-      "verdict": "观察",
+      "verdict": "不碰",
       "comment": "项目信息模糊，需更多数据验证。"
     },
     "ca:bmx6l8s3teegeqzhhhbymjzyxpblwbpio2mwzvzwrlqc": {
