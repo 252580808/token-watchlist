@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-06 06:34:24",
+  "generated": "2026-12-06 06:39:25",
   "ca_list": [
     {
       "key": "ca:0x616a037cc0fc9b32dc039112d9c8876045abbcd0",
@@ -54,7 +54,7 @@
       "symbol": "THICC",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC",
-      "mcap": 45923.0,
+      "mcap": 46994.0,
       "liq": null,
       "price": null,
       "holders": null,
@@ -64,7 +64,7 @@
       "time": "12-06 03:19",
       "author": "",
       "author_name": "",
-      "text": "肥嘟嘟的身材越来越丰满了！！！",
+      "text": "$THICC 加油干就完了",
       "zh": ""
     },
     {
@@ -2100,9 +2100,9 @@
       "comment": "不碰——老项目换个名头再发一轮，没新东西可蹲。"
     },
     "ca:0x9c747113a7cfd9d2661edee78a026a05e562c0c5": {
-      "score": 69,
+      "score": 65,
       "verdict": "观察",
-      "comment": "异动确认进观察：量价是真的，但税对不上、团队匿名、无人托底——只看不追。"
+      "comment": "冲高回落：税对不上、团队匿名、无人托底——只看不追。"
     },
     "ca:0xc9e9cb5b982fa6f268766f12af55343675c9dc70": {
       "score": 45,
@@ -3420,9 +3420,9 @@
       "comment": "信息不足，来源不明"
     },
     "kw:2129334357663904102": {
-      "score": 40,
+      "score": 54,
       "verdict": "不碰",
-      "comment": "项目信息不足，风险高"
+      "comment": "不碰：产品值得跟踪，币现在不值得碰。"
     }
   }
 }
