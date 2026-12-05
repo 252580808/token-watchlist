@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 08:39:35",
+  "generated": "2026-12-05 08:44:24",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -188,9 +188,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 58274.4181,
+      "liq": 59311.8506,
       "price": null,
-      "holders": 1088,
+      "holders": 1092,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/CC4238/status/2128964023605657917",
