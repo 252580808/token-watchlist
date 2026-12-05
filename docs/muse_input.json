@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 11:04:42",
+  "generated": "2026-12-05 11:09:42",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -245,7 +245,7 @@
       "chain": "bsc",
       "gmgn": "https://gmgn.ai/bsc/token/0x7633393bb53e6f7918ade85d0211a4cf1149665d",
       "mcap": 182864.76,
-      "liq": 24500.25,
+      "liq": 21577.04,
       "price": null,
       "holders": null,
       "dev_count": null,
