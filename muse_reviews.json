@@ -19233,6 +19233,35 @@
         "产品是否已上线可用及收入",
         "创始人身份"
       ]
+    },
+    "kw:2129028393387897201": {
+      "analysis": "标的：无币可买——推文与官网均无代币、无发币信号；同名 JOI 币（BSC，市值约 $5K、CoinGecko 称已停盘 9 天）官网不提，与官方关系未核实。\n玩法是老东西：成人 AI 伴侣，datingdroid 称 2023 年 6 月 Telegram 上线，老项目（三年以上）；推文只是圣诞日历领礼物促销，带分销链接。\n团队：创始人 Andrew Burin 仅见于第三方数据站，未见官网或官方 X 账号证实；运营主体说法不一。\n隐藏点：官网真实可用，订阅制收费，第三方称月访约千万，未独立核实。\n\nMuse短评：老牌成人 AI 伴侣，与币无关，不碰。",
+      "checks": "本轮评论检查（2026-12-05 约 09:57 CST）：正确性 jimena 链全档 Gemini/Groq 限流，落到 Pollinations——采纳“已停盘”加归属、“别当官方币买”改“与官方关系未核实”、“仅见于第三方数据站”加“未见官网或官方 X 账号证实”；驳回“三年以上”flag（该模型误认当前日期为 2025-03-08，实际 2026-12-05，2023-06 上线至今三年半，“三年以上”正确）。重复 qak 链 AI-RUNG: groq:openai/gpt-oss-20b 无问题；改后复查：正确性 jimena 链再落 Pollinations，复查 flag“官方账号”范围过宽已采纳改为“官方 X 账号”，其余无问题；重复 qak 链 AI-RUNG: groq:qwen/qwen3.8-27b 无问题。路由器当日 Gemini/Groq 全限流，数字已由协调员逐项对来源人工核对。定稿。",
+      "comment": "老牌成人 AI 伴侣，与币无关，不碰。",
+      "date": "2026-12-05",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 5
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 20
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 10
+        }
+      ],
+      "score": 35,
+      "tags": [
+        "产品型"
+      ],
+      "unverified": "创始人 Andrew Burin 的身份仅见于第三方数据站 datingdroid，未见官方渠道证实；运营主体说法不一（startuphub 称 Novi Limited，aidatereviews 称 Lanoto Solutions Inc./Naylalabs），未核实；同名 JOI 币与 joi.com 官方的关系未核实，官网未提及该币；月访约千万为第三方数据站 aidatereviews 的说法，未独立核实。",
+      "verdict": "不碰"
     }
   }
 }
