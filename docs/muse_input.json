@@ -27,8 +27,27 @@
       }
     }
   },
-  "generated": "2026-12-06 01:29:37",
+  "generated": "2026-12-06 01:34:26",
   "ca_list": [
+    {
+      "key": "ca:gd6nnjvs5yrd5rfyfggxvp7mxahfnqw9dmjdhqxjetch",
+      "ca": "gd6nnjvs5yrd5rfyfggxvp7mxahfnqw9dmjdhqxjetch",
+      "symbol": "LAURA",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH",
+      "mcap": 38368.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "喊单 @",
+      "source_url": "",
+      "time": "12-06 00:58",
+      "author": "",
+      "author_name": "",
+      "text": "可能会很大，WTF？",
+      "zh": ""
+    },
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
       "ca": "0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
