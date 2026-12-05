@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-06 04:19:22",
+  "generated": "2026-12-06 04:24:36",
   "ca_list": [
     {
       "key": "ca:0x616a037cc0fc9b32dc039112d9c8876045abbcd0",
@@ -54,7 +54,7 @@
       "symbol": "THICC",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC",
-      "mcap": 31219.635230624135,
+      "mcap": 36259.32089869629,
       "liq": null,
       "price": null,
       "holders": null,
@@ -64,7 +64,7 @@
       "time": "12-06 03:19",
       "author": "",
       "author_name": "",
-      "text": "新的百万tek正在每分钟工作，lp今天增长5m",
+      "text": "lp一直在增长，总是自动，让我们今天发送数百万个",
       "zh": ""
     },
     {
@@ -95,7 +95,7 @@
       "mcap": null,
       "liq": 51924.9981,
       "price": null,
-      "holders": 1234,
+      "holders": 1233,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sharkapescall/status/2129111344125497531",
@@ -3432,6 +3432,11 @@
       "score": 45,
       "verdict": "观察",
       "comment": "技术独特，但市场接受度未知"
+    },
+    "ca:8c62wbm3tiplaha5opcofwfifmvrevoedwazqqhlthic": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "信息不足，来源不明"
     }
   }
 }
