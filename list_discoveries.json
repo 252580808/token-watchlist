@@ -1,21 +1,61 @@
 {
-  "generated_at": "2026-12-05T09:03:08.840679Z",
+  "generated_at": "2026-12-05T09:12:06.892758Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 2217,
+    "posts_total": 2223,
     "blocked": 491,
-    "no_entry": 1619,
+    "no_entry": 1624,
     "no_action": 37,
     "events": 50,
-    "merged_posts": 20,
+    "merged_posts": 21,
     "terms_failed": 0,
     "today_events": 13,
     "today_pushed": 13
   },
   "events": [
+    {
+      "event_id": "article:2128498575235551232",
+      "identity": "article:2128498575235551232",
+      "identity_type": "tweet_article",
+      "first_seen_at": "2026-12-04T15:48:57Z",
+      "last_seen_at": "2026-12-05T09:03:59Z",
+      "window_bucket": 83166,
+      "post_count": 2,
+      "representative_text": "Town Square @TownSquarexyz 在 @legiondotcc 公售详情出来了 | | 这是legion平台上第一个 rwa 项目 | | fdv 9000万，硬顶200万刀 | | tge解锁50%，剩下的50%在6个月内线性释放 | | 之前在Echo上也有一轮打新 | | 当时是1.5亿估值，但是要锁6个月 | | 两轮对比下，@legiondotcc 这轮优势很大 | | 12月8日 19:00 开始申请 | | 申请方式还是和原来一样，按照贡献分配 | | 用eth链的usdc参与 x.com/i/article/2128498575235551232",
+      "keywords": "[\"高:第一个\", \"高:打新\"]",
+      "tweet_url": "https://x.com/EvaCmore/status/2129139711986008365",
+      "author": "EvaCmore",
+      "author_name": "Eva 树姐👧🏻",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "1",
+      "ent_level": "B",
+      "reason": "命中关键词 + 动作词 + 入口",
+      "kw_strong": "[\"已经上线\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[\"X\"]",
+      "followers": 70122,
+      "blue_verified": true,
+      "listed_count": 1229,
+      "reg_at": "Thu Apr 21 07:45:10 +0000 2022",
+      "views": "128",
+      "samples": [
+        {
+          "text": "Town Square @TownSquarexyz 在 @legiondotcc 公售详情出来了 | | 这是legion平台上第一个 rwa 项目 | | fdv 9000万，硬顶200万刀 | | tge解锁50%，剩下的50%在6个月内线性释放 | | 之前在Echo上也有一轮打新 | | 当时是1.5亿估值，但是要锁6个月 | | 两轮对比下，@legiondotcc 这轮优势很大 | ",
+          "url": "https://x.com/duola_eth/status/2128879237746881016",
+          "post_time": "2026-12-04T15:48:57+00:00"
+        },
+        {
+          "text": "很久没有项目的打新了，这个行情打新有没有肉吃？ | | 之前 Legion 打新的赚钱效应还是不错的，这次 TownSquare 在 Legion 的打新来了，它也是第一个登陆 Legion 的 RWA 协议。 | | TownSquare 主要做 AI 和实体经济的私募信贷，有真实数据支撑。目前已经有约 4.5 亿美元链上资产，Base 链 RWA AUM 排名第 2，代币化信贷榜第 6。 | ",
+          "url": "https://x.com/EvaCmore/status/2129139711986008365",
+          "post_time": "2026-12-05T09:03:59+00:00"
+        }
+      ]
+    },
     {
       "event_id": "article:2108140977223303170",
       "identity": "article:2108140977223303170",
@@ -598,41 +638,6 @@
           "text": "New Qwen 4 35B, hosted privately on Venice, lower price than anywhere else | | venice.ai/api | qwen-4-35b-a3b Qwen 4 35B A3B is live on the Venice API. | | Code that's ready before you've finished ask",
           "url": "https://x.com/ErikVoorhees/status/2128892651558862983",
           "post_time": "2026-12-04T16:42:15+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "article:2128498575235551232",
-      "identity": "article:2128498575235551232",
-      "identity_type": "tweet_article",
-      "first_seen_at": "2026-12-04T15:48:57Z",
-      "last_seen_at": "2026-12-04T15:48:57Z",
-      "window_bucket": 83166,
-      "post_count": 1,
-      "representative_text": "Town Square @TownSquarexyz 在 @legiondotcc 公售详情出来了 | | 这是legion平台上第一个 rwa 项目 | | fdv 9000万，硬顶200万刀 | | tge解锁50%，剩下的50%在6个月内线性释放 | | 之前在Echo上也有一轮打新 | | 当时是1.5亿估值，但是要锁6个月 | | 两轮对比下，@legiondotcc 这轮优势很大 | | 12月8日 19:00 开始申请 | | 申请方式还是和原来一样，按照贡献分配 | | 用eth链的usdc参与 x.com/i/article/2128498575235551232",
-      "keywords": "[\"高:第一个\", \"高:打新\"]",
-      "tweet_url": "https://x.com/duola_eth/status/2128879237746881016",
-      "author": "duola_eth",
-      "author_name": "Lin Dora",
-      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
-      "list_id": "1887729607585173782",
-      "list_short": "3782",
-      "sig_level": "1",
-      "ent_level": "B",
-      "reason": "命中关键词 + 动作词 + 入口",
-      "kw_strong": "[\"公售\"]",
-      "kw_weak": "[]",
-      "kw_entry": "[\"X\"]",
-      "followers": 61014,
-      "blue_verified": true,
-      "listed_count": 1602,
-      "reg_at": "Mon Jan 17 00:02:17 +0000 2022",
-      "views": "127",
-      "samples": [
-        {
-          "text": "Town Square @TownSquarexyz 在 @legiondotcc 公售详情出来了 | | 这是legion平台上第一个 rwa 项目 | | fdv 9000万，硬顶200万刀 | | tge解锁50%，剩下的50%在6个月内线性释放 | | 之前在Echo上也有一轮打新 | | 当时是1.5亿估值，但是要锁6个月 | | 两轮对比下，@legiondotcc 这轮优势很大 | ",
-          "url": "https://x.com/duola_eth/status/2128879237746881016",
-          "post_time": "2026-12-04T15:48:57+00:00"
         }
       ]
     },
