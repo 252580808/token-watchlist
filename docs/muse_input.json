@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 19:55:25",
+  "generated": "2026-12-05 20:00:40",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -618,25 +618,6 @@
       "author": "富贵",
       "author_name": "富贵",
       "text": "Pi 公平铸造今晚 21:00 正式开启 仅限 Agent 钱包参与,单钱包上限 10 份。 每份起价 0.003 BNB,按合约档位自动计价。 无预留、无团队份额、无后门,全程链上公开可查。 铸造达到 10,000 份,系统自动注入流动性并开启交易。 极致通缩 交易税 50% 实时销毁,永不回流。 供应持续刚性收缩。 地推同步启动 线上+线下双线推进,目标直指万倍行情。 Pi,只属于真正行动的人。 铸造入口:mintagent.meme 官方 X: 官方 Telegram:t.me/PiTram —— 公平铸造 · 极致通缩 · 极致稀缺 ——",
-      "zh": ""
-    },
-    {
-      "key": "kw:tg89599",
-      "ca": "",
-      "symbol": "SmileMode",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：website, contract",
-      "source_url": "https://t.me/jujishou9527/56265",
-      "time": "",
-      "author": "SmileMode",
-      "author_name": "SmileMode",
-      "text": "Bro, another AI memecoin? I'd check liquidity, holder distribution and contract activity first. Website looking good doesn't guarantee a good token.",
       "zh": ""
     }
   ],
