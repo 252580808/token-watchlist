@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 08:24:33",
+  "generated": "2026-12-05 08:29:25",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -221,6 +221,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2129008377951121917",
+      "ca": "",
+      "symbol": "Ron",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:founder · 入口：官网 mark37.com",
+      "source_url": "https://x.com/i/status/2129008377951121917",
+      "time": "12-05 08:22",
+      "author": "CodeMonkeyZ",
+      "author_name": "Ron",
+      "text": "I've spent the past year getting to know the team at http://MARK37.COM. They are servant leaders committed to sharing the gospel and successfully helping move both individuals and businesses off the digital control grid that Google, Apple, Microsoft, Amazon and so many others depend on every day. In a world of grift, I have made it a point to break bread with most of the people on the team, and I can tell you they are the real deal. I say all this because the founder, Sean Patrick Tario, will be on Orlando's podcast tonight (@tiresumcash) and I highly recommend tuning in if you are remotely concerned about the surveillance state we live in today and, more importantly, are wanting to take action to reclaim control of your data. The company has also extended a special discount code valid through midnight PST Dec 11th for 10% off most of the products on their website. the code is UNBOUNDWORDS and can be added at checkout. They even offer free 30 minute consultation calls if you would like to talk to a live english speaking American who can patiently answer any questions you have related to your own digital privacy.",
+      "zh": "过去一年，我一直在了解MARK37.COM团队。他们是真正以服务为本的领导者，致力于传播福音，并成功帮助个人和企业摆脱谷歌、苹果、微软、亚马逊等众多公司每天依赖的数字控制网络。在这个充满欺诈的世界里，我特意与团队中的大多数成员共进晚餐，我可以告诉你，他们都是真诚可靠的人。\n \n我说这些是因为创始人肖恩·帕特里克·塔里奥今晚将做客奥兰多的播客节目（@tiresumcash），如果你对我们今天所处的监控社会稍感担忧，更重要的是，如果你想采取行动重新掌控自己的数据，我强烈建议你收听。\n \n该公司还提供了一个特别折扣码，有效期至太平洋标准时间12月11日午夜，可享网站大部分产品九折优惠。折扣码为UNBOUNDWORDS，可在结账时输入。此外，如果您想与一位讲英语的美国人进行实时咨询，他们还提供30分钟的免费咨询电话，耐心解答您关于数字隐私的任何疑问。"
+    },
     {
       "key": "kw:2128952169420280092",
       "ca": "",
@@ -657,25 +676,6 @@
       "author_name": "富贵",
       "text": "Pi 公平铸造今晚 20:00 正式开启 仅限 Agent 钱包参与,单钱包上限 10 份。 每份起价 0.003 BNB,按合约档位自动计价。 无预留、无团队份额、无后门,全程链上公开可查。 铸造达到 10,000 份,系统自动注入流动性并开启交易。 极致通缩 交易税 50% 实时销毁,永不回流。 供应持续刚性收缩。 地推同步启动 线上+线下双线推进,目标直指万倍行情。 Pi,只属于真正行动的人。 铸造入口:http://mintagent.meme 官方 X:https://x.com/dogeojrw?s=11 官方 Telegram:https://t.me/PiTram —— 公平铸造 · 极致通缩 · 极致稀缺 —",
       "zh": ""
-    },
-    {
-      "key": "kw:2128730636332798009",
-      "ca": "",
-      "symbol": "️",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：GitHub xai-org/x-algorithm",
-      "source_url": "https://x.com/i/status/2128730636332798009",
-      "time": "12-04 13:58",
-      "author": "blankspeaker",
-      "author_name": "️",
-      "text": "X just pushed more For You Recommendation Algorithm code to GitHub. Credit to @XOpenSource. What this drop does to your feed: - Soft NSFW stays off your For You. If you barely watch suggestive posts, For You can now drop Soft NSFW from accounts you do not follow. Off unless a switch is on. People you follow still show. If X labels you a NSFW consumer, the filter does not run. - Ranking can see who you follow. The For You ranker can now take a sample of accounts you follow, so people you already chose can weigh more. Off unless a size is set. If you follow a lot of people, only a hashed sample is sent, not your full following list. - Government accounts skip some safety gates. Grey-badge (government verified) accounts skip first-page abuse checks that still apply to regular users. Official government posts and replies can get through filters that catch everyone else. A blue check does not get this skip. - Video strip wants a single clip. The video carousel now skips posts with a pile of photos plus a video, so the strip is more likely to be actual clips. A video sitting in a 6-image post no longer qualifies. Replies still never make the carousel. - A reply to you now counts as invited. If someone replies to you, not just @mentions you, your reply back is treated as invited, so it is less likely to be filtered as spam. Replying to your own reply still does not count. A typed @mention still beats a reply-to. http://github.com/xai-org/x-algorithm",
-      "zh": "X刚刚在GitHub上推送了更多“为你推荐”算法的代码。感谢@XOpenSource。\n\n这次更新对你的信息流产生了什么影响：\n\n- “为你推荐”页面将不再显示“轻微不适宜工作场所观看的内容”。如果您很少浏览暗示性内容，“为你推荐”现在可以屏蔽您未关注帐户中的“轻微不适宜工作场所观看的内容”。此功能默认关闭，除非您手动开启。您关注的用户仍会显示在“为你推荐”页面。如果 X 将您标记为“不适宜工作场所观看的内容”用户，则此过滤功能不会运行。\n\n- 排名系统可以看到你关注的人。“为你推荐”排名器现在可以抽取你关注的部分账号作为样本，这样你已选择的人的权重会更高。此功能默认关闭，除非你设置了样本大小。如果你关注的人很多，系统只会发送经过哈希处理的样本，而不是你的完整关注列表。\n\n政府账号可以绕过部分安全关卡。灰色徽章（政府认证）账号可以跳过首页的滥用行为检查，而这些检查仍然适用于普通用户。官方政府账号发布的帖子和回复可以绕过其他所有账号都会遇到的过滤器。蓝色认证账号则无法享受这种特权。\n\n视频轮播现在只允许单个视频片段。如果帖子包含大量照片和一个视频，视频轮播功能就会跳过，因此视频轮播更可能只显示单个视频片段。如果视频位于一个包含六张图片的帖子中，则不再符合要求。回复内容仍然不会出现在视频轮播中。\n\n现在，回复你的信息也算作受邀回复。如果有人直接回复你（而不仅仅是@提及你），你的回复会被视为受邀回复，因此被过滤为垃圾邮件的可能性更小。回复你自己的回复仍然不算作受邀回复。手动输入@提及仍然比回复你的信息更有效。\n\nhttp://github.com/xai-org/x-algorithm"
     }
   ],
   "_已有评分对照": {
