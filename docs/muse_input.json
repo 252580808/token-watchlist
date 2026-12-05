@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-06 01:49:36",
+  "generated": "2026-12-06 01:54:38",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -3443,9 +3443,9 @@
       "comment": "旧闻再官宣、第一阶段根本防不住量子，且没有新币可买，不碰。"
     },
     "ca:gd6nnjvs5yrd5rfyfggxvp7mxahfnqw9dmjdhqxjetch": {
-      "score": 40,
+      "score": 45,
       "verdict": "不碰",
-      "comment": "信息不足，风险高"
+      "comment": "不碰——纯蹭热点的名字 Meme，没有任何东西托底。"
     }
   }
 }
