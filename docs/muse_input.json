@@ -27,8 +27,27 @@
       }
     }
   },
-  "generated": "2026-12-05 09:14:36",
+  "generated": "2026-12-05 09:19:36",
   "ca_list": [
+    {
+      "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
+      "ca": "0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
+      "symbol": "TRBN",
+      "chain": "elysium",
+      "gmgn": "https://gmgn.ai/elysium/token/0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
+      "mcap": 13031.017999999987,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "战队通过 · LucidityFNF",
+      "source_url": "",
+      "time": "",
+      "author": "",
+      "author_name": "LucidityFNF",
+      "text": "",
+      "zh": ""
+    },
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
       "ca": "7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
