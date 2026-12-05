@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 21:14:41",
+  "generated": "2026-12-05 21:24:40",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -35,7 +35,7 @@
       "symbol": "TRBN",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
-      "mcap": 13031.017999999987,
+      "mcap": 13810.845999999987,
       "liq": null,
       "price": null,
       "holders": null,
@@ -87,22 +87,22 @@
       "zh": ""
     },
     {
-      "key": "ca:bmx6l8s3teegeqzhhhbymjzyxpblwbpio2mwzvzwrlqc",
-      "ca": "bmx6l8s3teegeqzhhhbymjzyxpblwbpio2mwzvzwrlqc",
-      "symbol": "WAGIES",
+      "key": "ca:7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5",
+      "ca": "7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5",
+      "symbol": "TENDIES",
       "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/BMX6L8s3TEEgEQzhHHByMJzYxpBLwbpio2mWzVzwRLQC",
-      "mcap": 63786.0,
+      "gmgn": "https://gmgn.ai/sol/token/7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+      "mcap": 40710.35672992995,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "加仓 @",
       "source_url": "",
-      "time": "12-05 02:37",
+      "time": "12-05 01:51",
       "author": "",
       "author_name": "",
-      "text": "几乎就是Jobcoin，但你实际上会为打包工作得到报酬。我们想看到更多这样的例子！",
+      "text": "比特币对冲",
       "zh": ""
     },
     {
@@ -121,7 +121,7 @@
       "time": "12-04 21:32",
       "author": "",
       "author_name": "",
-      "text": "现在我们可以超速运行它了吗？",
+      "text": "在大约10亿美元的市值时，Aequor已经拥有自己的链、一个活跃的桥接器和后量子启动平台。这个赌注很简单：一枚突破性的代币可能将这条链推上地图，并且每一",
       "zh": ""
     },
     {
@@ -131,9 +131,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 57489.6958,
+      "liq": 60309.3613,
       "price": null,
-      "holders": 1189,
+      "holders": 1213,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sharkapescall/status/2129111344125497531",
@@ -182,6 +182,25 @@
       "author_name": "Mr M",
       "text": "First Build Day 1 update. Custom vanity addresses being pushed will be live shortly. https://johndoe.fun/",
       "zh": "首版第一天更新：自定义个性化地址功能即将上线。\n\nhttps://johndoe.fun/"
+    },
+    {
+      "key": "kw:2129159980544929897",
+      "ca": "",
+      "symbol": "Balancezer",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词： · 入口：官网 eyes4384.com",
+      "source_url": "https://x.com/Balancezer/status/2129159980544929897",
+      "time": "12-05 18:24",
+      "author": "Balancezer",
+      "author_name": "",
+      "text": "@TheEyesBTC 这个项目可以看看 | | 白名单周一结束，然后周二开始铸造 | | 免费铸造 | | 只需要关注X和DC就行，任务很简单 | | 传送门：eyes4384.com/whitelist/ | | 没有邀请活动 x.com/Balancezer/status/2129159980544929897/photo/1",
+      "zh": ""
     },
     {
       "key": "kw:2129156094618685670",
@@ -315,25 +334,6 @@
       "author_name": "nostalgicgareth",
       "text": "pumpchain is live a launchpad on its own chain. launch a coin, trade it on the curve, and it keeps trading after it graduates instead of freezing. explorer and faucet built in, keys never leave your browser grab free test coins and launch something https://pumpchain.app",
       "zh": "泵链已启动\n\n一条独立链条上的发射台。\n发行一种加密货币，在交易曲线上进行交易，即使交易曲线到期后，它也能继续交易，而不是停止交易。\n内置浏览器和水龙头，按键永远不会离开您的浏览器\n\n领取免费测试币并启动一些项目\n\nhttps://pumpchain.app"
-    },
-    {
-      "key": "kw:2129078744371319015",
-      "ca": "",
-      "symbol": "nostalgicgareth",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:testnet is live · 入口：官网 quantumcash.online",
-      "source_url": "https://x.com/i/status/2129078744371319015",
-      "time": "12-05 13:01",
-      "author": "Nostalgicgareth",
-      "author_name": "nostalgicgareth",
-      "text": "I forked Bitcoin and Solana, and made something called Quantum Cash. ticker $QCash quantumcash is a chain built for when quantum computers show up three proofs: proof of work seals blocks, like bitcoin proof of history orders every tx, like solana hash-based one-time signatures sign spends, no curve key to crack Github: http://github.com/nostalgicgarethdev/Quantum-Cash testnet is live: http://quantumcash.online PLEASE RUN A NODE - IT WILL HELP QUANTUM PROOFING, HERE IS HOW TO SUPER EASILY: Run a node: # clone and build $ git clone http://github.com/nostalgicgarethdev/Quantum-Cash $ cd Quantum-Cash && go build -o qcash ./cmd/qcash # create a wallet and start mining $ ./qcash wallet new -w me.json $ ./qcash node -miner $(./qcash wallet address -w me.json)",
-      "zh": "我分叉了比特币和 Solana，创建了一个名为 Quantum Cash 的东西。股票代码：$QCash\n\n量子现金是为量子计算机出现而构建的区块链。\n\n三个证明：\n工作量证明机制会密封区块，就像比特币一样。\n历史记录证明会要求每笔交易都进行记录，例如 Solana。\n基于哈希的一次性签名用于签署消费记录，无需破解曲线密钥。\n\nGitHub：\nhttp://github.com/nostalgicgarethdev/Quantum-Cash\n\n测试网已上线：\nhttp://quantumcash.online\n\n请运行一个节点——这将有助于量子力学验证，以下是超简单的操作方法：\n\n运行节点：\n\n# 克隆和构建\n$ git clone http://github.com/nostalgicgarethdev/Quantum-Cash\n$ cd Quantum-Cash && go build -o qcash ./cmd/qcash\n创建钱包并开始挖矿\n$ ./qcash wallet new -w me.json\n$ ./qcash node -miner $(./qcash 钱包地址 -w me.json)"
     },
     {
       "key": "kw:2129070024576946401",
@@ -581,25 +581,6 @@
       "author_name": "nostalgicgareth",
       "text": "fuck it, i am launching Zatoshi on Zecpad - the privacy ;aunchpad I made, and I am making Zatoshi the main currency of the launchpad. I created an anonomyous launchpad that lets u claim fees from the anon dev wallet, sell the anon dev wallet dev buy as well as send all sol back to your main wallet - privately THERE IS ALSO A PRIVATE AI CHATBOT ON WEB THAT HELPS U WITH WHATEVER U NEED (shade) zecpad is live. you can make a coin on PumpFun. connect your wallet. type a name and a ticker. add a picture. pay with sol. a new wallet makes the coin. your wallet only pays. anonymous launches. (LAUNCHES ARE LIVE AND WORKING) http://zecpad.wtf",
       "zh": "去他妈的，我要在 Zecpad（我创建的隐私启动平台）上推出 Zatoshi，并且我要让 Zatoshi 成为该启动平台的主要货币。\n\n我创建了一个匿名启动平台，允许你从匿名开发者钱包中领取手续费、出售匿名开发者钱包中的代币（开发者购买），以及将所有代币私下发送回你的主钱包。\n\n网上还有一个私人人工智能聊天机器人，可以帮助你解决任何你需要的问题（讽刺）。\n\nzecpad 已上线。\n\n你可以在 PumpFun 上赚钱。\n\n连接您的钱包。\n输入名称和股票代码。\n添加图片。\n用sol支付。\n\n一个新钱包就能创造硬币。\n你的钱包才会付款。\n匿名发布。\n\n（已上线并正常运行）\n\nhttp://zecpad.wtf"
-    },
-    {
-      "key": "kw:2128882600534012362",
-      "ca": "",
-      "symbol": "The Times and Sunday Times",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 thetimes.com",
-      "source_url": "https://x.com/i/status/2128882600534012362",
-      "time": "12-05 00:02",
-      "author": "thetimes",
-      "author_name": "The Times and Sunday Times",
-      "text": "Today, fashion history is in the making, as Jonathan Anderson, the creative director of Dior, brings the brand’s first runway show to Ireland. Watch the Dior Fall 2027 show live from Trinity College in Dublin at 4.15pm here: https://www.thetimes.com/world/ireland-world/article/live-watch-dior-fall-autumn-2027-show-dublin-pf6bpd2rc?utm_medium=Social&utm_source=Twitter#Echobox=1796395717",
-      "zh": "今天，时尚史正在被书写，迪奥创意总监乔纳森·安德森将该品牌的首场时装秀带到了爱尔兰。\n\n下午 4:15，您可以在这里观看 Dior 2027 秋冬时装秀在都柏林圣三一学院的现场直播：https://www.thetimes.com/world/ireland-world/article/live-watch-dior-fall-autumn-2027-show-dublin-pf6bpd2rc?utm_medium=Social&utm_source=Twitter#Echobox=1796395717"
     }
   ],
   "_已有评分对照": {
@@ -3507,6 +3488,11 @@
       "score": 69,
       "verdict": "观察",
       "comment": "只看不买：靓号刚有人用，但体量还很小，代币明确暂无。"
+    },
+    "kw:2129200005932011776": {
+      "score": 40,
+      "verdict": "不碰",
+      "comment": "项目信息不完整，风险高"
     }
   }
 }
