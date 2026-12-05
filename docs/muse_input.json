@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 10:09:44",
+  "generated": "2026-12-05 10:14:42",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -240,6 +240,44 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2129033782514577609",
+      "ca": "",
+      "symbol": "Jason ✨👾SaaStr.Ai✨ Lemkin",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 saastr.com",
+      "source_url": "https://x.com/i/status/2129033782514577609",
+      "time": "12-05 10:03",
+      "author": "jasonlk",
+      "author_name": "Jason ✨👾SaaStr.Ai✨ Lemkin",
+      "text": "Bardia's first question for Tuesday night: 'What's a piece of advice you gave founders for years that you'd flat-out take back after running SaaStr with agents?' I have an answer. Come hear it live. Dec 8, 6pm, Granola HQ, SF. https://www.saastr.com/come-meet-us-live-at-granola-hq-in-sf-granolas-vp-of-sales-and-i-will-be-there-to-talk-agents-for-gtm-whats-working-and-what-isnt/",
+      "zh": "Bardia周二晚上的第一个问题是：“你多年来给创业者的建议，在与代理商一起运营SaaStr之后，你最想收回的是什么？” 我有一个答案。欢迎来现场聆听。12月8日，下午6点，旧金山Granola总部。https://www.saastr.com/come-meet-us-live-at-granola-hq-in-sf-granolas-vp-of-sales-and-i-will-be-there-to-talk-agents-for-gtm-whats-working-and-what-isnt/"
+    },
+    {
+      "key": "kw:2129033032535580792",
+      "ca": "",
+      "symbol": "Evan Kirstel #B2B #TechFluencer",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 businessinsider.com",
+      "source_url": "https://x.com/i/status/2129033032535580792",
+      "time": "12-05 10:00",
+      "author": "EvanKirstel",
+      "author_name": "Evan Kirstel #B2B #TechFluencer",
+      "text": "Brian Armstrong declared a code red on post-quantum security at Coinbase. Crypto companies hold assets that live on public keys, so they feel this risk first. Banks and payment companies are next in line. Let's discuss @coinbase on @techimpactTV https://www.businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12",
+      "zh": "Coinbase 首席执行官 Brian Armstrong 宣布后量子安全形势严峻。加密货币公司持有基于公钥的资产，因此它们首当其冲地感受到这种风险。银行和支付公司紧随其后。让我们在 @techimpactTV 上讨论 @coinbase 的相关话题：https://www.businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12"
+    },
     {
       "key": "kw:2129028393387897201",
       "ca": "",
@@ -638,44 +676,6 @@
       "author_name": "Laura Shin",
       "text": "MakerDAO co-founder Rune Christensen quit the Sky Frontier Foundation's board of directors Thursday, trading his seat for an advisory post. He called it \"the best thing I could do for Sky and its next phase.\" https://unchainedcrypto.com/rune-christensen-exits-the-sky-frontier-foundations-board-but-will-keep-advising-it/",
       "zh": "MakerDAO联合创始人Rune Christensen周四辞去了Sky Frontier基金会董事会的职务，转而担任顾问。他称这是“我能为Sky及其下一阶段做的最好的事情”。\n\nhttps://unchainedcrypto.com/rune-christensen-exits-the-sky-frontier-foundations-board-but-will-keep-advising-it/"
-    },
-    {
-      "key": "kw:2128778861949403580",
-      "ca": "",
-      "symbol": "Ted",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 unfair.so",
-      "source_url": "https://x.com/i/status/2128778861949403580",
-      "time": "12-04 17:10",
-      "author": "notmiramurati",
-      "author_name": "Ted",
-      "text": "$10B, insane Love to help YC unicorns build there first viral launch: https://unfair.so/yc",
-      "zh": "100亿美元，简直疯了。\n\n乐于帮助 YC 独角兽企业打造首次病毒式传播：\n\nhttps://unfair.so/yc"
-    },
-    {
-      "key": "kw:2128767748352176140",
-      "ca": "",
-      "symbol": "Gate Trenches",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 gate.com",
-      "source_url": "https://x.com/i/status/2128767748352176140",
-      "time": "12-04 16:25",
-      "author": "GateTrenches",
-      "author_name": "Gate Trenches",
-      "text": "📅 Trenches 7-Day Check-in Sprint Phase 5 is live ⚡ Trade Base chain tokens, claim 3 rewards together, share 20,000 USDT 🎁 Returning users trade 100 USDT, claim 10 USDT 💰 Trade 400 USDT daily, claim 2 USDT 🔁 No streak required, claim every day you hit the target 📈 Trade 2,000 USDT in total to unlock GT airdrops worth up to 75 USDT ⏰ Ends Dec 11, 08:00 (UTC) 👉 Register first, then trade https://www.gate.com/campaigns/7314Trenches",
-      "zh": "📅 战壕7天签到冲刺第五阶段现已上线\n\n⚡交易 Base 链代币，同时领取 3 项奖励，共享 20,000 USDT\n🎁 老用户交易 100 USDT，即可领取 10 USDT 奖励\n💰 每日交易 400 USDT，即可领取 2 USDT\n🔁 无需连续获奖，每天达到目标即可领取奖励\n📈 累计交易 2,000 USDT 即可解锁价值高达 75 USDT 的 GT 空投\n⏰ 活动截止时间：12月11日 08:00 (UTC)\n\n👉 先注册，再进行交易\nhttps://www.gate.com/campaigns/7314Trenches"
     },
     {
       "key": "kw:tg89467",
