@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-06 06:39:25",
+  "generated": "2026-12-06 06:44:34",
   "ca_list": [
     {
       "key": "ca:0x616a037cc0fc9b32dc039112d9c8876045abbcd0",
@@ -54,7 +54,7 @@
       "symbol": "THICC",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC",
-      "mcap": 46994.0,
+      "mcap": 46755.09,
       "liq": null,
       "price": null,
       "holders": null,
@@ -64,7 +64,7 @@
       "time": "12-06 03:19",
       "author": "",
       "author_name": "",
-      "text": "$THICC 加油干就完了",
+      "text": "只需在X上听听，这就是你需要相信的",
       "zh": ""
     },
     {
@@ -84,25 +84,6 @@
       "author": "",
       "author_name": "LucidityFNF",
       "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:bjl6ugrcegfc5jvtx7eprvqdcbertqntyvdafwyhetch",
-      "ca": "bjl6ugrcegfc5jvtx7eprvqdcbertqntyvdafwyhetch",
-      "symbol": "OPCAT",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-      "mcap": null,
-      "liq": 52750.7322,
-      "price": null,
-      "holders": 1233,
-      "dev_count": 2,
-      "source": "1号脚本 List 推送",
-      "source_url": "https://x.com/sharkapescall/status/2129111344125497531",
-      "time": "12-05 06:42",
-      "author": "sharkapescall",
-      "author_name": "",
-      "text": "🚀🚀 $OPCAT hits 36.5x from our call | | if bitcoin had OP_CAT (and P2MR), anyone could independently quantum-proof their coins today, | | CA: BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | | Called $22.71k → $830K (x) | | Chart + trade : gmgn.ai/sol/token/EkzrgkGr_BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | | Bot signal: x.com/sharkapescall/status/2129111344125497531/photo/1",
       "zh": ""
     }
   ],
