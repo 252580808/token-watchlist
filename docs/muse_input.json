@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-06 05:59:22",
+  "generated": "2026-12-06 06:04:38",
   "ca_list": [
     {
       "key": "ca:0x616a037cc0fc9b32dc039112d9c8876045abbcd0",
@@ -107,6 +107,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2129334357663904102",
+      "ca": "",
+      "symbol": "nostalgicgareth",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 eidos.garden",
+      "source_url": "https://x.com/i/status/2129334357663904102",
+      "time": "12-06 05:57",
+      "author": "Nostalgicgareth",
+      "author_name": "nostalgicgareth",
+      "text": "Hey, @toly - i used this prompt. i made Eidos. (I told you I am always the first person to deliver you the tech, when you give hints) Eidos is a perp DEX on Solana where every promise to traders is a Lean 4 theorem about the code that runs. no minting, exact fees, no liquidating healthy positions, exit without a counterparty. 3,146 proofs, 0 sorry. web: http://eidos.garden",
+      "zh": "嘿，@toly - 我用了这个提示。\n\n我创建了Eidos。\n（我跟你说过，只要你给出提示，我总是第一个把技术方案送到你手上的人）\n\nEidos 是 Solana 上的一个恶意 DEX，它对交易者的每一项承诺都与运行的代码有关，遵循精益 4 定理。\n\n不发行新股，费用精确，不强制平仓，无需交易对手即可退出。3146 个证明，0 个抱歉。\n\n网址：\nhttp://eidos.garden"
+    },
     {
       "key": "kw:2129206759285801417",
       "ca": "",
