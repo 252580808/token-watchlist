@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 09:54:41",
+  "generated": "2026-12-05 09:59:28",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -207,9 +207,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 41913.8268,
+      "liq": 38341.6018,
       "price": null,
-      "holders": 1037,
+      "holders": 1013,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/CC4238/status/2128964023605657917",
@@ -3366,7 +3366,7 @@
     "kw:2128834837889110061": {
       "score": 63,
       "verdict": "观察",
-      "comment": "三天以内，观察——发射台是真的在跑，先看不买。"
+      "comment": "观察——NIO 配对发射台已上线，先看不买。"
     },
     "ca:gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray": {
       "score": 52,
@@ -3374,7 +3374,7 @@
       "comment": "不碰——现在买就是接上一轮的出货。"
     },
     "kw:2128848099707847119": {
-      "score": 68,
+      "score": 69,
       "verdict": "观察",
       "comment": "值得跟踪、不值得买：形式验证是真本事，但 lSOL 池子太薄、验证者还没出块。"
     },
