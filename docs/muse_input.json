@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 21:30:24",
+  "generated": "2026-12-05 21:35:28",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -106,22 +106,22 @@
       "zh": ""
     },
     {
-      "key": "ca:gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray",
-      "ca": "gxye6bkmqt8ijuon3zafmzecnbvm8vp646xtjthftray",
-      "symbol": "AEQUOR",
+      "key": "ca:7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5",
+      "ca": "7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5",
+      "symbol": "TENDIES",
       "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/Gxye6BKMQT8ijUoN3ZafMZeCnbvM8VP646XtjtHFTray",
-      "mcap": 88717.609,
+      "gmgn": "https://gmgn.ai/sol/token/7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+      "mcap": 31060.644700512687,
       "liq": null,
       "price": null,
       "holders": null,
       "dev_count": null,
       "source": "喊单 @",
       "source_url": "",
-      "time": "12-04 21:32",
+      "time": "12-04 23:03",
       "author": "",
       "author_name": "",
-      "text": "现在我们可以超速运行它了吗？",
+      "text": "确实是一个有趣的构建 https://x.com/tendiestoday?s=11",
       "zh": ""
     },
     {
@@ -2235,7 +2235,7 @@
       "comment": "不碰——好东西，但不是板上能买的东西。"
     },
     "kw:2128027756197994506": {
-      "score": 62,
+      "score": 60,
       "verdict": "观察",
       "comment": "只看不买：模因没起来之前不动。"
     },
