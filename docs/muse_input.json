@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-06 04:09:36",
+  "generated": "2026-12-06 04:14:21",
   "ca_list": [
     {
       "key": "ca:0x616a037cc0fc9b32dc039112d9c8876045abbcd0",
@@ -65,25 +65,6 @@
       "author": "",
       "author_name": "LucidityFNF",
       "text": "",
-      "zh": ""
-    },
-    {
-      "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
-      "ca": "7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
-      "symbol": "TFEX",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/7hFaGT6tHknPktJhe16SCUGMWzkiZ1Dm6wntfxKr3icP",
-      "mcap": 160946.90000000002,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-05 04:15",
-      "author": "",
-      "author_name": "",
-      "text": "听说这是一个优秀的团队在运营，让我们来赌一把吧",
       "zh": ""
     },
     {
