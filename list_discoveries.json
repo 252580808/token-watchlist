@@ -1,21 +1,61 @@
 {
-  "generated_at": "2026-12-05T06:48:22.560890Z",
+  "generated_at": "2026-12-05T06:57:16.710054Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 2125,
+    "posts_total": 2131,
     "blocked": 477,
-    "no_entry": 1546,
-    "no_action": 36,
+    "no_entry": 1550,
+    "no_action": 37,
     "events": 49,
-    "merged_posts": 17,
+    "merged_posts": 18,
     "terms_failed": 0,
     "today_events": 12,
     "today_pushed": 12
   },
   "events": [
+    {
+      "event_id": "domain:twitch.tv",
+      "identity": "domain:twitch.tv",
+      "identity_type": "domain",
+      "first_seen_at": "2026-12-04T00:13:54Z",
+      "last_seen_at": "2026-12-05T06:51:16Z",
+      "window_bucket": 83164,
+      "post_count": 2,
+      "representative_text": "im live | | www.twitch.tv/sh4vwty",
+      "keywords": "[]",
+      "tweet_url": "https://x.com/WheresLodo01/status/2129106310767526302",
+      "author": "WheresLodo01",
+      "author_name": "WheresLodo",
+      "channel_name": "https://x.com/i/lists/1887705374817722550/tweets",
+      "list_id": "1887705374817722550",
+      "list_short": "2550",
+      "sig_level": "3",
+      "ent_level": "none",
+      "reason": "未三者同现（缺：关键词、入口）",
+      "kw_strong": "[\"live\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[]",
+      "followers": 1852,
+      "blue_verified": true,
+      "listed_count": 9,
+      "reg_at": "Tue Feb 12 12:14:42 +0000 2013",
+      "views": "23",
+      "samples": [
+        {
+          "text": "im live | | www.twitch.tv/sh4vwty",
+          "url": "https://x.com/sh4vwty/status/2128643926018170918",
+          "post_time": "2026-12-04T00:13:54+00:00"
+        },
+        {
+          "text": "im live i guess | | trenching on terminal www.twitch.tv/biglodoonterminal",
+          "url": "https://x.com/WheresLodo01/status/2129106310767526302",
+          "post_time": "2026-12-05T06:51:16+00:00"
+        }
+      ]
+    },
     {
       "event_id": "domain:bibiagent.xyz",
       "identity": "domain:bibiagent.xyz",
@@ -1123,41 +1163,6 @@
           "text": "✅sol链 @solincinerator 上线了空投查询工具，不是发空投： | | 一次最多贴 1000 个地址，看有没有没领的空投。官方称未领取的合计约 1570 万美元，涉及 Pudgy Penguins、Jupiter、Magic Eden 等项目。 | | 领取不收手续费，只读钱包也能查。 | | sol-incinerator.com/airdrop-checker",
           "url": "https://x.com/Yiyixmb/status/2128651246429241346",
           "post_time": "2026-12-04T00:43:00+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "domain:twitch.tv",
-      "identity": "domain:twitch.tv",
-      "identity_type": "domain",
-      "first_seen_at": "2026-12-04T00:13:54Z",
-      "last_seen_at": "2026-12-04T00:13:54Z",
-      "window_bucket": 83164,
-      "post_count": 1,
-      "representative_text": "im live | | www.twitch.tv/sh4vwty",
-      "keywords": "[]",
-      "tweet_url": "https://x.com/sh4vwty/status/2128643926018170918",
-      "author": "sh4vwty",
-      "author_name": "shawty",
-      "channel_name": "https://x.com/i/lists/1887705374817722550/tweets",
-      "list_id": "1887705374817722550",
-      "list_short": "2550",
-      "sig_level": "3",
-      "ent_level": "none",
-      "reason": "未三者同现（缺：关键词、入口）",
-      "kw_strong": "[\"live\"]",
-      "kw_weak": "[]",
-      "kw_entry": "[]",
-      "followers": 7264,
-      "blue_verified": true,
-      "listed_count": 23,
-      "reg_at": "Tue Feb 17 08:17:25 +0000 2026",
-      "views": "301",
-      "samples": [
-        {
-          "text": "im live | | www.twitch.tv/sh4vwty",
-          "url": "https://x.com/sh4vwty/status/2128643926018170918",
-          "post_time": "2026-12-04T00:13:54+00:00"
         }
       ]
     },
