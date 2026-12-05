@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-06 04:44:34",
+  "generated": "2026-12-06 04:49:35",
   "ca_list": [
     {
       "key": "ca:0x616a037cc0fc9b32dc039112d9c8876045abbcd0",
@@ -54,7 +54,7 @@
       "symbol": "THICC",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC",
-      "mcap": 40320.854,
+      "mcap": 37426.515,
       "liq": null,
       "price": null,
       "holders": null,
@@ -64,7 +64,7 @@
       "time": "12-06 03:19",
       "author": "",
       "author_name": "",
-      "text": "在泵知识渊博的开发者和jo捆绑包中，费用将退还到代币，我不打算出售lol",
+      "text": "这项技术太酷了",
       "zh": ""
     },
     {
