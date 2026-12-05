@@ -19364,6 +19364,35 @@
         }
       ],
       "unverified": "团队实名未核实：@UndeadORDINALS 账号 2026-09-25 创建，仅 13 条帖、关注 3 个 Ordinals 生态账号（Ordinals Wallet、Ord Dropz、Ordinal Genesis），简介与全网均无团队姓名、无可验证工作记录、无专家/VC 互关；藏品铭刻状态未核实（官网写 TBA）；$GRAVE Rune 未见上线记录，无合约、无上线日期；游戏未上线、不可试玩；mint 日期未公布；网页搜索未见独立报道；x-post-reader 时间线本轮仅返回 1 条帖（镜像限制），search 接口 503，未能拉全时间线。"
+    },
+    "kw:2129058745787498542": {
+      "analysis": "标的：暂无币可买——铭文 TBA、$GRAVE 未核实，团队完全匿名。\n玩法是比特币 Ordinals 收藏加探险游戏，护照申请 12 月 5 日凌晨刚开，三天以内。\n官网介绍了玩法，但游戏还在建。\n隐藏点：源推文 1,356 条回复、1,302 条引用；同名 BSC 项目 Undead NFTs 是另一个免费 mint，别混淆。\n\nMuse短评：不碰——等发售再看。",
+      "comment": "不碰——等发售再看。",
+      "date": "2026-12-05",
+      "items": [
+        {
+          "max": 50,
+          "name": "玩法",
+          "score": 30
+        },
+        {
+          "max": 25,
+          "name": "官网真实性",
+          "score": 18
+        },
+        {
+          "max": 25,
+          "name": "团队",
+          "score": 5
+        }
+      ],
+      "score": 53,
+      "tags": [
+        "产品型"
+      ],
+      "team_status": "checked_none",
+      "unverified": "团队实名未核实（完全匿名，无创始人信息）；免费 mint 未核实（官网未写 mint 价格）；铭文总量、发售时间、$GRAVE 部署与分配、游戏上线时间未核实。",
+      "verdict": "不碰"
     }
   }
 }
