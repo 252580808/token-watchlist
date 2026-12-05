@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 09:44:40",
+  "generated": "2026-12-05 09:49:44",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -207,9 +207,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 46508.5546,
+      "liq": 41913.8268,
       "price": null,
-      "holders": 1050,
+      "holders": 1037,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/CC4238/status/2128964023605657917",
@@ -240,6 +240,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2129028393387897201",
+      "ca": "",
+      "symbol": "Joi AI",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 joi.com",
+      "source_url": "https://x.com/i/status/2129028393387897201",
+      "time": "12-05 09:41",
+      "author": "joi___ai",
+      "author_name": "Joi AI",
+      "text": "🎁 Claim your first gift: https://joi.com/events?afid=1000033618&utm_campaign=advent_calendar",
+      "zh": "🎁 领取您的第一份礼物：https://joi.com/events?afid=1000033618&utm_campaign=advent_calendar"
+    },
     {
       "key": "kw:2129014583792672909",
       "ca": "",
@@ -657,25 +676,6 @@
       "author_name": "Gate Trenches",
       "text": "📅 Trenches 7-Day Check-in Sprint Phase 5 is live ⚡ Trade Base chain tokens, claim 3 rewards together, share 20,000 USDT 🎁 Returning users trade 100 USDT, claim 10 USDT 💰 Trade 400 USDT daily, claim 2 USDT 🔁 No streak required, claim every day you hit the target 📈 Trade 2,000 USDT in total to unlock GT airdrops worth up to 75 USDT ⏰ Ends Dec 11, 08:00 (UTC) 👉 Register first, then trade https://www.gate.com/campaigns/7314Trenches",
       "zh": "📅 战壕7天签到冲刺第五阶段现已上线\n\n⚡交易 Base 链代币，同时领取 3 项奖励，共享 20,000 USDT\n🎁 老用户交易 100 USDT，即可领取 10 USDT 奖励\n💰 每日交易 400 USDT，即可领取 2 USDT\n🔁 无需连续获奖，每天达到目标即可领取奖励\n📈 累计交易 2,000 USDT 即可解锁价值高达 75 USDT 的 GT 空投\n⏰ 活动截止时间：12月11日 08:00 (UTC)\n\n👉 先注册，再进行交易\nhttps://www.gate.com/campaigns/7314Trenches"
-    },
-    {
-      "key": "kw:2128761643819557353",
-      "ca": "",
-      "symbol": "nostalgicgareth",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 qpad.network",
-      "source_url": "https://x.com/i/status/2128761643819557353",
-      "time": "12-04 16:01",
-      "author": "Nostalgicgareth",
-      "author_name": "nostalgicgareth",
-      "text": "Quantum Experiment Here - INSANE tech. QPAD is live the quantum-sealed launchpad for Solana → launch on pumpfun or Meteora → already launched? paste your mint and seal it → every coin gets a post-quantum creator proof anyone can verify live 0% platform fee. you keep the creator fees. http://qpad.network",
-      "zh": "这里有一个量子实验——疯狂的技术。\n\nQPAD 已上线\n\n索拉纳的量子密封发射台\n\n→ 在 PumpFun 或 Meteora 上发布\n→ 已经上市了吗？贴上薄荷糖并密封。\n→ 每种加密货币都拥有后量子创造者证明，任何人都可以实时验证。\n\n平台费用为0%。您保留创作者收入。\n\nhttp://qpad.network"
     },
     {
       "key": "kw:tg89467",
