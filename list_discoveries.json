@@ -1,21 +1,71 @@
 {
-  "generated_at": "2026-12-05T01:06:26.901488Z",
+  "generated_at": "2026-12-05T01:15:19.600890Z",
   "window_days": 7,
   "window_hours": 6.0,
   "filter_note": "线B无CA新发现=关键词+入口：过统一屏蔽词 + 命中关键词 + 必须带官网/GitHub/推特文章(/article/)入口三者之一才收；纯文本、只有普通推文status链接、只有资产ID的一律不收（无入口点进去看不了，是闲聊）。事件ID=入口身份(官网域名/GitHub仓库/推特文章号)，同一入口只推群一次（跨天不再重复）。🆕新发现未过9道体检，仅供早期线索，买入自己判断。",
   "stats": {
     "enabled": 1,
-    "posts_total": 1914,
+    "posts_total": 1917,
     "blocked": 429,
-    "no_entry": 1397,
+    "no_entry": 1399,
     "no_action": 32,
     "events": 46,
-    "merged_posts": 10,
+    "merged_posts": 11,
     "terms_failed": 0,
     "today_events": 9,
     "today_pushed": 9
   },
   "events": [
+    {
+      "event_id": "domain:undeadordinals.fun",
+      "identity": "domain:undeadordinals.fun",
+      "identity_type": "domain_bare",
+      "first_seen_at": "2026-12-04T21:14:45Z",
+      "last_seen_at": "2026-12-05T01:08:05Z",
+      "window_bucket": 83167,
+      "post_count": 4,
+      "representative_text": "I just applied for the @undeadordinals passport x.com/undeadordinals/status/2128897171483132109 The application for the undead ordinals is live ! | | Apply here - undeadordinals.fun/ x.com/UndeadORDINALS/status/2128897171483132109/video/1",
+      "keywords": "[]",
+      "tweet_url": "https://x.com/PumpVaultBase/status/2129019949746397305",
+      "author": "PumpVaultBase",
+      "author_name": "枯坐找金狗",
+      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
+      "list_id": "1887729607585173782",
+      "list_short": "3782",
+      "sig_level": "3",
+      "ent_level": "B",
+      "reason": "未三者同现（缺：关键词）",
+      "kw_strong": "[\"is live\", \"apply\"]",
+      "kw_weak": "[]",
+      "kw_entry": "[\"X\", \"application\"]",
+      "followers": 2369,
+      "blue_verified": true,
+      "listed_count": 7,
+      "reg_at": "Thu Aug 19 22:49:53 +0000 2021",
+      "views": "2",
+      "samples": [
+        {
+          "text": "I just applied for the @undeadordinals passport x.com/undeadordinals/status/2128897171483132109 The application for the undead ordinals is live ! | | Apply here - undeadordinals.fun/ x.com/UndeadORDIN",
+          "url": "https://x.com/Adefire20/status/2128961226407559193",
+          "post_time": "2026-12-04T21:14:45+00:00"
+        },
+        {
+          "text": "I just applied for the @undeadordinals passport x.com/undeadordinals/status/2128897171483132109 x.com/Adefire20/status/2128962074000957889/photo/1 The application for the undead ordinals is live ! | |",
+          "url": "https://x.com/Adefire20/status/2128962074000957889",
+          "post_time": "2026-12-04T21:18:07+00:00"
+        },
+        {
+          "text": "简单的WL申请，做下任务就行，先占坑再研究 | undeadordinals.fun/ x.com/8x8x8_x/status/2129007446945579053/photo/1 The application for the undead ordinals is live ! | | Apply here - undeadordinals.fun/ x.com/UndeadORDINALS",
+          "url": "https://x.com/8x8x8_x/status/2129007446945579053",
+          "post_time": "2026-12-05T00:18:25+00:00"
+        },
+        {
+          "text": "I just applied for the @undeadordinals passport x.com/undeadordinals/status/2128897171483132109 x.com/PumpVaultBase/status/2129019949746397305/photo/1 The application for the undead ordinals is live !",
+          "url": "https://x.com/PumpVaultBase/status/2129019949746397305",
+          "post_time": "2026-12-05T01:08:05+00:00"
+        }
+      ]
+    },
     {
       "event_id": "article:2129004070945902592",
       "identity": "article:2129004070945902592",
@@ -48,51 +98,6 @@
           "text": "Long story short | | This Bitcoin crash is a liquidity-driven sell-off triggered by fears over cryptographic security, fueled by spot selling, and amplified by leveraged liquidations x.com/i/article/2",
           "url": "https://x.com/giantcutie666/status/2129008113688957096",
           "post_time": "2026-12-05T00:21:04+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "domain:undeadordinals.fun",
-      "identity": "domain:undeadordinals.fun",
-      "identity_type": "domain_bare",
-      "first_seen_at": "2026-12-04T21:14:45Z",
-      "last_seen_at": "2026-12-05T00:18:25Z",
-      "window_bucket": 83167,
-      "post_count": 3,
-      "representative_text": "I just applied for the @undeadordinals passport x.com/undeadordinals/status/2128897171483132109 The application for the undead ordinals is live ! | | Apply here - undeadordinals.fun/ x.com/UndeadORDINALS/status/2128897171483132109/video/1",
-      "keywords": "[]",
-      "tweet_url": "https://x.com/8x8x8_x/status/2129007446945579053",
-      "author": "8x8x8_x",
-      "author_name": "观心 | Bird🕊️",
-      "channel_name": "https://x.com/i/lists/1887729607585173782/tweets",
-      "list_id": "1887729607585173782",
-      "list_short": "3782",
-      "sig_level": "3",
-      "ent_level": "B",
-      "reason": "未三者同现（缺：关键词）",
-      "kw_strong": "[\"is live\", \"apply\"]",
-      "kw_weak": "[]",
-      "kw_entry": "[\"X\", \"application\"]",
-      "followers": 28506,
-      "blue_verified": true,
-      "listed_count": 125,
-      "reg_at": "Wed May 19 03:31:15 +0000 2021",
-      "views": "48",
-      "samples": [
-        {
-          "text": "I just applied for the @undeadordinals passport x.com/undeadordinals/status/2128897171483132109 The application for the undead ordinals is live ! | | Apply here - undeadordinals.fun/ x.com/UndeadORDIN",
-          "url": "https://x.com/Adefire20/status/2128961226407559193",
-          "post_time": "2026-12-04T21:14:45+00:00"
-        },
-        {
-          "text": "I just applied for the @undeadordinals passport x.com/undeadordinals/status/2128897171483132109 x.com/Adefire20/status/2128962074000957889/photo/1 The application for the undead ordinals is live ! | |",
-          "url": "https://x.com/Adefire20/status/2128962074000957889",
-          "post_time": "2026-12-04T21:18:07+00:00"
-        },
-        {
-          "text": "简单的WL申请，做下任务就行，先占坑再研究 | undeadordinals.fun/ x.com/8x8x8_x/status/2129007446945579053/photo/1 The application for the undead ordinals is live ! | | Apply here - undeadordinals.fun/ x.com/UndeadORDINALS",
-          "url": "https://x.com/8x8x8_x/status/2129007446945579053",
-          "post_time": "2026-12-05T00:18:25+00:00"
         }
       ]
     },
