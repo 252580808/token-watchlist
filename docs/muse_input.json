@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 10:59:31",
+  "generated": "2026-12-05 11:04:42",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -226,9 +226,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 43195.7652,
+      "liq": 44392.7561,
       "price": null,
-      "holders": 998,
+      "holders": 987,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/CC4238/status/2128964023605657917",
@@ -3552,9 +3552,9 @@
       "comment": "不碰——等后量子叙事出现可买的标的再说。"
     },
     "kw:2129036967870603624": {
-      "score": 40,
+      "score": 53,
       "verdict": "不碰",
-      "comment": "项目信息不足，风险高"
+      "comment": "不碰：游戏和币都还没上线，团队匿名，等 mint 落地再看。"
     }
   }
 }
