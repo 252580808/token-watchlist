@@ -20188,12 +20188,33 @@
       ]
     },
     "ca:gd6nnjvs5yrd5rfyfggxvp7mxahfnqw9dmjdhqxjetch": {
-      "score": 40,
+      "score": 45,
       "verdict": "不碰",
       "tags": [
-        "结论:不碰"
+        "纯Meme"
       ],
-      "comment": "信息不足，风险高"
+      "comment": "不碰——纯蹭热点的名字 Meme，没有任何东西托底。",
+      "analysis": "LAURA 是蹭 Saylor“Déjà FUD”推文的名字 Meme，三天以内新币（上线约 1 小时）；无团队、无独立官网。\n税：链上 Token-2022 无转账费，增发/冻结权限已弃，RugCheck 零风险项；GMGN 买卖税栏显示各 1.25%，口径未核实；LP 已销毁 100%。\n庄家行为：未发现——DEV 已清仓，早期买家大多只剩零头，聪明钱两钱包清仓且亏损，无回购/分红执行。\n净买入：1h +$7K，但 5 分钟净卖出 -$519，短窗口已转净卖出。\n隐藏点：DEV 同名连发两个 LAURA，另一个未迁移只剩 3 名持有人；捆绑钱包 196 个占前百约 19%，头部捆绑仓仍未卖出。\n\nMuse短评：不碰——纯蹭热点的名字 Meme，没有任何东西托底。",
+      "date": "2026-12-06",
+      "items": [
+        {
+          "max": 50,
+          "name": "硬指标",
+          "score": 39
+        },
+        {
+          "max": 50,
+          "name": "软指标",
+          "score": 6
+        }
+      ],
+      "key": "ca:gd6nnjvs5yrd5rfyfggxvp7mxahfnqw9dmjdhqxjetch",
+      "unverified": [
+        "GMGN 买卖税 1.25% 口径未核实（链上 Token-2022 无转账费）",
+        "机构标签钱包未核实（GMGN 未显示）",
+        "创始人/团队实名未核实（无创始人 handle、无实名信息）",
+        "捆绑钱包资金来源未核实"
+      ]
     }
   }
 }
