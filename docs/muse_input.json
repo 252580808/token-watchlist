@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 22:45:23",
+  "generated": "2026-12-05 22:49:43",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -35,7 +35,7 @@
       "symbol": "TRBN",
       "chain": "elysium",
       "gmgn": "https://gmgn.ai/elysium/token/0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
-      "mcap": 13810.845999999987,
+      "mcap": 13031.017999999987,
       "liq": null,
       "price": null,
       "holders": null,
@@ -87,12 +87,31 @@
       "zh": ""
     },
     {
+      "key": "ca:bmx6l8s3teegeqzhhhbymjzyxpblwbpio2mwzvzwrlqc",
+      "ca": "bmx6l8s3teegeqzhhhbymjzyxpblwbpio2mwzvzwrlqc",
+      "symbol": "WAGIES",
+      "chain": "sol",
+      "gmgn": "https://gmgn.ai/sol/token/BMX6L8s3TEEgEQzhHHByMJzYxpBLwbpio2mWzVzwRLQC",
+      "mcap": 63786.0,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "加仓 @",
+      "source_url": "",
+      "time": "12-05 02:37",
+      "author": "",
+      "author_name": "",
+      "text": "几乎就是Jobcoin，但你实际上会为打包工作得到报酬。我们想看到更多这样的例子！",
+      "zh": ""
+    },
+    {
       "key": "ca:7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5",
       "ca": "7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5",
       "symbol": "TENDIES",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
-      "mcap": 47006.52746523667,
+      "mcap": 52711.93716523373,
       "liq": null,
       "price": null,
       "holders": null,
@@ -102,7 +121,7 @@
       "time": "12-04 23:03",
       "author": "",
       "author_name": "",
-      "text": "我能看到Tendies正在创造巨大的数字 https://x.com/tendiestoday/status/2129181315237101737?a=U_r8KZ-3Ba-PpRJYHCs&s=46",
+      "text": "开发者是 @0xbozwang，随后是 @0xINFRA 和一些 Raydium 合作伙伴。这就是我所拥有的全部信息，还没有检查垫的机制。",
       "zh": ""
     },
     {
@@ -112,9 +131,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 59762.617,
+      "liq": 67593.9959,
       "price": null,
-      "holders": 1214,
+      "holders": 1221,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sharkapescall/status/2129111344125497531",
@@ -182,25 +201,6 @@
       "author_name": "Mr M",
       "text": "First Build Day 1 update. Custom vanity addresses being pushed will be live shortly. https://johndoe.fun/",
       "zh": "首版第一天更新：自定义个性化地址功能即将上线。\n\nhttps://johndoe.fun/"
-    },
-    {
-      "key": "kw:2129159980544929897",
-      "ca": "",
-      "symbol": "Balancezer",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词： · 入口：官网 eyes4384.com",
-      "source_url": "https://x.com/Balancezer/status/2129159980544929897",
-      "time": "12-05 18:24",
-      "author": "Balancezer",
-      "author_name": "",
-      "text": "@TheEyesBTC 这个项目可以看看 | | 白名单周一结束，然后周二开始铸造 | | 免费铸造 | | 只需要关注X和DC就行，任务很简单 | | 传送门：eyes4384.com/whitelist/ | | 没有邀请活动 x.com/Balancezer/status/2129159980544929897/photo/1",
-      "zh": ""
     },
     {
       "key": "kw:2129156094618685670",
@@ -334,6 +334,25 @@
       "author_name": "nostalgicgareth",
       "text": "pumpchain is live a launchpad on its own chain. launch a coin, trade it on the curve, and it keeps trading after it graduates instead of freezing. explorer and faucet built in, keys never leave your browser grab free test coins and launch something https://pumpchain.app",
       "zh": "泵链已启动\n\n一条独立链条上的发射台。\n发行一种加密货币，在交易曲线上进行交易，即使交易曲线到期后，它也能继续交易，而不是停止交易。\n内置浏览器和水龙头，按键永远不会离开您的浏览器\n\n领取免费测试币并启动一些项目\n\nhttps://pumpchain.app"
+    },
+    {
+      "key": "kw:2129078744371319015",
+      "ca": "",
+      "symbol": "nostalgicgareth",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:testnet is live · 入口：官网 quantumcash.online",
+      "source_url": "https://x.com/i/status/2129078744371319015",
+      "time": "12-05 13:01",
+      "author": "Nostalgicgareth",
+      "author_name": "nostalgicgareth",
+      "text": "I forked Bitcoin and Solana, and made something called Quantum Cash. ticker $QCash quantumcash is a chain built for when quantum computers show up three proofs: proof of work seals blocks, like bitcoin proof of history orders every tx, like solana hash-based one-time signatures sign spends, no curve key to crack Github: http://github.com/nostalgicgarethdev/Quantum-Cash testnet is live: http://quantumcash.online PLEASE RUN A NODE - IT WILL HELP QUANTUM PROOFING, HERE IS HOW TO SUPER EASILY: Run a node: # clone and build $ git clone http://github.com/nostalgicgarethdev/Quantum-Cash $ cd Quantum-Cash && go build -o qcash ./cmd/qcash # create a wallet and start mining $ ./qcash wallet new -w me.json $ ./qcash node -miner $(./qcash wallet address -w me.json)",
+      "zh": "我分叉了比特币和 Solana，创建了一个名为 Quantum Cash 的东西。股票代码：$QCash\n\n量子现金是为量子计算机出现而构建的区块链。\n\n三个证明：\n工作量证明机制会密封区块，就像比特币一样。\n历史记录证明会要求每笔交易都进行记录，例如 Solana。\n基于哈希的一次性签名用于签署消费记录，无需破解曲线密钥。\n\nGitHub：\nhttp://github.com/nostalgicgarethdev/Quantum-Cash\n\n测试网已上线：\nhttp://quantumcash.online\n\n请运行一个节点——这将有助于量子力学验证，以下是超简单的操作方法：\n\n运行节点：\n\n# 克隆和构建\n$ git clone http://github.com/nostalgicgarethdev/Quantum-Cash\n$ cd Quantum-Cash && go build -o qcash ./cmd/qcash\n创建钱包并开始挖矿\n$ ./qcash wallet new -w me.json\n$ ./qcash node -miner $(./qcash 钱包地址 -w me.json)"
     },
     {
       "key": "kw:2129070024576946401",
@@ -543,25 +562,6 @@
       "author_name": "Jarett Dunn \"Longshanks\" of Nova Scotia",
       "text": "\"other ppls\" = bitcoin's pre-AI devs, not you: the protocol was capped by what a handful of people could build and review. that cap's gone; one person can now ship what used to take 100. may we live in interesting times. and no recursion needed. no chain verifies signatures in its script: OP_CHECKSIG is libsecp256k1 in C++, and ethereum ships ecrecover and BLS12-381 as precompiles because bytecode is too slow for crypto. a PQ verify (ML-DSA, SLH-DSA, Falcon) is one new tapscript opcode in an OP_SUCCESS slot: a soft fork, which is what inquisition exists to test. qwencoin is that fork. CTV, CSFS, OP_CAT, APO and INTERNALKEY are live from block 1, and the bonds are a covenant state machine (bond, unbond, withdraw or burn) whose scripts check equivocation and false-hash proofs in consensus with CSFS + CAT + SHA256 + CTV. 11.24 QWC sits in them now. bitcoin's loop is one step per tx; ethereum bounds its loops with gas anyway. your PKE never touches consensus: it's graph/e2ee.py. http://github.com/staccDOTsol/qwencoin/blob/main/graph/covenant.py",
       "zh": "“其他人”指的是比特币人工智能出现之前的开发者，而不是你：协议的功能曾经受限于少数人能够构建和审查的内容。现在这个限制已经解除；一个人就能完成以前需要100个人才能完成的工作。我们生活在一个有趣的时代。\n\n而且无需递归。没有链会在其脚本中验证签名：OP_CHECKSIG 是 C++ 中的 libsecp256k1，以太坊则使用 ecrecover 和 BLS12-381 作为预编译版本，因为字节码对于加密来说速度太慢。PQ 验证（ML-DSA、SLH-DSA、Falcon）是在 OP_SUCCESS 槽位中添加一个新的 tapscript 操作码：这是一个软分叉，而这正是 inquisition 存在的目的。\n\nQwencoin 就是那个分叉。CTV、CSFS、OP_CAT、APO 和 INTERNALKEY 从区块 1 开始生效，债券是一个契约状态机（绑定、解绑、提取或销毁），其脚本会使用 CSFS + CAT + SHA256 + CTV 共识机制来检查歧义证明和伪哈希证明。11.24 版本的 QWC 目前就位于其中。比特币的循环是每笔交易执行一步；以太坊无论如何都会通过 gas 来限制其循环次数。\n\n你的 PKE 从不触及共识：它是 graph/e2ee.py。\nhttp://github.com/staccDOTsol/qwencoin/blob/main/graph/covenant.py"
-    },
-    {
-      "key": "kw:2128893616001036717",
-      "ca": "",
-      "symbol": "bond.credit",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:first · 入口：官网 arxiv.org",
-      "source_url": "https://x.com/i/status/2128893616001036717",
-      "time": "12-05 00:46",
-      "author": "bondoncredit",
-      "author_name": "bond.credit",
-      "text": "The authors propose an auditor that reads records it cannot change. As a first test they suggest a live arena, where it would check the reasons the agents published against the trades they made onchain. Link: https://arxiv.org/abs/2611.40358",
-      "zh": "作者提出了一种能够读取且无法更改记录的审计器。他们建议首先在一个实时环境中进行测试，该审计器将核对代理商发布的理由与其在链上进行的交易是否相符。\n\n链接：https://arxiv.org/abs/2611.40358"
     }
   ],
   "_已有评分对照": {
