@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 08:54:35",
+  "generated": "2026-12-05 08:59:24",
   "ca_list": [
     {
       "key": "ca:7hfagt6thknpktjhe16scugmwzkiz1dm6wntfxkr3icp",
@@ -221,6 +221,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2129014583792672909",
+      "ca": "",
+      "symbol": "Peter Girnus 🦅",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 dollarfor.org",
+      "source_url": "https://x.com/i/status/2129014583792672909",
+      "time": "12-05 08:46",
+      "author": "gothburz",
+      "author_name": "Peter Girnus 🦅",
+      "text": "Satire aside, if you're dealing with a hospital bill right now, here's what actually helps: 1. Ask for an itemized bill. Errors and duplicate charges are common. 2. Ask for the hospital's financial assistance application. Nonprofit hospitals are required by law to have one. 3. You can usually apply for financial assistance even after you've been billed. Federal rules give you at least 240 days from the first bill. 4. If you're uninsured or paying cash, you're entitled to a \"good faith estimate\" before scheduled care. If the final bill is $400 or more above it, you can dispute it. 5. If you've been sued, don't ignore it. Show up or call local legal aid. Most of the worst outcomes happen through default judgments. 6. Free help exists. Dollar For (http://dollarfor.org) helps patients apply for charity care at no cost. If this helps one person, share it.",
+      "zh": "玩笑归玩笑，如果你现在正面临医院账单，以下这些建议确实有用：\n\n1. 索取详细账单。错误和重复收费很常见。\n\n2. 向医院索取经济援助申请表。法律规定非营利性医院必须备有此表。\n\n3. 即使收到账单后，您通常也可以申请经济援助。联邦规定允许您从收到第一张账单之日起至少有 240 天的申请期限。\n\n4. 如果您没有医疗保险或选择现金支付，您有权在预约治疗前获得一份“诚信估价”。如果最终账单比诚信估价高出 400 美元或以上，您可以提出异议。\n\n5. 如果你被起诉了，千万不要置之不理。出庭或联系当地法律援助机构。大多数最糟糕的结果都是由于缺席判决造成的。\n\n6. 有免费帮助。Dollar For（http://dollarfor.org）帮助患者免费申请慈善医疗服务。\n\n如果这对哪怕一个人有帮助，就分享出去吧。"
+    },
     {
       "key": "kw:2129008377951121917",
       "ca": "",
@@ -638,25 +657,6 @@
       "author_name": "nostalgicgareth",
       "text": "Quantum Experiment Here - INSANE tech. QPAD is live the quantum-sealed launchpad for Solana → launch on pumpfun or Meteora → already launched? paste your mint and seal it → every coin gets a post-quantum creator proof anyone can verify live 0% platform fee. you keep the creator fees. http://qpad.network",
       "zh": "这里有一个量子实验——疯狂的技术。\n\nQPAD 已上线\n\n索拉纳的量子密封发射台\n\n→ 在 PumpFun 或 Meteora 上发布\n→ 已经上市了吗？贴上薄荷糖并密封。\n→ 每种加密货币都拥有后量子创造者证明，任何人都可以实时验证。\n\n平台费用为0%。您保留创作者收入。\n\nhttp://qpad.network"
-    },
-    {
-      "key": "kw:2128746714605539397",
-      "ca": "",
-      "symbol": "nostalgicgareth",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:launchpad · 入口：官网 zecpac.wtf",
-      "source_url": "https://x.com/i/status/2128746714605539397",
-      "time": "12-04 15:02",
-      "author": "Nostalgicgareth",
-      "author_name": "nostalgicgareth",
-      "text": "I created an anonomyous launchpad that lets u claim fees from the anon dev wallet, sell the anon dev wallet dev buy as well as send all sol back to your main wallet - privately THERE IS ALSO A PRIVATE AI CHATBOT ON WEB THAT HELPS U WITH WHATEVER U NEED (shade) zecpad is live. you can make a coin on PumpFun. connect your wallet. type a name and a ticker. add a picture. pay with sol. a new wallet makes the coin. your wallet only pays. anonymous launches. http://zecpac.wtf",
-      "zh": "我创建了一个匿名启动平台，允许你从匿名开发者钱包中领取手续费、出售匿名开发者钱包中的代币（开发者购买），以及将所有代币私下发送回你的主钱包。\n\n网上还有一个私人人工智能聊天机器人，可以帮助你解决任何你需要的问题（讽刺）。\n\nzecpad 已上线。\n\n你可以在 PumpFun 上赚钱。\n\n连接您的钱包。\n输入名称和股票代码。\n添加图片。\n用sol支付。\n\n一个新钱包就能创造硬币。\n你的钱包才会付款。\n匿名发布。\n\nhttp://zecpac.wtf"
     },
     {
       "key": "kw:tg89467",
@@ -3100,7 +3100,7 @@
       "comment": "只看不买：新币接力上线，主网还没影。"
     },
     "kw:2128573475954577850": {
-      "score": 65,
+      "score": 63,
       "verdict": "观察",
       "comment": "只看不买——等主网曲线落地再说。"
     },
