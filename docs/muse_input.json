@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 18:19:38",
+  "generated": "2026-12-05 18:24:47",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -165,6 +165,25 @@
   ],
   "keyword_list": [
     {
+      "key": "kw:2129156094618685670",
+      "ca": "",
+      "symbol": "LongTian8888",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:回购 · 入口：推特文章 2128435744838410240",
+      "source_url": "https://x.com/LongTian8888/status/2129156094618685670",
+      "time": "12-05 18:09",
+      "author": "LongTian8888",
+      "author_name": "",
+      "text": "我最近细读了USDD对外披露的11月透明度报告，比起表面的流通量、抵押率，内部收益流转机制更值得展开观察。 | | 截至11月末，USDD流通量15亿枚，储备资产19.7亿美元，抵押率131.31%。这些是稳定币最基础的底盘指标，但真正吸引我的，是Smart Allocator这套资金调度体系。11月该模块部署资金TVL环比上涨10.8%，累计收益来到约3597万美元，环比提升7.09%。资金并没有简单闲置存放，而是分散配置在Spark、Aave、JustLend、Morpho等主流DeFi协议，跟随市场行情动态调整仓位。 | | 报告里的收益分配逻辑是很关键的一环。产生的收益一部分会做再投入",
+      "zh": ""
+    },
+    {
       "key": "kw:2129139711986008365",
       "ca": "",
       "symbol": "Eva 树姐👧🏻",
@@ -239,25 +258,6 @@
       "author_name": "8Bit🦞",
       "text": "I claimed @toly's percolator bounty, the only dev to do so... As well as then immediately made a skill so that anyone could do the same for rounds 2-4, no one did, no one cared, instead you sold $1200 on my chart, as I injected the money I claimed from the co founder of @solana into that chart. And then proceeded to deploy my own @solana lean client, verifier, prover, and pipeline. As well as got Clawd chain completely ready for PQ. I even formally verified my own bunker mode this evening And the future of Dark Defi and Dark @perps and payments on @solana http://clawdcompute.us",
       "zh": "我领取了@toly 的咖啡壶赏金，我是唯一领取赏金的开发者……\n\n然后我立即创建了一个技能，让任何人都能在第 2-4 轮中做到这一点，但没有人这样做，也没有人在意，相反，你在我的图表上卖出了 1200 美元，因为我将从 @solana 联合创始人那里获得的资金注入到了该图表中。\n\n然后，我着手部署我自己的 @solana 精简客户端、验证器、证明器和管道。\n\n同时，我也让 Clawd 链完全准备好参加 PQ 了。\n\n今晚我甚至正式确认了自己的“避难模式”。\n\n以及 Dark DeFi 和 Dark @perps 在 @solana 上的支付的未来\n\nhttp://clawdcompute.us"
-    },
-    {
-      "key": "kw:2129092465223209056",
-      "ca": "",
-      "symbol": "陈着冷静",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词： · 入口：官网 bibiagent.xyz",
-      "source_url": "https://x.com/0xSOL985/status/2129092465223209056",
-      "time": "12-05 13:56",
-      "author": "0xSOL985",
-      "author_name": "陈着冷静",
-      "text": "#bibi铸造也结束了！那就看社区了！#ai 成为发射台了，平台币， ＃bibi 成为同胞兄弟！拭目以待！以小博大哈！ The $BIBI mint campaign has ended. | | Thank you to everyone who minted, shared BIBI, and supported the community. | | Follow @BIBIagent_AI for project updates. | | bibiagent.xyz/",
-      "zh": ""
     },
     {
       "key": "kw:2129091024576262562",
