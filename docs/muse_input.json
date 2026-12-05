@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 21:48:30",
+  "generated": "2026-12-05 21:54:28",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -131,9 +131,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 59147.5932,
+      "liq": 57576.1867,
       "price": null,
-      "holders": 1207,
+      "holders": 1203,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/sharkapescall/status/2129111344125497531",
@@ -3250,7 +3250,7 @@
       "comment": "不碰：推文税率与官网对不上，同名玩法三周前已跑过一轮。"
     },
     "kw:2128834837889110061": {
-      "score": 63,
+      "score": 61,
       "verdict": "观察",
       "comment": "观察——NIO 配对发射台已上线，先看不买。"
     },
