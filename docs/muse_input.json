@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-05 12:09:31",
+  "generated": "2026-12-05 12:14:45",
   "ca_list": [
     {
       "key": "ca:0xdbbc6e0f56765d228cc2a2d05fd59250312aa692",
@@ -106,25 +106,6 @@
       "zh": ""
     },
     {
-      "key": "ca:7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5",
-      "ca": "7xjyitsgmkx9um9wxsc5bukhxaerah7w4lwkl3nwkbh5",
-      "symbol": "TENDIES",
-      "chain": "sol",
-      "gmgn": "https://gmgn.ai/sol/token/7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
-      "mcap": 63105.50878265734,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "喊单 @",
-      "source_url": "",
-      "time": "12-04 23:03",
-      "author": "",
-      "author_name": "",
-      "text": "有趣的粉丝",
-      "zh": ""
-    },
-    {
       "key": "ca:0xdeebba359cfa371f181db9ac5d8ec1f4cafc922f",
       "ca": "0xdeebba359cfa371f181db9ac5d8ec1f4cafc922f",
       "symbol": "DEEPFI",
@@ -188,9 +169,9 @@
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
       "mcap": null,
-      "liq": 50575.4157,
+      "liq": 50136.9968,
       "price": null,
-      "holders": 989,
+      "holders": 992,
       "dev_count": 2,
       "source": "1号脚本 List 推送",
       "source_url": "https://x.com/CC4238/status/2128964023605657917",
@@ -202,6 +183,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2129065072580321559",
+      "ca": "",
+      "symbol": "nostalgicgareth",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:launchpad · 入口：官网 breakmaths.fun",
+      "source_url": "https://x.com/i/status/2129065072580321559",
+      "time": "12-05 12:07",
+      "author": "Nostalgicgareth",
+      "author_name": "nostalgicgareth",
+      "text": "i made aa launchpad where every coin helps pay compute to prove p = bqp. can a normal computer do everything a quantum computer can? nobody knows. it's called p = bqp https://breakmaths.fun gives every coin its own ai mind, and the coin's trading fees pay for its compute while…",
+      "zh": "我创建了一个启动平台，其中每个代币都有助于支付计算费用，以证明 p = bqp。\n\n普通计算机能做到量子计算机能做的所有事情吗？没人知道。\n它被称为 p = bqp\n\nhttp://breakmaths.fun 为每种加密货币赋予一个独立的AI思维，加密货币的交易费用用于支付其在公开场合研究特定数学问题时的计算成本。\n\n即将开业\n\nhttp://breakmaths.fun"
+    },
     {
       "key": "kw:2129033782514577609",
       "ca": "",
@@ -619,25 +619,6 @@
       "author_name": "Alibaba Cloud",
       "text": "From a game idea to a playable prototype, see how Qwen4-Max tackles multi-step tasks in the latest AI Spotlight. With Live Delivery, you can review a usable first version and steer the next one while the agent keeps working. Explore Qwen4-Max: · Qwen Cloud: https://click.qwencloud.com/m/20000005170/ · Model Studio: https://click.alibabacloud.com/m/20000005186/ #AISpotlight #Qwen4Max #AlibabaCloud",
       "zh": "从游戏创意到可玩原型，在最新一期的 AI Spotlight 中了解 Qwen4-Max 如何处理多步骤任务。借助实时交付功能，您可以查看可用的初始版本，并在智能体持续工作的同时指导后续版本的开发。探索 Qwen4-Max：\n· Qwen Cloud：https://click.qwencloud.com/m/20000005170/\n· 模特工作室：https://click.alibabacloud.com/m/20000005186/\n#AIS聚焦 #Qwen4Max #阿里巴巴云"
-    },
-    {
-      "key": "kw:2128799725138608489",
-      "ca": "",
-      "symbol": "Laura Shin",
-      "chain": "",
-      "gmgn": "",
-      "mcap": null,
-      "liq": null,
-      "price": null,
-      "holders": null,
-      "dev_count": null,
-      "source": "关键词：高:founder · 入口：官网 unchainedcrypto.com",
-      "source_url": "https://x.com/i/status/2128799725138608489",
-      "time": "12-04 18:33",
-      "author": "laurashin",
-      "author_name": "Laura Shin",
-      "text": "MakerDAO co-founder Rune Christensen quit the Sky Frontier Foundation's board of directors Thursday, trading his seat for an advisory post. He called it \"the best thing I could do for Sky and its next phase.\" https://unchainedcrypto.com/rune-christensen-exits-the-sky-frontier-foundations-board-but-will-keep-advising-it/",
-      "zh": "MakerDAO联合创始人Rune Christensen周四辞去了Sky Frontier基金会董事会的职务，转而担任顾问。他称这是“我能为Sky及其下一阶段做的最好的事情”。\n\nhttps://unchainedcrypto.com/rune-christensen-exits-the-sky-frontier-foundations-board-but-will-keep-advising-it/"
     },
     {
       "key": "kw:tg89467",
@@ -3479,6 +3460,11 @@
       "score": 53,
       "verdict": "不碰",
       "comment": "不碰：游戏和币都还没上线，团队匿名，等 mint 落地再看。"
+    },
+    "kw:2129058745787498542": {
+      "score": 53,
+      "verdict": "不碰",
+      "comment": "不碰——等发售再看。"
     }
   }
 }
