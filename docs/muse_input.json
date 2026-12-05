@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-06 07:19:34",
+  "generated": "2026-12-06 07:24:36",
   "ca_list": [
     {
       "key": "ca:0x616a037cc0fc9b32dc039112d9c8876045abbcd0",
@@ -3396,9 +3396,9 @@
       "comment": "产品是真的，但团队匿名、合约未验证、回购零执行，现在买等于给承诺定价，不碰。"
     },
     "ca:8c62wbm3tiplaha5opcofwfifmvrevoedwazqqhlthic": {
-      "score": 40,
+      "score": 43,
       "verdict": "不碰",
-      "comment": "信息不足，来源不明"
+      "comment": "上线约 4 小时，机制一笔未执行，不碰。"
     },
     "kw:2129334357663904102": {
       "score": 54,
