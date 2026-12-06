@@ -27,7 +27,7 @@
       }
     }
   },
-  "generated": "2026-12-06 08:04:22",
+  "generated": "2026-12-06 08:09:44",
   "ca_list": [
     {
       "key": "ca:0x616a037cc0fc9b32dc039112d9c8876045abbcd0",
@@ -54,7 +54,7 @@
       "symbol": "THICC",
       "chain": "sol",
       "gmgn": "https://gmgn.ai/sol/token/8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC",
-      "mcap": 35298.516,
+      "mcap": 39641.58138735515,
       "liq": null,
       "price": null,
       "holders": null,
@@ -64,7 +64,7 @@
       "time": "12-06 03:19",
       "author": "",
       "author_name": "",
-      "text": "https://x.com/gengar0x94/status/2129332419367178296?a=n1IDkLHxKWCbWyutf-E&s=46",
+      "text": "现在进入，或者在我们达到25万时消失",
       "zh": ""
     },
     {
@@ -88,6 +88,25 @@
     }
   ],
   "keyword_list": [
+    {
+      "key": "kw:2129365304060911882",
+      "ca": "",
+      "symbol": "KuCoin",
+      "chain": "",
+      "gmgn": "",
+      "mcap": null,
+      "liq": null,
+      "price": null,
+      "holders": null,
+      "dev_count": null,
+      "source": "关键词：高:first · 入口：官网 kucoin.com",
+      "source_url": "https://x.com/i/status/2129365304060911882",
+      "time": "12-06 08:00",
+      "author": "kucoincom",
+      "author_name": "KuCoin",
+      "text": "🐚 10,000 leagues for one lost pearl. Dive in, claim 100 USDT. KuKu swam 10,000 leagues to return a clam's lost pearl, and a gift is floating down for you too. 🫧 Register a new account and complete your first futures trade to unlock an instant 100 USDT. 2 Dec – 12 Dec 2026 First come, first served. Dive in before the tide turns! https://www.kucoin.com/campaigns/Be_Kind_1?utm_source=Be_Kind&utm_medium=Social&utm_campaign=Be_Kind #KuCoin",
+      "zh": "🐚 一万海里寻觅一颗遗失的珍珠。潜入其中，领取100 USDT奖励。\n\nKuKu游了10000里格，归还了蛤蜊丢失的珍珠，现在也有一份礼物漂流而下，送给你。🫧 注册新账户并完成你的第一笔期货交易，即可立即解锁100 USDT奖励。\n\n2026年12月2日至12日\n先到先得。趁着潮水还没退去，赶紧跳进去！\n\nhttps://www.kucoin.com/campaigns/Be_Kind_1?utm_source=Be_Kind&utm_medium=Social&utm_campaign=Be_Kind\n\n#KuCoin"
+    },
     {
       "key": "kw:2129334357663904102",
       "ca": "",
