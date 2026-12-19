@@ -437,7 +437,7 @@
                 </div>
                 <div>
                     <h1 class="font-bold text-white text-base tracking-wider">EARLY RADAR</h1>
-                    <span id="boardStamp" class="text-[11px] text-gray-400 font-mono" title="自动更新中：每45秒检查新数据，有新版原地更新不用刷新">数据更新 12-19 22:07</span>
+                    <span id="boardStamp" class="text-[11px] text-gray-400 font-mono" title="自动更新中：每45秒检查新数据，有新版原地更新不用刷新">数据更新 12-19 22:12</span>
                 </div>
             </div>
 
@@ -497,6 +497,10 @@
                     <i class="fa-solid fa-cubes w-5"></i>
                     <span>链上部署</span>
                     <span id="navBadgeChain" title="重点盯+观察待补（折叠不进主库的不计）" class="ml-auto bg-dark-700 text-xs px-2 py-0.5 rounded-full text-gray-300">0</span>
+                </a>
+<a href="#" onclick="switchTab('gmgnws')" id="nav-gmgnws" class="flex items-center space-x-3 px-3 py-2.5 rounded-lg text-sm font-medium text-gray-400 hover:bg-dark-700 hover:text-white transition-colors">
+                    <i class="fa-solid fa-bolt w-5"></i>
+                    <span>推特帧</span>
                 </a>
 <div class="nav-group">复盘</div>
 <a href="#" onclick="switchTab('risk')" id="nav-risk" class="flex items-center space-x-3 px-3 py-2.5 rounded-lg text-sm font-medium text-gray-400 hover:bg-dark-700 hover:text-white transition-colors">
@@ -625,7 +629,7 @@
         window.__boardDataFailed = function () { var b = document.getElementById('boardDataBanner'); if (b) b.classList.remove('hidden'); };
         window.__boardDataOk = function () { return typeof window.tokensData !== 'undefined' && typeof window.projectsData !== 'undefined'; };
     </script>
-    <script src="board_data.058df9da50.js" onerror="window.__boardDataFailed&&window.__boardDataFailed()"></script>
+    <script src="board_data.474a45e248.js" onerror="window.__boardDataFailed&&window.__boardDataFailed()"></script>
     
     
     <!-- 模拟数据与交互脚本 -->
@@ -1809,7 +1813,7 @@
             try { localStorage.setItem('er_tab', tab); } catch (e) {}
             const mcaEl = document.getElementById('mainContentArea'); if (mcaEl) mcaEl.scrollTop = 0; window.scrollTo(0, 0);
 
-            ['home', 'projects', 'tokens', 'meme', 'risk', 'old', 'alllib', 'raw', 'watchlist', 'sources', 'rules', 'ai', 'mobai', 'grok', 'chaindeploy', 'xkitlib', 'track', 'status'].forEach(t => {
+            ['home', 'projects', 'tokens', 'meme', 'risk', 'old', 'alllib', 'raw', 'watchlist', 'sources', 'rules', 'ai', 'mobai', 'grok', 'chaindeploy', 'xkitlib', 'gmgnws', 'track', 'status'].forEach(t => {
                 const el = document.getElementById(`nav-${t}`);
                 if (el) {
                     if (t === tab) {
@@ -3190,6 +3194,10 @@ ${window.opsHtml || ''}
                         <b>说明：</b>本页为线上实时版：数据由四线云端脚本每 5 分钟构建下发，AI 评分与简评由云端管线生成。风险提示：AI 评分只做初筛，不构成投资建议，最终决策请人工核对链上数据。
                     </div>
                 `;
+            } else if (currentTab === 'gmgnws') {
+                if (!document.getElementById('gmgnWsFrame')) {
+                    container.innerHTML = '<iframe id="gmgnWsFrame" src="gmgn-ws.html" title="推特帧" style="width:100%;height:calc(100vh - 150px);min-height:520px;border:1px solid #1f2937;border-radius:10px;background:#0d1117"></iframe>';
+                }
             } else if (currentTab === 'xkitlib') {
                 container.innerHTML = renderXkitLib();
             } else if (currentTab === 'track') {
@@ -3769,7 +3777,7 @@ ${window.opsHtml || ''}
             filters.q = document.getElementById('searchInput').value.trim();
             resetPageState();
             if (filters.q) _erEnsureSearchShard();
-            if (filters.q && currentTab !== 'search' && currentTab !== 'rules' && currentTab !== 'alllib') { window._preSearchTab = currentTab; switchTab('search'); }
+            if (filters.q && currentTab !== 'search' && currentTab !== 'rules' && currentTab !== 'alllib' && currentTab !== 'gmgnws') { window._preSearchTab = currentTab; switchTab('search'); }
             else if (!filters.q && currentTab === 'search' && window._preSearchTab) switchTab(window._preSearchTab);
             else renderContent();
             updateNavBadges();
@@ -3902,7 +3910,7 @@ ${window.opsHtml || ''}
             } catch (e) {}
             if (!st || Date.now() - (st.at || 0) > 10 * 60 * 1000) return;
             if (st.hash && location.hash !== st.hash) { try { history.replaceState(null, '', st.hash); } catch (e) {} }
-            if (st.tab && st.tab !== currentTab && ['home', 'projects', 'tokens', 'meme', 'raw', 'watchlist', 'sources', 'rules', 'ai', 'risk', 'old', 'alllib', 'mobai', 'grok', 'chaindeploy', 'xkitlib', 'track', 'status'].indexOf(st.tab) >= 0) switchTab(st.tab);
+            if (st.tab && st.tab !== currentTab && ['home', 'projects', 'tokens', 'meme', 'raw', 'watchlist', 'sources', 'rules', 'ai', 'risk', 'old', 'alllib', 'mobai', 'grok', 'chaindeploy', 'xkitlib', 'gmgnws', 'track', 'status'].indexOf(st.tab) >= 0) switchTab(st.tab);
             (st.folds || []).forEach(function (id) { const d = document.getElementById(id); if (d) d.open = true; });
             const applyScroll = function () {
                 const sc = document.getElementById('mainContentArea');
@@ -4100,7 +4108,7 @@ ${window.opsHtml || ''}
                 savedTab = localStorage.getItem('er_tab') || 'home'; if (savedTab === 'search') savedTab = 'home';
                 savedDetail = localStorage.getItem('er_detail') || '';
             } catch (e) {}
-            if (['projects', 'tokens', 'meme', 'raw', 'watchlist', 'sources', 'rules', 'ai', 'risk', 'old', 'alllib', 'mobai', 'grok', 'chaindeploy', 'xkitlib', 'track', 'status'].indexOf(savedTab) >= 0 && savedTab !== 'home') {
+            if (['projects', 'tokens', 'meme', 'raw', 'watchlist', 'sources', 'rules', 'ai', 'risk', 'old', 'alllib', 'mobai', 'grok', 'chaindeploy', 'xkitlib', 'gmgnws', 'track', 'status'].indexOf(savedTab) >= 0 && savedTab !== 'home') {
                 switchTab(savedTab);
             } else {
                 renderContent();
@@ -4145,6 +4153,7 @@ ${window.opsHtml || ''}
 <button onclick="mGo('mobai')"><i class="fa-solid fa-robot"></i>机器人信号<span class="m-badge" id="mBadgeMobai" title="今日入场信号条数（官网真变化）">0</span></button>
 <button onclick="mGo('grok')"><i class="fa-solid fa-satellite-dish"></i>Grok 雷达<span class="m-badge" id="mBadgeGrok" title="今日 Grok 全部条数（点开看今日名单；早期数在页内）">0</span></button>
 <button onclick="mGo('chaindeploy')"><i class="fa-solid fa-cubes"></i>链上部署<span class="m-badge" id="mBadgeChain" title="重点盯+观察待补（折叠不进主库的不计）">0</span></button>
+<button onclick="mGo('gmgnws')"><i class="fa-solid fa-bolt"></i>推特帧</button>
 <div class="m-group-title">复盘</div>
 <button onclick="mGo('risk')"><i class="fa-solid fa-triangle-exclamation"></i>高风险<span class="m-badge" id="mBadgeRisk">0</span></button>
 <button onclick="mGo('old')"><i class="fa-solid fa-box-archive"></i>老项目<span class="m-badge" id="mBadgeOld">0</span></button>
