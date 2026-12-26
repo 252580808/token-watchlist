@@ -1286,17 +1286,18 @@
                     const intro = x.zh || x.text || '';
                     const cas = x.cas || [];
                     const token = cas.length ? 'CA待核' : '未发币（无CA）';
-                    const disc = x.discuss && x.discuss.stable != null ? x.discuss.stable + ' 人' : '待查';
+                    const disc = x.discuss && x.discuss.stable != null ? x.discuss.stable + ' 人' : (board ? '待查' : '已过滤·不查');
                     const when = fmtBj(x.date) || '发帖时间待核';
+                    const noWebTxt = x.link_expand_failed ? '官网链接待展开' : (x.has_link ? '链接非官网' : '无官网');
                     return '<tr data-xkit-row="all" class="demo-row">'
-                    + '<td class="demo-cell" data-l="项目"><div class="demo-name">' + (web ? '<a href="' + escH(web) + '" target="_blank" rel="noopener" title="' + escH(web) + '">' + escH(dom) + ' <span class="demo-faint">↗</span></a>' : '<span title="帖内无官网">无官网</span>') + '</div><span class="demo-l2">' + xAcctLink(x.handle, '', '@') + '</span></td>'
+                    + '<td class="demo-cell" data-l="项目"><div class="demo-name">' + (web ? '<a href="' + escH(web) + '" target="_blank" rel="noopener" title="' + escH(web) + '">' + escH(dom) + ' <span class="demo-faint">↗</span></a>' : '<span title="' + escH(noWebTxt) + '">' + escH(noWebTxt) + '</span>') + '</div><span class="demo-l2">' + xAcctLink(x.handle, '', '@') + '</span></td>'
                     + '<td class="demo-cell" data-l="状态 · 分类"><span class="demo-status ' + (board ? 'demo-good' : 'demo-faint') + '">' + escH(status) + '</span><span class="demo-cat" title="' + escH(reason) + '">' + escH(reason) + '</span></td>'
                     + '<td class="demo-cell demo-c-intro" data-l="简介 · 简评"><div class="demo-intro" title="' + escH(intro) + '">' + escH(intro || '简介待核') + '</div><div class="demo-l2" title="' + escH(reason) + '">' + escH(reason) + '</div></td>'
-                    + '<td class="demo-cell demo-ai" data-l="AI 首评 · 复评">' + (x.ai_score != null ? '<span class="demo-num">' + x.ai_score + '</span>' : '<span class="demo-l1 demo-faint">' + (board ? '待评' : '未评') + '</span>') + '<span class="demo-l2">' + (board ? '进库判定中' : '已过滤不评') + '</span></td>'
-                    + '<td class="demo-cell demo-scores" data-l="产品 / 团队 / 币价">' + axOf(x).map(v => v == null ? '<span class="demo-num demo-faint" title="待核">—</span>' : '<span class="demo-num">' + v + '</span>').join('') + '</td>'
-                    + '<td class="demo-cell" data-l="开发者"><span class="demo-l1" title="' + escH(x.dev_label || '开发者未查') + '">' + escH(x.dev_label || '开发者未查') + '</span><span class="demo-l2">' + xAcctLink(x.handle, '', '@') + '</span></td>'
-                    + '<td class="demo-cell demo-nums" data-l="推特注册 / 域名注册 / 发币"><span class="demo-l1 demo-faint">待核</span><span class="demo-l2">' + escH(dom || '无官网') + '</span><span class="demo-l2">' + escH(token) + '</span></td>'
-                    + '<td class="demo-cell demo-nums" data-l="讨论真人 / 玩法 / 推文讨论者"><span class="demo-l1 demo-faint">' + escH(disc) + '</span><span class="demo-l2">玩法待深审</span><span class="demo-l2">推文讨论者待查</span></td>'
+                    + '<td class="demo-cell demo-ai" data-l="AI 首评 · 复评">' + (board && x.ai_score != null ? '<span class="demo-num">' + x.ai_score + '</span>' : '<span class="demo-l1 demo-faint">' + (board ? '待评' : '未评') + '</span>') + '<span class="demo-l2">' + (board ? '进库判定中' : '已过滤不评') + '</span></td>'
+                    + '<td class="demo-cell demo-scores" data-l="产品 / 团队 / 币价">' + (board ? axOf(x) : [null,null,null]).map(v => v == null ? '<span class="demo-num demo-faint" title="已过滤不评">—</span>' : '<span class="demo-num">' + v + '</span>').join('') + '</td>'
+                    + '<td class="demo-cell" data-l="开发者"><span class="demo-l1" title="' + escH(board ? (x.dev_label || '开发者待确认') : '已过滤·不查开发者') + '">' + escH(board ? (x.dev_label || '开发者待确认') : '已过滤·不查') + '</span><span class="demo-l2">' + xAcctLink(x.handle, '', '@') + '</span></td>'
+                    + '<td class="demo-cell demo-nums" data-l="推特注册 / 域名注册 / 发币"><span class="demo-l1 demo-faint">' + (board ? '注册待核' : '已过滤·不查') + '</span><span class="demo-l2">' + escH(dom || noWebTxt) + '</span><span class="demo-l2">' + escH(token) + '</span></td>'
+                    + '<td class="demo-cell demo-nums" data-l="讨论真人 / 玩法 / 推文讨论者"><span class="demo-l1 demo-faint">' + escH(disc) + '</span><span class="demo-l2">' + (board ? '玩法待深审' : '已过滤·不深审') + '</span><span class="demo-l2">' + (board ? '推文讨论者待查' : '已过滤·不查') + '</span></td>'
                     + '<td class="demo-cell demo-latest demo-c-latest" data-l="最新推文更新"><span class="demo-l1">' + escH(when) + '</span><span class="demo-l2" title="' + escH(x.text || '') + '">' + escH(x.text || '') + '</span><span class="demo-l2">粉丝 ' + fmtN(x.followers) + ' · 回复 ' + fmtN(x.replies) + ' · 浏览 ' + fmtN(x.views) + '</span></td>'
                     + '<td class="demo-cell demo-src" data-l="来源脚本 · 发现"><span class="demo-l1"><code title="' + escH((x.kw || []).join(' · ')) + '">xkit关键词</code></span><span class="demo-l2">' + escH((x.kw || []).join(' · ') || '关键词待核') + '</span><span class="demo-l2">' + escH(when) + '</span></td>'
                     + '<td class="demo-cell demo-ops" data-l="操作" onclick="event.stopPropagation()"><span class="demo-btn-row">' + (x.url ? '<a class="demo-op" style="display:inline-flex;align-items:center;text-decoration:none" href="' + escH(x.url) + '" target="_blank" rel="noopener">原帖 ↗</a>' : '') + '</span></td></tr>';
@@ -1305,7 +1306,7 @@
                 const tblAll = rows => demoTableOpen('xkit') + rows.map(xkitAllRow).join('') + '</tbody></table></div>';
                 window._xkitAllRestHtml = allSorted.length > 10 ? tblAll(allSorted.slice(10)) : '';
                 body = allSorted.length === 0 ? '<div class="er-empty">暂无全量条目</div>'
-                    : '<div class="text-[11px] text-gray-300 mt-2">全量帖 ' + allSorted.length + ' 条=关键词搜到的全部帖子（含已过滤，原因写在状态列）· 默认最新10条，其余折叠 · 顶部搜索可查全部</div><div class="mt-2">' + tblAll(allSorted.slice(0, 10)) + '</div>'
+                    : '<div class="text-[11px] text-gray-300 mt-2">全量帖 ' + allSorted.length + ' 条=关键词搜到的全部帖子（含已过滤，原因写在状态列）· 其中进候选 ' + allSorted.filter(x => x.verdict === 'board').length + ' 条、已过滤 ' + allSorted.filter(x => x.verdict !== 'board').length + ' 条（无官网 ' + allSorted.filter(x => !x.website && !x.link_expand_failed && !x.has_link).length + ' 条多为帖内真无链接）· 已过滤帖不查开发者/注册/讨论 · 默认最新10条，其余折叠 · 顶部搜索可查全部</div><div class="mt-2">' + tblAll(allSorted.slice(0, 10)) + '</div>'
                     + (allSorted.length > 10 ? '<button class="er-expand w-full mt-2" onclick="const m=this.nextElementSibling;m.innerHTML=window._xkitAllRestHtml||\'\';m.classList.toggle(\'hidden\');this.textContent=m.classList.contains(\'hidden\')?\'展开其余 ' + (allSorted.length - 10) + ' 条 ▾\':\'收起 ▴\'">展开其余 ' + (allSorted.length - 10) + ' 条 ▾</button><div class="hidden mt-2"></div>' : '');
             }
             const _kwCand = {}, _kwEarly = {};
@@ -2015,7 +2016,10 @@
             const chk = (c.checks || []).find(x => x.label === '真实官网');
             const web = chk ? (chk.state === 'pass' ? '有' : chk.state === 'fail' ? '无' : '待核') : (c.website ? '有' : '无');
             const pill = (st, txt) => '<span class="er-vanity-det-check ' + st + '">' + txt + '</span>';
+            const twc = (c.checks || []).find(x => x.label === '有推特');
+            const tw = c.twitter_state === 'yes' || (twc && twc.state === 'pass') ? '有' : c.twitter_state === 'no' || (twc && twc.state === 'fail') ? '无' : '待核';
             return pill(web === '有' ? 'pass' : web === '无' ? 'fail' : 'pending', '官网=' + web)
+                + ((c.twitter_state || twc) ? pill(tw === '有' ? 'pass' : tw === '无' ? 'fail' : 'pending', '推特=' + tw) : '')
                 + pill(c.dev == null ? 'pending' : c.dev === 1 ? 'pass' : 'fail', 'Dev=' + (c.dev == null ? '待核' : c.dev))
                 + pill(c.logo_dup == null ? 'pending' : c.logo_dup === 0 ? 'pass' : 'fail', '图重=' + (c.logo_dup == null ? '待核' : c.logo_dup))
                 + pill(c.holders == null ? 'pending' : c.holders >= 5 ? 'pass' : 'fail', '持有者=' + (c.holders == null ? '待核' : c.holders))
@@ -2043,7 +2047,7 @@
             const cls = c => c.status === 'qualified' ? 'qualified' : c.status === 'rejected' ? 'rejected' : 'pending';
             const vTxt = c => c.status === 'qualified' ? (c.push_state === 'pushed' ? '⭐ 达标·已推' : c.push_state === 'seeded' ? '⭐ 达标·存量' : c.push_state === 'failed' ? '⭐ 达标·重试' : '⭐ 达标') : c.status === 'watching' ? '👀 观察' : c.status === 'pending' ? '待核' : '未过';
             return '<div class="er-lib-layer">⭐ 置顶高相似干净区 · SOL · 共' + pin.total + '张（达标' + pin.qualified + '/观察' + pin.watching + '/待核' + pin.pending + '/未过' + pin.rejected + '）</div>'
-                + '<div class="er-lib-note">标准：相似≥85% · 官网=有 · Dev=1 · 图重=0 · 市值&lt;10K · 持有者≥5达标推TG一次。存量不回推。</div>'
+                + '<div class="er-lib-note">标准：相似≥85% · 官网=有 · 推特=有 · Dev=1 · 图重=0 · 市值&lt;10K · 持有者≥5达标推TG一次。无推特只观察不推不模拟，待核等查清。存量不回推。</div>'
                 + (cards.length ? '<div class="er-vanity-det-cards">' + cards.map((c, i) => '<div' + (i >= 10 && !_erVanityPinOpen ? ' style="display:none"' : '') + '>'
                     + _erVanityCard(cls(c), vTxt(c), c, 'https://gmgn.ai/sol/token/' + _erLibEsc(c.mint),
                         _erLibEsc((c.sources || []).join('+') || '待核') + ((c.platform || c.program) ? ' · ' + _erLibEsc(c.platform || c.program) : '') + ' · ' + _erLibEsc(_erLibFmt(c.first_ts)),
