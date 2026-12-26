@@ -5,7 +5,7 @@
         let expandedTokenId = null;      // 早期CA库行下展开详情（2026-12-12 Ava：向下展开不向右滑）
         let expandedProjectId = null;
         let premiumShowAll = false;
-        let officialObserveOpen = false; // 官方号观察折叠区默认折叠（2026-12-22 并入早期库）
+        let officialObserveOpen = true; // 官方号观察默认展开最新10条（2026-12-25 Ava：早期库项目少了，折叠默认打开）
         let officialObserveAll = false; // 观察区展开后先最新10条、其余再折叠 // 精选折叠露15条(2026-12-13 Ava对齐早期库)    // 早期项目库行下展开详情（2026-12-12 Ava：套用CA库统一版）
         let lastSync = new Date();
 
@@ -697,10 +697,10 @@
             return out;
         }
         let _erSearchText = null;
-        function _erSearchReady() { const m = _erMeta(); return _erLiteReady() && (!m || !m.shards || ((!m.shards.search || !!_erShardState.loaded.search) && (!m.shards.extra || !!_erShardState.loaded.extra))); } // extra含关键词老项目，搜索覆盖不占关键词层(2026-12-24 Ava)
+        function _erSearchReady() { const m = _erMeta(); return _erLiteReady() && (!m || !m.shards || ((!m.shards.search || !!_erShardState.loaded.search) && (!m.shards.xkit || !!_erShardState.loaded.xkit))); } // xkit含关键词老项目，搜索覆盖不占关键词层(2026-12-24 Ava)
         function _erEnsureSearchShard() {
             if (_erSearchReady()) return Promise.resolve(true);
-            return Promise.all([_erEnsureLite(), _erLoadShard('search'), _erLoadShard('extra')]).then(function () { if (filters.q) renderContent(); return true; })
+            return Promise.all([_erEnsureLite(), _erLoadShard('search'), _erLoadShard('xkit')]).then(function () { if (filters.q) renderContent(); return true; })
                 .catch(function () { if (filters.q) renderContent(); return false; });
         }
         function searchUniverse() {
@@ -970,9 +970,12 @@
                 const _isToday = String(o.time || '').slice(0, 10) === _todayBJ;
                 if (_isToday) c.todayAlllib++;
                 const z = _erLiteEffZone(o);
-                if (_isToday) { if (z === 'risk') c.todayRisk++; else if (z === 'old') c.todayOld++; else if (z === 'meme') c.todayMeme++; else if (o.lib === 'early_ca' || o.kind === 'token' || (o.kind === 'project' && o.ca && !o.lib)) c.todayEarlyT++; else c.todayEarlyP++; if ((z === 'early' || z === 'meme') && o.state === '精选') c.todayPremium++; }
-                if (z === 'risk') c.risk++; else if (z === 'old') c.old++; else if (z === 'meme') c.meme++;
-                else if (o.lib === 'early_ca' || o.kind === 'token' || (o.kind === 'project' && o.ca && !o.lib)) c.earlyT++; else c.earlyP++;
+                const _lib = z === 'old' ? 'old' : z === 'risk' && manualRiskMap[o.kind + ':' + o.id] ? 'risk'
+                    : (o.lib || (z === 'meme' ? 'meme' : z === 'risk' ? 'risk' : z === 'old' ? 'old'
+                    : (o.kind === 'token' || (o.kind === 'project' && o.ca)) ? 'early_ca' : 'early_project'));
+                if (_isToday) { if (_lib === 'risk') c.todayRisk++; else if (_lib === 'old') c.todayOld++; else if (_lib === 'meme') c.todayMeme++; else if (_lib === 'early_ca') c.todayEarlyT++; else c.todayEarlyP++; if ((z === 'early' || z === 'meme') && o.state === '精选') c.todayPremium++; }
+                if (_lib === 'risk') c.risk++; else if (_lib === 'old') c.old++; else if (_lib === 'meme') c.meme++;
+                else if (_lib === 'early_ca') c.earlyT++; else c.earlyP++;
                 if ((z === 'early' || z === 'meme') && o.state === '精选') c.premium++;
             });
             Object.keys(manualRiskMap || {}).forEach(k => { if (k.startsWith('grok:') && grokNames.has(k)) c.grokManualRisk++; });
@@ -1054,8 +1057,8 @@
             return '待判 ' + (o && o.judge_pending != null ? o.judge_pending : '—') + (o && o.first_judge_timeout15 ? '（含首判超时' + o.first_judge_timeout15 + '）' : '') + ' · 待评 ' + (o && o.score_pending != null ? o.score_pending : '—');
         }
         function _erShardForTab(tab) {
-            return { projects: ['risk'], risk: ['risk', 'extra'], old: ['old'], watchlist: ['risk', 'old', 'lite'],
-                mobai: ['extra'], grok: ['extra'], xkitlib: ['extra'], sources: ['extra'], rules: ['rules'] }[tab] || [];
+            return { projects: ['risk'], risk: ['risk', 'grok'], old: ['old'], watchlist: ['risk', 'old', 'lite'],
+                mobai: ['mobai'], grok: ['grok'], xkitlib: ['xkit'], sources: ['ops'], rules: ['rules'] }[tab] || [];
         }
         function _erNeedsShards(tab) {
             const m = _erMeta(); if (!m || !m.shards) return [];
@@ -1072,10 +1075,12 @@
                 if (!window.__erLitePack) throw new Error('lite pack missing');
             } else if (name === 'search') {
                 _erSearchText = window.__erSearchText || {};
-            } else if (name === 'extra') {
+            } else if (name === 'mobai') {
                 mobaiData = window.mobaiData || [];
                 if (window.mobaiSiteWatch) mobaiSiteWatch = window.mobaiSiteWatch;
+            } else if (name === 'grok') {
                 grokData = window.grokData || null;
+            } else if (name === 'xkit') {
                 xkitLibrary = window.xkitLibrary || null;
             }
             _erShardState.loaded[name] = true;
@@ -1083,7 +1088,8 @@
         function _erLoadShardFile(name, file) {
             return new Promise(function (resolve, reject) {
                 const sc = document.createElement('script');
-                sc.src = file;
+                const _sig = (_erMeta() && _erMeta().sig) || '';
+                sc.src = /^board_[a-z]+\.js$/.test(file) && _sig ? file + '?v=' + _sig : file;
                 sc.onload = function () { sc.remove(); try { _erApplyShard(name); resolve(true); } catch (e) { reject(e); } };
                 sc.onerror = function () { sc.remove(); reject(new Error('shard ' + name)); };
                 document.head.appendChild(sc);
@@ -1093,13 +1099,13 @@
             if (_erShardState.loaded[name]) return Promise.resolve(true);
             if (_erShardState.loading[name]) return _erShardState.loading[name];
             const m = _erMeta(); const file = m && m.shards && m.shards[name];
-            if (!file || !/^board_(risk|old|extra|rules|search|lite)\.[a-f0-9]+\.js$/.test(file)) return Promise.resolve(false);
+            if (!file || !/^board_(risk|old|mobai|grok|xkit|ops|rules|search|lite)(\.[a-f0-9]+)?\.js$/.test(file)) return Promise.resolve(false);
             _erShardState.loading[name] = _erLoadShardFile(name, file).catch(function (err) {
                 return fetch('version.json?t=' + Date.now(), { cache: 'no-store' })
                     .then(function (r) { if (!r.ok) throw err; return r.json(); })
                     .then(function (ver) {
                         const nf = ver && ver.shards && ver.shards[name];
-                        if (!nf || !/^board_(risk|old|extra|rules|search|lite)\.[a-f0-9]+\.js$/.test(nf)) throw err;
+                        if (!nf || !/^board_(risk|old|mobai|grok|xkit|ops|rules|search|lite)(\.[a-f0-9]+)?\.js$/.test(nf)) throw err;
                         const mm = _erMeta(); if (mm && mm.shards) mm.shards[name] = nf;
                         return _erLoadShardFile(name, nf);
                     });
@@ -1139,7 +1145,7 @@
         function _erPreloadShards(names) {
             const conn = navigator.connection || {};
             if (conn.saveData || /2g/.test(conn.effectiveType || '')) return;
-            (names || ['extra', 'rules']).reduce(function (chain, n) {
+            (names || ['rules']).reduce(function (chain, n) {
                 return chain.then(function () { return _erLoadShard(n).catch(function () {}); });
             }, Promise.resolve());
         }
@@ -1163,7 +1169,7 @@
         function xkitSumToggle(el) { el.classList.toggle('line-clamp-2'); const o = el.querySelector('.xkit-orig'); if (o) o.classList.toggle('hidden'); }
         function renderXkitLib() {
             const lib = (typeof xkitLibrary !== 'undefined' && xkitLibrary) ? xkitLibrary : { keywords: [], filtered: [], all: [], stats: {} };
-            const kw = lib.keywords || [], filtered = lib.filtered || [], pending = lib.pending || [], all = lib.all || [], st = lib.stats || {}; const projectsAll = (lib.projects && lib.projects.length) ? lib.projects : filtered.concat(pending); const oldProjects = projectsAll.filter(p => p.zoneLabel === '老项目区'); const projects = projectsAll.filter(p => p.zoneLabel !== '老项目区'); // 关键词库只显新项目带官网，老项目全量/老库/搜索查(2026-12-24 Ava)
+            const kw = lib.keywords || [], filtered = lib.filtered || [], pending = lib.pending || [], all = lib.all || [], st = lib.stats || {}; const projectsAll = (lib.projects && lib.projects.length) ? lib.projects : filtered.concat(pending); const oldProjects = projectsAll.filter(p => p.zoneLabel === '老项目区'); const issuedProjects = projectsAll.filter(p => p.zoneLabel === '已发币区'); const projects = projectsAll.filter(p => p.zoneLabel !== '老项目区' && p.zoneLabel !== '已发币区'); // 关键词库只显新项目带官网，老项目/已发币不占层全量/老库/搜索查(2026-12-24 Ava);待核区成层展示不隐藏(2026-12-25 Ava截图:项目库26只见3条)
             const devBadge = p => p.xkit_ca_status === 'pending'
                 ? '<span class="text-[10px] bg-rose-500/10 text-rose-300 border border-rose-500/30 px-1.5 py-0.5 rounded">CA待核</span>'
                 : (p.xkit_dev_pending
@@ -1234,7 +1240,7 @@
                     const acctHtml = official ? '<a href="https://x.com/' + escH(official) + '" target="_blank" rel="noopener" title="官方号">@' + escH(official) + '</a>' : poster ? '<a href="https://x.com/' + escH(poster) + '" target="_blank" rel="noopener" title="发帖作者，非官方号">作者 @' + escH(poster) + '</a>' : '<span class="demo-wait">官方号待核</span>';
                     const row = '<tr data-xkit-row="project" class="demo-row' + (p.zoneLabel === '老项目区' || p.zoneLabel === '高风险区' ? ' demo-plain' : '') + '">'
                     + '<td class="demo-cell" data-l="项目"><div class="demo-name">' + (p.website ? '<a href="' + escH(p.website) + '" target="_blank" rel="noopener" title="' + escH(p.website) + '">' + escH(p.name || '') + ' <span class="demo-faint">↗</span></a>' : escH(p.name || '')) + '</div><div class="demo-links">' + acctHtml + '</div></td>'
-                    + '<td class="demo-cell" data-l="状态 · 分类"><span class="demo-status ' + zoneCls(p.zoneLabel) + '">' + escH(p.zoneLabel || '未进主库') + '</span><span class="demo-cat" title="' + escH(p.siteClass || '分类待核') + '">' + escH(p.siteClass || '分类待核') + '</span>' + (p.zoneLabel === 'CA待核' ? '<span class="demo-l3 demo-wait">待核=查不清</span>' : (p.zoneLabel === '未进主库' || p.zoneLabel === '观察等待') ? '<span class="demo-l3 demo-wait">未进主库·等确认</span>' : p.zoneLabel === '高风险区' ? '<span class="demo-l3 demo-bad">高风险=有硬伤</span>' : p.zoneLabel === '老项目区' ? '<span class="demo-l3">' + escH(p.mainBoardNote || '') + (p.oldReason ? '·' + escH(p.oldReason) : '') + (p.tokenLabel === 'CA待核' ? '·CA待核' : '') + '</span>' : '') + (p.identityFlag ? '<span class="demo-l3 demo-bad" title="' + escH(p.identityNote || '') + '">' + escH(p.identityFlag) + '</span>' : '') + '</td>'
+                    + '<td class="demo-cell" data-l="状态 · 分类"><span class="demo-status ' + zoneCls(p.zoneLabel) + '">' + escH(p.zoneLabel || '未进主库') + '</span><span class="demo-cat" title="' + escH(p.siteClass || '分类待核') + '">' + escH(p.siteClass || '分类待核') + '</span>' + (p.zoneLabel === 'CA待核' ? '<span class="demo-l3 demo-wait">待核=查不清</span>' : p.zoneLabel === '待核区' ? '<span class="demo-l3 demo-wait">待核=查不清·等查清' + (p.entranceExcludeReason ? '·' + escH(String(p.entranceExcludeReason).replace(/^待核：/, '')) : '') + '</span>' : (p.zoneLabel === '未进主库' || p.zoneLabel === '观察等待') ? '<span class="demo-l3 demo-wait">未进主库·等确认</span>' : p.zoneLabel === '高风险区' ? '<span class="demo-l3 demo-bad">高风险=有硬伤</span>' : p.zoneLabel === '老项目区' ? '<span class="demo-l3">' + escH(p.mainBoardNote || '') + (p.oldReason ? '·' + escH(p.oldReason) : '') + (p.tokenLabel === 'CA待核' ? '·CA待核' : '') + '</span>' : '') + (p.identityFlag ? '<span class="demo-l3 demo-bad" title="' + escH(p.identityNote || '') + '">' + escH(p.identityFlag) + '</span>' : '') + '</td>'
                     + '<td class="demo-cell demo-c-intro" data-l="简介 · 简评"><div class="demo-intro" title="' + escH(p.intro || p.summary_zh || p.summary || '') + '">' + escH(p.intro || p.summary_zh || p.summary || '简介待核') + '</div><div class="demo-concl" title="' + escH(p.concl || '') + '">' + escH(p.concl || '简评待生成') + '</div></td>'
                     + '<td class="demo-cell demo-ai" data-l="AI 首评 · 复评">' + (p.ai_score != null ? '<span class="demo-num ' + (p.ai_score >= 60 ? 'demo-good' : 'demo-bad') + '">' + p.ai_score + '</span>' : '<span class="demo-l1 demo-faint">待评</span>') + '<span class="demo-l2" title="' + escH(rev.title || '') + '">' + escH(rev.lab) + '</span></td>'
                     + '<td class="demo-cell demo-scores" data-l="产品 / 团队 / 币价">' + axHtml + '</td>'
@@ -1256,8 +1262,10 @@
                     ['CA待核', '待核=查不清：声称已发币但合约核不实，不推不买，每轮复查', sorted.filter(p => p.zoneLabel === 'CA待核')],
                     ['未进主库·等确认', '还没资格进主库查（帖子旧/第三方先发等），等确认后自动进主库', sorted.filter(p => p.zoneLabel === '未进主库')],
                     ['观察等待', '观察=等确认：已进主库判改良/复制/待深审，折叠等回流', sorted.filter(p => p.zoneLabel === '观察等待')],
+                    ['待核·等查清', '待核=查不清：官方号/年龄等没查清，压精选推送，每轮复查，查清自动分层', sorted.filter(p => p.zoneLabel === '待核区')],
                     ['高风险', '高风险=有硬伤：已分区高风险，标记去向不隐藏', sorted.filter(p => p.zoneLabel === '高风险区')],
-                ]; // 老项目层已移除(2026-12-24 Ava)：老项目在全量帖/老项目库/顶部搜索
+                    ['其他待核', '标签未归层，待核不隐藏', sorted.filter(p => !['精选','早期区','MEME库','CA待核','未进主库','观察等待','待核区','高风险区'].includes(p.zoneLabel))],
+                ]; // 老项目/已发币层不占新项目层(2026-12-24 Ava)：在全量帖/老项目库/顶部搜索
                 const layerHtml = ([title, desc, list]) => {
                     if (!list.length) return '';
                     const head = list.slice(0, 10), rest = list.slice(10);
@@ -1266,16 +1274,39 @@
                         + (rest.length ? '<details class="mt-2"><summary class="text-xs font-semibold text-gray-300 cursor-pointer">展开其余 ' + rest.length + ' 个</summary><div class="mt-2">' + tbl(rest) + '</div></details>' : '')
                         + '</div></div>';
                 };
-                const _twSum = '<div class="text-[11px] text-gray-300 mt-2">本库只显新项目带官网 · 老项目 ' + oldProjects.length + ' 个不在本页展示（全量帖 / 老项目库 / 顶部搜索可查）· 老项目标准：推特注册&gt;30天 / 域名&gt;90天 / 池龄&gt;72h（未验真不判老）</div>';
+                const _twSum = '<div class="text-[11px] text-gray-300 mt-2">本库只显新项目带官网 · 项目库 ' + projects.length + ' 个=各层之和（含待核）· 老项目 ' + oldProjects.length + ' 个、已发币 ' + issuedProjects.length + ' 个不在本页展示（全量帖 / 老项目库 / 顶部搜索可查）· 老项目标准：推特注册&gt;30天 / 域名&gt;90天 / 池龄&gt;72h（未验真不判老）</div>';
                 body = sorted.length ? _twSum + layers.map(layerHtml).join('') : '<div class="er-empty">暂无项目</div>';
             } else {
-                body = `<div class="bg-dark-800 border border-gray-800 rounded-lg overflow-hidden shadow-lg divide-y divide-gray-800">${all.length === 0 ? '<div class="er-empty">暂无全量条目</div>' : all.map(x => `
-                        <div class="px-3 py-2 hover:bg-dark-700/50" data-xkit-row="all">
-                            <div class="flex items-center gap-2 flex-wrap">${xAcctLink(x.handle, 'font-bold text-white text-sm truncate max-w-[260px] inline-block align-bottom', '@')}${xkitKwChips(x)}<span class="text-xs ${x.verdict === 'board' ? 'text-emerald-300' : x.verdict === 'observe' ? 'text-orange-300' : 'text-gray-500'}">${escH(x.verdict === 'board' ? '过硬规则' : (x.reason || x.verdict || ''))}</span><span class="text-[10px] text-gray-400 truncate max-w-[240px]" title="${escH(x.dev_label || '未具名')}">${escH(x.dev_label || '未具名')}</span>${whaleBadge(x)}${axBadge(x)}<span class="ml-auto whitespace-nowrap text-xs"><a class="underline decoration-gray-500 hover:text-white" href="${escH(x.url || '#')}" target="_blank" rel="noopener">原帖</a></span></div>
-                            ${metaLine(`<span class="font-mono">${escH(fmtBj(x.date) || '发帖时间待核')}</span>`, '', x)}
-                            ${sumHtml(x.text, x.zh)}
-                            ${x.discuss ? extDiscussLine(x) : ''}
-                        </div>`).join('')}</div>`;
+                const xkitAllRow = x => {
+                    const board = x.verdict === 'board';
+                    const status = board ? '过硬规则·进候选' : '已过滤';
+                    const reason = board ? (x.reason || '带官网进项目库判定') : (x.reason || x.verdict || '原因待核');
+                    const web = x.website || '';
+                    const dom = web ? web.replace(/^https?:\/\//, '').split('/')[0] : '';
+                    const intro = x.zh || x.text || '';
+                    const cas = x.cas || [];
+                    const token = cas.length ? 'CA待核' : '未发币（无CA）';
+                    const disc = x.discuss && x.discuss.stable != null ? x.discuss.stable + ' 人' : '待查';
+                    const when = fmtBj(x.date) || '发帖时间待核';
+                    return '<tr data-xkit-row="all" class="demo-row">'
+                    + '<td class="demo-cell" data-l="项目"><div class="demo-name">' + (web ? '<a href="' + escH(web) + '" target="_blank" rel="noopener" title="' + escH(web) + '">' + escH(dom) + ' <span class="demo-faint">↗</span></a>' : '<span title="帖内无官网">无官网</span>') + '</div><span class="demo-l2">' + xAcctLink(x.handle, '', '@') + '</span></td>'
+                    + '<td class="demo-cell" data-l="状态 · 分类"><span class="demo-status ' + (board ? 'demo-good' : 'demo-faint') + '">' + escH(status) + '</span><span class="demo-cat" title="' + escH(reason) + '">' + escH(reason) + '</span></td>'
+                    + '<td class="demo-cell demo-c-intro" data-l="简介 · 简评"><div class="demo-intro" title="' + escH(intro) + '">' + escH(intro || '简介待核') + '</div><div class="demo-l2" title="' + escH(reason) + '">' + escH(reason) + '</div></td>'
+                    + '<td class="demo-cell demo-ai" data-l="AI 首评 · 复评">' + (x.ai_score != null ? '<span class="demo-num">' + x.ai_score + '</span>' : '<span class="demo-l1 demo-faint">' + (board ? '待评' : '未评') + '</span>') + '<span class="demo-l2">' + (board ? '进库判定中' : '已过滤不评') + '</span></td>'
+                    + '<td class="demo-cell demo-scores" data-l="产品 / 团队 / 币价">' + axOf(x).map(v => v == null ? '<span class="demo-num demo-faint" title="待核">—</span>' : '<span class="demo-num">' + v + '</span>').join('') + '</td>'
+                    + '<td class="demo-cell" data-l="开发者"><span class="demo-l1" title="' + escH(x.dev_label || '开发者未查') + '">' + escH(x.dev_label || '开发者未查') + '</span><span class="demo-l2">' + xAcctLink(x.handle, '', '@') + '</span></td>'
+                    + '<td class="demo-cell demo-nums" data-l="推特注册 / 域名注册 / 发币"><span class="demo-l1 demo-faint">待核</span><span class="demo-l2">' + escH(dom || '无官网') + '</span><span class="demo-l2">' + escH(token) + '</span></td>'
+                    + '<td class="demo-cell demo-nums" data-l="讨论真人 / 玩法 / 推文讨论者"><span class="demo-l1 demo-faint">' + escH(disc) + '</span><span class="demo-l2">玩法待深审</span><span class="demo-l2">推文讨论者待查</span></td>'
+                    + '<td class="demo-cell demo-latest demo-c-latest" data-l="最新推文更新"><span class="demo-l1">' + escH(when) + '</span><span class="demo-l2" title="' + escH(x.text || '') + '">' + escH(x.text || '') + '</span><span class="demo-l2">粉丝 ' + fmtN(x.followers) + ' · 回复 ' + fmtN(x.replies) + ' · 浏览 ' + fmtN(x.views) + '</span></td>'
+                    + '<td class="demo-cell demo-src" data-l="来源脚本 · 发现"><span class="demo-l1"><code title="' + escH((x.kw || []).join(' · ')) + '">xkit关键词</code></span><span class="demo-l2">' + escH((x.kw || []).join(' · ') || '关键词待核') + '</span><span class="demo-l2">' + escH(when) + '</span></td>'
+                    + '<td class="demo-cell demo-ops" data-l="操作" onclick="event.stopPropagation()"><span class="demo-btn-row">' + (x.url ? '<a class="demo-op" style="display:inline-flex;align-items:center;text-decoration:none" href="' + escH(x.url) + '" target="_blank" rel="noopener">原帖 ↗</a>' : '') + '</span></td></tr>';
+                };
+                const _ts = x => { const t = Date.parse(String(x.date || '').replace('·', ' ')); return isNaN(t) ? 0 : t; }; const allSorted = all.slice().sort((a, b) => _ts(b) - _ts(a));
+                const tblAll = rows => demoTableOpen('xkit') + rows.map(xkitAllRow).join('') + '</tbody></table></div>';
+                window._xkitAllRestHtml = allSorted.length > 10 ? tblAll(allSorted.slice(10)) : '';
+                body = allSorted.length === 0 ? '<div class="er-empty">暂无全量条目</div>'
+                    : '<div class="text-[11px] text-gray-300 mt-2">全量帖 ' + allSorted.length + ' 条=关键词搜到的全部帖子（含已过滤，原因写在状态列）· 默认最新10条，其余折叠 · 顶部搜索可查全部</div><div class="mt-2">' + tblAll(allSorted.slice(0, 10)) + '</div>'
+                    + (allSorted.length > 10 ? '<button class="er-expand w-full mt-2" onclick="const m=this.nextElementSibling;m.innerHTML=window._xkitAllRestHtml||\'\';m.classList.toggle(\'hidden\');this.textContent=m.classList.contains(\'hidden\')?\'展开其余 ' + (allSorted.length - 10) + ' 条 ▾\':\'收起 ▴\'">展开其余 ' + (allSorted.length - 10) + ' 条 ▾</button><div class="hidden mt-2"></div>' : '');
             }
             const _kwCand = {}, _kwEarly = {};
             projects.forEach(p => (p.kw || []).forEach(w => {
@@ -1363,7 +1394,7 @@
             if (!d) return null;
             const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Shanghai' });
             if (tab === 'eqn') return _erEqnRows(d).filter(x => x.layer === 'spot' && !x.raw.stock && x.announcedTs && new Date(x.announcedTs * 1000).toLocaleDateString('en-CA', { timeZone: 'Asia/Shanghai' }) === today).length;
-            if (tab === 'news') return (d.counts && d.counts['今日前向'] != null) ? d.counts['今日前向'] : (d.events || []).filter(e => e.zone === '前向' && e.event_ts && new Date(e.event_ts * 1000).toLocaleDateString('en-CA', { timeZone: 'Asia/Shanghai' }) === today).length;
+            if (tab === 'news') return (d.events || []).filter(e => e.zone === '前向' && !e['排除统计'] && e.event_ts && new Date(e.event_ts * 1000).toLocaleDateString('en-CA', { timeZone: 'Asia/Shanghai' }) === today).length; // 今N统一北京自然日(2026-12-25):不用counts近24h滚动口径
             return (d.rows || []).filter(o => o.hit_ts && new Date(o.hit_ts * 1000).toLocaleDateString('en-CA', { timeZone: 'Asia/Shanghai' }) === today).length;
         }
         function _erLibCardify() { document.querySelectorAll('.er-lib table').forEach(tb => { const ths = [...tb.querySelectorAll('thead th')].map(th => th.textContent.trim()); tb.querySelectorAll('tbody tr').forEach(tr => [...tr.children].forEach((td, i) => td.setAttribute('data-label', ths[i] || ''))); }); }
@@ -1925,37 +1956,59 @@
             const sim = gate === 'skip_mcap50k' ? '模拟$10 市值超50K未买（只记账）' : gate === 'skip_red_flag' ? '模拟$10 红旗未买（Dev≥2或图重·只记账）' : gate === 'pending_flag' ? '模拟$10 红旗待核·等补查' : gate === 'skip_flag_unknown' ? '模拟$10 红旗待核终局未买（只买干净组）' : gate === 'skip_holder1' ? '模拟$10 持有者1未买（只记账）' : gate === 'skip_unknown' ? '模拟$10 持有者待核终局未买' : gate === 'pending' ? '模拟$10 持有者待核·等补查' : gate === 'pending_entry' ? '模拟$10 入场市值待核·等补查' : (st === 'tracking') ? '模拟$10双账 跟踪中…' : '模拟$10双账 待核·' + (_erVanitySnapBadReason(o) ? _erVanitySnapBadReason(o) : '');
             return '<div class="er-vanity-track">' + _erLibEsc(high) + '</div>' + lowHtml + '<div class="er-vanity-sim">' + _erLibEsc(sim) + '</div>';
         }
-        function _erVanityHolderGateHtml(d) {
+
+        /* 全量汇总表格(Ava 2026-12-25 11:26):标签头+数值,删重复文案,只改展示 */
+        function _erVanitySumMoney(v) { if (v == null || isNaN(Number(v))) return '待核'; const n = Number(v); return '<span class="' + (n > 0 ? 'er-vanity-pos' : n < 0 ? 'er-vanity-neg' : '') + '">' + _erVanityMoney(n) + '</span>'; }
+        function _erVanitySumRow(label, g, note) {
+            if (!g) return '<tr><td>' + label + '</td><td>待核</td><td>待核</td><td>待核</td><td>待核</td><td>' + (note || '') + '</td></tr>';
+            return '<tr><td>' + label + '</td><td>' + (g.finalized != null ? g.finalized : '待核') + (g.count != null && g.count !== g.finalized ? '/' + g.count : '') + '</td><td>' + _erVanitySumMoney(g.wick_net_total) + '</td><td>' + (g.finalized ? (g.wick_wins + '/' + g.finalized) : '0/0') + '</td><td>' + _erVanitySumMoney(g.close_net_total) + '</td><td>' + (note || '') + '</td></tr>';
+        }
+        function _erVanitySellRows(d, ss) {
+            const books = [['GMGN主账', d && d.sim_summary && d.sim_summary.sell_strategies], ['RPC置顶账', ss && ss.rpc_highsim_clean && ss.rpc_highsim_clean.sell_strategies], ['RPC并行账', ss && ss.rpc_sim && ss.rpc_sim.sell_strategies], ['EVM三链账', d && d.evm_highsim && d.evm_highsim.sell_strategies]];
+            let out = '';
+            books.forEach(([label, obj]) => { if (!obj) return; ['replay', 'forward'].forEach(c => {
+                const cells = ['s1', 's2', 's3'].map(k => { const v = (obj[c] || {})[k]; return v ? ('<td>' + _erVanitySumMoney(v.wick_net_total) + ' / ' + _erVanitySumMoney(v.close_net_total) + ' 胜' + v.wick_wins + '/' + v.finalized + '</td>') : '<td>待核</td>'; }).join('');
+                out += '<tr><td>' + label + '</td><td>' + (c === 'replay' ? '回放' : '前向') + '</td>' + cells + '</tr>';
+            }); });
+            return out ? ('<table class="er-vanity-sumtab"><thead><tr><th>三卖法账</th><th>期</th><th>方案一 穿/收</th><th>方案二 穿/收</th><th>方案三 穿/收</th></tr></thead><tbody>' + out + '</tbody></table>') : '';
+        }
+
+        function _erVanityHolderRows(d) {
             const hg = (d && d.sim_summary && d.sim_summary.holder_groups) || null;
             if (!hg) return '';
-            const fmtG = g => g ? ('定版' + g.finalized + '/' + g.count + '条 穿价' + _erVanityMoney(g.wick_net_total) + ' 胜' + g.wick_wins + '/' + g.finalized + '｜收盘' + _erVanityMoney(g.close_net_total)) : '待核';
             const ss = (d && d.sim_summary && d.sim_summary.shadow_strategies) || null;
-            const fmtSell = (label, obj) => { if (!obj) return ''; const one = c => ['s1', 's2', 's3'].map((k, i) => { const v = (obj[c] || {})[k]; return v ? ('方案' + '一二三'[i] + ' 穿价' + _erVanityMoney(v.wick_net_total) + ' 胜' + v.wick_wins + '/' + v.finalized + '｜收盘' + _erVanityMoney(v.close_net_total)) : '待核'; }).join(' · '); return '<br>💱 ' + label + '三卖出策略（同成本每边3%，回放/前向分开）：回放 ' + one('replay') + '<br>前向 ' + one('forward'); };
-            const sellHtml = fmtSell('GMGN主账', d && d.sim_summary && d.sim_summary.sell_strategies) + fmtSell('RPC置顶账', ss && ss.rpc_highsim_clean && ss.rpc_highsim_clean.sell_strategies) + fmtSell('RPC并行账', ss && ss.rpc_sim && ss.rpc_sim.sell_strategies) + fmtSell('EVM三链账', d && d.evm_highsim && d.evm_highsim.sell_strategies);
-            const shadow = ss ? ('<br>影子策略（只记账，存量回放含历史）：硬闸（持有者≥2+Dev=1+图不重+入场$2K–5K）' + fmtG(ss.hard_gate) + (ss.tx_min2 ? (' · 第2分钟接力（主闸+买≥5笔+净买比≥0，开盘+120秒入场，只记前向）' + fmtG(ss.tx_min2)) : '') +(ss.clean5 ? ('<br>干净组再筛选影子（12-25 08:44起只记账不改主闸，回放基线/前向分开）：干净+持有者≥5 回放' + fmtG(ss.clean5) + ' · 前向' + fmtG(ss.clean5.forward) + (ss.clean5_mcap5k ? ('；干净+持有者≥5+市值&lt;5K 回放' + fmtG(ss.clean5_mcap5k) + ' · 前向' + fmtG(ss.clean5_mcap5k.forward)) : '') + (ss.clean83_sim85 ? ('<br>⭐ 高相似干净组（重点跟，干净+持有者≥5+市值&lt;5K+相似≥85%，12-25 08:49起影子只记账）：回放' + fmtG(ss.clean83_sim85) + ' · 前向' + fmtG(ss.clean83_sim85.forward) + (ss.clean83_domain7 ? ('<br>83注域名≤7天影子（只记账）：回放' + fmtG(ss.clean83_domain7) + ' · 前向' + fmtG(ss.clean83_domain7.forward)) : '')) : '')) + (ss.rpc_highsim_clean ? ('<br>🧪 RPC高相似干净组（置顶区主抓，RPC出生筛干净+相似≥85%+市值&lt;10K观察300秒，持有者≥5真实价入场$10达标推TG一次，12-25 09:14起前向）：回放' + fmtG(ss.rpc_highsim_clean.replay) + '（无回放）· 前向' + fmtG(ss.rpc_highsim_clean.forward) + ' · 观察中' + (ss.rpc_highsim_clean.watching || 0) + '条 · 已入场' + (ss.rpc_highsim_clean.entered || 0) + '条 · 第0分钟不清仓 穿价' + _erVanityMoney(ss.rpc_highsim_clean.no0_wick_net_total) + '｜收盘' + _erVanityMoney(ss.rpc_highsim_clean.no0_close_net_total)) : '') : '')+ ' · 跟随量影子已停（12-23 21:53）') : '';
-            return '<div>持有者闸（12-22 23:03起，≥2才买）：闸后买入 ' + fmtG(hg.post_buy) + ' · 持有者1未买 ' + (hg.post_skip_holder1 ? hg.post_skip_holder1.count : 0) + '条 · 待核 ' + (hg.post_pending ? hg.post_pending.count : 0) + '条 · 市值超50K未买 ' + (hg.post_skip_mcap50k ? hg.post_skip_mcap50k.count : 0) + '条（12-22 23:25起）<br>影子账（持有者≥5观察）：' + fmtG(hg.shadow5) + ' · 闸前历史 ' + fmtG(hg.pre_gate) + shadow + sellHtml + '</div>';
+            let out = _erVanitySumRow('持有者闸后买入', hg.post_buy, '持有者1未买=' + (hg.post_skip_holder1 ? hg.post_skip_holder1.count : 0) + ' 待核=' + (hg.post_pending ? hg.post_pending.count : 0) + ' 市值超50K未买=' + (hg.post_skip_mcap50k ? hg.post_skip_mcap50k.count : 0))
+                + _erVanitySumRow('影子·持有者≥5（已暂停2026-12-25）', hg.shadow5) + _erVanitySumRow('闸前历史', hg.pre_gate);
+            if (ss) {
+                out += _erVanitySumRow('影子·硬闸', ss.hard_gate);
+                if (ss.tx_min2) out += _erVanitySumRow('影子·第2分钟接力', ss.tx_min2);
+                if (ss.clean5) out += _erVanitySumRow('干净+持有者≥5·回放', ss.clean5) + _erVanitySumRow('干净+持有者≥5·前向', ss.clean5.forward);
+                if (ss.clean5_mcap5k) out += _erVanitySumRow('干净+持有者≥5+市值&lt;5K·回放', ss.clean5_mcap5k) + _erVanitySumRow('干净+持有者≥5+市值&lt;5K·前向', ss.clean5_mcap5k.forward);
+                if (ss.clean83_sim85) out += _erVanitySumRow('⭐高相似干净组·回放', ss.clean83_sim85) + _erVanitySumRow('⭐高相似干净组·前向', ss.clean83_sim85.forward);
+                if (ss.clean83_domain7) out += _erVanitySumRow('域名≤7天·回放', ss.clean83_domain7) + _erVanitySumRow('域名≤7天·前向', ss.clean83_domain7.forward);
+                if (ss.rpc_highsim_clean) { const r = ss.rpc_highsim_clean;
+                    out += _erVanitySumRow('🧪RPC高相似·回放', r.replay) + _erVanitySumRow('🧪RPC高相似·前向', r.forward, '观察=' + (r.watching || 0) + ' 已入场=' + (r.entered || 0) + ' 第0分钟不清仓 穿' + _erVanityMoney(r.no0_wick_net_total) + ' 收' + _erVanityMoney(r.no0_close_net_total)); }
+            }
+            return out;
         }
-        function _erVanityLateCaptureHtml(rows, d) {
-            const g = (d && d.sim_summary && d.sim_summary.late_capture_groups) || null;
+        function _erVanityGroupRows(rows, d) {
+            let out = '';
+            const lg = (d && d.sim_summary && d.sim_summary.late_capture_groups) || null;
             const mig = rows.filter(o => o.late_capture_kind === 'migration');
             const surf = rows.filter(o => o.late_capture_kind === 'late_surface');
-            if (!mig.length && !surf.length && !g) return '';
-            const fmtG = (grp, sel) => { const names = sel.map(o => _erLibEsc(o.symbol || '待核')).join('/');
-                if (!grp) return '共' + sel.length + '条' + (names ? '（' + names + '）' : '');
-                return '共' + grp.count + '条' + (names ? '（' + names + '）' : '') + ' · 定版' + grp.finalized + '条 穿价' + _erVanityMoney(grp.wick_net_total) + ' 胜' + grp.wick_wins + '/' + grp.finalized + '｜收盘' + _erVanityMoney(grp.close_net_total) + ' 胜' + grp.close_wins + '/' + grp.finalized + (grp.not_bought ? ' · 未买' + grp.not_bought + '条' : ''); };
-            return '<div>⏰ 迁移晚抓（币龄&gt;10分钟·开池晚于创建&gt;10分钟·池龄≤10分钟，照常推/买入闸不变）：' + fmtG(g && g.migration, mig)
-                + '<br>⏰ 老池晚浮现（币龄/池龄&gt;10分钟才命中，含老池组子集）：' + fmtG(g && g.late_surface, surf) + '（分组账含在主账内单列）</div>';
-        }
-        function _erVanityCustomLaunchpadHtml(rows, d) {
-            const g = (d && d.sim_summary && d.sim_summary.custom_launchpad) || null;
+            if (mig.length || surf.length || lg) {
+                const note = (grp, sel) => '共' + (grp ? grp.count : sel.length) + '条 ' + sel.map(o => _erLibEsc(o.symbol || '待核')).join('/') + (grp && grp.not_bought ? ' 未买=' + grp.not_bought : '');
+                out += _erVanitySumRow('⏰迁移晚抓', lg && lg.migration, note(lg && lg.migration, mig));
+                out += _erVanitySumRow('⏰老池晚浮现', lg && lg.late_surface, note(lg && lg.late_surface, surf));
+            }
+            const cg = (d && d.sim_summary && d.sim_summary.custom_launchpad) || null;
             const sel = rows.filter(o => o.custom_launchpad);
-            if (!sel.length && !g) return '';
-            const by = {}; sel.forEach(o => { const n = o.custom_launchpad_name || '待核'; by[n] = (by[n] || 0) + 1; });
-            const dist = Object.keys(by).map(n => _erLibEsc(n) + ' ' + by[n] + '条').join(' · ');
-            const names = sel.map(o => _erLibEsc(o.symbol || '待核')).join('/');
-            const cand = g && g.candidate_count ? (' · 蹭台域名待核不标 ' + g.candidate_count + '条（' + _erLibEsc((g.candidate_symbols || []).join('/')) + '）') : '';
-            const fin = g ? (' · 定版' + g.finalized + '条 穿价' + _erVanityMoney(g.wick_net_total) + ' 胜' + g.wick_wins + '/' + g.finalized + '｜收盘' + _erVanityMoney(g.close_net_total) + ' 胜' + g.close_wins + '/' + g.finalized + (g.not_bought ? ' · 未买' + g.not_bought + '条' : '')) : '';
-            return '<div>🚀 自定义发射台（平台标签/验真mint/自有代币页才标，只展示不改闸）：共' + sel.length + '条' + (dist ? '（' + dist + '）' : '') + (names ? ' ' + names : '') + fin + cand + '</div>';
+            if (sel.length || cg) {
+                const by = {}; sel.forEach(o => { const n = o.custom_launchpad_name || '待核'; by[n] = (by[n] || 0) + 1; });
+                const dist = Object.keys(by).map(n => _erLibEsc(n) + '=' + by[n]).join(' ');
+                out += _erVanitySumRow('🚀自定义发射台', cg, '共' + sel.length + '条 ' + dist + ' ' + sel.map(o => _erLibEsc(o.symbol || '待核')).join('/') + (cg && cg.candidate_count ? ' 蹭台待核=' + cg.candidate_count + ' ' + _erLibEsc((cg.candidate_symbols || []).join('/')) : '') + (cg && cg.not_bought ? ' 未买=' + cg.not_bought : ''));
+            }
+            return out;
         }
         /* 原卡片样式恢复(Ava 2026-12-25 10:57):卡片不动,内容只留标准+数值 */
         function _erVanityPills(c) {
@@ -1968,9 +2021,10 @@
                 + pill(c.holders == null ? 'pending' : c.holders >= 5 ? 'pass' : 'fail', '持有者=' + (c.holders == null ? '待核' : c.holders))
                 + pill(!c.mcap ? 'pending' : c.mcap < 10000 ? 'pass' : 'fail', '市值=' + (c.mcap ? '$' + Math.round(c.mcap).toLocaleString() : '待核'));
         }
+        function _erVanityChainLabel(c) { const m = { sol: 'SOL', solana: 'SOL', bsc: 'BSC', bnb: 'BSC', base: 'Base', eth: 'ETH', ethereum: 'ETH' }; const k = String(c.chain_label || c.chain || 'sol').toLowerCase(); return m[k] || String(c.chain_label || c.chain).toUpperCase(); }
         function _erVanityCard(cls, verdict, c, caHref, line2, extra) {
             return '<div class="er-vanity-det-card ' + cls + '">'
-                + '<div class="er-vanity-det-head"><span class="er-lib-sym">' + _erLibEsc(c.symbol || '符号待核') + '</span>'
+                + '<div class="er-vanity-det-head"><span class="er-vanity-chain">' + _erLibEsc(_erVanityChainLabel(c)) + '</span><span class="er-lib-sym">' + _erLibEsc(c.symbol || '符号待核') + '</span>'
                 + (c.name && c.name !== c.symbol ? '<span class="er-lib-sub">' + _erLibEsc(c.name) + '</span>' : '')
                 + '<span class="er-lib-badge">' + (c.sim != null ? Number(c.sim).toFixed(0) + '%' : '待核') + '</span>'
                 + '<span class="er-vanity-det-verdict ' + cls + '">' + verdict + '</span></div>'
@@ -1988,7 +2042,7 @@
             const foldN = Math.max(0, cards.length - 10);
             const cls = c => c.status === 'qualified' ? 'qualified' : c.status === 'rejected' ? 'rejected' : 'pending';
             const vTxt = c => c.status === 'qualified' ? (c.push_state === 'pushed' ? '⭐ 达标·已推' : c.push_state === 'seeded' ? '⭐ 达标·存量' : c.push_state === 'failed' ? '⭐ 达标·重试' : '⭐ 达标') : c.status === 'watching' ? '👀 观察' : c.status === 'pending' ? '待核' : '未过';
-            return '<div class="er-lib-layer">⭐ 置顶高相似干净区 · 共' + pin.total + '张（达标' + pin.qualified + '/观察' + pin.watching + '/待核' + pin.pending + '/未过' + pin.rejected + '）</div>'
+            return '<div class="er-lib-layer">⭐ 置顶高相似干净区 · SOL · 共' + pin.total + '张（达标' + pin.qualified + '/观察' + pin.watching + '/待核' + pin.pending + '/未过' + pin.rejected + '）</div>'
                 + '<div class="er-lib-note">标准：相似≥85% · 官网=有 · Dev=1 · 图重=0 · 市值&lt;10K · 持有者≥5达标推TG一次。存量不回推。</div>'
                 + (cards.length ? '<div class="er-vanity-det-cards">' + cards.map((c, i) => '<div' + (i >= 10 && !_erVanityPinOpen ? ' style="display:none"' : '') + '>'
                     + _erVanityCard(cls(c), vTxt(c), c, 'https://gmgn.ai/sol/token/' + _erLibEsc(c.mint),
@@ -2027,7 +2081,7 @@
             const q = Number(det.qualified_count || 0), pd = Number(det.pending_count || 0), rj = Number(det.rejected_count || 0);
             const foldN = Math.max(0, cards.length - 10);
             const vTxt = c => c.verdict === 'qualified' ? '⭐ 达标' : c.verdict === 'pending' ? '待核' : '未过';
-            return '<div class="er-lib-layer">🛰 未知新发射台探测 · 台' + det.total + '（待核' + det.unknown_count + '/已识别' + det.known_count + '）· ≥85%卡' + cards.length + '（达标' + q + '/待核' + pd + '/未过' + rj + '）</div>'
+            return '<div class="er-lib-layer">🛰 未知新发射台探测 · 台' + det.total + '（GMGN未识别' + det.unknown_count + '/已识别' + det.known_count + '）· ≥85%卡' + cards.length + '（达标' + q + '/待核' + pd + '/未过' + rj + '）</div>'
                 + '<div class="er-lib-note">标准：官网=有 · Dev=1 · 图重=0 · 持有者≥5 · 市值&lt;10K。不推TG。</div>'
                 + (cards.length ? '<div class="er-vanity-det-cards">' + cards.map((c, i) => '<div' + (i >= 10 && !_erVanityDetOpen ? ' style="display:none"' : '') + '>'
                     + _erVanityCard(_erLibEsc(c.verdict || ''), vTxt(c), c, 'https://gmgn.ai/sol/token/' + _erLibEsc(c.mint),
@@ -2037,34 +2091,24 @@
                 : '<div class="er-lib-note">暂无≥85%卡片。</div>')
                 + (foldN > 0 ? '<button class="er-eqn-foldbar" onclick="_erVanityToggleDetector()">' + (_erVanityDetOpen ? '收起' : '展开其余 ' + foldN + ' 张卡片') + '</button>' : '');
         }
-        function _erVanitySimSummaryHtml(rows, d) {
+function _erVanitySimSummaryHtml(rows, d) {
             const wickOf = o => (o.sim_wick_net_pnl != null ? o.sim_wick_net_pnl : o.sim_net_pnl);
             const done = rows.filter(o => o.track_status === 'done' && wickOf(o) != null && o.sim_close_net_pnl != null);
             const tracking = rows.filter(o => o.track_status === 'tracking').length;
-            const stat = (getNet, getGross) => {
-                const net = done.reduce((a, o) => a + Number(getNet(o)), 0);
-                const gross = done.reduce((a, o) => a + Number(getGross(o) || 0), 0);
-                const wins = done.filter(o => Number(getNet(o)) > 0).length;
-                const cls = net > 0 ? 'er-vanity-pos' : (net < 0 ? 'er-vanity-neg' : '');
-                return '<span class="' + cls + '">' + _erVanityMoney(net) + '</span> 胜' + (done.length ? (wins + '/' + done.length) : '待核');
-            };
+            const sum = (sel, get) => sel.reduce((a, o) => a + Number(get(o) || 0), 0);
+            const gOf = sel => ({ finalized: sel.length, wick_net_total: sum(sel, wickOf), wick_wins: sel.filter(o => Number(wickOf(o)) > 0).length, close_net_total: sum(sel, o => o.sim_close_net_pnl) });
             const lowed = rows.filter(o => o.track_low_mult != null);
             const worst = lowed.length ? lowed.reduce((a, o) => Number(o.track_low_mult) < Number(a.track_low_mult) ? o : a) : null;
-            const worstTxt = worst ? (' · 最惨 ' + _erLibEsc(worst.symbol || '待核') + ' <span class="er-vanity-neg">' + ((Number(worst.track_low_mult) - 1) * 100).toFixed(1) + '%</span>') : '';
-            const gstat = g => {
-                const gd = done.filter(o => _erVanityFlagGroup(o) === g);
-                const net = gd.reduce((a, o) => a + Number(wickOf(o)), 0);
-                const cnet = gd.reduce((a, o) => a + Number(o.sim_close_net_pnl), 0);
-                const wins = gd.filter(o => Number(wickOf(o)) > 0).length;
-                const cls = net > 0 ? 'er-vanity-pos' : (net < 0 ? 'er-vanity-neg' : '');
-                const ccls = cnet > 0 ? 'er-vanity-pos' : (cnet < 0 ? 'er-vanity-neg' : '');
-                return '定版' + gd.length + '条 穿价<span class="' + cls + '">' + _erVanityMoney(net) + '</span> 胜' + (gd.length ? (wins + '/' + gd.length) : '待核') + '｜收盘<span class="' + ccls + '">' + _erVanityMoney(cnet) + '</span>';
-            };
+            let out = _erVanitySumRow('主账双账 $10/注', gOf(done), '跟踪=' + tracking + (worst ? ' 最惨=' + _erLibEsc(worst.symbol || '待核') + ' ' + ((Number(worst.track_low_mult) - 1) * 100).toFixed(1) + '%' : ''));
             const no0 = (d && d.sim_summary && d.sim_summary.no0_parallel) || null;
-            const fmtNo0 = g => { if (!g) return '待核'; const cls = g.net_total > 0 ? 'er-vanity-pos' : (g.net_total < 0 ? 'er-vanity-neg' : ''); return '定版' + g.finalized + '条 <span class="' + cls + '">' + _erVanityMoney(g.net_total) + '</span> 胜' + (g.finalized ? (g.wins + '/' + g.finalized) : '待核'); };
-            const no0Html = no0 ? ('<div>第0分钟不清仓（并列主账观察，不替换主账）：穿价 ' + fmtNo0(no0.wick) + '｜收盘 ' + fmtNo0(no0.close) + '</div>') : '';
-            return '<div class="er-vanity-simsum">模拟双账 $10/注（定版' + done.length + '条）：穿价 ' + stat(wickOf, o => (o.sim_wick_gross_pnl != null ? o.sim_wick_gross_pnl : o.sim_gross_pnl)) + '｜收盘 ' + stat(o => o.sim_close_net_pnl, o => o.sim_close_gross_pnl) + ' · 跟踪' + tracking + worstTxt + no0Html
-                + _erVanityLateCaptureHtml(rows, d) + _erVanityCustomLaunchpadHtml(rows, d) + '<div>干净组（Dev只发1个·图不重）：' + gstat('clean') + '<br>🚩红旗组（Dev发过≥2个或图重）：' + gstat('red') + '</div>' + _erVanityHolderGateHtml(d) + _erVanityHardSummaryHtml(d, rows) + '</div>';
+            if (no0 && no0.wick) out += _erVanitySumRow('第0分钟不清仓', { finalized: no0.wick.finalized, wick_net_total: no0.wick.net_total, wick_wins: no0.wick.wins, close_net_total: no0.close ? no0.close.net_total : null }, no0.close ? '收盘胜' + no0.close.wins + '/' + no0.close.finalized : '');
+            out += _erVanityGroupRows(rows, d);
+            out += _erVanitySumRow('干净组', gOf(done.filter(o => _erVanityFlagGroup(o) === 'clean')));
+            out += _erVanitySumRow('🚩红旗组', gOf(done.filter(o => _erVanityFlagGroup(o) === 'red')));
+            out += _erVanityHolderRows(d);
+            const ss = (d && d.sim_summary && d.sim_summary.shadow_strategies) || null;
+            return '<div class="er-vanity-simsum"><table class="er-vanity-sumtab"><thead><tr><th>汇总</th><th>定版</th><th>穿价</th><th>胜</th><th>收盘</th><th>备注</th></tr></thead><tbody>' + out + '</tbody></table>'
+                + _erVanitySellRows(d, ss) + _erVanityHardSummaryHtml(d, rows) + '</div>';
         }
         function _erLibVanity(d) {
             const _vct = o => o.token_created_ts || o.open_ts || o.hit_ts || 0; const rows = (d.rows || []).slice().sort((a, b) => (_vct(b) - _vct(a)) || ((b.hit_ts || 0) - (a.hit_ts || 0)));
@@ -2280,6 +2324,15 @@
             return _erLibVanity(st.data);
         }
 
+
+        let _erLazyLast = 0;
+        function _erLazyRefresh(tab) {
+            if (!['home','projects','tokens','raw','risk','old','alllib','watchlist','track','search','grok','xkitlib','chaindeploy','mobai','sources','rules','ai','status'].includes(tab)) return;
+            const _now = Date.now();
+            if (_now - _erLazyLast < 3000) return;
+            _erLazyLast = _now;
+            if (window.__erAutoUpdate) window.__erAutoUpdate.check(true);
+        }
         function switchTab(tab) {
             if (tab === 'official') tab = 'projects'; // 官方号已并入早期项目库，旧入口/存档转早期库不白屏
             if (tab === 'vanity') _erVanityOpen = false; // FOLD1020261222 进靓号页默认最新10条,展开不残留
@@ -2304,6 +2357,7 @@
             });
 
             if (_erNeedsShards(tab).length) { _erEnsureTabShards(tab); } else { renderContent(); }
+            _erLazyRefresh(tab);
             closeDrawer();
             syncTabbar(tab);
             updateSeenDots();
@@ -2398,7 +2452,15 @@
             if(d&&d.checked_at) return {l1:demoDT(d.checked_at)+' 查',l2:handle?'简介/置顶无变化记录':'官方号待核',change:false};
             if(!handle) return {l1:'无官方号',l2:'查不了 · 先确认官方号',change:false,wait:true};
             return {l1:'待核',l2:'还没查到更新记录',change:false,wait:true}; }
+        function timeStatusHtml(x){ const ts=(x&&x.timeStatus)||{}; const miss=ts.missing||x.timeMissing||[];
+            const cell=(lab,val,key)=>'<span class="'+(miss.includes(key)?'demo-bad':'')+'">'+lab+' '+(val?escH(String(val).slice(0,16)):'<b>缺</b>')+'</span>';
+            return cell('推特注册',ts.twitter_registered_at||x.twitterRegisteredAt,'twitter_registered_at')
+              +' · '+cell('域名注册',ts.domain_registered_at||x.domainRegisteredAt,'domain_registered_at')
+              +' · '+cell('最近抓取',ts.last_radar_fetch_at||x.lastRadarFetchAt,'last_radar_fetch_at')
+              +((ts.last_radar_fetch_status||x.lastRadarFetchStatus)==='first_seen_only'?'（仅首次发现）':'')
+              +((x.grokNoWebsite||ts.grok_no_website)?' · <span class="demo-wait">Grok无官网</span>':''); }
         function demoEvidence(kind,x,opts){ const ev=[]; const play=demoPlay(x);
+            ev.push(['三个时间',timeStatusHtml(x)]);
             if(play.why) ev.push(['判'+play.t+'理由',escH(play.why)]);
             const nr=x.noveltyReview||{};
             if(nr.vs_existing) ev.push(['与已有差在哪',escH(nr.vs_existing)]);
@@ -2466,7 +2528,7 @@
             const nameHtml=web?'<a href="'+safeHref(web)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="'+escH(web)+'">'+escH(name)+' <span class="demo-faint">↗</span></a>':'<span title="'+escH(name)+'">'+escH(name)+'</span>';
             const gm=isT?gmgnLink(x):(x.ca?gmgnLink(x):'');
             const links=[isT&&x.chain?escH(x.chain):'',gm?'<a href="'+safeHref(gm)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">GMGN ↗</a>':'',handle?'<a href="https://x.com/'+escH(handle)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">'+(!isT&&!((x.officialMonitor||{}).identityStatus==='已验真'||(x.cred||{}).x_verified)?'候选号 @':'@')+escH(handle)+'</a>':'<span class="demo-wait">官方号待核</span>'].filter(Boolean).join(' · ');
-            const st=demoStatus(x,kind,opts); const _dl=(decideOf(x)||{}).labels||{}; const _extra=(_dl.mintPrelaunch?'<span class="demo-l3 demo-wait">mint已生成·未开池等上线</span>':'')+(_dl.nft?'<span class="demo-l3 '+(_dl.nft.status==='issued'?'demo-good':_dl.nft.status==='unissued'?'demo-wait':'')+'" title="'+escH('NFT独立标记·不等于发币'+(_dl.nft.supply?' · 供应'+_dl.nft.supply:'')+(_dl.nft.price?' · '+_dl.nft.price:'')+(_dl.nft.evidence?' · '+_dl.nft.evidence:''))+'">'+escH(_dl.nft.label)+'</span>':'')+(_dl.devIdentity?'<span class="demo-l3">开发者'+escH(_dl.devIdentity)+'</span>':'');
+            const st=demoStatus(x,kind,opts); const _dl=(decideOf(x)||{}).labels||{}; const _extra=(_dl.mintPrelaunch?'<span class="demo-l3 demo-wait">mint已生成·未开池等上线</span>':'')+(_dl.nft?'<span class="demo-l3 '+(_dl.nft.status==='issued'?'demo-good':_dl.nft.status==='unissued'?'demo-wait':'')+'" title="'+escH('NFT独立标记·不等于发币'+(_dl.nft.supply?' · 供应'+_dl.nft.supply:'')+(_dl.nft.price?' · '+_dl.nft.price:'')+(_dl.nft.evidence?' · '+_dl.nft.evidence:''))+'">'+escH(_dl.nft.label)+'</span>':'')+(_dl.devIdentity?'<span class="demo-l3">开发者'+escH(_dl.devIdentity)+'</span>':'')+(x.grokNoWebsite?'<span class="demo-l3 demo-wait">Grok无官网</span>':'');
             const cat=isT?catNorm(x.category):projTypeTxt(x);
             const intro=isT?(x.summary||x.reviewSitePurpose||''):(x.reviewSitePurpose||x.summary||'');
             const concl=staleUnscored(x,isT?isRiskToken(x):isRiskProject(x))?STALE_UNSCORED:(x.reviewComment||x.aiAnalysis||'');
@@ -2485,11 +2547,11 @@
                 c8='<span class="demo-l1 demo-disc '+disc.c+'">'+disc.t+'</span><span class="demo-l2">'+escH(demoWhaleTxt(x))+'</span>'
                   +'<span class="demo-l3">'+(x.dev!==''&&x.dev!=null?escH(x.dev)+' 个':'待核')+'</span>';
             } else { const om=x.officialMonitor||{}; const cr=x.cred||{}; const cx=cr.x||{};
-                let reg=om.identityStatus==='已验真'?demoDateOnly(om.registered||''):''; if(!reg&&cr.x_verified) reg=demoDateOnly(cx.joined||'');
+                let reg=demoDateOnly(x.twitterRegisteredAt||''); if(!reg) reg=om.identityStatus==='已验真'?demoDateOnly(om.registered||''):''; if(!reg&&cr.x_verified) reg=demoDateOnly(cx.joined||'');
                 const xuReg=reg?'':demoDateOnly((cr.x_unverified||{}).joined||'');
-                const domReg=(x.createdBasis&&/域名/.test(x.createdBasis))?demoDateOnly(x.createdAt||''):'';
-                c7='<span class="demo-l1 '+(reg?'':'demo-wait')+'" title="'+(xuReg?'候选/作者号注册'+xuReg+'，未互链验真非官方号不判老':'')+'">'+(reg||'官方号待核')+'</span>'
-                  +'<span class="demo-l2">'+(domReg||(x.domainAgeDays!=null&&x.domainAgeDays!==''?'域名 '+escH(String(x.domainAgeDays))+' 天':'待核'))+'</span>'
+                const domReg=demoDateOnly(x.domainRegisteredAt||'')||((x.createdBasis&&/域名/.test(x.createdBasis))?demoDateOnly(x.createdAt||''):'');
+                c7='<span class="demo-l1 '+(reg?'':'demo-bad')+'" title="'+(xuReg?'候选/作者号注册'+xuReg+'，未互链验真非官方号不判老':'推特注册时间缺')+'">'+(reg||(x.grokNoWebsite?'Grok无官网':'官方号待核'))+'</span>'
+                  +'<span class="demo-l2 '+(domReg?'':'demo-bad')+'" title="'+(domReg?'域名注册 '+domReg:'域名注册时间缺')+'">'+(domReg||(x.domainAgeDays!=null&&x.domainAgeDays!==''?'域名 '+escH(String(x.domainAgeDays))+' 天':(x.grokNoWebsite?'Grok无官网':'待核')))+'</span>'
                   +'<span class="demo-l3">'+escH(x.tokenLabel||(x.ca||x.tokenLaunched?'已发':x.projectCaStatus==='mainnet_no_ca'?'主网币·无CA':x.projectCaStatus==='pending'?'CA待核':/未发/.test(x.projectCaLabel||'')?'未发':'发币待核'))+'</span>';
                 c8='<span class="demo-l1 demo-disc '+disc.c+'">'+disc.t+'</span><span class="demo-l2 '+(play.t==='真新'?'demo-good':play.t==='复制'?'demo-bad':'')+'">'+escH(play.t)+'</span>';
             }
@@ -2508,7 +2570,7 @@
             +'<td class="demo-cell demo-nums" data-l="'+(isT||x.ca||opts.caCols?'市值 / 流动性 / 开池':'推特注册 / 域名注册 / 发币')+'">'+c7+'</td>'
             +'<td class="demo-cell demo-nums" data-l="'+(isT||x.ca||opts.caCols?'讨论真人 / 庄 / dev 发币':'讨论真人 · 玩法')+'">'+c8+'</td>'
             +'<td class="demo-cell demo-latest demo-c-latest'+(latest.change?' demo-change':'')+'" data-l="最新推文更新"><span class="demo-l1 '+(latest.wait?'demo-wait':'')+'">'+escH(latest.l1)+'</span><span class="demo-l2" title="'+escH(latest.l2)+'">'+escH(latest.l2)+'</span></td>'
-            +'<td class="demo-cell demo-src" data-l="来源脚本 · 发现"><span class="demo-l1"><code title="'+escH(srcTxt)+'">'+escH(srcTxt)+'</code></span><span class="demo-l2">'+escH(found||'待核')+'</span></td>'
+            +'<td class="demo-cell demo-src" data-l="来源脚本 · 发现"><span class="demo-l1"><code title="'+escH(srcTxt)+'">'+escH(srcTxt)+'</code></span><span class="demo-l2">'+escH(found||'待核')+'</span><span class="demo-l3 '+(((x.timeMissing||[]).includes('last_radar_fetch_at'))?'demo-bad':'')+'" title="最近一次雷达抓取'+(x.lastRadarFetchStatus==='first_seen_only'?'（仅首次发现时间）':'')+'">抓取 '+escH(demoDT(x.lastRadarFetchAt||'')||'缺')+'</span></td>'
             +'<td class="demo-cell demo-ops" data-l="操作" onclick="event.stopPropagation()"><span class="demo-btn-row">'
             +'<button class="demo-op" onclick="demoMoveRow(this,'+jsArg(kind)+','+jsArg(x.id)+',\'old\')">移到老项目</button>'
             +'<button class="demo-op demo-to-risk" onclick="demoMoveRow(this,'+jsArg(kind)+','+jsArg(x.id)+',\'risk\')">移到高风险</button></span>'
@@ -2798,7 +2860,7 @@
             if (currentTab === 'projects') {
                 const list = earlyTimeOrder(visibleProjects().filter(p => libraryOf('project', p) === 'early_project'));
                 const tierOf = p => { const d = decideOf(p); return (d && d.earlyTier) || (projectZone(p) === 'early' ? '重点盯' : '其余'); };
-                const tiers = [['重点盯', '原早期达门 · 等发币'], ['信号强', '高风险标签但讨论/官网/玩法有强信号 · 脚本巡官方号'], ['其余', '未发币全集其余条目 · 折叠']];
+                const tiers = [['重点盯', '原早期达门 · 等发币'], ['信号强', '高风险标签但讨论/官网/玩法有强信号 · 脚本巡官方号'], ['其余', '未发币全集其余条目 · 默认展开']];
                 const tierLists = tiers.map(([t]) => list.filter(p => tierOf(p) === t));
                 const rowsHtml = arr => demoTableOpen('project') + (arr.length === 0 ? emptyRow(11, '本层暂时为空。') : arr.map(it => demoRowHtml('project', it, {}) + (expandedProjectId === it.id ? projectInlineDetailRow(it) : '')).join('')) + '</tbody></table></div>';
                 container.innerHTML = `
@@ -2823,7 +2885,7 @@
                     ${rowsHtml(tierLists[0])}
                     <h3 class="text-sm font-bold text-gray-200 mt-5 mb-1">信号强 ${tierLists[1].length} 条 <span class="text-[11px] text-gray-500 font-normal">${tiers[1][1]}</span></h3>
                     ${rowsHtml(tierLists[1])}
-                    <details class="mt-5"><summary class="text-sm font-bold text-gray-300 cursor-pointer">其余未发币 ${tierLists[2].length} 条 · 展开 <span class="text-[11px] text-gray-500 font-normal">${tiers[2][1]}</span></summary>
+                    <details class="mt-5" open><summary class="text-sm font-bold text-gray-300 cursor-pointer">其余未发币 ${tierLists[2].length} 条 <span class="text-[11px] text-gray-500 font-normal">${tiers[2][1]}</span></summary>
                     ${rowsHtml(tierLists[2])}
                     </details>
                     ${officialObserveHtml()}
@@ -3184,6 +3246,7 @@
                         </div>` : `<div class="text-[11px] text-gray-600 mt-2">AI 首评：未评</div>${grokDiscussLine(p)}`}
                         ${p.mechanism ? `<div class="text-xs text-gray-300 mt-2 leading-relaxed">${esc(p.mechanism)}</div>` : ''}
                         ${p.status ? `<div class="text-xs text-gray-400 mt-1.5">状态：<span class="text-gray-200">${esc(p.status)}</span></div>` : ''}
+                        <div class="text-[11px] text-gray-500 mt-1.5">${timeStatusHtml(p)}</div>
                         ${(p.contract_addresses || []).length ? `<div class="text-[11px] text-gray-500 mt-1.5 font-mono" title="${p.contract_addresses.map(esc).join(' / ')}">CA：${p.contract_addresses.map(a => a.length > 13 ? esc(a.slice(0, 6)) + '…' + esc(a.slice(-4)) : esc(a)).join(' / ')}</div>` : ''}
                         ${p.note ? `<div class="text-[11px] text-gray-400 mt-1.5 leading-snug">${esc(p.note)}</div>` : ''}
                         <div class="mt-auto">
@@ -3204,7 +3267,7 @@
                         <h2 class="text-xl font-bold text-white">Grok 雷达 · 全部 ${grokAll.length} 条（早期 ${grokCounts.early || 0}）· 今日新发现 ${dateLabel}</h2>
                         <p class="text-xs text-gray-400 mt-1.5">三邮箱 Grok 邮件合并：有货拆卡、空报记心跳。判断为 Grok 原文、未经核实。</p>
                         <div class="flex flex-wrap gap-x-4 gap-y-1.5 mt-3 text-xs text-gray-300">
-                            <span>✓ 今日全部 <b class="text-white">${todayList.length}</b> 条（新 ${todayNew}）</span>
+                            <span>✓ 今日名单 <b class="text-white">${todayList.length}</b> 条（含再出现；今日新进 ${todayNew}，左栏今N数新进）</span>
                             <span>✓ 其中标「重点盯」<b class="text-white">${keyCount}</b> 个</span>
                             <span>✓ 在跑雷达 <b class="text-white">${radarNames.length}</b> 个 · 分布在 <b class="text-white">${mailboxSet.length}</b> 个邮箱</span>
                             <span>✓ 共振优先看</span>
@@ -4322,13 +4385,13 @@ ${window.opsHtml || ''}
             set('navBadgeRisk', _tb(_lc ? _lc.todayRisk : null));
             set('navBadgeOld', _tb(_lc ? _lc.todayOld : null));
             set('navBadgeRaw', _tb(_lc ? _lc.todayPremium : null));
-            set('navBadgeMobai', _tb(_mc.mobaiTodayWebsite != null ? _mc.mobaiTodayWebsite : 0));
+            set('navBadgeMobai', _tb(_mc.mobaiTodayWebsite != null ? _mc.mobaiTodayWebsite : null)); // counts未到显…不显0冒充(今N统一口径2026-12-25)
             set('navBadgeAlllib', _tb(_lc ? _lc.todayAlllib : null));
             set('navBadgeChain', _tb(_mc.chainToday != null ? _mc.chainToday : null));
-            set('navBadgeXkit', _tb(_mc.xkitToday != null ? _mc.xkitToday : 0));
-            set('navBadgeGrok', _tb(_mc.grokToday != null ? _mc.grokToday : 0));
+            set('navBadgeXkit', _tb(_mc.xkitToday != null ? _mc.xkitToday : null));
+            set('navBadgeGrok', _tb(_mc.grokToday != null ? _mc.grokToday : null));
             const _gb = document.getElementById('navBadgeGrok');
-            if (_gb) _gb.title = '今日 Grok 新项目 ' + (_mc.grokToday != null ? _mc.grokToday : 0) + ' 条' + (_mc.grokTodayDate ? '（' + _mc.grokTodayDate + '）' : '') + '，点开看今日名单；早期 ' + (_lc ? _lc.grokEarly : 0) + ' 条在页内';
+            if (_gb) _gb.title = '今日新进 Grok ' + (_mc.grokToday != null ? _mc.grokToday : '…') + ' 条' + (_mc.grokTodayDate ? '（' + _mc.grokTodayDate + '）' : '') + '，今日名单含再出现条目在页内；早期 ' + (_lc ? _lc.grokEarly : 0) + ' 条在页内';
             ['Raw', 'Projects', 'Tokens', 'Meme', 'Risk', 'Old', 'Alllib', 'Xkit', 'Mobai', 'Grok', 'Chain'].forEach(function (k) {
                 const _s = document.getElementById('navBadge' + k), _d = document.getElementById('mBadge' + k);
                 if (_s && _d) _d.textContent = _s.textContent;
@@ -4425,8 +4488,10 @@ ${window.opsHtml || ''}
         }
         const _erPoll = { timer: null, fail: 0, busy: false, pending: null, current: null, sig: null, pagesigs: null, started: false };
         function _erUpdateDecision(ver, cur) {
-            if (!ver || !/^board_data\.[a-f0-9]+\.js$/.test(ver.data || '') || ver.data === cur.current) return 'same';
-            if (ver.sig && cur.sig && ver.sig === cur.sig) return 'silent';
+            if (!ver || !/^board_data(\.[a-f0-9]+)?\.js$/.test(ver.data || '')) return 'same';
+            if (ver.sig && cur.sig) { if (ver.sig === cur.sig) return 'same'; }
+            else if (ver.data === cur.current) return 'same';
+            if (cur.force) return 'apply'; // 点开库直接取最新，不等空闲避让
             const ps = ver.pagesigs || null, cs = cur.pagesigs || null;
             if (ps && cs && ps[cur.tab] && cs[cur.tab] && ps[cur.tab] === cs[cur.tab]) return 'silent';
             const _idleMs = Date.now() - (cur.lastInteract || 0);
@@ -4436,8 +4501,8 @@ ${window.opsHtml || ''}
             return 'apply';
         }
         function _erCurrentDataFile() {
-            const s = document.querySelector('script[src*="board_data."]');
-            const m = s && /board_data\.[a-f0-9]+\.js/.exec(s.getAttribute('src') || '');
+            const s = document.querySelector('script[src*="board_data"]');
+            const m = s && /board_data(\.[a-f0-9]+)?\.js/.exec(s.getAttribute('src') || '');
             return m ? m[0] : null;
         }
         function _erSchedulePoll(ms) {
@@ -4511,7 +4576,7 @@ ${window.opsHtml || ''}
         function _erLoadDataFile(ver) {
             return new Promise(function (resolve, reject) {
                 const s = document.createElement('script');
-                s.src = ver.data;
+                s.src = /^board_data\.js$/.test(ver.data) && ver.sig ? ver.data + '?v=' + ver.sig : ver.data;
                 s.onload = function () {
                     s.remove();
                     if (Array.isArray(window.tokensData) && Array.isArray(window.projectsData)) resolve();
@@ -4521,18 +4586,23 @@ ${window.opsHtml || ''}
                 document.head.appendChild(s);
             });
         }
-        function _erCheckUpdate() {
+        function _erCheckUpdate(force) {
             if (!_erPoll.current) return;               // 内联数据模式无board_data，不轮询
-            if (document.hidden) { _erSchedulePoll(75000); return; }
-            if (_erPoll.busy) { _erSchedulePoll(10000); return; }
+            if (document.hidden && !force) { _erSchedulePoll(75000); return; }
+            if (_erPoll.busy) { if (!force) _erSchedulePoll(10000); return; }
             _erPoll.busy = true;
             fetch('version.json?t=' + Date.now(), { cache: 'no-store' })
                 .then(function (r) { if (!r.ok) throw new Error('version ' + r.status); return r.json(); })
                 .then(function (ver) {
                     _erPoll.fail = 0;
-                    const _dec = _erUpdateDecision(ver, { current: _erPoll.current, sig: _erPoll.sig,
+                    const _dec = _erUpdateDecision(ver, { current: _erPoll.current, sig: _erPoll.sig, force: !!force,
                         pagesigs: _erPoll.pagesigs, tab: currentTab, reading: _erReading(), lastInteract: _erLastInteract });
-                    if (_dec === 'same') { _erPoll.pending = null; _erSchedulePoll(75000); return null; }
+                    if (_dec === 'same') {
+                        _erPoll.pending = null;
+                        const _st0 = document.getElementById('boardStamp');
+                        if (_st0 && ver.stamp) _st0.textContent = ver.stamp;
+                        _erSchedulePoll(75000); return null;
+                    }
                     if (_dec === 'silent') {
                         if (ver.sig && _erPoll.sig && ver.sig === _erPoll.sig) {
                             _erPoll.current = ver.data; _erPoll.pagesigs = ver.pagesigs || _erPoll.pagesigs;
@@ -4551,7 +4621,7 @@ ${window.opsHtml || ''}
                         _erSchedulePoll(15000); return null;
                     }
                     if (_dec === 'delay') {
-                        if (_erPoll.pending && _erPoll.pending.data === ver.data) { _erSchedulePoll(15000); return null; }
+                        if (_erPoll.pending && _erPoll.pending.sig && _erPoll.pending.sig === ver.sig) { _erSchedulePoll(15000); return null; }
                         const _oldLiteN = (_erMeta() && _erMeta().liteN != null) ? _erMeta().liteN : _erLite().length;
                         const _winKeys = ['tokensData', 'projectsData', 'chainDeployData', 'opsData', 'publicData', 'boardMeta', 'sourcesLive'];
                         const _oldWin = {}; _winKeys.forEach(k => { _oldWin[k] = window[k]; });
@@ -4595,7 +4665,7 @@ ${window.opsHtml || ''}
             document.addEventListener('visibilitychange', function () {
                 if (!document.hidden) _erSchedulePoll(0);
             });
-            _erSchedulePoll(75000);
+            _erSchedulePoll(0); // 打开即查 version，缓存旧数据 sig 对不上立刻换最新；之后75秒轮询
         }
         window.__erAutoUpdate = { check: _erCheckUpdate, poll: _erPoll, decide: _erUpdateDecision };
         function recalcScores() { renderContent(); }
