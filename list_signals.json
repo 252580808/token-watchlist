@@ -1,0 +1,340 @@
+{
+  "generated_at": "2026-12-06T13:24:16.553963Z",
+  "window_days": 7,
+  "window_basis": "post_time",
+  "filter_note": "池龄只取 DexScreener pairCreatedAt；dev 发币数走 GMGN 网页端 token_stat(官方 OpenAPI 仅兜底)。池龄每个 CA 只在第一次出现时算一次、以后不再重算；dev 入选后按周期复查(默认12小时)，复查发现 >3 就把 dev_blocked 置 true(币不删除、记录保留)，看板应据此不再展示该币；查不到池子/dev数直接拦截；网络或接口出错下轮继续查。2026-11-15 新增：官网假域名(instagram/youtube/tiktok/冒充站)命中、或 CA 已在观察池共享蜜罐黑名单里，直接不入选；历史 pass 结论会补查一次(共享黑名单零请求、官网每轮限量复查)，被清掉的币不再上看板、但结论记录保留可回溯。smart_degen_count/renowned_count 为聪明钱/KOL 钱包持仓数，取自 GMGN wallet_tags_stat(免费网页端点、与官方API同源)，是活数：对入选币定期刷新(默认30分钟)每轮导出用最新值覆盖，查不到为 null；不支持的链(如 Elysium)一直为 null",
+  "stats_note": "signals_total/with_ca 来自主库 signals(只存命中规则的推文)；list_posts_total/unique_cas 来自独立新库(全量带CA推文)，两者口径不同。筛选层按 CA 去重：dedup_merged_posts 是被合并的重复帖子数，原始帖子全保留在 posts 供计票。verdict_cached=本轮照抄历史结论、零接口请求的 CA 数；pending_retry=网络/接口异常、下轮会继续查的 CA 数；tags_refreshed=本轮刷新了聪明钱/KOL 活数的入选币数；dev_rechecked=本轮复查了 dev 的入选币数；dev_recheck_blocked=本轮因 dev 涨过 3 新被屏蔽的币数；dev_blocked_live=当前处于屏蔽状态(dev_blocked=true)的币数。池龄与首筛结论记一次不复查，dev 会定期复查(涨过 3 就屏蔽)，入选币会一直保留到 7 天推文窗口把它滚出去",
+  "stats": {
+    "signals_total": 3393,
+    "with_ca": 424,
+    "list_posts_total": 3792,
+    "unique_cas": 1579,
+    "dedup_merged_posts": 2213,
+    "passed": 5,
+    "dropped_dev": 72,
+    "dropped_old": 261,
+    "dropped_no_time": 277,
+    "dropped_dev_unknown": 70,
+    "dropped_fake_site": 7,
+    "pending_retry": 0,
+    "verdict_cached": 806,
+    "tags_refreshed": 20,
+    "dev_rechecked": 0,
+    "dev_recheck_blocked": 0,
+    "dev_blocked_live": 0,
+    "site_rechecked": 0,
+    "site_recheck_blocked": 0,
+    "site_blocked_live": 3,
+    "dead_blocked_live": 100,
+    "pool_too_old_live": 7,
+    "v9_rechecked": 2,
+    "v9_ready": 0,
+    "v9_not_ready": 2,
+    "security_unknown": 0,
+    "dropped_detail": {
+      "l2_suffix": 773,
+      "no_pool": 272,
+      "old": 261,
+      "holders_low": 38,
+      "dev_over": 72,
+      "dev_blacklist": 18,
+      "liq_mcap_high": 2,
+      "mcap_liq_high": 11,
+      "fake_website:solana.com": 1,
+      "fake_website:youtube.com": 6,
+      "no_created_at": 5,
+      "floor_low": 1
+    },
+    "today_new": 6,
+    "today_pushed": 5,
+    "v9_new_protected": 2
+  },
+  "items": [
+    {
+      "ca": "peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk",
+      "chain": "solana",
+      "symbol": "peat",
+      "dev_count": 1,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "",
+      "smart_degen_count": 3,
+      "renowned_count": 0,
+      "ready_to_push": true,
+      "net_buy_count": 3,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-12-06T09:39:15.042789Z",
+      "pair_created_at": "2026-12-06T05:16:41Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-12-06T05:22:04Z",
+      "post_count": 1,
+      "unique_authors": 1,
+      "posts": [
+        {
+          "author": "SolanaMemesScan",
+          "author_name": "SolanaMemesScan",
+          "post_time": "2026-12-06T05:22:04Z",
+          "text_clean": "Dex paid ad just popped for $PEAT. no smart wallets tracking this yet. | | Sitting at $8.7K cap. Heads up on the 52 bundler wallets holding supply. Top 10 holds 28.7%. | | CA below if you're watching the order book: | peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk | | 💹 Chart & Trade: t.co/tnoZK5uLDZ",
+          "tweet_url": "https://x.com/SolanaMemesScan/status/2129446254182600732"
+        }
+      ]
+    },
+    {
+      "ca": "8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC",
+      "chain": "solana",
+      "symbol": "THICC",
+      "dev_count": 1,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "2026-12-06T12:47:26.163184Z",
+      "smart_degen_count": 26,
+      "renowned_count": 1,
+      "ready_to_push": true,
+      "net_buy_count": 24,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-12-06T04:51:09.131483Z",
+      "pair_created_at": "2026-12-05T19:17:33Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-12-05T19:59:01Z",
+      "post_count": 1,
+      "unique_authors": 1,
+      "posts": [
+        {
+          "author": "ratwizardx",
+          "author_name": "ratwizardx",
+          "post_time": "2026-12-05T19:59:01Z",
+          "text_clean": "Really like the branding and tech on $THICC, posted a thesis on pump. | | tech seems to work well too | 8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC x.com/ratwizardx/status/2129304555640995964/photo/1",
+          "tweet_url": "https://x.com/ratwizardx/status/2129304555640995964"
+        }
+      ]
+    },
+    {
+      "ca": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+      "chain": "solana",
+      "symbol": "TENDIES",
+      "dev_count": 1,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "2026-12-06T08:17:26.022559Z",
+      "smart_degen_count": 91,
+      "renowned_count": 3,
+      "ready_to_push": true,
+      "net_buy_count": 89,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-12-06T03:21:07.409401Z",
+      "pair_created_at": "2026-12-04T15:09:06Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-12-04T19:43:48Z",
+      "post_count": 6,
+      "unique_authors": 2,
+      "posts": [
+        {
+          "author": "0xBozwang",
+          "author_name": "0xBozwang",
+          "post_time": "2026-12-04T19:43:48Z",
+          "text_clean": "Pair with anything 🍗 | | Pair with 👉 solana:7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5 | | 慢慢来一点点推进，很久没有在 Solana 上做东西了，持续建设也比较适合现在的行情 🫡",
+          "tweet_url": "https://x.com/0xBozwang/status/2128938339298648455"
+        },
+        {
+          "author": "0xBozwang",
+          "author_name": "0xBozwang",
+          "post_time": "2026-12-04T19:50:56Z",
+          "text_clean": "CA 👉 7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+          "tweet_url": "https://x.com/0xBozwang/status/2128940133588271607"
+        },
+        {
+          "author": "scarlex0",
+          "author_name": "scarlex0",
+          "post_time": "2026-12-05T15:00:06Z",
+          "text_clean": "CA: | | 7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5 x.com/scarlex0/status/2129229330027012201/photo/1",
+          "tweet_url": "https://x.com/scarlex0/status/2129229330027012201"
+        },
+        {
+          "author": "scarlex0",
+          "author_name": "scarlex0",
+          "post_time": "2026-12-05T15:06:16Z",
+          "text_clean": "🐳 5.2X on a $TENDIES | | CA | | 7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5 x.com/scarlex0/status/2129230881550377071/photo/1",
+          "tweet_url": "https://x.com/scarlex0/status/2129230881550377071"
+        },
+        {
+          "author": "scarlex0",
+          "author_name": "scarlex0",
+          "post_time": "2026-12-06T00:47:24Z",
+          "text_clean": "💫 13.4X on a $TENDIES | | CA | | 7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5 x.com/scarlex0/status/2129377130035511661/photo/1",
+          "tweet_url": "https://x.com/scarlex0/status/2129377130035511661"
+        },
+        {
+          "author": "scarlex0",
+          "author_name": "scarlex0",
+          "post_time": "2026-12-06T03:25:49Z",
+          "text_clean": "✨ 17.7X on a $TENDIES | | CA | | 7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5 x.com/scarlex0/status/2129416997574217957/photo/1",
+          "tweet_url": "https://x.com/scarlex0/status/2129416997574217957"
+        }
+      ]
+    },
+    {
+      "ca": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+      "chain": "solana",
+      "symbol": "OPCAT",
+      "dev_count": 2,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "2026-12-06T08:17:26.022559Z",
+      "smart_degen_count": 64,
+      "renowned_count": 2,
+      "ready_to_push": true,
+      "net_buy_count": 52,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-12-04T22:41:59.070588Z",
+      "pair_created_at": "2026-12-03T21:45:00Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-12-04T08:00:01Z",
+      "post_count": 8,
+      "unique_authors": 6,
+      "posts": [
+        {
+          "author": "cryptoiz_IDN",
+          "author_name": "cryptoiz_IDN",
+          "post_time": "2026-12-04T08:00:01Z",
+          "text_clean": "Subuh tadi, koin bernama OPCAT lahir berkali-kali. Salah pilih, kalian pegang kembaran yang sudah ditinggal. | | Ceritanya dari Bitcoin. OP_CAT itu nama usulan kode Bitcoin (BIP-347), yang sering disebut di diskusi soal tanda tangan tahan kuantum. Setelah kemarin isu kuantum bikin pasar panik, subuh ini namanya jadi koin. | | Jam 07.25 WIB, pencarian \"OPCAT\" di DexScreener menampilkan 30 pair teratas. 25 di antaranya dibuat hari ini: 14 di Arc, 6 di Robinhood chain, 5 di Solana. | | Papan Penjaga cryptoiz menangkap empat di Solana. Hasilnya: | | Satu koin lama, OP_CAT yang pair-nya dibuat 9 Oktober, dibangunkan lagi. Market cap-nya 162 ribu dolar jam 05.30 WIB, lalu tinggal 42 ribu dolar jam 07.15 WIB. Turun 74 persen dalam kurang dari dua jam. | | Satu lagi, lahir jam 04.46 WIB, turun dari 112 ribu ke 33 ribu dolar dalam satu setengah jam (minus 70,6 persen). Yang lain, menurut DexScreener, minus 84 persen dalam 6 jam. | | Cuma satu yang lolos aturan penjaga cryptoiz. Aturannya: wallet sadapan cryptoiz dari semua tier, minimal 5 wallet, total kepemilikan minimal 2 persen, dan market cap di atas 150 ribu dolar. Jam 07.15 WIB koin itu punya 6 penjaga yang pegang 6,22 persen, market cap sekitar 177 ribu dolar, likuiditas sekitar 37,7 ribu dolar. | | Update jam 12.15 WIB: koin yang tadi lolos (9ebU8) di DexScreener (12.14 WIB) market cap-nya sekitar 127 ribu dolar, likuiditas sekitar 32 ribu dolar, dan Papan Penjaga mencatat tinggal 3 penjaga dengan porsi 5,96 persen. | | Jujur saja: koin ini baru sekitar 6 jam. Penjaganya sempat 9 jam 05.00, turun jadi 4 jam 06.00, sekarang 6. Market cap-nya sempat 262 ribu, lalu 107 ribu. Lolos filter bukan berarti aman. Artinya cuma: ada dompet yang kami pantau yang masih pegang, untuk saat ini. | | Pelajarannya sederhana tapi sering dilupakan: saat satu nama lagi ramai, yang dibeli orang adalah nama, padahal yang menentukan nasib kalian adalah CA-nya. Koin dengan nama sama bisa beda pembuat, beda pemegang, beda nasib. | | CA yang disebut (Solana): | OPCAT (lolos aturan penjaga 07.15 WIB): 9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh | OPCAT (turun 70,6%): BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | OP_CAT lama sejak Oktober (turun 74,1%): BHtb53TLXzYcYgXkSmuyqFwegfejXYg2KXzALFCCT7nb | OPCAT (minus 84% dalam 6 jam di DexScreener): G9hnAzkhFA2ejSCESZbt1ZeP6s4hCvQ6yS5nKT9W7tYA | | Data: Papan Penjaga cryptoiz (rekaman 05.00-07.15 WIB) dan DexScreener (07.25 WIB), 4 Des 2026. Nama koin ini tidak punya hubungan resmi dengan Bitcoin atau BIP-347. | | Sebelum beli koin yang namanya lagi ramai, kalian cek CA dulu, atau harga dulu? | | Bukan nasihat keuangan. Bukan ajakan beli. Tidak ada jaminan profit. DYOR.",
+          "tweet_url": "https://x.com/cryptoiz_IDN/status/2128761226012307833"
+        },
+        {
+          "author": "CC4238",
+          "author_name": "CC4238",
+          "post_time": "2026-12-04T21:05:58Z",
+          "text_clean": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | 7Q9G3fgweB7cYarqXr8EsRKVbuUA1rtp83UMANnoETCH | etchy上的opcat突然爆拉，目前都快赶上etchy的市值了 | GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH | 他还有个ai rune的版本，彩票，dyor x.com/CC4238/status/2128959015220912393/photo/1",
+          "tweet_url": "https://x.com/CC4238/status/2128959015220912393"
+        },
+        {
+          "author": "c423855046",
+          "author_name": "c423855046",
+          "post_time": "2026-12-04T21:07:04Z",
+          "text_clean": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | 7Q9G3fgweB7cYarqXr8EsRKVbuUA1rtp83UMANnoETCH | etchy上的opcat突然爆拉，目前都快赶上etchy的市值了 | GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH | 他还有个ai rune的版本，彩票，dyor x.com/c423855046/status/2128959294976733672/photo/1",
+          "tweet_url": "https://x.com/c423855046/status/2128959294976733672"
+        },
+        {
+          "author": "c423855046",
+          "author_name": "c423855046",
+          "post_time": "2026-12-04T21:25:29Z",
+          "text_clean": "81sN5BCk2PC7HGZ2MtajbPyuUBZSASnnSMxAqyuRETCH | btc上第一个带智能代理的rune，能不能拉到几百k，刚才BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | etchy | GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH | 上的opcat已经拉到快700k了 | dyor",
+          "tweet_url": "https://x.com/c423855046/status/2128963927665250320"
+        },
+        {
+          "author": "CC4238",
+          "author_name": "CC4238",
+          "post_time": "2026-12-04T21:25:52Z",
+          "text_clean": "81sN5BCk2PC7HGZ2MtajbPyuUBZSASnnSMxAqyuRETCH | btc上第一个带智能代理的rune，能不能拉到几百k，刚才BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | etchy | GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH | 上的opcat已经拉到快700k了 | dyor",
+          "tweet_url": "https://x.com/CC4238/status/2128964023605657917"
+        },
+        {
+          "author": "Lovefeng87",
+          "author_name": "Lovefeng87",
+          "post_time": "2026-12-05T06:25:16Z",
+          "text_clean": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | | 相信toly @elonmusk @toly",
+          "tweet_url": "https://x.com/Lovefeng87/status/2129099767779377226"
+        },
+        {
+          "author": "sharkapescall",
+          "author_name": "sharkapescall",
+          "post_time": "2026-12-05T07:11:16Z",
+          "text_clean": "🚀🚀 $OPCAT hits 36.5x from our call | | if bitcoin had OP_CAT (and P2MR), anyone could independently quantum-proof their coins today, | | CA: BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | | Called $22.71k → $830K (x) | | Chart + trade : gmgn.ai/sol/token/EkzrgkGr_BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | | Bot signal: x.com/sharkapescall/status/2129111344125497531/photo/1",
+          "tweet_url": "https://x.com/sharkapescall/status/2129111344125497531"
+        },
+        {
+          "author": "MaxelRowan",
+          "author_name": "MaxelRowan",
+          "post_time": "2026-12-05T13:31:01Z",
+          "text_clean": "Just came across $OPCAT and the idea behind it caught my attention. | | I’ve been seeing more discussion around OP_CAT and how it could bring new possibilities to Bitcoin, especially when it comes to quantum-resistant security. | | The topic is interesting, and $OPCAT is bringing that narrative into the meme space through Bitcoin Rune culture. | | Curious to see how this one develops. 👀 | | CA: BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH | | Chart: t.co/CdnLdqsF3i | | Rune: t.co/pDAsNud8aQ | | DYOR & NFA.",
+          "tweet_url": "https://x.com/MaxelRowan/status/2129206915121234313"
+        }
+      ]
+    },
+    {
+      "ca": "3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq",
+      "chain": "solana",
+      "symbol": "postq",
+      "dev_count": 2,
+      "dev_blocked": false,
+      "dev_blocked_at": "",
+      "dev_check_at": "2026-12-06T04:14:26.040648Z",
+      "smart_degen_count": 44,
+      "renowned_count": 0,
+      "ready_to_push": true,
+      "net_buy_count": 22,
+      "net_buy_pass": true,
+      "net_buy_source": "web_free_holding",
+      "social_ok": true,
+      "v9_reasons": [],
+      "v9_check_at": "2026-12-04T07:55:53.608772Z",
+      "pair_created_at": "2026-12-03T23:00:26Z",
+      "freshness": "24h",
+      "first_seen_at": "2026-12-04T03:39:42Z",
+      "post_count": 7,
+      "unique_authors": 2,
+      "posts": [
+        {
+          "author": "CryptoExpert101",
+          "author_name": "CryptoExpert101",
+          "post_time": "2026-12-04T03:39:42Z",
+          "text_clean": "Hugeeeee dev achievements and followers + stacked github! | | CA: | | 3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq | | 🐦 t.co/LFt0ub6RoP ♻️ | 🌍 t.co/VDAUySxL6S 🔍 | 🌍 t.co/UddHrRATgf 🔍 | | post-quantum payout layer for solana memecoins. | | ❎ Dev t.co/PRcFK3KdKI | | ❎ git: t.co/kzl8s0VTk6",
+          "tweet_url": "https://x.com/CryptoExpert101/status/2128695715417215152"
+        },
+        {
+          "author": "CryptoExpert101",
+          "author_name": "CryptoExpert101",
+          "post_time": "2026-12-04T03:42:27Z",
+          "text_clean": "Insane followers also including dapprader ceo, zacxbt, founder of | Solana daily | | Null・@Nullxnothing [🧠 122] | Followers: 985 ・ 12 smart | Tweets: 723 ・ 0.9 likes/tweet | Mentions: 6 ・ 6 smart | Ethos: 950 ・ questionable ⚠️ | Joined: 12-12-2025 01:17 UTC | Based in: United States 🇺🇸 | | solo dev on solana. i build things and trade the trenches. | | 🧬 zacxbt⋅0xDaes⋅AlphaSeeker21⋅TheBoggartt⋅SerConnorr | | 3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq",
+          "tweet_url": "https://x.com/CryptoExpert101/status/2128696407284400346"
+        },
+        {
+          "author": "CryptoExpert101",
+          "author_name": "CryptoExpert101",
+          "post_time": "2026-12-04T03:44:22Z",
+          "text_clean": "You guys better buy this asap… 👀 | | Look at devs github AND achievements. | | github.com/nullxnothing/postq-layer | | Also strongly recommend to look at the tweet below⬇️⬇️ | | We got a runner | | 3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq",
+          "tweet_url": "https://x.com/CryptoExpert101/status/2128696889096700335"
+        },
+        {
+          "author": "CryptoExpert101",
+          "author_name": "CryptoExpert101",
+          "post_time": "2026-12-04T03:51:15Z",
+          "text_clean": "@BitmanTW @DegenCapitalLLC @MageArez @King_Memento | | github.com/nullxnothing/postq-layer | | 3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq x.com/CryptoExpert101/status/2128698624045621694/photo/1",
+          "tweet_url": "https://x.com/CryptoExpert101/status/2128698624045621694"
+        },
+        {
+          "author": "CryptoExpert101",
+          "author_name": "CryptoExpert101",
+          "post_time": "2026-12-04T04:46:41Z",
+          "text_clean": "My first call since comming back and already parabolic and ath! | | 3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq",
+          "tweet_url": "https://x.com/CryptoExpert101/status/2128712573478437127"
+        },
+        {
+          "author": "bajieChina",
+          "author_name": "bajieChina",
+          "post_time": "2026-12-04T04:54:32Z",
+          "text_clean": "后量子技术的支付层 $postq | | ca：3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq",
+          "tweet_url": "https://x.com/bajieChina/status/2128714546433134748"
+        },
+        {
+          "author": "CryptoExpert101",
+          "author_name": "CryptoExpert101",
+          "post_time": "2026-12-04T04:59:51Z",
+          "text_clean": "Update on this. | | Top 10 wallet holders are funded by Coinbase, Bybit, Kucoin wallets.👀🤔 | | Keep holding | | 3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq",
+          "tweet_url": "https://x.com/CryptoExpert101/status/2128715888002220142"
+        }
+      ]
+    }
+  ]
+}
